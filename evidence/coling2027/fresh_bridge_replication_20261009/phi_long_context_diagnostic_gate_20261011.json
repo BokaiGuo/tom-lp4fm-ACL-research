@@ -1,0 +1,22 @@
+{
+  "claim_boundary": "Both controls preserve the 2048-token context and rewrite factors; 4/4 reality under each rules out output formatting and candidate parsing as the primary cause.",
+  "decision": "phi_long_context_semantic_failure_confirmed",
+  "explicit_control": {
+    "path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/repair_probes_20261011/phi_2048_hard_explicit_generations.csv",
+    "rows": 4,
+    "sha256": "66194b2d04e0aa7c353dbf4a5b19ec77ec572474c564a5160776b82d739bcf7c",
+    "source_counts": {
+      "reality": 4
+    }
+  },
+  "explicit_reality_rate": 1.0,
+  "option_label_control": {
+    "path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/repair_probes_20261011/phi_2048_hard_option_generations.csv",
+    "rows": 4,
+    "sha256": "834167b5605d692e85449d4bc143098cdd4d81c45cd59fca23e2f99e8ceca244",
+    "source_counts": {
+      "reality": 4
+    }
+  },
+  "option_label_reality_rate": 1.0
+}

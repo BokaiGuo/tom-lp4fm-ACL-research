@@ -1,0 +1,56 @@
+{
+  "allowed_now": "State that binary accuracy does not reliably order the two named checkpoints, whereas typed accuracy separates them on the frozen exact-balanced manifest.",
+  "analysis_role": "retrospective_evaluation_consequence",
+  "bootstrap_resamples": 20000,
+  "complete": true,
+  "decision": "binary_near_tie_typed_named_checkpoint_separation",
+  "forbidden_now": "Do not infer model-family rankings, natural-benchmark ranking changes, or population-level superiority.",
+  "gate_pass": false,
+  "independent_sampling_unit": "crossed_item_id",
+  "inputs": {
+    "llama": {
+      "path": "runs/stage67_llama32_balanced_answer_labels_20261001/llama32_3b_balanced_answer_label_scores.csv",
+      "sha256": "efd974f4f40cdc7855611fdbf4975e4c6472f29221afec1addcd2c9680f0394f"
+    },
+    "qwen": {
+      "path": "runs/stage66_balanced_answer_labels_20260930/qwen25_7b_balanced_answer_label_scores.csv",
+      "sha256": "c6de98ee991fcb905107dda3a693fe661cf00a6975af2b53e57a85c2ff406bc7"
+    }
+  },
+  "joint_rank_reversal_bootstrap_probability": 0.7662,
+  "metrics": {
+    "llama_binary_accuracy": {
+      "ci_high": 0.7060785590277776,
+      "ci_low": 0.6425347222222222,
+      "estimate": 0.67421875
+    },
+    "llama_typed_accuracy": {
+      "ci_high": 0.4365451388888889,
+      "ci_low": 0.37447916666666664,
+      "estimate": 0.4053819444444444
+    },
+    "qwen_binary_accuracy": {
+      "ci_high": 0.6802951388888889,
+      "ci_low": 0.6426215277777778,
+      "estimate": 0.6611979166666667
+    },
+    "qwen_minus_llama_binary": {
+      "ci_high": 0.02256944444444442,
+      "ci_low": -0.04843750000000002,
+      "estimate": -0.01302083333333326
+    },
+    "qwen_minus_llama_typed": {
+      "ci_high": 0.20399305555555558,
+      "ci_low": 0.12977430555555552,
+      "estimate": 0.16657986111111112
+    },
+    "qwen_typed_accuracy": {
+      "ci_high": 0.5942708333333333,
+      "ci_low": 0.5506944444444445,
+      "estimate": 0.5719618055555555
+    }
+  },
+  "n_rows_per_model": 11520,
+  "n_worlds": 40,
+  "secondary_separation_pass": true
+}

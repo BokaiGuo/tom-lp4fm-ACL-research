@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{5pt}
+\caption{Compound residuals across evaluated checkpoints under the frozen
+analysis. The positive directional residual is specific to
+Qwen2.5-7B-Instruct in this set; the alternate checkpoints retain at most a
+weaker non-additive prediction preference. Bootstrap uncertainty is shown in
+Figure~\ref{fig:main}; the predicate-level analysis is reported in
+Appendix~\ref{tab:checkpoint-boundary}.}
+\label{tab:main-checkpoint-boundary}
+\begin{tabular}{lr}
+\toprule
+Model & Compound residual \\
+\midrule
+Qwen2.5-7B-Instruct & 4.190 \\
+Qwen3-8B & 0.250 \\
+Qwen2.5-7B Base & -0.184 \\
+Llama-3.1-8B-Instruct & -0.134 \\
+\bottomrule
+\end{tabular}
+\end{table}

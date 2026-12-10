@@ -1,0 +1,45 @@
+\begin{definition}[Construction cost]
+\label{def:topology-effect}
+For scenario $i$ and construction $c$, let $\Gamma_i(c)$ denote the conflict
+interaction in Equation~\ref{eq:topology-interaction}. Let $c_0$ be the active,
+unembedded baseline and define the construction cost
+$C_i(c)=\Gamma_i(c_0)-\Gamma_i(c)$.
+\end{definition}
+
+\begin{definition}[Subadditivity residual]
+\label{def:saturation-residual}
+For individual constraints $c_1,c_2$ and their compound $c_{12}$, define
+\begin{align}
+\Gamma_i^{\mathrm{add}}(c_{12})
+&=\Gamma_i(c_1)+\Gamma_i(c_2)-\Gamma_i(c_0),\\
+S_i(c_1,c_2)
+&=\Gamma_i(c_{12})-\Gamma_i^{\mathrm{add}}(c_{12}).
+\label{eq:saturation-residual}
+\end{align}
+\end{definition}
+
+\begin{proposition}[Cost-residual identity]
+\label{prop:cost-residual}
+For every scenario $i$,
+\begin{equation}
+S_i(c_1,c_2)
+=C_i(c_1)+C_i(c_2)-C_i(c_{12}).
+\label{eq:cost-residual}
+\end{equation}
+Hence $S_i>0$ if and only if the compound construction cost is strictly
+subadditive.
+\end{proposition}
+
+\begin{proposition}[Subadditive-composition bound]
+\label{prop:saturation-bound}
+Suppose $C_1,C_2\geq0$ and the compound cost $\phi(C_1,C_2)$ satisfies
+$\max(C_1,C_2)\leq\phi(C_1,C_2)\leq C_1+C_2$. Then
+\begin{equation}
+0\leq S\leq\min(C_1,C_2).
+\end{equation}
+\end{proposition}
+
+\begin{remark}[Operator non-identifiability]
+Positive residuals identify a subadditive composition class, not a unique
+weakest-link, average-saturation, or other nonlinear operator.
+\end{remark}

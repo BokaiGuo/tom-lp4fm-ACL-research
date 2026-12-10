@@ -1,0 +1,31 @@
+{
+  "decision": "stage65_llama32_3b_cross_family_description_transport_not_validated",
+  "complete": true,
+  "primary_axis": "description_order",
+  "description_order_pass": false,
+  "other_axes_role": "boundary_diagnostic",
+  "n_score_rows": 2640,
+  "n_parent_groups": 240,
+  "n_independent_worlds": 40,
+  "ids_align_with_qwen25_3b": true,
+  "prompt_hashes_align_with_qwen25_3b": true,
+  "all_required_scores_finite": true,
+  "all_typed_candidates_single_token": true,
+  "model_identity_valid": true,
+  "preflight_identity_valid": true,
+  "expected_model": "runs/stage65_llama32_3b_cross_family_20260930/model",
+  "expected_model_id": "LLM-Research/Llama-3.2-3B-Instruct",
+  "multiplicity_control": "One preregistered primary directional axis; no multiplicity correction required.",
+  "input_sha256": {
+    "runs/stage65_llama32_3b_cross_family_20260930/llama32_3b_stage58_scores.csv": "3c88c3497e2fca82f00ca9c9ad0dc8d82a331d4d9887572ed56871aa79f19280",
+    "runs/stage62_qwen25_3b_independent_topology_20260930/qwen25_3b_stage58_scores.csv": "a3449f36ab23ee6da4e1c0ecebbc6b4fcba72e7e18d6be4f8ad1b95264c281ae",
+    "results/coling2027/stage58_independent_topology_20260930/stage58_source_decision.json": "88d034a69d0762a2009bfe0b3c4687baa402fbf43f3aeee3d44513fea3404a8c",
+    "results/coling2027/stage65_llama32_3b_cross_family_20260930/original_stage58_tokenizer_preflight.json": "4688daeb6d93a085c2795b7b2b72d8b866b621aad0bc038d37e6971814541357"
+  },
+  "output_sha256": {
+    "stage65_llama32_3b_topology_matrix.csv": "d86ed34508bd3030c5127f578d7e66e2a8096fe1d7f46942b6f7a7e357023cdf",
+    "stage65_llama32_minus_qwen25_3b_contrast.csv": "1e446760439c711968a83ec6d7b50c949d039fcd030f9e5590821fd5fea7df9b"
+  },
+  "allowed_now": "Report whether description order transports to this Llama checkpoint under identical frozen prompts; report the other axes as checkpoint-boundary diagnostics.",
+  "forbidden_now": "Do not claim universal model-family generality, causal architecture effects, instruction-tuning causality, internal mechanisms, or human ToM."
+}

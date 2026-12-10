@@ -1,0 +1,22 @@
+{
+  "decision": "binary_accuracy_overstates_typed_source_control_validated",
+  "complete": true,
+  "input_validity_pass": true,
+  "primary_stage48_ci_above_zero": true,
+  "independent_stage58_ci_above_zero": true,
+  "primary_stage48_tie_excluded_ci_above_zero": true,
+  "independent_stage58_tie_excluded_ci_above_zero": true,
+  "multitoken_ci_above_zero": true,
+  "base_checkpoint_ci_above_zero": true,
+  "estimand": "belief-over-reality correctness minus belief-over-all-typed-competitors correctness",
+  "sampling_unit": "crossed_item_id",
+  "bootstrap_resamples": 10000,
+  "allowed_now": "State that binary belief-versus-reality accuracy can conceal typed wrong-source capture in the tested manifests, with independent-world confirmation.",
+  "forbidden_now": "Do not infer an internal causal source-selection mechanism, human-like theory of mind, model-family generality, or natural-language prevalence.",
+  "output_sha256": {
+    "accuracy_source_summary.csv": "1c9b46b26c46f732199d7ebb84404c7ccc181d32f1b8e3367501687e69d95981",
+    "accuracy_source_confusion.csv": "69208e762d6d4159544f0ae5207850b388751a30ec0cce6a999ac3078981b544",
+    "accuracy_source_strata.csv": "d3d3843d079b72e1d52dc2f75ed391f133471c48ee45e88ecf50356c312d7115",
+    "hidden_wrong_source_examples.csv": "d8a5dd46781b773400b623d88ea2075ec49099152e61393ac2e87c0aa6dc4398"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "binary_correct": true,
+  "complete": true,
+  "decision": "coling_internal_source_identifiability_schematic_validated",
+  "input_sha256": {
+    "results/coling2027/stage74_mistral_lexical_profile_20261001/audit/stage74_lexical_profile_decision.json": "95533af433d7ac5173dab3b7cba932a77548039eb47c9de15728e9586dd6856e",
+    "runs/stage74_mistral_lexical_profile_20261001/mistral7b_lexical_b_scores.csv": "22c905cff1cceca3cb9ad8cad25f71cbcf5c5cd1bd25f889d9806c921cf9be22"
+  },
+  "observed_example": true,
+  "output_sha256": {
+    "binary_correct_typed_wrong_schematic.pdf": "fec2bf78145a14d63808885f1c90ff53447951013d8f8650593c5d0b7c533282",
+    "binary_correct_typed_wrong_schematic.png": "dc1ff3e761e6308d4e1190f0f95ed725453c2883c7e2eef714dad35962090d1b",
+    "binary_correct_typed_wrong_schematic.svg": "49d3c25cb53a01a6bde53ba5fc0048d637ba7decf2a7c8bab6639d9598ebc79f",
+    "caption_candidate.md": "9d427f2d8a883177ee3c988296919f8e3fcd8692480f3554c83dfaf4200676eb",
+    "quality_grayscale.png": "bfd0cf4f2cefab3b261c4f88ae764e96208d3d06026497238a6e215c03f87c62",
+    "quality_report.json": "53f39b4a78e9d8cc431e84793d875edc6851c36e3568fbeb6f61c0586d70ebc6"
+  },
+  "paper_modified": false,
+  "research_only": true,
+  "submission_package_created_inspected_or_modified": false,
+  "typed_correct": false,
+  "winning_source_kind": "object_distractor"
+}

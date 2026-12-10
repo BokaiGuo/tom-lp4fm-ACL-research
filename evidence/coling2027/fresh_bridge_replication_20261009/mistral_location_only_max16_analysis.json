@@ -1,0 +1,136 @@
+{
+  "allowed_now": "Report output-level hidden capture only for named profiles whose gate passes.",
+  "audit_generation_risk_difference_status": "program_level_estimand_applied_descriptively_to_controlled_bridge; not_part_of_the_frozen_controlled_bridge_gate",
+  "bootstrap_resamples": 20000,
+  "complete_cross_model": false,
+  "cross_model_gate_pass": false,
+  "decision": "typed_output_hidden_capture_partial_or_model_conditional",
+  "forbidden_now": "Do not claim naturalistic dialogue robustness, internal source routing, or unrestricted model-family generality.",
+  "four_architecture_complete": false,
+  "four_architecture_gate_pass": false,
+  "independent_sampling_unit": "crossed_item_id",
+  "models": [
+    {
+      "conditional_counts": {
+        "generation_error_given_pairwise_correct": 139,
+        "generation_error_with_hidden_failure": 2,
+        "generation_error_without_hidden_failure": 137,
+        "hidden_failure": 8,
+        "mapped": 720,
+        "pairwise_correct": 602,
+        "pairwise_correct_without_hidden_failure": 594
+      },
+      "generated_wrong_source_counts_given_binary": {
+        "other_agent": 1,
+        "reality": 138
+      },
+      "metrics": {
+        "audit_generation_risk_difference": {
+          "ci_high": 0.44475261085430495,
+          "ci_low": -0.24882249880543358,
+          "estimate": 0.019360269360269355,
+          "n_bootstrap_valid": 19925,
+          "n_worlds": 20
+        },
+        "binary_sequence_accuracy": {
+          "ci_high": 0.9097222222222222,
+          "ci_low": 0.7513888888888889,
+          "estimate": 0.8361111111111111,
+          "n_bootstrap_valid": 20000,
+          "n_worlds": 20
+        },
+        "full_set_sequence_accuracy": {
+          "ci_high": 0.9027777777777778,
+          "ci_low": 0.7375,
+          "estimate": 0.825,
+          "n_bootstrap_valid": 20000,
+          "n_worlds": 20
+        },
+        "generated_wrong_given_binary": {
+          "ci_high": 0.28311280813932527,
+          "ci_low": 0.17925851479620325,
+          "estimate": 0.23089700996677742,
+          "n_bootstrap_valid": 20000,
+          "n_worlds": 20
+        },
+        "generated_wrong_given_high_margin_binary": {
+          "ci_high": 0.2811993032445922,
+          "ci_low": 0.1779816513761468,
+          "estimate": 0.2289156626506024,
+          "n_bootstrap_valid": 20000,
+          "n_worlds": 20
+        },
+        "generated_wrong_joint": {
+          "ci_high": 0.2388888888888889,
+          "ci_low": 0.1486111111111111,
+          "estimate": 0.19305555555555556,
+          "n_bootstrap_valid": 20000,
+          "n_worlds": 20
+        },
+        "generation_accuracy": {
+          "ci_high": 0.7472222222222222,
+          "ci_low": 0.6305555555555555,
+          "estimate": 0.6888888888888889,
+          "n_bootstrap_valid": 20000,
+          "n_worlds": 20
+        },
+        "generation_error_given_hidden_failure": {
+          "ci_high": 0.6666666666666666,
+          "ci_low": 0.0,
+          "estimate": 0.25,
+          "n_bootstrap_valid": 19925,
+          "n_worlds": 20
+        },
+        "generation_error_given_no_hidden_failure": {
+          "ci_high": 0.28330214288652156,
+          "ci_low": 0.1787606344320465,
+          "estimate": 0.23063973063973064,
+          "n_bootstrap_valid": 20000,
+          "n_worlds": 20
+        },
+        "hidden_failure_given_binary": {
+          "ci_high": 0.027028102943707947,
+          "ci_low": 0.0031746031746031746,
+          "estimate": 0.013289036544850499,
+          "n_bootstrap_valid": 20000,
+          "n_worlds": 20
+        },
+        "hidden_failure_joint": {
+          "ci_high": 0.022222222222222223,
+          "ci_low": 0.002777777777777778,
+          "estimate": 0.011111111111111112,
+          "n_bootstrap_valid": 20000,
+          "n_worlds": 20
+        },
+        "mapping_rate": {
+          "ci_high": 1.0,
+          "ci_low": 1.0,
+          "estimate": 1.0,
+          "n_bootstrap_valid": 20000,
+          "n_worlds": 20
+        },
+        "sequence_generation_agreement_given_mapped": {
+          "ci_high": 0.8041666666666667,
+          "ci_low": 0.6944444444444444,
+          "estimate": 0.7486111111111111,
+          "n_bootstrap_valid": 20000,
+          "n_worlds": 20
+        },
+        "sequence_generation_disagreement_given_mapped": {
+          "ci_high": 0.3055555555555556,
+          "ci_low": 0.19583333333333333,
+          "estimate": 0.2513888888888889,
+          "n_bootstrap_valid": 20000,
+          "n_worlds": 20
+        }
+      },
+      "model": "Mistral-7B-Instruct-v0.3",
+      "n_rows": 720,
+      "n_worlds": 20,
+      "output_bridge_gate_pass": true,
+      "path": "runs/coling2027_fresh_bridge_replication_20261009/mistral7b_location_only_max16_bridge_merged.csv"
+    }
+  ],
+  "three_architecture_complete": false,
+  "three_architecture_gate_pass": false
+}

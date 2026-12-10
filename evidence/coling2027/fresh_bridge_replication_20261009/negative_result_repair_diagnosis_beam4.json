@@ -1,0 +1,40 @@
+{
+  "decision": "negative_result_explained_not_globally_repaired",
+  "model": "Qwen2.5-7B-Instruct",
+  "interface": "location_only",
+  "frozen_pooled_greedy_max16": {
+    "risk_difference_pp": -16.53930131,
+    "ci_pp": [-22.64367816, -10.13195615]
+  },
+  "beam4": {
+    "rows": 720,
+    "mapped": 720,
+    "paired_source_decision_changes_vs_greedy": 14,
+    "risk_difference_pp": -10.74547723,
+    "ci_pp": [-18.89892754, -1.02842547],
+    "generation_csv": "runs/coling2027_fresh_bridge_replication_20261009/qwen25_7b_location_only_beam4_full12g_generations.csv",
+    "analysis": "results/coling2027/fresh_bridge_replication_20261009/qwen_location_only_beam4_analysis.json"
+  },
+  "topology_diagnosis": {
+    "object_decoy": {
+      "pairwise_correct": 117,
+      "hidden_failures": 0,
+      "generation_error_given_no_hidden": 0.9743589744,
+      "risk_difference": null
+    },
+    "role_decoy": {
+      "pairwise_correct": 217,
+      "hidden_failures": 15,
+      "risk_difference": 0.0369636964,
+      "risk_difference_ci_pp": [-4.69483568, 15.6717853]
+    },
+    "role_object_decoy": {
+      "pairwise_correct": 180,
+      "hidden_failures": 41,
+      "risk_difference": 0.1403755045,
+      "risk_difference_ci_pp": [5.00413486, 23.63004504]
+    }
+  },
+  "interpretation": "Beam decoding changes magnitude but does not remove the negative pooled direction. The dominant cause is the provenance-topology/interface mixture, not token truncation or mapping failure.",
+  "claim_boundary": "Do not replace the preregistered pooled gate with a post hoc topology subset; report the model/interface boundary and topology-conditioned diagnostics separately."
+}

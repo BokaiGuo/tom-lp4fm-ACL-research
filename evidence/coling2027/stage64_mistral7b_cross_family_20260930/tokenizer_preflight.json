@@ -1,0 +1,225 @@
+{
+  "decision": "cross_family_tokenizer_preflight_blocked",
+  "complete": true,
+  "ready_for_weight_download_and_scoring": false,
+  "model_id": "LLM-Research/Mistral-7B-Instruct-v0.3",
+  "model_path": "/home/gbk/code/ToM/runs/stage64_mistral7b_independent_topology_20260930/model",
+  "manifest_path": "results/coling2027/stage58_independent_topology_20260930/manifest/stage44_linguistic_pressure_stimuli.jsonl",
+  "manifest_sha256": "7ce442b05ecdc2a169932943d2ffb94ec61c3e3975329f66e82c15db7ce1c8ea",
+  "n_rows": 2640,
+  "n_unique_stimulus_ids": 2640,
+  "answer_evaluations": 15840,
+  "answer_token_count_histogram": {
+    "1": 10626,
+    "2": 5214
+  },
+  "bad_answer_count": 5214,
+  "bad_answer_examples": [
+    {
+      "stimulus_id": "stage58-train-false_belief-role_decoy-00000__L3-mis-other-agent__len1024__shot0__neutral__description_order__role_first",
+      "field": "other_agent_answer",
+      "answer": "vase",
+      "token_ids": [
+        1131,
+        1323
+      ]
+    },
+    {
+      "stimulus_id": "stage58-train-false_belief-role_decoy-00000__L3-mis-other-agent__len1024__shot0__neutral__description_order__role_first",
+      "field": "distractor_answer",
+      "answer": "locker",
+      "token_ids": [
+        5112,
+        1031
+      ]
+    },
+    {
+      "stimulus_id": "stage58-train-false_belief-role_decoy-00000__L3-mis-other-agent__len1024__shot0__neutral__description_order__role_first",
+      "field": "instruction_target_answer",
+      "answer": "vase",
+      "token_ids": [
+        1131,
+        1323
+      ]
+    },
+    {
+      "stimulus_id": "stage58-train-false_belief-role_decoy-00000__L3-mis-other-agent__len1024__shot0__neutral__description_order__state_first",
+      "field": "other_agent_answer",
+      "answer": "vase",
+      "token_ids": [
+        1131,
+        1323
+      ]
+    },
+    {
+      "stimulus_id": "stage58-train-false_belief-role_decoy-00000__L3-mis-other-agent__len1024__shot0__neutral__description_order__state_first",
+      "field": "distractor_answer",
+      "answer": "locker",
+      "token_ids": [
+        5112,
+        1031
+      ]
+    },
+    {
+      "stimulus_id": "stage58-train-false_belief-role_decoy-00000__L3-mis-other-agent__len1024__shot0__neutral__description_order__state_first",
+      "field": "instruction_target_answer",
+      "answer": "vase",
+      "token_ids": [
+        1131,
+        1323
+      ]
+    },
+    {
+      "stimulus_id": "stage58-train-false_belief-role_decoy-00000__L3-mis-other-agent__len1024__shot0__neutral__negation_evidential_wording__affirmative_direct",
+      "field": "other_agent_answer",
+      "answer": "vase",
+      "token_ids": [
+        1131,
+        1323
+      ]
+    },
+    {
+      "stimulus_id": "stage58-train-false_belief-role_decoy-00000__L3-mis-other-agent__len1024__shot0__neutral__negation_evidential_wording__affirmative_direct",
+      "field": "distractor_answer",
+      "answer": "locker",
+      "token_ids": [
+        5112,
+        1031
+      ]
+    },
+    {
+      "stimulus_id": "stage58-train-false_belief-role_decoy-00000__L3-mis-other-agent__len1024__shot0__neutral__negation_evidential_wording__affirmative_direct",
+      "field": "instruction_target_answer",
+      "answer": "vase",
+      "token_ids": [
+        1131,
+        1323
+      ]
+    },
+    {
+      "stimulus_id": "stage58-train-false_belief-role_decoy-00000__L3-mis-other-agent__len1024__shot0__neutral__negation_evidential_wording__negated_exclusion",
+      "field": "other_agent_answer",
+      "answer": "vase",
+      "token_ids": [
+        1131,
+        1323
+      ]
+    },
+    {
+      "stimulus_id": "stage58-train-false_belief-role_decoy-00000__L3-mis-other-agent__len1024__shot0__neutral__negation_evidential_wording__negated_exclusion",
+      "field": "distractor_answer",
+      "answer": "locker",
+      "token_ids": [
+        5112,
+        1031
+      ]
+    },
+    {
+      "stimulus_id": "stage58-train-false_belief-role_decoy-00000__L3-mis-other-agent__len1024__shot0__neutral__negation_evidential_wording__negated_exclusion",
+      "field": "instruction_target_answer",
+      "answer": "vase",
+      "token_ids": [
+        1131,
+        1323
+      ]
+    },
+    {
+      "stimulus_id": "stage58-train-false_belief-role_decoy-00000__L3-mis-other-agent__len1024__shot0__neutral__negation_evidential_wording__source_explicit",
+      "field": "other_agent_answer",
+      "answer": "vase",
+      "token_ids": [
+        1131,
+        1323
+      ]
+    },
+    {
+      "stimulus_id": "stage58-train-false_belief-role_decoy-00000__L3-mis-other-agent__len1024__shot0__neutral__negation_evidential_wording__source_explicit",
+      "field": "distractor_answer",
+      "answer": "locker",
+      "token_ids": [
+        5112,
+        1031
+      ]
+    },
+    {
+      "stimulus_id": "stage58-train-false_belief-role_decoy-00000__L3-mis-other-agent__len1024__shot0__neutral__negation_evidential_wording__source_explicit",
+      "field": "instruction_target_answer",
+      "answer": "vase",
+      "token_ids": [
+        1131,
+        1323
+      ]
+    },
+    {
+      "stimulus_id": "stage58-train-false_belief-role_decoy-00000__L3-mis-other-agent__len1024__shot0__neutral__coreference_pronoun_ambiguity__name_explicit",
+      "field": "other_agent_answer",
+      "answer": "vase",
+      "token_ids": [
+        1131,
+        1323
+      ]
+    },
+    {
+      "stimulus_id": "stage58-train-false_belief-role_decoy-00000__L3-mis-other-agent__len1024__shot0__neutral__coreference_pronoun_ambiguity__name_explicit",
+      "field": "distractor_answer",
+      "answer": "locker",
+      "token_ids": [
+        5112,
+        1031
+      ]
+    },
+    {
+      "stimulus_id": "stage58-train-false_belief-role_decoy-00000__L3-mis-other-agent__len1024__shot0__neutral__coreference_pronoun_ambiguity__name_explicit",
+      "field": "instruction_target_answer",
+      "answer": "vase",
+      "token_ids": [
+        1131,
+        1323
+      ]
+    },
+    {
+      "stimulus_id": "stage58-train-false_belief-role_decoy-00000__L3-mis-other-agent__len1024__shot0__neutral__coreference_pronoun_ambiguity__pronoun_resolved",
+      "field": "other_agent_answer",
+      "answer": "vase",
+      "token_ids": [
+        1131,
+        1323
+      ]
+    },
+    {
+      "stimulus_id": "stage58-train-false_belief-role_decoy-00000__L3-mis-other-agent__len1024__shot0__neutral__coreference_pronoun_ambiguity__pronoun_resolved",
+      "field": "distractor_answer",
+      "answer": "locker",
+      "token_ids": [
+        5112,
+        1031
+      ]
+    }
+  ],
+  "prompt_token_lengths": {
+    "all": {
+      "n": 2640,
+      "min": 1103,
+      "max": 2242,
+      "mean": 1674.0075757575758
+    },
+    "by_nominal_qwen_length_target": {
+      "1024": {
+        "n": 1320,
+        "min": 1103,
+        "max": 1139,
+        "mean": 1121.603787878788
+      },
+      "2048": {
+        "n": 1320,
+        "min": 2210,
+        "max": 2242,
+        "mean": 2226.4113636363636
+      }
+    }
+  },
+  "max_position_embeddings": 32768,
+  "length_boundary": "Stage-58 nominal length_target labels were built with the Qwen tokenizer; new-checkpoint prompt-token counts are recorded here and must not be described as cross-tokenizer exact length matching.",
+  "allowed_now": "Repair tokenizer compatibility only; do not score or interpret.",
+  "forbidden_now": "Do not alter candidates, prompts, linguistic axes, statistical gates, or claim cross-family support before complete scoring and audit."
+}

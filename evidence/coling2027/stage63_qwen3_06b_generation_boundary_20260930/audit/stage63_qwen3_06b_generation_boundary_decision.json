@@ -1,0 +1,39 @@
+{
+  "decision": "stage63_qwen3_06b_description_order_validated",
+  "complete": true,
+  "n_score_rows": 2640,
+  "n_unique_stimulus_ids": 2640,
+  "n_parent_groups": 240,
+  "n_independent_worlds": 40,
+  "description_order_pass": true,
+  "confirmatory_direction": {
+    "description_order": 1
+  },
+  "boundary_diagnostic_axis": "negation_evidential_wording",
+  "descriptive_axis": "coreference_pronoun_ambiguity",
+  "duplicate_stimulus_ids": 0,
+  "prompt_hash_mismatches_vs_7b": 0,
+  "nonfinite_scored_values": 0,
+  "non_single_token_candidate_values": 0,
+  "source_diagnostic_valid": true,
+  "source_diagnostic": {
+    "analysis_role": "posthoc_descriptive",
+    "binary_correct_rate": 0.4337121212121212,
+    "typed_correct_rate": 0.18295454545454545,
+    "hidden_wrong_source_rate": 0.25075757575757573,
+    "hidden_wrong_source_ci_low": 0.1571969696969697,
+    "hidden_wrong_source_ci_high": 0.35265151515151516,
+    "tie_excluded_ci_low": 0.15544864510489512,
+    "tie_excluded_ci_high": 0.3482352673368298
+  },
+  "input_sha256": {
+    "qwen3_06b_scores": "9733e05b8bdf80a6b1f2329b8617bf856a8e38bdcca3914f10d08b24da6c10d7",
+    "qwen25_7b_reference": "d297c4ea753c81d759756087a26bb7458ec9b2819369c49860ad4317658ad959",
+    "qwen25_3b_reference": "a3449f36ab23ee6da4e1c0ecebbc6b4fcba72e7e18d6be4f8ad1b95264c281ae",
+    "matrix": "bdd0c79281c431e2f08301ae5d2f85133dc22f41a5720aeea35c8e6bc905a6d0",
+    "paired_descriptive": "55c964042e98a6536e6249c2092de49e9428be2e109b0c7ec7268d688956d115",
+    "source_diagnostic": "0afa48b8672e2defddbf05ce834896e41fc4be18f29332c35a020f218db2ff14"
+  },
+  "allowed_now": "Report description-order transport only if its frozen gate passed; report all other axes as diagnostics.",
+  "forbidden_now": "Do not claim Qwen3-wide or model-family generality, isolate generation from scale, or infer an internal causal source-selection mechanism."
+}

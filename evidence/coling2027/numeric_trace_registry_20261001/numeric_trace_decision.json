@@ -1,0 +1,45 @@
+{
+  "decision": "coling_internal_numeric_trace_registry_complete",
+  "complete": true,
+  "n_trace_groups": 26,
+  "source_sha256": {
+    "results/coling2027/stage58_independent_topology_20260930/audit/stage58_independent_topology_matrix.csv": "c7010126ce8da5a34ff082f9c3ec5e89deed3292fc094444bfbf11efb5af082f",
+    "results/coling2027/stage68_balanced_source_identifiability_20261001/balanced_accuracy_source_summary.csv": "f6109d35f3e09231fe2c2bd1736bfa2ef1e41fdcef137ed8afcc3a6fac5bdcac",
+    "results/coling2027/stage69_query_aligned_control_20261001/audit_qwen_frozen_manifest/query_aligned_source_summary.csv": "8fd48bfa4229bafd7250d1c554429e090b3337ea9b4ac8d846b4107910eb262b",
+    "results/coling2027/accuracy_source_identifiability_20260930/accuracy_source_summary.csv": "1c9b46b26c46f732199d7ebb84404c7ccc181d32f1b8e3367501687e69d95981",
+    "results/coling2027/multitoken_robustness_20260930/audit/multitoken_topology_matrix.csv": "3d16bb27f1e4dc5f4f4a0d037d1430255f7d404f9d5ed28d4eca63fa2f19bd9a",
+    "results/coling2027/stage70_llama_multitoken_20261001/audit/stage70_source_summary.csv": "50f78bb0cd3b231a4815a7e63749e77f59a759a0a6c83f602560de2d619bb494",
+    "results/coling2027/stage70_llama_multitoken_20261001/audit/stage70_topology_diagnostic.csv": "81a19b89ffc7e71712112aa959b5db530d95586b972de1cea819d0055672064a",
+    "results/coling2027/stage71_deepseek_multitoken_20261001/audit/stage71_source_summary.csv": "87fde60e2dbb0e1c8457dbc84cb6b6bfb3f5d8a09f30736657846a4531e9b605",
+    "results/coling2027/stage71_deepseek_multitoken_20261001/audit/stage71_topology_diagnostic.csv": "67e2ecf5a69e19604deedf972d4667130131cb7b0733c14486efd9faa2184116",
+    "results/coling2027/stage73_qwen25_3b_multitoken_20261001/audit/stage73_source_summary.csv": "0c627def266ecbdb38ef35fcd3c0c5609600eedadba787cbf735029dd9246a7d",
+    "results/coling2027/stage73_qwen25_3b_multitoken_20261001/audit/stage73_topology_diagnostic.csv": "ab916d1c6ac96d9b14c99fd22afa2a1f29085f594bc93427682f1bb89bdddbf6",
+    "results/coling2027/stage72_mistral_multitoken_20261001/audit/stage72_source_summary.csv": "4804f7c5d7ab2f6701a6ab26505bb5821f38ebd11c95629cc470b3eb3e2db1ed",
+    "results/coling2027/stage72_mistral_multitoken_20261001/audit/stage72_topology_diagnostic.csv": "45e399338a03819c25046924b91d160ea3db2684f4c368028b13f84f060d17ed",
+    "results/coling2027/stage74_mistral_lexical_profile_20261001/audit/stage74_source_summary.csv": "4b32d2dc2deafd0315fbfdd86cb71706f935c264a6b44f121c0cfb42c84fdb3f",
+    "results/coling2027/stage74_mistral_lexical_profile_20261001/audit/stage74_topology_diagnostic.csv": "890e007547f2a83f0934a5399b1fc480778dc3b3afc12ffa91fa6457cb7b642a",
+    "results/coling2027/stage74_mistral_lexical_profile_20261001/audit/stage74_lexical_profile_comparison.csv": "ffccda0bb8384c1687b68f54e8bbf3fb0617573697f2a7fc276bdbff6c2b6a46",
+    "results/coling2027/stage75_wrong_source_margin_20261001/primary_margin_status.csv": "50c5efd83acce86fcfc95de127f4191ebf30684f46bd6a003948dab8c7533fcf",
+    "results/coling2027/stage60_qwen25_base_independent_topology_20260930/audit/stage60_paired_checkpoint_contrast.csv": "00bb485fa311ce03cfd404b57589731318388a5165626fbcc772c1e868301e7f",
+    "results/coling2027/stage61_qwen25_base_multitoken_20260930/audit/stage61_multitoken_paired_checkpoint_contrast.csv": "f6c301781de56493d3ee50d017eb453a01a2c4642843f7d422349e21061f31a6",
+    "results/coling2027/strict_stimulus_audit_20260930/strict_stimulus_decision.json": "715e0fea8bf03a55169a1448a70a4d8a27c4440df6d8400cb33ec09712de87ea",
+    "results/coling2027/small_n_outlier_sensitivity_20260930/small_n_sensitivity_decision.json": "aff947b6fa98324a38ca2ccca01e7da647872627e199582fb2b58b586968272b"
+  },
+  "decision_sha256": {
+    "results/coling2027/stage58_independent_topology_20260930/audit/stage58_independent_topology_decision.json": "5abe405d7e30baca7d972210716691164a118497b58a7b09d2b0dbfd34b3dfac",
+    "results/coling2027/stage68_balanced_source_identifiability_20261001/balanced_source_identifiability_decision.json": "4e8fb85a8d6b886c695da7cb5911e96e549415272a3de4991ca8a9192647b74d",
+    "results/coling2027/stage69_query_aligned_control_20261001/audit_qwen_frozen_manifest/query_aligned_control_decision.json": "90d860298a9add513e38f09cdd2ccabb63a6c5552aaf352746067f7f6ea0b2ed",
+    "results/coling2027/stage70_llama_multitoken_20261001/audit/stage70_decision.json": "b620e0f26a7c9cf6826cca7266266a0f217a9d4afc26987b9b4bcbd7ef9d5f31",
+    "results/coling2027/stage71_deepseek_multitoken_20261001/audit/stage71_decision.json": "2c91aab00ab730f6d6db6c08573fa627aa0e494d9e392fb4d77c9e69c8d49365",
+    "results/coling2027/stage72_mistral_multitoken_20261001/audit/stage72_decision.json": "2f50cfb27b2ba465b81f3bef15c8e41bef86990c6e4041dbb93499367a24787f",
+    "results/coling2027/stage73_qwen25_3b_multitoken_20261001/audit/stage73_decision.json": "c7e51c63e5396a4e823bb5248fb7bb889e3c3037d3719aab20c65c644c588ede",
+    "results/coling2027/stage74_mistral_lexical_profile_20261001/audit/stage74_decision.json": "2bb4b2109f6326ce046601e1974981ba847cd37574bb058280bdf4eb0699a865",
+    "results/coling2027/stage74_mistral_lexical_profile_20261001/audit/stage74_lexical_profile_decision.json": "95533af433d7ac5173dab3b7cba932a77548039eb47c9de15728e9586dd6856e",
+    "results/coling2027/stage75_wrong_source_margin_20261001/stage75_decision.json": "7db4d9fbfb840732c14eb1953ebf2983f63a9c6c62d6a0f8d77b5b3d19642b8d"
+  },
+  "output_sha256": {
+    "numeric_trace_registry.csv": "21a9b1730ecf3175931c3b7dd12cbbfed5ca1be964c71c195c1cfbcfc7454eb3"
+  },
+  "paper_modified": false,
+  "submission_package_created_inspected_or_modified": false
+}

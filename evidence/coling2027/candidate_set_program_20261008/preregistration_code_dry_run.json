@@ -1,0 +1,36 @@
+{
+  "P6": {
+    "interfaces": [
+      "pairwise",
+      "provenance_augmented",
+      "generic_augmented",
+      "full_audit"
+    ],
+    "leave_one_cluster_out_fits": 120,
+    "ranking_change_probability_is_finite": true,
+    "status": "simulated_structure_executed"
+  },
+  "P7": {
+    "calibration_present": true,
+    "proper_scores_present": true,
+    "risk_difference_is_finite": true,
+    "source_confusion_present": true,
+    "status": "simulated_A_to_B_no_refit_executed",
+    "unresolved_excluded_from_proper_scores": true
+  },
+  "P8": {
+    "all_estimands_present": true,
+    "clusters_per_dataset": {
+      "FANToM-v1": 100,
+      "OpenToM": 100
+    },
+    "datasets": [
+      "FANToM-v1",
+      "OpenToM"
+    ],
+    "status": "simulated_counterbalanced_choice_analysis_executed"
+  },
+  "decision": "preregistration_code_dry_run_pass",
+  "evidence_tier": "simulated_structure_only_not_empirical_evidence",
+  "natural_results_claimable": false
+}

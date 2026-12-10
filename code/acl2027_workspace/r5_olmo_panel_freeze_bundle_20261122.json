@@ -1,0 +1,236 @@
+{
+  "schema_version": "acl2027_r5_olmo_panel_freeze_bundle_v1",
+  "status": "prepared_not_registered",
+  "scoring_authorized": false,
+  "claim_eligible": false,
+  "purpose": "Single artifact whose sha256 an external timestamp must name before R5 scoring. Preparing it authorizes nothing.",
+  "hashes": {
+    "files": {
+      "behavioral_mainline_contract": {
+        "path": "acl2027_workspace/behavioral_mainline_contract_20261122.json",
+        "sha256": "53f8120fc40e61ac298c993dfdc1c77a4cb8aac80bdb118e14d802151c3edadf"
+      },
+      "behavioral_mainline_protocol": {
+        "path": "docs/research/acl2027_behavioral_mainline_protocol_20261122.md",
+        "sha256": "e6b7dbb154e67f1e11f2f0630b42c78078e6d28785540ba8b6eba509c01cd9f4"
+      },
+      "r2_pseudoword_corpus": {
+        "path": "runs/acl2027_r2_pseudoword_corpus_draft_20261122/world_split_manifest.jsonl",
+        "sha256": "aab36bf6a675f345452da83fa9a00d08755ae32032b234a31302c742f63d1002"
+      },
+      "r2_field_label_map": {
+        "path": "runs/acl2027_r2_pseudoword_corpus_draft_20261122/field_label_map.json",
+        "sha256": "481a3718e7df0d0c6ae9bf7e16e96aab566eddc266d5864299d8bad1e2516f48"
+      },
+      "r2_lexicon_audit": {
+        "path": "runs/acl2027_r2_pseudoword_corpus_draft_20261122/lexicon_audit.json",
+        "sha256": "176c54cfff7117b9108b5627d89ceec882c6dfcef47915325299834f3c88453e"
+      },
+      "r3_analysis": {
+        "path": "scripts/analyze_acl2027_r3_double_cancellation.py",
+        "sha256": "0450e6f46c526690379932d7655bf6d7084aa4fb1d574231f8c2b3115e5a6a53"
+      },
+      "gate_analysis": {
+        "path": "scripts/analyze_acl2027_behavioral_mainline_gates.py",
+        "sha256": "a4011874fbcc090de01e2f1a88d376bb422f386b88344f51890e7093d1907b60"
+      },
+      "r1_wording_module": {
+        "path": "scripts/acl2027_r1_wording.py",
+        "sha256": "44c42e3993623716d69107ed07f896f427a050f910b44c4abfda7319cf7bf71f"
+      },
+      "robustness_analysis": {
+        "path": "scripts/analyze_acl2027_robustness_r1_r2_r4.py",
+        "sha256": "3c0805638ee52aaa07cdacdd0b8fdac07e1ebb922160345c59350edb9624e240"
+      },
+      "r4_generation_runner": {
+        "path": "scripts/run_acl2027_r4_generation_sentinel.py",
+        "sha256": "c355f1ef43b66d254c2201b43e9f6cc70046b96b84f8889023e7ce93cd32745b"
+      },
+      "resumable_scoring": {
+        "path": "scripts/acl2027_resumable_scoring.py",
+        "sha256": "0384402b398580d330319a20e5d0b9842ae123a112363f945204bc8057a123aa"
+      },
+      "gpu_exclusive": {
+        "path": "scripts/acl2027_gpu_exclusive.py",
+        "sha256": "c1ad8b262446bdac94165a983a5e8f4082147095177d7ed24b876a5f20596623"
+      },
+      "run_planner": {
+        "path": "scripts/plan_acl2027_authorized_runs.py",
+        "sha256": "074cb6451b04b98dcae945c56112f252c29ac04594f0a602012b2b833bd177d3"
+      },
+      "r1_wording_inventory": {
+        "path": "acl2027_workspace/r1_wording_inventory_20261123.json",
+        "sha256": "fe6cf73092aca62f13a8fb52bbb03c3adf1df2cc3182b9a8970fa7d76880f37c"
+      },
+      "r1_split_assignment": {
+        "path": "acl2027_workspace/r1_annotation_packet_20261123/split_assignment.json",
+        "sha256": "27214b4b079c606100a85f1c4277f32bbfdc85506c4eeafc26eff0438b9860a5"
+      },
+      "bank_builder_a": {
+        "path": "scripts/build_acl2027_behavioral_mainline_banks.py",
+        "sha256": "c124320b5bdd9c06b0360a09f4bd19e104b2210cb3747c7ff37c46576f56735c"
+      },
+      "bank_builder_b": {
+        "path": "scripts/build_acl2027_behavioral_mainline_experiment_b.py",
+        "sha256": "2c283442e5cf6c0f5b6f21a92381b97dd4d76cd1d60006c961187057c42b6c4a"
+      },
+      "r4_sample": {
+        "path": "runs/acl2027_r4_generation_sentinel_draft_20261122/sample.jsonl",
+        "sha256": "0254c97953eb11744fe09db22d269f2cda2d3f8ac9f47f3570b3f7bcd8e68d35"
+      },
+      "r4_manifest": {
+        "path": "runs/acl2027_r4_generation_sentinel_draft_20261122/manifest.json",
+        "sha256": "f8c2883e29b429779e38d7afa74369b9cb47e78cf2251040d9f213e0a6555299"
+      },
+      "r5_panel_manifest": {
+        "path": "runs/acl2027_r5_olmo2_panel_draft_20261122/panel_manifest.json",
+        "sha256": "80ea5ff9bbe547de9aa7ed9c4a8750a3d9fe0ccb2cb302ce348b727b9044251b"
+      },
+      "r5_olmo_tokenizer_audit": {
+        "path": "runs/acl2027_r5_olmo2_panel_draft_20261122/olmo_tokenizer_audit.json",
+        "sha256": "2f6124b005440bc4386d0d0cb7e6ad7f63c3a163b8e10ec375c7cc79c732f3b8"
+      },
+      "r5_runner": {
+        "path": "scripts/run_acl2027_r5_olmo_panel_scoring.py",
+        "sha256": "4bfb57582384b10ff8a7620ec8fd794e7b50b1f999b6be2676c6e0132f460f1f"
+      },
+      "primary_panel_runner": {
+        "path": "scripts/run_acl2027_behavioral_mainline_scoring.py",
+        "sha256": "f3dd7ee27de12346c692575870acf01e0ee8ff717e8b1206f0036d9eabfc40bb"
+      },
+      "primary_model_panel": {
+        "path": "results/coling2027/candidate_set_program_20261008/frozen_model_panel.json",
+        "sha256": "72ab3437c237254c30617bcc6037ec6aceffc15c13afd5e2436e8c1ea69513c5"
+      },
+      "primary_scoring_function_source": {
+        "path": "scripts/run_acl2027_fresh_joint_scoring_activations.py",
+        "sha256": "fbaed17726bd8f5d2a31911a02d61bcc37c148bc1bd95c9661a31006c3947a53"
+      },
+      "bank:A_natural": {
+        "path": "runs/acl2027_behavioral_mainline_banks_draft_20261122/experiment_a_banks.jsonl",
+        "sha256": "b39960c0a2b3f44d01c43401f6ef1101a9bc87ebcaabe63b04e7f190ecdaab43"
+      },
+      "renderer_audit:A_natural": {
+        "path": "runs/acl2027_behavioral_mainline_banks_draft_20261122/renderer_audit.json",
+        "sha256": "3229299df21c599077fb786a4e88397948c9ba5803e15ec67393cc0b9f118e89"
+      },
+      "bank:B_natural": {
+        "path": "runs/acl2027_behavioral_mainline_experiment_b_draft_20261122/experiment_b_banks.jsonl",
+        "sha256": "192fed3a9c2d778ba0e0ba26d4ea29257351b4aacf2466ee6cf5bd89e249109d"
+      },
+      "renderer_audit:B_natural": {
+        "path": "runs/acl2027_behavioral_mainline_experiment_b_draft_20261122/renderer_audit.json",
+        "sha256": "299657ba24e0e01d13579f16f07920ed3eada4dc6f551c3ac4f2e830f61428c8"
+      },
+      "bank:A_pseudoword": {
+        "path": "runs/acl2027_r2_pseudoword_banks_draft_20261122/experiment_a_banks.jsonl",
+        "sha256": "8c2f055f6bfe35ca4a469a4aaa29de873adddb791a0a5585b7b20fc665da8c7c"
+      },
+      "renderer_audit:A_pseudoword": {
+        "path": "runs/acl2027_r2_pseudoword_banks_draft_20261122/renderer_audit.json",
+        "sha256": "a773024326552930bfbe39c8dd2670d6a67b2566cdb74614372ccdd85b1e00d5"
+      },
+      "bank:B_pseudoword": {
+        "path": "runs/acl2027_r2_pseudoword_experiment_b_draft_20261122/experiment_b_banks.jsonl",
+        "sha256": "b9cc15c940a462016792af1e2064162ea5a85e336b6363b4ca079cf3317cec91"
+      },
+      "renderer_audit:B_pseudoword": {
+        "path": "runs/acl2027_r2_pseudoword_experiment_b_draft_20261122/renderer_audit.json",
+        "sha256": "f3cbc2eb20a0f37e412330b298eca37f54b9814aa687736fc4da4362f5f0be00"
+      },
+      "download_record:olmo2_7b_pretrain_step232000": {
+        "path": "runs/acl2027_r5_olmo2_panel_draft_20261122/weights/olmo2_7b_pretrain_step232000/download_record.json",
+        "sha256": "572b5ac2e0346a1c0bf47e6df58ac49b1f03ba3dcf29da92ab4e28b079d7fbd8"
+      },
+      "download_record:olmo2_7b_pretrain_step464000": {
+        "path": "runs/acl2027_r5_olmo2_panel_draft_20261122/weights/olmo2_7b_pretrain_step464000/download_record.json",
+        "sha256": "7c6cc6f11e8c603d34c7bc4e5771e41d4e3313c256e73ac51e6433992daab66b"
+      },
+      "download_record:olmo2_7b_pretrain_step696000": {
+        "path": "runs/acl2027_r5_olmo2_panel_draft_20261122/weights/olmo2_7b_pretrain_step696000/download_record.json",
+        "sha256": "cc7022113e179c3de0afa5e310d5e5d07c5b220a23fe20e2d05ac99dd04d14bf"
+      },
+      "download_record:olmo2_7b_base": {
+        "path": "runs/acl2027_r5_olmo2_panel_draft_20261122/weights/olmo2_7b_base/download_record.json",
+        "sha256": "f1f1901f9d4e3ae3cdf3a3d8ef80d432c5be39d6cc0d9c63174318bbf2ceea64"
+      },
+      "download_record:olmo2_7b_sft": {
+        "path": "runs/acl2027_r5_olmo2_panel_draft_20261122/weights/olmo2_7b_sft/download_record.json",
+        "sha256": "4f8649559937abedae55389fd381c37a49fae583a6d22d0d890eb4423bf48910"
+      },
+      "download_record:olmo2_7b_dpo": {
+        "path": "runs/acl2027_r5_olmo2_panel_draft_20261122/weights/olmo2_7b_dpo/download_record.json",
+        "sha256": "c4a3f7ef84341345d8fa29b092f2ff42aa87d55e8520b38ca461de435fe7e902"
+      },
+      "download_record:olmo2_7b_instruct_rlvr": {
+        "path": "runs/acl2027_r5_olmo2_panel_draft_20261122/weights/olmo2_7b_instruct_rlvr/download_record.json",
+        "sha256": "1ea0a04691db445a4ddad6ab3ea63ed5452c717a90174085a1a16fe2a61a7675"
+      }
+    },
+    "bank_sha256": {
+      "A_natural": "b39960c0a2b3f44d01c43401f6ef1101a9bc87ebcaabe63b04e7f190ecdaab43",
+      "B_natural": "192fed3a9c2d778ba0e0ba26d4ea29257351b4aacf2466ee6cf5bd89e249109d",
+      "A_pseudoword": "8c2f055f6bfe35ca4a469a4aaa29de873adddb791a0a5585b7b20fc665da8c7c",
+      "B_pseudoword": "b9cc15c940a462016792af1e2064162ea5a85e336b6363b4ca079cf3317cec91"
+    },
+    "checkpoints": [
+      {
+        "checkpoint_id": "olmo2_7b_pretrain_step232000",
+        "repo_id": "allenai/OLMo-2-1124-7B",
+        "commit": "10934c20c36a8c4ca3b95b98edec7cc96de6274e",
+        "download_complete": true
+      },
+      {
+        "checkpoint_id": "olmo2_7b_pretrain_step464000",
+        "repo_id": "allenai/OLMo-2-1124-7B",
+        "commit": "6ecc7876827127db6123b2e62197376513154ed9",
+        "download_complete": true
+      },
+      {
+        "checkpoint_id": "olmo2_7b_pretrain_step696000",
+        "repo_id": "allenai/OLMo-2-1124-7B",
+        "commit": "acbd2e1e493f2fb0598cde026ba209f58c6bb507",
+        "download_complete": true
+      },
+      {
+        "checkpoint_id": "olmo2_7b_base",
+        "repo_id": "allenai/OLMo-2-1124-7B",
+        "commit": "7df9a82518afdecae4e8c026b27adccc8c1f0032",
+        "download_complete": true
+      },
+      {
+        "checkpoint_id": "olmo2_7b_sft",
+        "repo_id": "allenai/OLMo-2-1124-7B-SFT",
+        "commit": "1de02c0175118a9de5854aec80a1f970e701e928",
+        "download_complete": true
+      },
+      {
+        "checkpoint_id": "olmo2_7b_dpo",
+        "repo_id": "allenai/OLMo-2-1124-7B-DPO",
+        "commit": "e34ea60adff2e575f4fe7569eaffd1b28509b6fd",
+        "download_complete": true
+      },
+      {
+        "checkpoint_id": "olmo2_7b_instruct_rlvr",
+        "repo_id": "allenai/OLMo-2-1124-7B-Instruct",
+        "commit": "470b1fba1ae01581f270116362ee4aa1b97f4c84",
+        "download_complete": true
+      }
+    ]
+  },
+  "missing_inputs": [],
+  "checkpoints_not_yet_downloaded": [],
+  "ready_for_registration": true,
+  "authorization_requirements": {
+    "schema_version": "acl2027_r5_olmo_panel_authorization_v1",
+    "status": "externally_timestamped_execution_authorized",
+    "external_timestamp": "object with https uri, timestamp, verified=true, artifact_sha256=<this bundle's sha256>",
+    "must_list": [
+      "bank_sha256",
+      "panel_manifest_sha256",
+      "contract_sha256",
+      "checkpoints"
+    ],
+    "fixture": false
+  }
+}

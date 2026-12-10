@@ -1,0 +1,72 @@
+{
+  "complete": true,
+  "decision": "coling_internal_rewrite_spec_validated",
+  "display_artifact_sha256": {
+    "D1": "fec2bf78145a14d63808885f1c90ff53447951013d8f8650593c5d0b7c533282",
+    "D2": "7e9f7d7c6f8620f70e9a085ae3857a6e715f91940471eb2a5e5b385e8d75564c",
+    "D3": "ad3773d3bdd0eab31449c0987bdc30294c3029f60ba8341b2a83539379b2b129",
+    "D4": "da6891c7ee1c52e154901260bfb385d51495451d2ddbc9af1611ea33d2658487",
+    "D5": "ca5bd92b8999310dfe84553433533b512207a16f84b9cc7abf56e2a57c26a2e4"
+  },
+  "exact_nonclaims": [
+    "No universal model-family or human psycholinguistic law.",
+    "No natural-language prevalence estimate.",
+    "No arbitrary-vocabulary invariance claim.",
+    "No causal instruction-tuning or distillation effect.",
+    "No internal causal source-selection mechanism or circuit.",
+    "No complete lexical isolation; task semantics are invariant but description length is not exactly matched."
+  ],
+  "field_tension": "binary correctness can hide which epistemic source actually wins",
+  "input_sha256": {
+    "results/coling2027/claim_evidence_matrix_20260930/claim_evidence_decision.json": "f2a62d1e41f5b2ab9ec45a2f4d9d3d8e47432fcb53c5dbaec8942109eaa41b40",
+    "results/coling2027/numeric_trace_registry_20261001/numeric_trace_registry.csv": "21a9b1730ecf3175931c3b7dd12cbbfed5ca1be964c71c195c1cfbcfc7454eb3"
+  },
+  "mother_object": "typed epistemic-source identifiability at the answer interface",
+  "n_displays": 5,
+  "n_placement_decisions": 13,
+  "n_rendered_validated_displays": 5,
+  "n_sections": 6,
+  "output_sha256": {
+    "display_plan.csv": "b320e16a0fea4e73a86dcddf9ad9cc36a63a4ed9b7708cf7564b6cc4e85cca9f",
+    "evidence_placement.csv": "9e416e6fc2ae16d7e05388d59f4eadd20a78e060bc1a9ac86d23b084edd88fa0",
+    "section_blueprint.csv": "97ff88fbfded2f7700916ec42babd7c9926575e72b730a2eba9ff65f4821b924"
+  },
+  "page_budget_is_administratively_verified": false,
+  "paper_modified": false,
+  "publishable_advantage": "A typed source-identifiability audit reveals systematic wrong-source capture that binary belief-versus-reality accuracy labels as correct, with robustness separated cleanly from checkpoint-sensitive linguistic topology.",
+  "research_only": true,
+  "strongest_surviving_rival": "The apparent gap is only an answer-token or explicit instruction/query conflict artifact. Exact cyclic label balance and the query-aligned control directly weaken this rival, while fixed two-token scoring and two wordpiece-disjoint Mistral vocabularies show that the gap survives interface changes even though its magnitude remains vocabulary-sensitive. A frozen 1.5x odds-margin audit further shows that exact or near ties cannot fully explain the wrong-source winners.",
+  "submission_package_created_inspected_or_modified": false,
+  "supplementary_display_artifact_sha256": {
+    "wrong_source_margin_curve": "2b4631b2de9d9084855c82ed17fa01ef40867bf4aa9eb990ce6069c89e3ce421"
+  },
+  "used_trace_ids": [
+    "T01",
+    "T02",
+    "T03",
+    "T04",
+    "T05",
+    "T06",
+    "T07",
+    "T08",
+    "T09",
+    "T10",
+    "T11",
+    "T12",
+    "T13",
+    "T14",
+    "T15",
+    "T16",
+    "T17",
+    "T18",
+    "T19",
+    "T20",
+    "T21",
+    "T22",
+    "T23",
+    "T24",
+    "T25",
+    "T26"
+  ],
+  "working_body_page_budget": 8.0
+}

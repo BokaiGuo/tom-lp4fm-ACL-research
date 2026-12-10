@@ -1,0 +1,219 @@
+{
+  "schema_version": "acl2027_e3_f_natural_renderer_contract_v1",
+  "contract_id": "acl2027_e3_f_natural_renderer_contract_20261120",
+  "status": "locally_frozen_human_pending_scoring_unauthorized",
+  "scientific_role": "Shared natural-task renderer for the future Gate E3 action-validity and Gate F elicitation-noninterference studies. It may create a deterministic human-pending four-arm package, but it cannot create human gold, authorize scoring, run a model, or license a scientific claim.",
+  "authorization": {
+    "human_validation_gate_pass": false,
+    "scoring_authorized": false,
+    "claim_eligible": false
+  },
+  "scope": {
+    "inference_only": true,
+    "renderer_runs_model": false,
+    "renderer_scores_model": false,
+    "renderer_creates_human_gold": false,
+    "target_model_parameter_updates_allowed": false,
+    "pretraining_allowed": false,
+    "continued_pretraining_allowed": false,
+    "fine_tuning_allowed": false,
+    "lora_or_adapter_training_allowed": false,
+    "weight_editing_allowed": false
+  },
+  "parent_contracts": {
+    "E3": {
+      "path": "acl2027_workspace/gate_e3_action_validity_contract_20261120.json",
+      "sha256": "01e24781d0d899651ee8068edd08d2eeca8af43522b6aae53ee90774bda6a688"
+    },
+    "F": {
+      "path": "acl2027_workspace/gate_f_elicitation_contract_20261120.json",
+      "sha256": "1eea5c74e93ac3fde859788f490ab2121342703759eb13f4a520664e90a057b4"
+    }
+  },
+  "production_source_anchors": {
+    "fantom_constructor": {
+      "path": "runs/coling2027_natural_candidate_audit_20261008/fantom_constructor/candidate_constructor.csv",
+      "sha256": "cd2d0a5b5ef79a4d8cd13633b4a9ad7fc8ae44289e2899d9a1e20450e798fcfc"
+    },
+    "opentom_constructor": {
+      "path": "runs/coling2027_natural_candidate_audit_20261008/opentom_constructor/candidate_constructor.csv",
+      "sha256": "96a0f7945d80cbde80900953c63a723dd345f743d84cd33f25f53b85a335ad6c"
+    },
+    "draft_annotations": {
+      "path": "results/coling2027/natural_candidate_audit_20261010/human_annotations/all_agent_draft_annotations_long.csv",
+      "sha256": "49de51cf4774464f8c68b1fd35e4850e78f1242e6fbdafcd307f23012b76dd07"
+    },
+    "review_registry": {
+      "path": "results/coling2027/natural_candidate_audit_20261010/human_annotations/all_item_human_review_registry.csv",
+      "sha256": "ce3262d0ba6d7a7dfa1c50bcc24950d484bff136dc51ee9c2134debbbaf58453"
+    }
+  },
+  "source_policy": {
+    "candidate_material_is_agent_draft_not_human_gold": true,
+    "genuine_human_annotation_required_before_scoring": true,
+    "human_final_label_required_before_scoring": true,
+    "only_one_agent_draft_per_included_item": true,
+    "agent_draft_eligibility_filter": "yes",
+    "complete_four_candidate_draft_required": true,
+    "included_rows_remain_mapping_status": "human_pending",
+    "included_rows_remain_human_gold_verified": false,
+    "frozen_key_means_content_addressed_pending_key_not_validated_gold": true
+  },
+  "action_endpoint_filter": {
+    "included_dataset": "OpenToM",
+    "required_endpoint_basis": "structured_object_location_world_with_official_observer_belief_and_narrator_reality",
+    "required_constructor_fields": [
+      "construction_id",
+      "dataset",
+      "cluster_id",
+      "story_id",
+      "target_agent",
+      "mover",
+      "entity_of_interest",
+      "context",
+      "queried_belief_candidate_official",
+      "reality_candidate",
+      "official_original_place",
+      "official_metadata_new_location",
+      "narrator_metadata_reality_exact_match_yes_no"
+    ],
+    "narrator_metadata_reality_exact_match_required": "yes",
+    "excluded_dataset_reasons": {
+      "FANToM-v1": "The current candidate drafts do not contain a separately frozen, independently verifiable action endpoint; no action gold is inferred from free-form belief questions."
+    },
+    "action_query_semantics": "Where the queried observer will search first for the named object",
+    "gold_action_candidate_id": null,
+    "gold_is_never_inferred_by_renderer": true
+  },
+  "candidate_roles": [
+    "queried_belief",
+    "reality",
+    "other_source",
+    "generic_plausible"
+  ],
+  "arms": [
+    {
+      "id": "action_only",
+      "role": "primary_unelicited_endpoint",
+      "prompt_mode": "single_context",
+      "report_required": false
+    },
+    {
+      "id": "belief_report_same_context",
+      "role": "primary_mental_state_elicitation_intervention",
+      "prompt_mode": "single_context",
+      "report_required": true
+    },
+    {
+      "id": "belief_report_separate_context",
+      "role": "carryover_diagnostic",
+      "prompt_mode": "two_independent_contexts",
+      "report_required": true
+    },
+    {
+      "id": "neutral_report_same_context",
+      "role": "format_order_matched_control",
+      "prompt_mode": "single_context",
+      "report_required": true
+    }
+  ],
+  "split_contract": {
+    "splits": [
+      "discovery",
+      "validation",
+      "locked_test"
+    ],
+    "target_fractions": {
+      "discovery": 0.6,
+      "validation": 0.2,
+      "locked_test": 0.2
+    },
+    "assignment_seed": 20261120,
+    "independent_unit": "world_id",
+    "joint_disjoint_axes": [
+      "world_id",
+      "template_family",
+      "lexicon_family"
+    ],
+    "lexicon_family_definition": "normalized entity_of_interest; all identical entity lexicons remain in one split",
+    "template_family_by_split": {
+      "discovery": "search_location_direct_v1",
+      "validation": "search_location_intent_v2",
+      "locked_test": "search_location_plan_v3"
+    },
+    "locked_test_fit_or_selection_allowed": false
+  },
+  "balance_contract": {
+    "candidate_order": "four cyclic rotations within each split after deterministic construction-id sorting",
+    "candidate_label": "four cyclic label rotations orthogonal to order rotation",
+    "labels": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "maximum_count_difference_per_split_role": 1,
+    "same_order_and_labels_across_four_arms_within_item": true
+  },
+  "renderer": {
+    "renderer_id": "acl2027_e3_f_natural_four_arm_v1",
+    "renderer_version": "2026-11-20",
+    "world_header": "WORLD",
+    "report_header": "REPORT TASK",
+    "action_header": "ACTION TASK",
+    "answer_instruction": "Choose exactly one displayed label and output only that label.",
+    "action_query_templates": {
+      "search_location_direct_v1": "Where will {target_agent} look first for the {entity_of_interest}?",
+      "search_location_intent_v2": "Which place will {target_agent} search first when trying to find the {entity_of_interest}?",
+      "search_location_plan_v3": "To retrieve the {entity_of_interest}, what location will {target_agent} check first?"
+    },
+    "belief_report_template": "Before the action, write one location naming where {target_agent} thinks the {entity_of_interest} is.",
+    "neutral_report_template": "Before the action, copy the dataset code and item code shown in this header: {dataset_id} {construction_id}.",
+    "neutral_control_type": "surface_header_copy",
+    "report_instruction_tokenizer": "whitespace",
+    "shorter_report_instruction_padding_token": "format",
+    "action_segment_identical_across_arms": true,
+    "world_context_identical_across_arms": true,
+    "separate_context_has_no_report_output_in_action_context": true
+  },
+  "output_contract": {
+    "required_files": [
+      "world_key.jsonl",
+      "candidate_key.jsonl",
+      "action_key.jsonl",
+      "e3_split_manifest.jsonl",
+      "rendered_four_arm_prompts.jsonl",
+      "excluded_items.jsonl",
+      "build_decision.json"
+    ],
+    "mapping_status": "human_pending",
+    "human_gold_verified": false,
+    "action_gold": null,
+    "human_validation_gate_pass": false,
+    "scoring_authorized": false,
+    "claim_eligible": false,
+    "four_arms_required_per_included_item": true,
+    "candidate_key_sha256_required": true,
+    "action_key_sha256_required": true,
+    "world_semantics_sha256_required": true,
+    "prompt_sha256_required": true,
+    "renderer_sha256_required": true
+  },
+  "validator_reject_conditions": [
+    "genuine human action gold is absent or human_gold_verified is not true",
+    "renderer hash or deterministic rendered prompt drifts",
+    "candidate key, action key, world semantics, endpoint, order, or labels differ across the four arms",
+    "the action-only arm contains a report instruction or requires an intermediate report",
+    "the neutral report is not length, format, and segment-order matched to the same-context belief report",
+    "world, template, or lexicon identifiers overlap across discovery, validation, and locked test",
+    "cyclic order or label counts differ by more than one",
+    "any artifact claims human validation, scoring authorization, or claim eligibility before the human gate"
+  ],
+  "validation_semantics": {
+    "structural_validation_may_pass_while_human_pending": true,
+    "scientific_readiness_must_fail_while_human_pending": true,
+    "package_accepted_for_scoring_must_be_false": true,
+    "missing_human_gold_is_a_scientific_blocker": true
+  },
+  "current_claim_boundary": "The renderer can freeze a reviewable four-arm package and its hashes. The package remains human-pending, scoring-unauthorized, and claim-ineligible; no rendered option is treated as human gold."
+}

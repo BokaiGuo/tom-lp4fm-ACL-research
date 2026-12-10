@@ -1,0 +1,26 @@
+\begin{table*}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{Typed decomposition of hidden failures. Joint rates use all scored
+rows; conditional rates and winner counts use binary-correct rows ($B$). The
+complete-sequence block reports all seven frozen profiles, including the Base
+profile omitted from the compact main figure.}
+\label{tab:source-decomposition}
+\begin{tabular}{llrrrrrr}
+\toprule
+Interface & Profile & $N$ & $B$ & Hidden $n$ & Joint & Hidden $\mid B$ & Other/object/tie ($n$) \\
+\midrule
+Exact balance & Qwen2.5-7B-Instruct & 11,520 & 7,617 & 1,028 & 8.92\% & 13.50\% & 975 / 53 / 0 \\
+Exact balance & Llama-3.2-3B-Instruct & 11,520 & 7,767 & 3,097 & 26.88\% & 39.87\% & 3,054 / 34 / 9 \\
+\midrule
+Two-token & Qwen2.5-7B-Instruct & 720 & 501 & 89 & 12.36\% & 17.76\% & 78 / 11 / 0 \\
+Two-token & Qwen2.5-7B Base & 720 & 644 & 67 & 9.31\% & 10.40\% & 66 / 1 / 0 \\
+Two-token & Llama-3.2-3B-Instruct & 720 & 486 & 175 & 24.31\% & 36.01\% & 175 / 0 / 0 \\
+Two-token & DeepSeek-R1-Distill-Qwen-7B & 720 & 575 & 94 & 13.06\% & 16.35\% & 85 / 9 / 0 \\
+Two-token & Qwen2.5-3B-Instruct & 720 & 399 & 123 & 17.08\% & 30.83\% & 60 / 63 / 0 \\
+Two-token & Mistral-7B-Instruct-v0.3, A & 720 & 635 & 20 & 2.78\% & 3.15\% & 12 / 8 / 0 \\
+Two-token & Mistral-7B-Instruct-v0.3, B & 720 & 643 & 76 & 10.56\% & 11.82\% & 63 / 13 / 0 \\
+\bottomrule
+\end{tabular}
+\end{table*}

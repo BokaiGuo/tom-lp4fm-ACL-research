@@ -1,0 +1,20 @@
+\begin{table*}[t]
+\centering
+\small
+\caption{Inventory of the primary evidence chain. Rows are reported per
+profile; worlds are the inferential units. All confidence intervals use 20,000
+world-clustered bootstrap draws.}
+\label{tab:primary-inventory}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{0.18\textwidth}rrr>{\raggedright\arraybackslash}p{0.19\textwidth}>{\raggedright\arraybackslash}X}
+\toprule
+Audit & Worlds & Rows/profile & Profiles & Interface & Pairing and role \\
+\midrule
+Exact cyclic balance & 40 & 11,520 & 2 & Single-token score; 8 rotations & Same manifest for Qwen and Llama; primary measurement audit \\
+Query aligned & 40 & 11,520 & 2 & Single-token score; 8 rotations & Row-paired to exact-balance worlds; instruction and query both target belief \\
+Complete sequence & 20 & 720 & 7 & Equal-length two-token sum & Same prompts within each vocabulary; six profiles displayed, Base retained in robustness suite \\
+Odds-margin sensitivity & 20 & 720 & 7 & Complete sequence; 1.5$\times$ odds & Same rows as complete-sequence suite; sensitivity check \\
+Leave-one-world-out & 20 & 720 & 7 & Complete sequence & Twenty omissions per profile; concentration check \\
+Greedy generation & 20 & 720 & 1 & At most 4 tokens, one beam & Qwen2.5-7B-Instruct rows paired to sequence argmax \\
+\bottomrule
+\end{tabularx}
+\end{table*}

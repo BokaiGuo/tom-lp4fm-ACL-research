@@ -1,0 +1,34 @@
+\section{Related Work}
+
+\paragraph{ToM evaluation and consistency.}
+Controlled false-belief stories test whether a model can answer from an agent's
+belief rather than the world state \citep{le-etal-2019-revisiting}. FANToM
+extends this tradition to information asymmetry and cross-question consistency,
+calling locally correct but globally inconsistent behavior illusory ToM
+\citep{kim-etal-2023-fantom}. Other studies show that apparent ToM competence
+can depend on small linguistic or adversarial changes
+\citep{ullman2023trivial,shapira2024cleverhans,trott2026language}. Our object is
+not a broader benchmark or a new name for inconsistency. We ask what a pairwise
+correctness observation identifies about the winner under a larger,
+semantically licensed candidate set.
+
+\paragraph{Behavioral diagnostics and contrast sets.}
+Minimal-pair evaluations, behavioral test matrices, and contrast sets replace a
+single aggregate score with controlled comparisons
+\citep{warstadt-etal-2020-blimp-benchmark,ribeiro-etal-2020-beyond,gardner-etal-2020-evaluating}.
+We follow this diagnostic logic but distinguish two interventions that are
+often conflated: adding candidates and changing the provenance assigned to a
+fixed candidate. The former tests whether the original metric identifies a
+full-set decision; the latter tests whether a particular semantic source causes
+excess capture.
+
+\paragraph{Source and linguistic context.}
+Source descriptions can change how language models resolve conflicting claims
+\citep{du2026expressions,xu2026trustmargin}, and discourse form can affect which
+entities remain prominent \citep{gundel1993givenness,grosz1995centering}. These
+findings make provenance and linguistic realization plausible modifiers of
+candidate competition, but do not establish a portable direction. Our
+factorial holds world state and candidate identities fixed while varying source
+assignment, description order, and reference form. Cross-checkpoint reversals
+and failed directional predictions delimit behavioral sensitivity rather than
+identifying a hidden source-selection module.

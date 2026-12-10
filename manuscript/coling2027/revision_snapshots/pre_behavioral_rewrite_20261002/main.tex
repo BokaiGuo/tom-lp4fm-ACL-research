@@ -1,0 +1,66 @@
+\documentclass[11pt]{article}
+
+% Anonymous ARR/COLING review manuscript. The bundled style is copied from the
+% official ACL style-files distribution already available in this workspace.
+\usepackage[review]{acl}
+\usepackage{times}
+\usepackage{latexsym}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype}
+\usepackage{courier}
+\usepackage{booktabs}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{graphicx}
+\usepackage{multirow}
+\usepackage{tabularx}
+\usepackage{float}
+\usepackage{xcolor}
+\usepackage{url}
+
+\newtheorem{proposition}{Proposition}
+\newtheorem{definition}{Definition}
+\newtheorem{remark}{Remark}
+
+\title{When Language Changes Which Source Wins:\\
+Typed Arbitration and Checkpoint-Specific Composition in Language Models}
+
+\author{Anonymous Authors}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+A language model can return the expected answer to a false-belief scenario
+without following the queried belief source. We study this ambiguity as
+\textbf{typed source arbitration}: how linguistic form changes which of a
+queried belief, reality, another agent, or a distractor wins at the answer
+interface while the event and candidate set remain fixed. Controlled conflicts
+show that language-form effects depend on the competing source types rather than
+acting as portable answer biases. On 40 independently generated worlds, two of
+three prespecified interactions replicate: description order and
+negation/evidential wording, while the reference-form interval includes zero.
+We then freeze individual construction effects
+before evaluating unseen compounds. In Qwen2.5-7B-Instruct, the compound cost is
+smaller than the additive prediction on held-out and independently generated
+scenarios. The directional residual does not transfer to Qwen3-8B,
+Qwen2.5-7B Base, or Llama-3.1-8B-Instruct, and affine rescaling does not explain
+the checkpoint difference. These results establish a behavioral diagnostic for
+answer-source control and a checkpoint-specific boundary on how linguistic
+constraints compose; they do not imply a universal composition law or an
+internal causal controller.
+\end{abstract}
+
+\input{sections/introduction}
+\input{sections/related_work}
+\input{sections/methods}
+\input{sections/results}
+\input{sections/discussion}
+\input{sections/limitations}
+
+\bibliography{references}
+
+\appendix
+\input{sections/appendix}
+
+\end{document}

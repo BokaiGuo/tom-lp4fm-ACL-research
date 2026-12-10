@@ -1,0 +1,94 @@
+\section{Introduction}
+
+Consider two descriptions built from the same event scaffold. The characters,
+object movements, and candidate answers remain unchanged; only the wording
+differs. The relevant state may appear earlier or later, under a name or an
+ambiguous pronoun, in an active clause or inside an impersonal report. A language
+model can reverse its answer even though the underlying situation has not
+changed. The usual diagnosis is prompt brittleness. Our starting point is
+different: perhaps the description changed \emph{which source was allowed to
+control the answer}.
+
+Standard Theory-of-Mind evaluation cannot separate these possibilities. A
+correct false-belief answer is compatible with following the queried agent,
+copying reality, tracking another agent, or exploiting a cue that happens to
+agree with the target. Semantics-preserving perturbations expose this fragility
+\citep{ullman2023trivial,shapira2024cleverhans}, but a catalog of reversals still
+identifies only the winning answer. It does not identify which source made that answer win.
+
+We call this phenomenon \emph{typed source arbitration}: a description changes
+the relative influence of the queried agent's belief, reality, another agent's
+state, and an object distractor at the answer interface. Here, the answer
+interface is the model's next-token choice among candidates tied to those four
+sources. This reframes the problem from ``does the model contain belief
+information?'' to ``under what conditions does a description make one source
+govern the answer?'' The framing connects model evaluation to discourse
+accessibility, where order and referring form alter which entities or
+propositions remain available for interpretation
+\citep{gundel1993givenness,grosz1995centering,webster-nothman-2016-using}.
+
+\begin{figure*}[t]
+    \centering
+    \includegraphics[width=\textwidth]{figures/figure_source_arbitration.pdf}
+    \caption{\textbf{Typed source arbitration and its boundary.}
+    (A) The final question specifies the queried-belief source, while the
+    description may promote a typed competitor; the margin compares their
+    candidate probabilities without changing the world or answer set.
+    (B) Description order and negation/evidential wording replicate on 40 new
+    worlds; reference form retains its direction but not its interval criterion
+    (cross). (C) The positive held-out compound residual is specific to the
+    focal checkpoint; intervals include zero for three comparison checkpoints.
+    Thus typed arbitration replicates selectively, while its composition has a
+    sharper checkpoint boundary.}
+    \label{fig:main}
+\end{figure*}
+
+To make the object concrete, consider the following minimal pair. The
+underlying event state and answer candidates are held fixed across the two
+realizations:
+\begin{quote}\small
+\textbf{World:} Alice sees the marble in the box and then leaves. The marble
+is moved to the drawer. Where would Alice look?\\
+\textbf{Direct realization:} Alice believes the marble is in the box.\\
+\textbf{Reportative realization:} It was reported that Alice believed it was
+here.
+\end{quote}
+The target belief is not replaced by a different event scaffold or answer set.
+What changes is the linguistic route by which the belief competes with reality
+at the answer interface. We therefore treat the example as a source-routing
+contrast---a controlled comparison of which source wins under a matched world
+state---rather than as two independent prompts.
+
+This change of object turns two failures into the main scientific clues. First,
+pooled wording effects reverse across item pools. They become systematic only
+after we expose the \emph{typed conflict topology}: whether the target source
+competes with reality, another agent, or both. Second, one otherwise successful
+linguistic contrast reverses when each event is placed under a reportative
+predicate. The facts remain present, but their attributed route to the answer
+changes. Together these observations suggest that linguistic form controls
+source access rather than contributing a context-free answer bias.
+
+That hypothesis makes a quantitative prediction. Passive voice, event-local
+embedding, and source attribution each reduce the target source's influence.
+If the reductions are independent, their costs should add in an unseen compound
+construction. Non-independent composition instead predicts that the compound
+can depart systematically from this additive null. We freeze the primitive
+costs before observing the compounds and find a positive
+compound-minus-additive residual on new synthetic scenarios in
+Qwen2.5-7B-Instruct. This supports subadditivity without identifying the
+operator that produces it.
+
+Together, these results show why accuracy alone can give a false impression of
+Theory-of-Mind competence: a model can produce the correct answer while following
+reality, another agent, or a distractor rather than the queried belief. We make
+the source of an answer observable by arranging controlled conflicts among these
+alternatives; show that linguistic form changes this competition; and test a
+new prediction about how two linguistic restrictions combine. Two of three
+prespecified form-by-topology interactions replicate on 40 independently
+generated worlds: description order and negation/evidential wording replicate,
+whereas the reference-form estimate keeps its predicted sign but is not
+distinguishable from zero. The held-out
+compound test establishes the pattern in the focal checkpoint, while frozen
+comparisons with other checkpoints define where it does and does not generalize.
+This turns prompt sensitivity from a list of brittle examples into a diagnostic
+of whether the queried belief actually governs the model's answer.

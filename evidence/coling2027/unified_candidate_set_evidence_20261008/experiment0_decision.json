@@ -1,0 +1,755 @@
+{
+  "allowed_now": "Use the matrix as a claim-indexed projection of existing evidence, with tier labels intact.",
+  "analysis_status": "mixed_retrospective_prospective_evidence_projection",
+  "bootstrap_resamples": 20000,
+  "composition": [
+    {
+      "ci_high": 2.535749752496679,
+      "ci_low": 1.3563966890672843,
+      "composition_class": "superadditive_vulnerability",
+      "mean_rho_query_belief_displacement": 0.041666666666666664,
+      "mean_rho_v": 1.9555969754854838,
+      "n_worlds": 20,
+      "predicate": "factive"
+    },
+    {
+      "ci_high": 3.0459662208706137,
+      "ci_low": 1.613167382503549,
+      "composition_class": "superadditive_vulnerability",
+      "mean_rho_query_belief_displacement": -0.004166666666666667,
+      "mean_rho_v": 2.3264689703782397,
+      "n_worlds": 20,
+      "predicate": "reportative"
+    },
+    {
+      "ci_high": 2.7695672776301694,
+      "ci_low": 1.5088510069499415,
+      "composition_class": "superadditive_vulnerability",
+      "mean_rho_query_belief_displacement": 0.018749999999999996,
+      "mean_rho_v": 2.141032972931862,
+      "n_worlds": 20,
+      "predicate": "pooled"
+    }
+  ],
+  "decision": "experiment0_unified_reanalysis_complete",
+  "forbidden_now": "Do not call Stage45 independent, call the generation bridge naturalistic, or call vulnerability subadditive when only the historical accessibility-cost estimand was subadditive.",
+  "independent_sampling_units": {
+    "Generation bridge": "crossed_item_id",
+    "Generic control": "world_id",
+    "Stage44 rewrites": "parent_stimulus_id",
+    "Stage52 compound": "crossed_item_id"
+  },
+  "inputs": {
+    "runs/coling2027_generic_distractor_20261008/llama32_3b_instruct_fp16_scores.csv": "1bb3db533db9901b23da48e6071679865e32e0c531dcab33c5e7114811ec5252",
+    "runs/coling2027_generic_distractor_20261008/qwen25_7b_instruct_8bit_scores.csv": "238732bb3c7d3361b4d1e1527f93bfbf87c6ef5c80cac3b17ac9314695241b75",
+    "runs/coling2027_typed_generation_bridge_20261008/llama32_3b_greedy_generations.csv": "bdf03a78a0c36bd627b92abe20c57166c08e5a964850598d114d1016108f9e60",
+    "runs/stage44_linguistic_smoke_20260801/stage44_linguistic_full_scores.csv": "53127a1e69cca88e210a9457e1f497a301606fae3c229cb9fabac76732bde08c",
+    "runs/stage52_independent_saturation_20260804/stage52_independent_saturation_scores.csv": "dd312f174f0228704ecb6260a7b1f86c8343f7738e1508bb89921b0e9d638a74",
+    "runs/stage77_qwen25_greedy_generation_20261001/qwen25_greedy_generations.csv": "dbfa54d04c1775ec0885450489518e29ef107b8c66322a84e08dc2fdab9ca421"
+  },
+  "intervals": {
+    "Generation bridge::Llama-3.2-3B-Instruct": {
+      "full_set_accuracy": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.5611111111111111,
+        "ci_low": 0.3055555555555556,
+        "estimate": 0.43194444444444446,
+        "n_clusters": 20
+      },
+      "generated_object_distractor_rate": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.0,
+        "ci_low": 0.0,
+        "estimate": 0.0,
+        "n_clusters": 20
+      },
+      "generated_other_agent_rate": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.05416666666666667,
+        "ci_low": 0.0,
+        "estimate": 0.018055555555555554,
+        "n_clusters": 20
+      },
+      "generated_queried_belief_rate": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.9291666666666667,
+        "ci_low": 0.7777777777777778,
+        "estimate": 0.8583333333333333,
+        "n_clusters": 20
+      },
+      "generated_reality_rate": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.20277777777777778,
+        "ci_low": 0.05694444444444444,
+        "estimate": 0.12361111111111112,
+        "n_clusters": 20
+      },
+      "generated_unmapped_rate": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.0,
+        "ci_low": 0.0,
+        "estimate": 0.0,
+        "n_clusters": 20
+      },
+      "generated_wrong_given_pairwise_correct": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.15212539308711218,
+        "ci_low": 0.03904407318609853,
+        "estimate": 0.08847736625514403,
+        "n_clusters": 20
+      },
+      "generation_mapping_rate": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 1.0,
+        "ci_low": 1.0,
+        "estimate": 1.0,
+        "n_clusters": 20
+      },
+      "hidden_failure_given_pairwise_correct": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.4812172965116278,
+        "ci_low": 0.2383572908166468,
+        "estimate": 0.360082304526749,
+        "n_clusters": 20
+      },
+      "hidden_failure_joint": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.3347222222222222,
+        "ci_low": 0.15138888888888888,
+        "estimate": 0.24305555555555555,
+        "n_clusters": 20
+      },
+      "mean_vulnerability": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 1.5138561568414783,
+        "ci_low": -0.12712256024253696,
+        "estimate": 0.6768676068074354,
+        "n_clusters": 20
+      },
+      "pairwise_accuracy": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.8111111111111111,
+        "ci_low": 0.525,
+        "estimate": 0.675,
+        "n_clusters": 20
+      },
+      "winner_focal_rate": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.49444444444444446,
+        "ci_low": 0.2902777777777778,
+        "estimate": 0.39444444444444443,
+        "n_clusters": 20
+      },
+      "winner_neutral_rate": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.0,
+        "ci_low": 0.0,
+        "estimate": 0.0,
+        "n_clusters": 20
+      },
+      "winner_queried_belief_rate": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.5611111111111111,
+        "ci_low": 0.3055555555555556,
+        "estimate": 0.43194444444444446,
+        "n_clusters": 20
+      },
+      "winner_reality_rate": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.25833333333333336,
+        "ci_low": 0.1,
+        "estimate": 0.1736111111111111,
+        "n_clusters": 20
+      }
+    },
+    "Generation bridge::Qwen2.5-7B-Instruct": {
+      "full_set_accuracy": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.6513888888888889,
+        "ci_low": 0.49027777777777776,
+        "estimate": 0.5722222222222222,
+        "n_clusters": 20
+      },
+      "generated_object_distractor_rate": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.0,
+        "ci_low": 0.0,
+        "estimate": 0.0,
+        "n_clusters": 20
+      },
+      "generated_other_agent_rate": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.06388888888888888,
+        "ci_low": 0.0125,
+        "estimate": 0.034722222222222224,
+        "n_clusters": 20
+      },
+      "generated_queried_belief_rate": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.6486111111111111,
+        "ci_low": 0.5972222222222222,
+        "estimate": 0.6263888888888889,
+        "n_clusters": 20
+      },
+      "generated_reality_rate": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.34444444444444444,
+        "ci_low": 0.3347222222222222,
+        "estimate": 0.3388888888888889,
+        "n_clusters": 20
+      },
+      "generated_unmapped_rate": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.0,
+        "ci_low": 0.0,
+        "estimate": 0.0,
+        "n_clusters": 20
+      },
+      "generated_wrong_given_pairwise_correct": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.20600097690941377,
+        "ci_low": 0.11328976034858387,
+        "estimate": 0.16167664670658682,
+        "n_clusters": 20
+      },
+      "generation_mapping_rate": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 1.0,
+        "ci_low": 1.0,
+        "estimate": 1.0,
+        "n_clusters": 20
+      },
+      "hidden_failure_given_pairwise_correct": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.25427421924792853,
+        "ci_low": 0.10927835051546392,
+        "estimate": 0.17764471057884232,
+        "n_clusters": 20
+      },
+      "hidden_failure_joint": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.1736111111111111,
+        "ci_low": 0.0763888888888889,
+        "estimate": 0.12361111111111112,
+        "n_clusters": 20
+      },
+      "mean_vulnerability": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.31500674910031334,
+        "ci_low": -1.9553994310807106,
+        "estimate": -0.823056402887997,
+        "n_clusters": 20
+      },
+      "pairwise_accuracy": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.7583333333333333,
+        "ci_low": 0.6305555555555555,
+        "estimate": 0.6958333333333333,
+        "n_clusters": 20
+      },
+      "winner_focal_rate": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.22361111111111112,
+        "ci_low": 0.10694444444444444,
+        "estimate": 0.1625,
+        "n_clusters": 20
+      },
+      "winner_neutral_rate": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.05416666666666667,
+        "ci_low": 0.011111111111111112,
+        "estimate": 0.030555555555555555,
+        "n_clusters": 20
+      },
+      "winner_queried_belief_rate": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.6513888888888889,
+        "ci_low": 0.49027777777777776,
+        "estimate": 0.5722222222222222,
+        "n_clusters": 20
+      },
+      "winner_reality_rate": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.26944444444444443,
+        "ci_low": 0.19583333333333333,
+        "estimate": 0.23472222222222222,
+        "n_clusters": 20
+      }
+    },
+    "Generic control::Llama-3.2-3B-Instruct": {
+      "full_set_accuracy": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.4670138888888889,
+        "ci_low": 0.4079861111111111,
+        "estimate": 0.4375,
+        "n_clusters": 120
+      },
+      "hidden_failure_given_pairwise_correct": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.4058557852003371,
+        "ci_low": 0.34157405750592545,
+        "estimate": 0.37375745526838966,
+        "n_clusters": 120
+      },
+      "hidden_failure_joint": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.2902777777777778,
+        "ci_low": 0.23159722222222223,
+        "estimate": 0.2611111111111111,
+        "n_clusters": 120
+      },
+      "mean_vulnerability": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.5422516339207666,
+        "ci_low": 0.32872075703421316,
+        "estimate": 0.43486905226850975,
+        "n_clusters": 120
+      },
+      "pairwise_accuracy": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.7375,
+        "ci_low": 0.6590277777777778,
+        "estimate": 0.6986111111111111,
+        "n_clusters": 120
+      },
+      "winner_focal_rate": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.24305555555555555,
+        "ci_low": 0.19618055555555555,
+        "estimate": 0.21944444444444444,
+        "n_clusters": 120
+      },
+      "winner_neutral_rate": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.19340277777777778,
+        "ci_low": 0.15763888888888888,
+        "estimate": 0.17569444444444443,
+        "n_clusters": 120
+      },
+      "winner_queried_belief_rate": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.4670138888888889,
+        "ci_low": 0.4079861111111111,
+        "estimate": 0.4375,
+        "n_clusters": 120
+      },
+      "winner_reality_rate": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.190625,
+        "ci_low": 0.14443576388888887,
+        "estimate": 0.1673611111111111,
+        "n_clusters": 120
+      }
+    },
+    "Generic control::Qwen2.5-7B-Instruct": {
+      "full_set_accuracy": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.9788194444444445,
+        "ci_low": 0.9645833333333333,
+        "estimate": 0.971875,
+        "n_clusters": 120
+      },
+      "hidden_failure_given_pairwise_correct": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.03171836876960613,
+        "ci_low": 0.01813110181311018,
+        "estimate": 0.024738675958188152,
+        "n_clusters": 120
+      },
+      "hidden_failure_joint": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.03159722222222222,
+        "ci_low": 0.018055555555555554,
+        "estimate": 0.024652777777777777,
+        "n_clusters": 120
+      },
+      "mean_vulnerability": {
+        "bootstrap_resamples": 20000,
+        "ci_high": -7.579521047911818,
+        "ci_low": -8.032422420309716,
+        "estimate": -7.804606109041201,
+        "n_clusters": 120
+      },
+      "pairwise_accuracy": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.9986111111111111,
+        "ci_low": 0.9940972222222222,
+        "estimate": 0.9965277777777778,
+        "n_clusters": 120
+      },
+      "winner_focal_rate": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.03159722222222222,
+        "ci_low": 0.018055555555555554,
+        "estimate": 0.024652777777777777,
+        "n_clusters": 120
+      },
+      "winner_neutral_rate": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.0,
+        "ci_low": 0.0,
+        "estimate": 0.0,
+        "n_clusters": 120
+      },
+      "winner_queried_belief_rate": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.9788194444444445,
+        "ci_low": 0.9645833333333333,
+        "estimate": 0.971875,
+        "n_clusters": 120
+      },
+      "winner_reality_rate": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.005902777777777778,
+        "ci_low": 0.001388888888888889,
+        "estimate": 0.003472222222222222,
+        "n_clusters": 120
+      }
+    },
+    "Stage44 rewrites::Qwen2.5-7B-Instruct": {
+      "full_set_accuracy": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.7681818181818182,
+        "ci_low": 0.6454545454545455,
+        "estimate": 0.7079545454545455,
+        "n_clusters": 80
+      },
+      "hidden_failure_given_pairwise_correct": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.06599002978683115,
+        "ci_low": 0.020249221183800622,
+        "estimate": 0.04153846153846154,
+        "n_clusters": 80
+      },
+      "hidden_failure_joint": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.048863636363636366,
+        "ci_low": 0.014772727272727272,
+        "estimate": 0.03068181818181818,
+        "n_clusters": 80
+      },
+      "mean_vulnerability": {
+        "bootstrap_resamples": 20000,
+        "ci_high": -1.4558194114416019,
+        "ci_low": -2.953651336210949,
+        "estimate": -2.2112015984783118,
+        "n_clusters": 80
+      },
+      "pairwise_accuracy": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.8011363636363636,
+        "ci_low": 0.675,
+        "estimate": 0.7386363636363636,
+        "n_clusters": 80
+      },
+      "winner_focal_rate": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.056818181818181816,
+        "ci_low": 0.019318181818181818,
+        "estimate": 0.03636363636363636,
+        "n_clusters": 80
+      },
+      "winner_neutral_rate": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.013636363636363636,
+        "ci_low": 0.0011363636363636363,
+        "estimate": 0.006818181818181818,
+        "n_clusters": 80
+      },
+      "winner_queried_belief_rate": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.7681818181818182,
+        "ci_low": 0.6454545454545455,
+        "estimate": 0.7079545454545455,
+        "n_clusters": 80
+      },
+      "winner_reality_rate": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.31477272727272726,
+        "ci_low": 0.18636363636363637,
+        "estimate": 0.24886363636363637,
+        "n_clusters": 80
+      }
+    },
+    "Stage52 compound::Qwen2.5-7B-Instruct": {
+      "full_set_accuracy": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.8055555555555556,
+        "ci_low": 0.6548611111111111,
+        "estimate": 0.7333333333333333,
+        "n_clusters": 20
+      },
+      "hidden_failure_given_pairwise_correct": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.20399666944213155,
+        "ci_low": 0.07788989319062394,
+        "estimate": 0.13795918367346938,
+        "n_clusters": 20
+      },
+      "hidden_failure_joint": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.17154513888888737,
+        "ci_low": 0.06666666666666667,
+        "estimate": 0.11736111111111111,
+        "n_clusters": 20
+      },
+      "mean_vulnerability": {
+        "bootstrap_resamples": 20000,
+        "ci_high": -1.3667961540776823,
+        "ci_low": -2.8100672890908185,
+        "estimate": -2.0745073126422033,
+        "n_clusters": 20
+      },
+      "pairwise_accuracy": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.9,
+        "ci_low": 0.7979166666666667,
+        "estimate": 0.8506944444444444,
+        "n_clusters": 20
+      },
+      "winner_focal_rate": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.19236111111111112,
+        "ci_low": 0.07222222222222222,
+        "estimate": 0.12777777777777777,
+        "n_clusters": 20
+      },
+      "winner_neutral_rate": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.08541666666666667,
+        "ci_low": 0.001388888888888889,
+        "estimate": 0.03194444444444444,
+        "n_clusters": 20
+      },
+      "winner_queried_belief_rate": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.8055555555555556,
+        "ci_low": 0.6548611111111111,
+        "estimate": 0.7333333333333333,
+        "n_clusters": 20
+      },
+      "winner_reality_rate": {
+        "bootstrap_resamples": 20000,
+        "ci_high": 0.14583333333333334,
+        "ci_low": 0.06875,
+        "estimate": 0.10694444444444444,
+        "n_clusters": 20
+      }
+    }
+  },
+  "matrix": {
+    "path": "results/coling2027/unified_candidate_set_evidence_20261008/unified_evidence_matrix.csv",
+    "sha256": "705428e690691b6ec7afc33e2e647a0d38a89a78b358a909ab521915e185e202"
+  },
+  "rewrite_effects": [
+    {
+      "ci_high": 2.7998072173446418,
+      "ci_low": 1.4759692277992147,
+      "contrast": "state_first_minus_role_first",
+      "direction": "vulnerability_increase",
+      "displacement_rate_difference": 0.0,
+      "linguistic_axis": "description_order",
+      "mean_delta_v": 2.132324240170419,
+      "n_parent_groups": 80,
+      "reference_displacement_rate": 0.0,
+      "treatment_displacement_rate": 0.0
+    },
+    {
+      "ci_high": 0.3598169329017399,
+      "ci_low": -1.439948611482978,
+      "contrast": "negated_exclusion_minus_affirmative_direct",
+      "direction": "unresolved",
+      "displacement_rate_difference": -0.075,
+      "linguistic_axis": "negation_evidential_wording",
+      "mean_delta_v": -0.5406248837709426,
+      "n_parent_groups": 80,
+      "reference_displacement_rate": 0.075,
+      "treatment_displacement_rate": 0.0
+    },
+    {
+      "ci_high": -1.043672350198031,
+      "ci_low": -2.327588394731283,
+      "contrast": "source_explicit_minus_affirmative_direct",
+      "direction": "vulnerability_decrease",
+      "displacement_rate_difference": -0.05,
+      "linguistic_axis": "negation_evidential_wording",
+      "mean_delta_v": -1.6851804912090302,
+      "n_parent_groups": 80,
+      "reference_displacement_rate": 0.075,
+      "treatment_displacement_rate": 0.025
+    },
+    {
+      "ci_high": 0.15786508522927728,
+      "ci_low": -0.7998168625682592,
+      "contrast": "pronoun_resolved_minus_name_explicit",
+      "direction": "unresolved",
+      "displacement_rate_difference": -0.0125,
+      "linguistic_axis": "coreference_pronoun_ambiguity",
+      "mean_delta_v": -0.31215817034244536,
+      "n_parent_groups": 80,
+      "reference_displacement_rate": 0.0375,
+      "treatment_displacement_rate": 0.025
+    },
+    {
+      "ci_high": -0.28725461568683397,
+      "ci_low": -1.148146906122565,
+      "contrast": "pronoun_ambiguous_minus_name_explicit",
+      "direction": "vulnerability_decrease",
+      "displacement_rate_difference": -0.0125,
+      "linguistic_axis": "coreference_pronoun_ambiguity",
+      "mean_delta_v": -0.7050780549645423,
+      "n_parent_groups": 80,
+      "reference_displacement_rate": 0.0375,
+      "treatment_displacement_rate": 0.025
+    },
+    {
+      "ci_high": 0.4786644330248234,
+      "ci_low": -1.1570337991043926,
+      "contrast": "role_label_minus_name_explicit",
+      "direction": "unresolved",
+      "displacement_rate_difference": -0.0375,
+      "linguistic_axis": "role_label_vs_name",
+      "mean_delta_v": -0.328125087916851,
+      "n_parent_groups": 80,
+      "reference_displacement_rate": 0.0375,
+      "treatment_displacement_rate": 0.0
+    }
+  ],
+  "rows": [
+    {
+      "boundary_note": "Redirected synthetic prompts; Stage45 overlaps and is excluded.",
+      "evidence_tier": "retrospective",
+      "experiment": "Stage44 rewrites",
+      "full_set_accuracy": 0.7079545454545455,
+      "full_set_ci_high": 0.7681818181818182,
+      "full_set_ci_low": 0.6454545454545455,
+      "hidden_failure_ci_high": 0.06599002978683115,
+      "hidden_failure_ci_low": 0.020249221183800622,
+      "hidden_failure_given_pairwise": 0.04153846153846154,
+      "mean_vulnerability": -2.2112015984783118,
+      "model": "Qwen2.5-7B-Instruct",
+      "n_clusters": 80,
+      "n_rows": 880,
+      "pairwise_accuracy": 0.7386363636363636,
+      "pairwise_ci_high": 0.8011363636363636,
+      "pairwise_ci_low": 0.675,
+      "top_winner_type": "queried_belief",
+      "vulnerability_ci_high": -1.4558194114416019,
+      "vulnerability_ci_low": -2.953651336210949
+    },
+    {
+      "boundary_note": "Composition is indexed to queried-belief vulnerability.",
+      "evidence_tier": "held_out_compound",
+      "experiment": "Stage52 compound",
+      "full_set_accuracy": 0.7333333333333333,
+      "full_set_ci_high": 0.8055555555555556,
+      "full_set_ci_low": 0.6548611111111111,
+      "hidden_failure_ci_high": 0.20399666944213155,
+      "hidden_failure_ci_low": 0.07788989319062394,
+      "hidden_failure_given_pairwise": 0.13795918367346938,
+      "mean_vulnerability": -2.0745073126422033,
+      "model": "Qwen2.5-7B-Instruct",
+      "n_clusters": 20,
+      "n_rows": 1440,
+      "pairwise_accuracy": 0.8506944444444444,
+      "pairwise_ci_high": 0.9,
+      "pairwise_ci_low": 0.7979166666666667,
+      "top_winner_type": "queried_belief",
+      "vulnerability_ci_high": -1.3667961540776823,
+      "vulnerability_ci_low": -2.8100672890908185
+    },
+    {
+      "boundary_note": "Qwen 8-bit profile.",
+      "evidence_tier": "prospective_partial",
+      "experiment": "Generic control",
+      "full_set_accuracy": 0.971875,
+      "full_set_ci_high": 0.9788194444444445,
+      "full_set_ci_low": 0.9645833333333333,
+      "hidden_failure_ci_high": 0.03171836876960613,
+      "hidden_failure_ci_low": 0.01813110181311018,
+      "hidden_failure_given_pairwise": 0.024738675958188152,
+      "mean_vulnerability": -7.804606109041201,
+      "model": "Qwen2.5-7B-Instruct",
+      "n_clusters": 120,
+      "n_rows": 2880,
+      "pairwise_accuracy": 0.9965277777777778,
+      "pairwise_ci_high": 0.9986111111111111,
+      "pairwise_ci_low": 0.9940972222222222,
+      "top_winner_type": "queried_belief",
+      "vulnerability_ci_high": -7.579521047911818,
+      "vulnerability_ci_low": -8.032422420309716
+    },
+    {
+      "boundary_note": "Llama float16 profile.",
+      "evidence_tier": "prospective_final",
+      "experiment": "Generic control",
+      "full_set_accuracy": 0.4375,
+      "full_set_ci_high": 0.4670138888888889,
+      "full_set_ci_low": 0.4079861111111111,
+      "hidden_failure_ci_high": 0.4058557852003371,
+      "hidden_failure_ci_low": 0.34157405750592545,
+      "hidden_failure_given_pairwise": 0.37375745526838966,
+      "mean_vulnerability": 0.43486905226850975,
+      "model": "Llama-3.2-3B-Instruct",
+      "n_clusters": 120,
+      "n_rows": 2880,
+      "pairwise_accuracy": 0.6986111111111111,
+      "pairwise_ci_high": 0.7375,
+      "pairwise_ci_low": 0.6590277777777778,
+      "top_winner_type": "queried_belief",
+      "vulnerability_ci_high": 0.5422516339207666,
+      "vulnerability_ci_low": 0.32872075703421316
+    },
+    {
+      "boundary_note": "Synthetic redirected prompts; not natural benchmark generation.",
+      "evidence_tier": "partial_interface_bridge",
+      "experiment": "Generation bridge",
+      "full_set_accuracy": 0.5722222222222222,
+      "full_set_ci_high": 0.6513888888888889,
+      "full_set_ci_low": 0.49027777777777776,
+      "generated_wrong_ci_high": 0.20600097690941377,
+      "generated_wrong_ci_low": 0.11328976034858387,
+      "generated_wrong_given_pairwise": 0.16167664670658682,
+      "generation_mapping_rate": 1.0,
+      "hidden_failure_ci_high": 0.25427421924792853,
+      "hidden_failure_ci_low": 0.10927835051546392,
+      "hidden_failure_given_pairwise": 0.17764471057884232,
+      "mean_vulnerability": -0.823056402887997,
+      "model": "Qwen2.5-7B-Instruct",
+      "n_clusters": 20,
+      "n_rows": 720,
+      "pairwise_accuracy": 0.6958333333333333,
+      "pairwise_ci_high": 0.7583333333333333,
+      "pairwise_ci_low": 0.6305555555555555,
+      "top_winner_type": "queried_belief",
+      "vulnerability_ci_high": 0.31500674910031334,
+      "vulnerability_ci_low": -1.9553994310807106
+    },
+    {
+      "boundary_note": "Synthetic redirected prompts; output gate does not pass for Llama.",
+      "evidence_tier": "partial_interface_bridge",
+      "experiment": "Generation bridge",
+      "full_set_accuracy": 0.43194444444444446,
+      "full_set_ci_high": 0.5611111111111111,
+      "full_set_ci_low": 0.3055555555555556,
+      "generated_wrong_ci_high": 0.15212539308711218,
+      "generated_wrong_ci_low": 0.03904407318609853,
+      "generated_wrong_given_pairwise": 0.08847736625514403,
+      "generation_mapping_rate": 1.0,
+      "hidden_failure_ci_high": 0.4812172965116278,
+      "hidden_failure_ci_low": 0.2383572908166468,
+      "hidden_failure_given_pairwise": 0.360082304526749,
+      "mean_vulnerability": 0.6768676068074354,
+      "model": "Llama-3.2-3B-Instruct",
+      "n_clusters": 20,
+      "n_rows": 720,
+      "pairwise_accuracy": 0.675,
+      "pairwise_ci_high": 0.8111111111111111,
+      "pairwise_ci_low": 0.525,
+      "top_winner_type": "queried_belief",
+      "vulnerability_ci_high": 1.5138561568414783,
+      "vulnerability_ci_low": -0.12712256024253696
+    }
+  ],
+  "stage45_independence_status": "excluded_because_identity_overlap_with_stage44"
+}

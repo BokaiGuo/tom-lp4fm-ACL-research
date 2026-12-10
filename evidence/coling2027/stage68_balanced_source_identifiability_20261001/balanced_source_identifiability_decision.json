@@ -1,0 +1,32 @@
+{
+  "decision": "stage68_exact_balanced_source_identifiability_validated",
+  "complete": true,
+  "n_models": 2,
+  "n_rows_per_model": 11520,
+  "n_worlds": 40,
+  "n_matched_examples": 2,
+  "score_ids_unique": true,
+  "score_manifest_ids_align": true,
+  "cross_model_prompt_hashes_align": true,
+  "all_hidden_gap_world_ci_lower_bounds_positive": true,
+  "input_sha256": {
+    "runs/stage66_balanced_answer_labels_20260930/qwen25_7b_balanced_answer_label_scores.csv": "c6de98ee991fcb905107dda3a693fe661cf00a6975af2b53e57a85c2ff406bc7",
+    "runs/stage67_llama32_balanced_answer_labels_20261001/llama32_3b_balanced_answer_label_scores.csv": "efd974f4f40cdc7855611fdbf4975e4c6472f29221afec1addcd2c9680f0394f",
+    "results/coling2027/stage66_balanced_answer_labels_20260930/audit/balanced_answer_label_decision.json": "e6680891326f3e969b82a684fc4a871af324b840c0c42da0c2e25366e8ba0467",
+    "results/coling2027/stage67_llama32_balanced_answer_labels_20261001/audit/balanced_answer_label_decision.json": "681abd1c92e55ee9a5a75eededd31292130e4882e959b97041529812876e2751",
+    "runs/stage66_balanced_answer_labels_20260930/manifest.jsonl": "df954c30dc6a9730180eb2b3c15ede2ee31fa5d66629101cb109b290a378ac1c"
+  },
+  "output_sha256": {
+    "balanced_accuracy_source_summary.csv": "f6109d35f3e09231fe2c2bd1736bfa2ef1e41fdcef137ed8afcc3a6fac5bdcac",
+    "balanced_binary_typed_confusion.csv": "ad0d29987cf0000ad930d60b4bc4e9fdc6bd0f309372dc89dfb43894f8870ac3",
+    "balanced_winner_given_binary_correct.csv": "de4111b27df491356f2c34641ac70d0e61ed1edb8987f92ffe8d13d0a9562a22",
+    "balanced_cross_model_winner_matrix.csv": "4d77695272e983aa0b81bb872e77d39a95e21f1736e13e0717234079dccda89d",
+    "balanced_matched_examples.csv": "aceb213323a90d0175ef166804b7386679d1e784631b291df5dc92ba4324b9e2",
+    "balanced_matched_examples.md": "642a07cd46841fbcc647b2266521cb9edebfa8a96bae5be94a82a4a8e670532e",
+    "balanced_source_identifiability.pdf": "f32ba2afd96b7d707d38039ae06212efd02bb0f2f470ca6a2cc78a38cfc0268b",
+    "balanced_source_identifiability.svg": "8b9d3f1c8c2a0922dcc9a0b531e03b53ee363a5706409d30b51d00a61268a324",
+    "balanced_source_identifiability.png": "cb060ee994ac4fcff5567bf07c255ebe1f8cc6e7267bbc511800c75200fafbdc"
+  },
+  "allowed_now": "Report that binary accuracy exceeds typed-source correctness under exact label balance in the named Qwen2.5 and Llama checkpoints, with matched prompt examples.",
+  "forbidden_now": "Do not infer internal causal source selection, natural-language prevalence, arbitrary-vocabulary invariance, or universal model-family generality."
+}

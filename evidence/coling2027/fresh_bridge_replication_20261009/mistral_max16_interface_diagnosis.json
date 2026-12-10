@@ -1,0 +1,47 @@
+{
+  "claim_boundary": "Descriptive interface sensitivity only; do not replace a frozen gate or infer a universal generation law from a favourable variant.",
+  "decision": "paired_generation_interface_variant_diagnosis",
+  "interpretation": "The score rows and hidden-failure labels are held fixed within each model; changes therefore diagnose the generation interface, not a new candidate-set score.",
+  "models": [
+    {
+      "baseline": {
+        "path": "runs/coling2027_fresh_bridge_replication_20261009/mistral7b_location_only_bridge_merged.csv",
+        "rates": {
+          "generation_error_given_hidden": 0.25,
+          "generation_error_given_no_hidden": 0.22895622895622897,
+          "hidden_failures": 8,
+          "mapped": 639,
+          "mapping_rate": 0.8875,
+          "pairwise_correct": 602,
+          "risk_difference": 0.02104377104377103
+        },
+        "sha256": "daadaf20887fb32f01a405f1bc35a5e051cfb9fa004f19361747be5d7ccf654a"
+      },
+      "label": "Mistral max16 repair",
+      "n_rows": 720,
+      "paired_source_decision_change_rate": 0.002777777777777778,
+      "paired_source_decision_changes": 2,
+      "risk_difference_delta": -0.0016835016835016758,
+      "transitions": {
+        "other_agent->other_agent": 2,
+        "queried_belief->queried_belief": 416,
+        "reality->reality": 221,
+        "unmapped->queried_belief": 80,
+        "unmapped->reality": 1
+      },
+      "variant": {
+        "path": "runs/coling2027_fresh_bridge_replication_20261009/mistral7b_location_only_max16_bridge_merged.csv",
+        "rates": {
+          "generation_error_given_hidden": 0.25,
+          "generation_error_given_no_hidden": 0.23063973063973064,
+          "hidden_failures": 8,
+          "mapped": 720,
+          "mapping_rate": 1.0,
+          "pairwise_correct": 602,
+          "risk_difference": 0.019360269360269355
+        },
+        "sha256": "f64d813ba02be52fbcabae41b21da8d66fa24e89d29f98706206bada5d9095f9"
+      }
+    }
+  ]
+}

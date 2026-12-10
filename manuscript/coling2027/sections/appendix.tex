@@ -1,0 +1,103 @@
+\section{Extended Measurement Controls}
+
+\begin{table*}[t]
+\centering
+\small
+\caption{Complete-sequence pairwise-correct/full-set-wrong rates. Candidates
+contain two tokens and are scored by summed autoregressive log probability.
+Intervals resample worlds.}
+\label{tab:sequence-profiles}
+\begin{tabular}{lrrr}
+\toprule
+Checkpoint/profile & Rate (\%) & CI low & CI high\\
+\midrule
+Qwen2.5-7B-Instruct & 12.36 & 7.64 & 17.22\\
+Llama-3.2-3B-Instruct & 24.31 & 15.14 & 33.61\\
+DeepSeek-R1-Distill-Qwen-7B & 13.06 & 7.92 & 20.14\\
+Qwen2.5-3B-Instruct & 17.08 & 7.22 & 29.31\\
+Mistral-7B-Instruct-v0.3, vocabulary A & 2.78 & 0.83 & 5.42\\
+Mistral-7B-Instruct-v0.3, vocabulary B & 10.56 & 5.00 & 17.22\\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+All displayed profiles retain a positive lower bound when a wrong winner must
+exceed the queried belief by at least 1.5$\times$ odds. They also remain positive
+after omitting any single world. These controls reject one-token scoring, near
+ties, and one influential world as complete explanations; they do not identify
+the provenance of the omitted winner as a causal factor.
+
+\section{Earlier Matched Provenance Intervention}
+
+The 120-world intervention preceded the new-schema factorial and motivated its
+independent predictions. For Qwen, other-agent minus generic focal capture is
++3.54 points for the plain
+surface and +7.71 points for the paraphrase. The narrative, event-log, and
+indirect-report estimates are +8.75, +3.75, and +4.38 points. Across the four
+candidate vocabularies the estimates range from +1.25 to +13.33 points, showing
+substantial lexical heterogeneity despite a common positive direction.
+
+For Llama, the plain and paraphrase estimates are -19.38 and -20.21 points. The
+narrative, event-log, and indirect-report estimates are -29.06, -7.50, and
+-22.81 points. All four candidate-vocabulary strata are negative, ranging from
+-7.50 to -42.50 points. Every leave-one-world-out estimate lies between -20.27
+and -19.22 points. The subsequent 144-world factorial does not confirm the
+Qwen-positive focal-versus-belief direction, so these strata document the
+discovery context rather than a portable source law.
+
+\section{Earlier Score Decomposition}
+
+The decomposition was frozen after the top-1 sign reversal was known but before
+component scores were inspected. Scores were log-normalized over the four
+candidates within each row. The exact margin identity is
+$\Delta(s_{\mathrm{focal}}-s_{\mathrm{belief}})=
+\Delta s_{\mathrm{focal}}-\Delta s_{\mathrm{belief}}$.
+For Qwen, the full-pool focal and belief-suppression components are $+1.70$
+and $+0.23$ log-probability units; for Llama they are $-0.86$ and $-0.27$.
+The paired Qwen-minus-Llama interactions are $+2.57$ ($[2.18,2.96]$) for the
+focal component and $+0.50$ ($[0.41,0.59]$) for belief suppression. A
+hash-stratified 36-world confirmation subset preserves both interaction
+directions. This analysis identifies an observable carrier for a prospective
+prediction, not an internal mechanism or independent replication.
+
+\section{Prospective Rewrite Factorial}
+
+The factorial contains 48 matched rows per world. Holm correction is applied to
+the two frozen language contrasts within checkpoint. The controlled-pronoun
+direction is confirmed only for Llama; the event-order direction is confirmed
+for neither model. Although both aggregate interaction intervals exclude zero,
+one of twelve lexical packs reverses direction in each checkpoint, so the
+composition pattern is not promoted beyond a checkpoint-specific diagnostic.
+On 20 earlier Qwen worlds, the same 1,440 rows show subadditive historical
+accessibility cost ($+4.190$, $[2.931,5.401]$) but superadditive candidate-set
+vulnerability ($\rho^{(V)}=+2.141$, $[1.509,2.770]$). Thus \emph{subadditive
+composition} is retained only for that metric and checkpoint.
+
+\section{Output-Level Boundary}
+
+The constrained generation bridge covers 720 rows and 20 worlds per model. All
+outputs map uniquely. The wrong generated source counts among pairwise-correct
+rows are 71 reality and 10 other-agent outputs for Qwen; 31 reality and 12
+other-agent outputs for Llama; and 200 reality and two other-agent outputs for
+Mistral. These decompositions show why an overall hidden-output rate cannot be
+read as a portable source-specific error law.
+
+\section{FANToM Adjacency}
+
+The official FANToM analysis covers 870 question sets and 253 conversations.
+For inaccessible cases, Qwen's unconditional error rates are 21.73\% for fact,
+51.79\% for access, and 25.08\% for answerability. The corresponding joint
+belief-correct/target-wrong incidences are 5.22\%, 10.83\%, and 4.36\%.
+Llama's unconditional rates are 27.57\%, 76.25\%, and 61.06\%, with joint
+incidences of 3.19\%, 13.32\%, and 9.42\%. Conditional errors are reported with
+these unconditional and joint quantities because conditioning changes the
+evaluated subset and does not identify a serial reasoning stage.
+
+\section{Reproducibility and Scope}
+
+Stored artifacts include complete scores, cluster-bootstrap settings, model and
+tokenizer identifiers, software and hardware metadata, and hashes. The 6,912
+rows per model cover 144 worlds whose schemas, lexical packs, and two-token
+candidates do not overlap earlier pools. Outside scope are universal provenance,
+rewrite, or composition laws; model-family rankings; naturalistic-dialogue
+robustness; internal routing; psycholinguistic effects; and human-like ToM.

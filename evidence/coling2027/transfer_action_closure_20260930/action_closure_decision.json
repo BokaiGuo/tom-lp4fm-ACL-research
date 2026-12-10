@@ -1,0 +1,113 @@
+{
+  "decision": "research_side_transfer_actions_closed_with_bounded_no_go_results",
+  "date": "2026-10-01",
+  "research_complete": [
+    "R1",
+    "R3",
+    "R4",
+    "R5",
+    "R7",
+    "R11"
+  ],
+  "research_complete_bounded": [
+    "R2",
+    "R6"
+  ],
+  "internal_claim_or_figure_ready_manuscript_deferred": [
+    "R8",
+    "R9",
+    "R10",
+    "R12"
+  ],
+  "explicitly_out_of_scope_or_deferred": [
+    "R13",
+    "R14",
+    "R15"
+  ],
+  "paper_modified": false,
+  "paper_compiled": false,
+  "submission_package_created_inspected_or_modified": false,
+  "human_annotation_started": false,
+  "remaining_research_blocker": null,
+  "remaining_goal_work": "Manuscript restructuring and reader-facing integration remain intentionally deferred until the user permits paper changes.",
+  "strongest_supported_contribution": "Binary belief-versus-reality accuracy conceals typed wrong-source capture in all nine original checkpoint/scoring settings across Qwen and Llama, and the gap survives prospective exact answer-label balance in the named Qwen2.5-7B-Instruct and Llama-3.2-3B-Instruct checkpoints. The gap also persists when both the instruction and query target the queried belief: 7.14% [6.26%, 8.05%] for Qwen and 25.94% [23.87%, 28.00%] for Llama. Explicit source conflict adds a small reliable amplification for Qwen, but not for Llama. Under complete two-token sequence scoring, the hidden wrong-source rate is 12.36% [7.64%, 17.22%] for Qwen2.5-7B-Instruct, 24.31% [15.14%, 33.61%] for Llama-3.2-3B-Instruct, and 13.06% [7.92%, 20.14%] for DeepSeek-R1-Distill-Qwen-7B. The DeepSeek checkpoint uses a Qwen-family backbone and is not an independent-architecture test. The gap is also 17.08% [7.22%, 29.31%] for Qwen2.5-3B-Instruct and 2.78% [0.83%, 5.42%] for Mistral-7B-Instruct-v0.3. Mistral supplies an independent-architecture replication of the measurement gap, while its description/reference intervals are unresolved and its negation/evidence effect is negative. Under a second wordpiece-disjoint Mistral vocabulary, the gap is 10.56% [5.00%, 17.22%], with a paired increase of 7.78 points [2.22, 14.58]. Thus the measurement failure replicates across both frozen vocabularies, but its magnitude is vocabulary-sensitive. At a frozen 1.5x odds margin, all seven tested checkpoint/profile controls retain positive world-bootstrap lower bounds, ruling out exact or near ties as a complete explanation of the behavioral measurement gap.",
+  "strongest_boundary": "Behavioral answer-interface evidence only; explicit conflict amplification passes for Qwen2.5-7B-Instruct but not Llama-3.2-3B-Instruct. Llama full-sequence topology intervals are null; DeepSeek retains description direction but reverses negation/evidence and is not an independent architecture; Mistral independently replicates the measurement gap across two wordpiece-disjoint vocabularies, while the magnitude and description-order topology change across profiles. A frozen 1.5x odds audit shows nonzero robust wrong-source capture in every tested profile, but no cross-profile pooled prevalence or mechanism is inferred.",
+  "query_aligned_control": {
+    "status": "complete_prompt_identical_two_checkpoint_control",
+    "n_rows_per_model": 11520,
+    "n_worlds": 40,
+    "manifest_sha256": "69fd31ca0c3e48cb672c0f4d7815d505ad9e225c77c01cdc7d0243c87ed9bc7e",
+    "aligned_hidden_wrong_source_rate": {
+      "Qwen2.5-7B-Instruct": 0.07144097222222222,
+      "Llama-3.2-3B-Instruct": 0.259375
+    },
+    "both_world_bootstrap_lower_bounds_positive": true,
+    "conflict_amplification_pass": {
+      "Qwen2.5-7B-Instruct": true,
+      "Llama-3.2-3B-Instruct": false
+    },
+    "invalid_mixed_manifest_audit_excluded": true
+  },
+  "complete_two_token_sequence_control": {
+    "status": "complete_named_checkpoint_measurement_evidence_with_architecture_boundary",
+    "llama_n_rows": 720,
+    "llama_n_worlds": 20,
+    "llama_hidden_wrong_source_rate": 0.24305555555555558,
+    "llama_hidden_world_bootstrap_ci": [
+      0.1513888888888889,
+      0.3361458333333303
+    ],
+    "llama_full_minus_single_rate": -0.044444444444444446,
+    "llama_full_minus_single_ci": [
+      -0.13055555555555554,
+      0.04722222222222224
+    ],
+    "all_llama_full_sequence_topology_intervals_include_zero": true,
+    "deepseek_n_rows": 720,
+    "deepseek_n_worlds": 20,
+    "deepseek_measurement_gap_pass": true,
+    "deepseek_independent_architecture": false,
+    "qwen25_3b_n_rows": 720,
+    "qwen25_3b_n_worlds": 20,
+    "qwen25_3b_measurement_gap_pass": true,
+    "qwen25_3b_independent_architecture": false,
+    "mistral_n_rows": 720,
+    "mistral_n_worlds": 20,
+    "mistral_measurement_gap_pass": true,
+    "mistral_independent_architecture": true,
+    "mistral_second_vocabulary_replication": true,
+    "mistral_profile_delta_ci_includes_zero": false,
+    "mistral_magnitude_vocabulary_sensitive": true,
+    "measurement_gap_has_independent_architecture_replication": true,
+    "topology_invariant_across_named_checkpoints": false,
+    "arbitrary_vocabulary_invariance": false
+  },
+  "wrong_source_margin_audit": {
+    "status": "stage75_wrong_source_margin_audit_validated",
+    "primary_odds_ratio": 1.5,
+    "n_profiles": 7,
+    "all_profile_bootstrap_lower_bounds_positive": true,
+    "no_pooled_family_estimate": true
+  },
+  "forbidden": [
+    "internal causal source selection",
+    "arbitrary-vocabulary invariance",
+    "natural-language prevalence",
+    "universal model-family generality"
+  ],
+  "input_sha256": {
+    "results/coling2027/claim_evidence_matrix_20260930/claim_evidence_decision.json": "f2a62d1e41f5b2ab9ec45a2f4d9d3d8e47432fcb53c5dbaec8942109eaa41b40",
+    "results/coling2027/stage69_query_aligned_control_20261001/stage69_verdict_decision.json": "96b9b295a47f6f842984cf0212aad35e12279acefdd29a77c37f619f2e1c87fa",
+    "results/coling2027/stage70_llama_multitoken_20261001/stage70_verdict_decision.json": "95478c8e0eae8717a41f98d1ae95408faf241ddb22286df7c1655abc2eb4b0f4",
+    "results/coling2027/stage71_deepseek_multitoken_20261001/audit/stage71_decision.json": "2c91aab00ab730f6d6db6c08573fa627aa0e494d9e392fb4d77c9e69c8d49365",
+    "results/coling2027/stage72_mistral_multitoken_20261001/audit/stage72_decision.json": "2f50cfb27b2ba465b81f3bef15c8e41bef86990c6e4041dbb93499367a24787f",
+    "results/coling2027/stage73_qwen25_3b_multitoken_20261001/audit/stage73_decision.json": "c7e51c63e5396a4e823bb5248fb7bb889e3c3037d3719aab20c65c644c588ede",
+    "results/coling2027/stage74_mistral_lexical_profile_20261001/audit/stage74_lexical_profile_decision.json": "95533af433d7ac5173dab3b7cba932a77548039eb47c9de15728e9586dd6856e",
+    "results/coling2027/stage75_wrong_source_margin_20261001/stage75_decision.json": "7db4d9fbfb840732c14eb1953ebf2983f63a9c6c62d6a0f8d77b5b3d19642b8d",
+    "results/coling2027/internal_rewrite_spec_20261001/rewrite_spec.json": "00bd691a6404612eaa3e69d2f176316432a66c5dfadaf8ffc5fc85adb9bb07a4"
+  },
+  "output_sha256": {
+    "docs/research/coling2027_transfer_action_closure_20260930.md": "c16d9bc45473817287f824b83e6b2aea6e6009f0f3332f68c0726cfa2b989c49",
+    "results/coling2027/transfer_action_closure_20260930/action_status.csv": "32bf229a04b031d7a6da4fd90c02dca9bb3d51da939451347ef1aa3cc5783088"
+  }
+}

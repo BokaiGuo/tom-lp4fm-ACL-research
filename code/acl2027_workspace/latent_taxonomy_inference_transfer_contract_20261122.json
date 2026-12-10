@@ -1,0 +1,71 @@
+{
+  "schema_version": "acl2027_latent_taxonomy_inference_transfer_v1",
+  "artifact_id": "latent_taxonomy_inference_transfer_20261122",
+  "status": "superseded_by_behavioral_mainline_contract_20261122",
+  "claim_eligible": false,
+  "scope": {
+    "fixed_checkpoint_only": true,
+    "inference_only": true,
+    "pretraining_allowed": false,
+    "continued_pretraining_allowed": false,
+    "fine_tuning_allowed": false,
+    "weight_editing_allowed": false,
+    "optimizer_steps_allowed": false
+  },
+  "source_study_transfer": {
+    "transfer": [
+      "graded source-relation contrasts",
+      "matched controls",
+      "permutation-null representation tests",
+      "consistent-versus-conflicting in-context grouping"
+    ],
+    "not_transferred": [
+      "training-data causal origin",
+      "continued-pretraining dynamics",
+      "checkpoint emergence claims",
+      "weight-level taxonomy formation"
+    ]
+  },
+  "demonstration_banks": [
+    "consistent",
+    "conflicting",
+    "relation_shuffled",
+    "irrelevant"
+  ],
+  "demonstration_counts": [
+    0,
+    1,
+    2,
+    4
+  ],
+  "positions": [
+    "early",
+    "middle",
+    "late"
+  ],
+  "representations": [
+    "fluent_prose",
+    "typed_table"
+  ],
+  "primary_estimand": "exact_full_set_winner_migration",
+  "secondary_estimands": [
+    "signed_vulnerability",
+    "hidden_failure",
+    "context_response_curve",
+    "winner_provenance_migration"
+  ],
+  "controls": [
+    "token_budget_matched",
+    "candidate_strings_byte_identical",
+    "world_template_lexicon_disjoint_holdout",
+    "query_remains_last"
+  ],
+  "gates": {
+    "renderer_audit": "required_before_scoring",
+    "external_authorization": "required_before_real_scoring",
+    "locked_test_selection": "forbidden",
+    "neuron_gate_branch": "blocked_until_n0_confirmation"
+  },
+  "active_protocol": "docs/research/acl2027_latent_taxonomy_inference_transfer_20261122.md",
+  "superseded_by": "acl2027_workspace/behavioral_mainline_contract_20261122.json"
+}

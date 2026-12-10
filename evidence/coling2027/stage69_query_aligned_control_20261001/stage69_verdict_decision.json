@@ -1,0 +1,69 @@
+{
+  "decision": "stage69_query_aligned_measurement_gap_replicated",
+  "complete": true,
+  "authority": "results/coling2027/stage69_query_aligned_control_20261001/audit_qwen_frozen_manifest/query_aligned_control_decision.json",
+  "invalidated_audit": "results/coling2027/stage69_query_aligned_control_20261001/audit/query_aligned_control_decision.json",
+  "provenance": {
+    "n_ids": 11520,
+    "frozen_manifest_sha256": "69fd31ca0c3e48cb672c0f4d7815d505ad9e225c77c01cdc7d0243c87ed9bc7e",
+    "overwritten_manifest_sha256": "afce76d68fad6ea341b64bd9909d3c7dc998dcfb6a6946a8828871efb888dd51",
+    "qwen_matches_frozen_manifest": 11520,
+    "qwen_matches_overwritten_manifest": 1440,
+    "old_llama_matches_frozen_manifest": 1440,
+    "old_llama_matches_overwritten_manifest": 11520,
+    "repaired_llama_matches_frozen_manifest": 11520,
+    "repaired_llama_matches_overwritten_manifest": 1440
+  },
+  "models": {
+    "Qwen2.5-7B-Instruct": {
+      "aligned_binary_correct_rate": 0.6455729166666667,
+      "aligned_typed_correct_rate": 0.5741319444444445,
+      "aligned_hidden_wrong_source_rate": 0.07144097222222222,
+      "aligned_hidden_ci": [
+        0.06258680555555556,
+        0.08046875
+      ],
+      "conflict_minus_aligned_rate": 0.017795138888888888,
+      "conflict_minus_aligned_ci": [
+        0.012326388888888888,
+        0.02317708333333333
+      ],
+      "holm_adjusted_p": 1.999980000199998e-05,
+      "conflict_amplification_pass": true
+    },
+    "Llama-3.2-3B-Instruct": {
+      "aligned_binary_correct_rate": 0.72578125,
+      "aligned_typed_correct_rate": 0.46640625,
+      "aligned_hidden_wrong_source_rate": 0.259375,
+      "aligned_hidden_ci": [
+        0.23871527777777776,
+        0.28003472222222225
+      ],
+      "conflict_minus_aligned_rate": 0.009461805555555553,
+      "conflict_minus_aligned_ci": [
+        -0.0014756944444444455,
+        0.02048611111111111
+      ],
+      "holm_adjusted_p": 0.052899471005289946,
+      "conflict_amplification_pass": false
+    }
+  },
+  "allowed_claim": "Binary belief-versus-reality evaluation misses typed wrong-source capture even when instruction and query both target the queried belief, replicated in the named Qwen2.5-7B-Instruct and Llama-3.2-3B-Instruct checkpoints.",
+  "secondary_claim": "Explicit source conflict adds a small reliable amplification for Qwen2.5-7B-Instruct, but not for Llama-3.2-3B-Instruct.",
+  "forbidden_claims": [
+    "internal causal source selection",
+    "arbitrary-vocabulary invariance",
+    "natural-language prevalence",
+    "universal model-family generality"
+  ],
+  "input_sha256": {
+    "runs/stage69_query_aligned_control_20261001/manifest_qwen_frozen.jsonl": "69fd31ca0c3e48cb672c0f4d7815d505ad9e225c77c01cdc7d0243c87ed9bc7e",
+    "runs/stage69_query_aligned_control_20261001/manifest.jsonl": "afce76d68fad6ea341b64bd9909d3c7dc998dcfb6a6946a8828871efb888dd51",
+    "runs/stage69_query_aligned_control_20261001/qwen25_7b_query_aligned_scores.csv": "256408e3bba3df4022a01dda205914aef959c9c63a93f0ebb93a9e5e33ae0030",
+    "runs/stage69_query_aligned_control_20261001/llama32_3b_query_aligned_scores.csv": "a3d9da2366480e6cb8fc3d690301186c190d2762aee399edb132b4390ee34396",
+    "runs/stage69_query_aligned_control_20261001/llama32_3b_query_aligned_qwen_manifest_scores.csv": "15d1a3d3dadc19c663e83fc3b40694e3217f46930fa32ab5c5ac80eb454272fc",
+    "results/coling2027/stage69_query_aligned_control_20261001/audit/query_aligned_control_decision.json": "1904a9979ae6b3f5b60d4b3c7f7dc0f4e62faaa35eba229ca212df96150d19dd",
+    "results/coling2027/stage69_query_aligned_control_20261001/audit_qwen_frozen_manifest/query_aligned_control_decision.json": "90d860298a9add513e38f09cdd2ccabb63a6c5552aaf352746067f7f6ea0b2ed",
+    "results/coling2027/stage69_query_aligned_control_20261001/audit_qwen_frozen_manifest/query_aligned_source_summary.csv": "8fd48bfa4229bafd7250d1c554429e090b3337ea9b4ac8d846b4107910eb262b"
+  }
+}

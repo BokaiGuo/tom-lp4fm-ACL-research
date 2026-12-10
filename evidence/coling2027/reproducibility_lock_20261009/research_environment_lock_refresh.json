@@ -1,0 +1,231 @@
+{
+  "artifacts": [
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/execution_decision.json",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/execution_decision.json",
+      "sha256": "c11c63050c5e1f68624b05de64f0d0f5cfc9a822afc64c069fd791d2b9406330",
+      "size_bytes": 1627
+    },
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/format_robustness_status.json",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/format_robustness_status.json",
+      "sha256": "306a6b8bbe5e665b6b5487755db56ba48f0061dd28ca93ea685db061f317321e",
+      "size_bytes": 2016
+    },
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/qwen_location_only_max16_analysis.json",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/qwen_location_only_max16_analysis.json",
+      "sha256": "a7bf593af6035bd005656426e4db2a1002c13b91e9b207f14f512fcc046c4404",
+      "size_bytes": 4777
+    },
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/qwen_location_only_budget_sensitivity_comparison.json",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/qwen_location_only_budget_sensitivity_comparison.json",
+      "sha256": "a74d6eebb374398e9be781e6a95f31155176e6c6ab3703e97a2198b77f522780",
+      "size_bytes": 904
+    },
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/mistral_location_only_max16_analysis.json",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/mistral_location_only_max16_analysis.json",
+      "sha256": "1da785b859536adc64ece462356d325b70acf72c5c30616c798b5e2b7175fb09",
+      "size_bytes": 4824
+    },
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/mistral_location_only_budget_repair_comparison.json",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/mistral_location_only_budget_repair_comparison.json",
+      "sha256": "1bdbe80e84ff2a00cc04f55a81cfccfd5a3a0a2fe2bc2c5fc18cb76027f750f6",
+      "size_bytes": 1067
+    },
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/negative_result_diagnosis.json",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/negative_result_diagnosis.json",
+      "sha256": "0a28f2d56a3a40bf7dae7a4356c1a5fc81942171fd9fcd8244d4eb8b1a87e56b",
+      "size_bytes": 30036
+    },
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/negative_result_repair_diagnosis.json",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/negative_result_repair_diagnosis.json",
+      "sha256": "cf8ac4612a0779d4cb35b09c75147b04e10a475010001ecc66113f083b98ddfe",
+      "size_bytes": 6757
+    },
+    {
+      "path": "docs/research/coling2027_negative_result_diagnosis_20261010.md",
+      "resolved_path": "/home/gbk/code/ToM/docs/research/coling2027_negative_result_diagnosis_20261010.md",
+      "sha256": "aecc53888f1db22c95c609945e18717bc7a2622e17314099e6d38ea18f9af876",
+      "size_bytes": 3099
+    },
+    {
+      "path": "docs/research/coling2027_nonhuman_work_completion_20261009.md",
+      "resolved_path": "/home/gbk/code/ToM/docs/research/coling2027_nonhuman_work_completion_20261009.md",
+      "sha256": "b38caf1f79b0a8c9e1421777f924678f61a470be4eab83610c495af257e6b585",
+      "size_bytes": 3065
+    },
+    {
+      "path": "scripts/diagnose_generation_negative_results.py",
+      "resolved_path": "/home/gbk/code/ToM/scripts/diagnose_generation_negative_results.py",
+      "sha256": "71128e751ea2b0f0417e8e4d052dd64d73c2f4d3e8c74fe495e6521311a84e15",
+      "size_bytes": 5283
+    },
+    {
+      "path": "scripts/run_typed_generation_bridge.py",
+      "resolved_path": "/home/gbk/code/ToM/scripts/run_typed_generation_bridge.py",
+      "sha256": "c9963be027f31b4b815276dd64260a92e7c0d835d02484ed8165ccac29c21cb4",
+      "size_bytes": 8478
+    },
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/execution_decision.json",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/execution_decision.json",
+      "sha256": "c11c63050c5e1f68624b05de64f0d0f5cfc9a822afc64c069fd791d2b9406330",
+      "size_bytes": 1627
+    },
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/format_robustness_status.json",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/format_robustness_status.json",
+      "sha256": "306a6b8bbe5e665b6b5487755db56ba48f0061dd28ca93ea685db061f317321e",
+      "size_bytes": 2016
+    },
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/four_model_generation_bridge_analysis.json",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/four_model_generation_bridge_analysis.json",
+      "sha256": "4b10a8857036c4a9b35a3a604fe8ba27fb4ad31339f7f23990a6a169e5e3e5f3",
+      "size_bytes": 16896
+    },
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/four_model_generation_status.json",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/four_model_generation_status.json",
+      "sha256": "f17632754b2b7877b7e04b46640f5916d387c3644ea444b4cc0a91d2811e381d",
+      "size_bytes": 2193
+    },
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/llama32_3b_fresh_bridge_analysis.json",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/llama32_3b_fresh_bridge_analysis.json",
+      "sha256": "1dde4c5a79fb6954b5eac31eda5e0e67d33d1034f9cdfb197aceb81c7911cf45",
+      "size_bytes": 4838
+    },
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/location_only_robustness_analysis.json",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/location_only_robustness_analysis.json",
+      "sha256": "562b81f66e9cf52ea49e6706b43ae3fa3a93cabb52eb1321bbeb109284a062bc",
+      "size_bytes": 16891
+    },
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/location_only_robustness_comparison.json",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/location_only_robustness_comparison.json",
+      "sha256": "34432f1b928fa4e94757563811e98dcdc6b83cfde480b04ac294a18f8e5c19f8",
+      "size_bytes": 2771
+    },
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/manifest_decision.json",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/manifest_decision.json",
+      "sha256": "57a0f1a1d2594dc0013125707a52ee0e9784eb4a82c029e2dd49107e8ca00b0a",
+      "size_bytes": 389
+    },
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/mistral7b_fresh_bridge_analysis.json",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/mistral7b_fresh_bridge_analysis.json",
+      "sha256": "3135b4c6d3aff29e120b97ce4fc40f2808fa4bc89798a245ea3101b3e1bc3848",
+      "size_bytes": 4821
+    },
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/mistral_location_only_budget_repair_comparison.json",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/mistral_location_only_budget_repair_comparison.json",
+      "sha256": "1bdbe80e84ff2a00cc04f55a81cfccfd5a3a0a2fe2bc2c5fc18cb76027f750f6",
+      "size_bytes": 1067
+    },
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/mistral_location_only_max16_analysis.json",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/mistral_location_only_max16_analysis.json",
+      "sha256": "1da785b859536adc64ece462356d325b70acf72c5c30616c798b5e2b7175fb09",
+      "size_bytes": 4824
+    },
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/model_conditional_landscape.json",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/model_conditional_landscape.json",
+      "sha256": "5515763b467d90081bcbcced1fba727324033c39093abfcc26a32390f9c656d3",
+      "size_bytes": 8561
+    },
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/negative_result_diagnosis.json",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/negative_result_diagnosis.json",
+      "sha256": "0a28f2d56a3a40bf7dae7a4356c1a5fc81942171fd9fcd8244d4eb8b1a87e56b",
+      "size_bytes": 30036
+    },
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/negative_result_repair_diagnosis.json",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/negative_result_repair_diagnosis.json",
+      "sha256": "cf8ac4612a0779d4cb35b09c75147b04e10a475010001ecc66113f083b98ddfe",
+      "size_bytes": 6757
+    },
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/qwen25_7b_fresh_bridge_analysis.json",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/qwen25_7b_fresh_bridge_analysis.json",
+      "sha256": "80f8739f209e620d9e9b1766ad713fcbf020e4441cda67052ad2eeb4f573b476",
+      "size_bytes": 4815
+    },
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/qwen_location_only_budget_sensitivity_comparison.json",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/qwen_location_only_budget_sensitivity_comparison.json",
+      "sha256": "a74d6eebb374398e9be781e6a95f31155176e6c6ab3703e97a2198b77f522780",
+      "size_bytes": 904
+    },
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/qwen_location_only_max16_analysis.json",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/qwen_location_only_max16_analysis.json",
+      "sha256": "a7bf593af6035bd005656426e4db2a1002c13b91e9b207f14f512fcc046c4404",
+      "size_bytes": 4777
+    },
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/three_model_generation_bridge_analysis.json",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/three_model_generation_bridge_analysis.json",
+      "sha256": "63fe7ae9adac3b6ed1911dbd4413f4036a5077b23df3c6dbfb5a3cc0bc4b8ffa",
+      "size_bytes": 12834
+    }
+  ],
+  "captured_at_utc": "2026-10-09T18:25:17.185120+00:00",
+  "command_logs": [
+    {
+      "path": "results/coling2027/reproducibility_lock_20261009/rebuild_commands_20261009.md",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/reproducibility_lock_20261009/rebuild_commands_20261009.md",
+      "sha256": "cbe360e21fa96fe06c9769b461ef70a4a8390bd6bc4d24b32dbdb637800e4c92",
+      "size_bytes": 1094
+    }
+  ],
+  "cuda_gpu": {
+    "gpus": [],
+    "nvidia_smi": {
+      "available": false,
+      "returncode": 9,
+      "stderr": "",
+      "stdout": "NVIDIA-SMI has failed because it couldn't communicate with the NVIDIA driver. Make sure that the latest NVIDIA driver is installed and running."
+    },
+    "torch_cuda_available": false,
+    "torch_cuda_version": "12.8"
+  },
+  "packages": {
+    "accelerate": "1.10.1",
+    "bitsandbytes": "0.49.2",
+    "matplotlib": "3.10.7",
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "pytest": "9.0.3",
+    "scipy": "1.16.2",
+    "seaborn": "0.13.2",
+    "torch": "2.8.0",
+    "transformers": "4.57.0"
+  },
+  "platform": {
+    "libc": [
+      "glibc",
+      "2.39"
+    ],
+    "machine": "x86_64",
+    "platform": "Linux-7.0.0-34-generic-x86_64-with-glibc2.39"
+  },
+  "python": {
+    "executable": "/usr/bin/python3",
+    "implementation": "CPython",
+    "version": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]"
+  },
+  "schema_version": 1,
+  "working_directory": "/home/gbk/code/ToM"
+}

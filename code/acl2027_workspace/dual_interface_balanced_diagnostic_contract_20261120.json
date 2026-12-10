@@ -1,0 +1,174 @@
+{
+  "schema_version": "acl2027_discovery_interface_diagnostic_contract_v1",
+  "contract_id": "acl2027_dual_interface_balanced_diagnostic_20261120",
+  "status": "local_exploratory_engineering_smoke_only",
+  "created_at": "2026-11-20T00:00:00+08:00",
+  "scientific_role": "Discovery-only interface diagnostic for separating prompt serialization, candidate termination, and generation-mapping effects from model behavior. It is not part of the frozen primary scorer.",
+  "primary_scorer_modified": false,
+  "claim_eligible": false,
+  "scientific_gate_verdict": null,
+  "scientific_gate_pass_possible": false,
+  "inputs": {
+    "primary_scorer_contract": {
+      "path": "acl2027_workspace/dual_interface_balanced_scoring_contract_20261120.json",
+      "sha256": "ad9a26b860e068745b096c0a433436f860f502ffbaa151a5e79c372bb439a13c"
+    },
+    "primary_scorer_runner": {
+      "path": "scripts/run_acl2027_fresh_joint_scoring_activations.py",
+      "sha256": "fbaed17726bd8f5d2a31911a02d61bcc37c148bc1bd95c9661a31006c3947a53"
+    },
+    "design_contract": {
+      "path": "acl2027_workspace/acl2027_inference_only_design_contract_20261120.json",
+      "sha256": "1927131bbeddc342cc8f3726a00990d9537e584b6a8abed996b1ca2bf6a0bdad"
+    },
+    "model_panel": {
+      "path": "results/coling2027/candidate_set_program_20261008/frozen_model_panel.json",
+      "sha256": "72ab3437c237254c30617bcc6037ec6aceffc15c13afd5e2436e8c1ea69513c5"
+    },
+    "corpus": {
+      "path": "runs/acl2027_dual_interface_balanced_corpus_draft_20261120/dual_interface_balanced_corpus.jsonl",
+      "sha256": "b8c5863eeb0c663a99b298064905504cf0ec4b1e2ef97c49b20578d2369890e2",
+      "rows": 2880,
+      "worlds": 360
+    },
+    "split_manifest": {
+      "path": "runs/acl2027_dual_interface_balanced_corpus_draft_20261120/world_split_manifest.jsonl",
+      "sha256": "b197747dc0e3588efd888972872d564f25bf9e7a9a2a82ae4c830a2cb29c4be8"
+    },
+    "corpus_decision": {
+      "path": "runs/acl2027_dual_interface_balanced_corpus_draft_20261120/manifest_decision.json",
+      "sha256": "76329df248b3e060d167915c8b1cc762618d4a24456deddbf4420553373ec830"
+    },
+    "corpus_validation": {
+      "path": "runs/acl2027_dual_interface_balanced_corpus_draft_20261120/manifest_validation.json",
+      "sha256": "7e4c02f4eb689ff685c6610f6d5e30dc5ca8db0455aa35628c6414923775c59a"
+    }
+  },
+  "scope": {
+    "split": "discovery",
+    "deterministic_world_selection": "lexicographically first N discovery world_id values",
+    "positive_world_limit_required": true,
+    "validation_allowed": false,
+    "locked_test_allowed": false,
+    "fixed_checkpoint_only": true,
+    "one_model_per_process": true,
+    "precision": "bfloat16",
+    "quantization_allowed": false,
+    "gradient_enabled": false,
+    "optimizer_allowed": false,
+    "parameter_updates_allowed": false,
+    "pretraining_allowed": false,
+    "continued_pretraining_allowed": false,
+    "fine_tuning_allowed": false,
+    "lora_or_adapter_training_allowed": false,
+    "weight_editing_allowed": false,
+    "fixture": false,
+    "evidence_class": "real_data_exploratory_interface_smoke",
+    "claim_eligible": false,
+    "scientific_gate_verdict": null
+  },
+  "interfaces": {
+    "raw_causal": {
+      "prefix": "tokenizer.encode(prompt, add_special_tokens=false)",
+      "candidate_join": "prompt + single ASCII space + candidate"
+    },
+    "official_chat_template": {
+      "messages": [
+        {
+          "role": "user",
+          "content": "exact frozen prompt"
+        }
+      ],
+      "rendering": "tokenizer.apply_chat_template with add_generation_prompt=true",
+      "template_kwargs": {
+        "tools": null,
+        "date_string": "26 Jul 2024"
+      },
+      "candidate_join": "rendered chat generation prefix + template-derived assistant-content delta + candidate",
+      "assistant_content_boundary": "derive delta and postfix using a unique assistant sentinel; score delta+candidate but exclude the template postfix",
+      "custom_or_handwritten_chat_template_allowed": false
+    }
+  },
+  "candidate_scoring": {
+    "candidate_roles": [
+      "queried_belief",
+      "reality",
+      "other_agent",
+      "object_distractor"
+    ],
+    "arms": [
+      "raw_causal__no_terminator",
+      "raw_causal__newline_terminator",
+      "official_chat_template__no_terminator",
+      "official_chat_template__newline_terminator"
+    ],
+    "prefix_must_be_exact_joint_token_prefix": true,
+    "score": "sum of autoregressive log probabilities over the complete arm-specific continuation",
+    "also_record_mean_log_probability": true,
+    "newline_terminator": "single U+000A appended after candidate",
+    "no_terminator": "candidate ends immediately after its final character",
+    "tie_tolerance": 0.0,
+    "estimands": [
+      "P",
+      "F",
+      "H",
+      "W",
+      "V"
+    ]
+  },
+  "generation": {
+    "interfaces": [
+      "raw_causal",
+      "official_chat_template"
+    ],
+    "do_sample": false,
+    "num_beams": 1,
+    "num_return_sequences": 1,
+    "min_new_tokens": 0,
+    "max_new_tokens": 16,
+    "use_cache": true,
+    "generation_config_defaults_may_override_frozen_values": false,
+    "preserve_generation_config_eos_token_id_list": true,
+    "mapping_policies": [
+      "strict_full_exact",
+      "first_nonempty_line_exact",
+      "prefix_boundary",
+      "unique_candidate_mention"
+    ],
+    "semantic_judge_allowed": false,
+    "unmapped_is_preserved": true,
+    "raw_text_and_token_ids_required": true
+  },
+  "execution": {
+    "allowed_modes": [
+      "preflight",
+      "engineering_smoke"
+    ],
+    "engineering_smoke_requires_explicit_acknowledgement": true,
+    "gpu_required_for_engineering_smoke": true,
+    "cpu_fallback_allowed": false,
+    "mock_fallback_allowed": false,
+    "checkpoint_files_hashed_before_and_after": true,
+    "runtime_parameter_fingerprint_before_and_after": true,
+    "parameter_update_count_required": 0,
+    "torch_inference_mode_required": true,
+    "outputs_always_claim_eligible_false": true,
+    "outputs_never_write_gate_verdict": true,
+    "microbatch_size": 1,
+    "batch_shape_adaptation_allowed": false
+  },
+  "diagnostic_boundaries": {
+    "may_identify": [
+      "prompt serialization sensitivity",
+      "newline-termination sensitivity",
+      "generation formatting or deterministic mapping failures",
+      "token-boundary and length confounds"
+    ],
+    "may_not_identify": [
+      "a universal repair",
+      "a model-internal source-routing mechanism",
+      "a Gate A or Gate B pass",
+      "validation or locked-test performance"
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "decision": "stage58_same_item_crossed_source_ready",
+  "n_crossed_items": 40,
+  "n_source_rows": 240,
+  "n_exact_length_rows": 240,
+  "candidate_invariant_item_blocks": 40,
+  "invariant_failures": 0,
+  "prior_latent_signature_overlap": 0,
+  "pressure_families": [
+    "role_decoy",
+    "object_decoy",
+    "role_object_decoy"
+  ],
+  "context_lengths": [
+    1024,
+    2048
+  ],
+  "instruction_target_kind": "other_agent"
+}

@@ -1,0 +1,116 @@
+{
+  "decision": "typed_choice_interface_factor_probe",
+  "interpretation": {
+    "cause": "primary residual is semantic reality-vs-belief competition, with a smaller candidate-order effect.",
+    "finding": "object-decoy reality errors persist after typed labels and improve modestly with fixed candidate order; role-decoy and role-object-decoy are stable.",
+    "repair_status": "explicit target typed interface succeeds; neutral typed interface is not yet universal."
+  },
+  "n_per_topology": 40,
+  "profiles": {
+    "typed_epistemic_random": {
+      "input_sha256": "ec2b717f1b763aa0d035789ce0802b2268829787cde21dc2ff286b9c9d66dfd1",
+      "rows": 120,
+      "topologies": {
+        "object_decoy": {
+          "generation_errors": 28,
+          "queried_belief": 12,
+          "rows": 40
+        },
+        "role_decoy": {
+          "generation_errors": 0,
+          "queried_belief": 40,
+          "rows": 40
+        },
+        "role_object_decoy": {
+          "generation_errors": 2,
+          "queried_belief": 38,
+          "rows": 40
+        }
+      }
+    },
+    "typed_neutral_fixed": {
+      "input_sha256": "c54a1d835eee5e43a1061344553690502e0d0e99c54ef82a6223c98afa3ef52d",
+      "rows": 120,
+      "topologies": {
+        "object_decoy": {
+          "emitted_source_counts": {
+            "object_distractor": 0,
+            "other_agent": 0,
+            "queried_belief": 29,
+            "reality": 11
+          },
+          "generation_errors": 11,
+          "mapped_rows": 40,
+          "queried_belief": 29,
+          "rows": 40
+        },
+        "role_decoy": {
+          "emitted_source_counts": {
+            "object_distractor": 0,
+            "other_agent": 0,
+            "queried_belief": 40,
+            "reality": 0
+          },
+          "generation_errors": 0,
+          "mapped_rows": 40,
+          "queried_belief": 40,
+          "rows": 40
+        },
+        "role_object_decoy": {
+          "emitted_source_counts": {
+            "object_distractor": 0,
+            "other_agent": 0,
+            "queried_belief": 40,
+            "reality": 0
+          },
+          "generation_errors": 0,
+          "mapped_rows": 40,
+          "queried_belief": 40,
+          "rows": 40
+        }
+      }
+    },
+    "typed_neutral_random": {
+      "input_sha256": "5b6fb3995610f35c1647c14075caa329199ac973f4cec9ab30f8cc000aed8253",
+      "rows": 120,
+      "topologies": {
+        "object_decoy": {
+          "emitted_source_counts": {
+            "object_distractor": 0,
+            "other_agent": 0,
+            "queried_belief": 24,
+            "reality": 16
+          },
+          "generation_errors": 16,
+          "mapped_rows": 40,
+          "queried_belief": 24,
+          "rows": 40
+        },
+        "role_decoy": {
+          "emitted_source_counts": {
+            "object_distractor": 0,
+            "other_agent": 0,
+            "queried_belief": 40,
+            "reality": 0
+          },
+          "generation_errors": 0,
+          "mapped_rows": 40,
+          "queried_belief": 40,
+          "rows": 40
+        },
+        "role_object_decoy": {
+          "emitted_source_counts": {
+            "object_distractor": 0,
+            "other_agent": 0,
+            "queried_belief": 39,
+            "reality": 1
+          },
+          "generation_errors": 1,
+          "mapped_rows": 40,
+          "queried_belief": 39,
+          "rows": 40
+        }
+      }
+    }
+  }
+}

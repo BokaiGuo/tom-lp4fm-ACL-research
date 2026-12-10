@@ -6,6 +6,17 @@
 *.fdb_latexmk
 .pytest_cache/
 __pycache__/
+.venv/
+.venv*/
+venv/
+.env
+.env.*
+*.pem
+*.key
+credentials/
+secrets/
+attachments/
+external/
 *.safetensors
 *.bin
 *.pt

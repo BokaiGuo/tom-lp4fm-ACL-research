@@ -1,0 +1,103 @@
+\section{Results}
+
+\subsection{Hidden full-set failures replicate in new event structures}
+
+Earlier controlled profiles first establish the measurement omission. Qwen is
+pairwise-correct but full-set-wrong on 1,028 of 11,520 rows, or 8.92\%
+(95\% world-bootstrap CI $[7.88,10.01]$). Llama has 3,097 such rows, or
+26.88\% ($[25.24,28.46]$). Conditional on pairwise correctness, the rates are
+13.50\% and 39.87\%, respectively.
+
+The omission survives controls for query alignment and complete-sequence
+scoring. Under equal-length two-token scoring, the joint rate is 12.36\% for
+Qwen, 24.31\% for Llama, 13.06\% for DeepSeek-R1-Distill-Qwen-7B
+\citep{deepseek2025r1}, and 2.78--10.56\% across two frozen Mistral candidate
+vocabularies. Every complete-sequence profile remains positive under the frozen
+1.5$\times$ margin and after omitting any one world. The magnitude is nevertheless
+vocabulary-sensitive, and positive hidden failure alone cannot distinguish
+source-specific competition from the generic consequence of adding candidates.
+
+The prospective factorial provides the independent test. For Llama, pairwise
+accuracy is 38.24\% (95\% world-bootstrap CI $[32.81,43.97]$), whereas full-set
+accuracy is 17.36\% ($[14.19,20.56]$). The 20.88\% joint hidden-failure rate
+($[17.74,24.06]$) means that more than half of its pairwise-correct decisions
+lose once the complete candidate set is scored. Qwen has 32.44\% pairwise
+accuracy ($[28.13,36.70]$), 31.03\% full-set accuracy ($[26.91,35.33]$), and a
+smaller but nonzero 1.40\% hidden-failure rate ($[0.93,1.92]$). Candidate-set
+underidentification therefore replicates, but its prevalence is strongly
+checkpoint-dependent.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.98\textwidth]{figures/Figure_main_candidate_rewrite.pdf}
+\caption{Candidate-set failure and rewrite sensitivity in the prospective
+144-world factorial. \textbf{(a)} Pairwise accuracy, full-set accuracy, and the
+joint probability of a pairwise-correct but full-set-wrong decision.
+\textbf{(b)} Changes in audit vulnerability under controlled language rewrites;
+positive values make a full-set error more likely. Points aggregate all 48
+matched conditions per world, and bars are 95\% intervals from 20,000
+world-cluster bootstrap resamples. The interaction residual is descriptive
+because its direction is not uniform across lexical packs.}
+\label{fig:candidate-rewrite}
+\end{figure*}
+
+\subsection{Language rewrites change vulnerability in model-dependent directions}
+
+Figure~\ref{fig:candidate-rewrite}b shows the two frozen rewrite contrasts. The
+controlled-pronoun minus explicit-name contrast is $-0.261$ log-probability
+units for Llama ($[-0.305,-0.218]$), confirming its preregistered negative
+direction. The same contrast is $+2.114$ for Qwen ($[1.818,2.411]$), a clear
+directional reversal. Event-first minus belief-first is negative in both models:
+$-0.779$ for Llama ($[-0.886,-0.677]$) and $-2.920$ for Qwen
+($[-3.337,-2.494]$). Both reject the preregistered positive direction. All four
+intervals exclude zero after Holm correction, so the disagreement concerns
+direction rather than statistical resolution.
+
+Reference form is consequently not a universal cue for belief binding. It
+changes the same full-set decision quantity in opposite directions across the
+two checkpoints. Description order is also consequential, but its shared
+negative effect falsifies rather than confirms the frozen directional
+hypothesis.
+
+\subsection{Typed source arbitration describes competition, not a source law}
+
+The new factorial closes the earlier provenance prediction. For Qwen,
+other-agent rather than generic provenance raises the normalized focal score by
+$1.688$ units ($[1.413,1.966]$), but raises the queried-belief score more, by
+$2.147$ ($[1.872,2.420]$). Audit vulnerability therefore decreases by $2.766$
+units ($[-3.092,-2.437]$), contrary to the frozen positive focal-versus-belief
+expectation. Llama's focal score decreases by $0.149$ ($[-0.206,-0.092]$) while
+its queried-belief score increases by $0.091$ ($[0.058,0.125]$), yielding a
+smaller vulnerability reduction of $0.101$ ($[-0.147,-0.054]$).
+
+These component shifts are a useful typed decomposition: they identify which
+candidate scores carry the observed contrast. They do not establish an internal
+arbitration module, and the failure of the Qwen prediction rules out a portable
+other-agent enhancement law.
+
+The order--reference $\rho^{(V)}$ is negative in aggregate for Qwen
+($-4.134$, $[-4.753,-3.505]$) and Llama ($-0.370$,
+$[-0.419,-0.322]$), hence subadditive for candidate-set vulnerability in the
+aggregate. However, one of twelve lexical packs reverses direction in each
+model. The interaction is therefore estimand-, realization-, and
+checkpoint-specific; it does not meet the frozen stability requirement for a
+portable composition claim.
+
+\subsection{Output behavior and FANToM define external boundaries}
+
+All constrained generations map uniquely to a candidate. Among pairwise-correct
+sequence rows, Qwen generates a wrong source on 16.17\% ($[11.32,20.59]$),
+Llama on 8.85\% ($[3.89,15.01]$), and Mistral on 31.81\%
+($[25.89,38.06]$). Qwen and Mistral pass the frozen overall hidden-output
+criterion, whereas Llama does not. The error type is also unstable: 200 of
+Mistral's 202 wrong outputs are reality answers, not another-agent substitutions.
+Output-level hidden failure is therefore real for named profiles but does not
+restore a portable provenance interpretation.
+
+FANToM supplies a complementary boundary. Correct first-order belief answers
+coexist with fact, access, and answerability errors, but the family contrasts
+depend on model and truth polarity. In Qwen, access-minus-fact is strongly
+positive for true claims and negative for false claims; the two-model frozen
+semantic-demand conjunction fails. FANToM thus confirms that a local ToM answer
+need not license a broader competence claim, while measuring a different
+cross-question estimand from candidate-set identifiability.

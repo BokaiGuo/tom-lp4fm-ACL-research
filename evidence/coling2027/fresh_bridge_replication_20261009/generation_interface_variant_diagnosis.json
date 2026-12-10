@@ -1,0 +1,181 @@
+{
+  "claim_boundary": "Descriptive interface sensitivity only; do not replace a frozen gate or infer a universal generation law from a favourable variant.",
+  "decision": "paired_generation_interface_variant_diagnosis",
+  "interpretation": "The score rows and hidden-failure labels are held fixed within each model; changes therefore diagnose the generation interface, not a new candidate-set score.",
+  "models": [
+    {
+      "baseline": {
+        "path": "runs/coling2027_fresh_bridge_replication_20261009/qwen25_7b_bf16_bridge_merged.csv",
+        "rates": {
+          "generation_error_given_hidden": 0.14285714285714285,
+          "generation_error_given_no_hidden": 0.27729257641921395,
+          "hidden_failures": 56,
+          "mapped": 720,
+          "mapping_rate": 1.0,
+          "pairwise_correct": 514,
+          "risk_difference": -0.1344354335620711
+        },
+        "sha256": "34d237458a18e4074e7794c4b247e2ff1868d57c2d6ba6fb8c472e433859549a"
+      },
+      "label": "Qwen2.5-7B-Instruct",
+      "n_rows": 720,
+      "paired_source_decision_change_rate": 0.008333333333333333,
+      "paired_source_decision_changes": 6,
+      "risk_difference_delta": -0.030957579538365587,
+      "transitions": {
+        "other_agent->other_agent": 13,
+        "other_agent->queried_belief": 2,
+        "other_agent->reality": 1,
+        "queried_belief->other_agent": 3,
+        "queried_belief->queried_belief": 422,
+        "queried_belief->reality": 11,
+        "reality->other_agent": 1,
+        "reality->queried_belief": 4,
+        "reality->reality": 263
+      },
+      "variant": {
+        "path": "runs/coling2027_fresh_bridge_replication_20261009/qwen25_7b_location_only_bridge_merged.csv",
+        "rates": {
+          "generation_error_given_hidden": 0.125,
+          "generation_error_given_no_hidden": 0.2903930131004367,
+          "hidden_failures": 56,
+          "mapped": 720,
+          "mapping_rate": 1.0,
+          "pairwise_correct": 514,
+          "risk_difference": -0.1653930131004367
+        },
+        "sha256": "1d73e642029addbf6d0b9f15f330036b06b69b61046412f966e0620ab7f988e6"
+      }
+    },
+    {
+      "baseline": {
+        "path": "runs/coling2027_fresh_bridge_replication_20261009/llama32_3b_bf16_bridge_merged.csv",
+        "rates": {
+          "generation_error_given_hidden": 0.1111111111111111,
+          "generation_error_given_no_hidden": 0.07163323782234957,
+          "hidden_failures": 162,
+          "mapped": 720,
+          "mapping_rate": 1.0,
+          "pairwise_correct": 511,
+          "risk_difference": 0.03947787328876154
+        },
+        "sha256": "4d9857cfd38605b9049db3a4a49066aaad6ae8fdec019b8f9af2470dd841bad9"
+      },
+      "label": "Llama-3.2-3B-Instruct",
+      "n_rows": 720,
+      "paired_source_decision_change_rate": 0.006944444444444444,
+      "paired_source_decision_changes": 5,
+      "risk_difference_delta": 0.10913014255898687,
+      "transitions": {
+        "other_agent->other_agent": 5,
+        "other_agent->queried_belief": 1,
+        "queried_belief->other_agent": 21,
+        "queried_belief->queried_belief": 574,
+        "queried_belief->reality": 34,
+        "reality->other_agent": 2,
+        "reality->queried_belief": 15,
+        "reality->reality": 68
+      },
+      "variant": {
+        "path": "runs/coling2027_fresh_bridge_replication_20261009/llama32_3b_location_only_bridge_merged.csv",
+        "rates": {
+          "generation_error_given_hidden": 0.2345679012345679,
+          "generation_error_given_no_hidden": 0.08595988538681948,
+          "hidden_failures": 162,
+          "mapped": 720,
+          "mapping_rate": 1.0,
+          "pairwise_correct": 511,
+          "risk_difference": 0.1486080158477484
+        },
+        "sha256": "5c9061871e4948fcc876e07b657b0fa2c655f259da8594bb15425035162f8ca7"
+      }
+    },
+    {
+      "baseline": {
+        "path": "runs/coling2027_fresh_bridge_replication_20261009/mistral7b_bf16_bridge_merged.csv",
+        "rates": {
+          "generation_error_given_hidden": 0.625,
+          "generation_error_given_no_hidden": 0.4074074074074074,
+          "hidden_failures": 8,
+          "mapped": 720,
+          "mapping_rate": 1.0,
+          "pairwise_correct": 602,
+          "risk_difference": 0.21759259259259262
+        },
+        "sha256": "20e0b571c76b6c73c936b4c6b5610d1630ff287e26584b852af447d830eb945d"
+      },
+      "label": "Mistral-7B-Instruct-v0.3",
+      "n_rows": 720,
+      "paired_source_decision_change_rate": 0.009722222222222222,
+      "paired_source_decision_changes": 7,
+      "risk_difference_delta": -0.19654882154882158,
+      "transitions": {
+        "other_agent->queried_belief": 6,
+        "queried_belief->other_agent": 1,
+        "queried_belief->queried_belief": 328,
+        "queried_belief->reality": 3,
+        "queried_belief->unmapped": 47,
+        "reality->other_agent": 1,
+        "reality->queried_belief": 82,
+        "reality->reality": 218,
+        "reality->unmapped": 34
+      },
+      "variant": {
+        "path": "runs/coling2027_fresh_bridge_replication_20261009/mistral7b_location_only_bridge_merged.csv",
+        "rates": {
+          "generation_error_given_hidden": 0.25,
+          "generation_error_given_no_hidden": 0.22895622895622897,
+          "hidden_failures": 8,
+          "mapped": 639,
+          "mapping_rate": 0.8875,
+          "pairwise_correct": 602,
+          "risk_difference": 0.02104377104377103
+        },
+        "sha256": "daadaf20887fb32f01a405f1bc35a5e051cfb9fa004f19361747be5d7ccf654a"
+      }
+    },
+    {
+      "baseline": {
+        "path": "runs/coling2027_fresh_bridge_replication_20261009/phi35_bf16_bridge_merged.csv",
+        "rates": {
+          "generation_error_given_hidden": 0.3333333333333333,
+          "generation_error_given_no_hidden": 0.13709677419354838,
+          "hidden_failures": 51,
+          "mapped": 720,
+          "mapping_rate": 1.0,
+          "pairwise_correct": 547,
+          "risk_difference": 0.19623655913978494
+        },
+        "sha256": "35f975b7bfd89b2d41dcec603210bb03afcdd3078c3bbfb90e4e7f15de79471a"
+      },
+      "label": "Phi-3.5-mini-instruct",
+      "n_rows": 720,
+      "paired_source_decision_change_rate": 0.006944444444444444,
+      "paired_source_decision_changes": 5,
+      "risk_difference_delta": 0.07182953826691968,
+      "transitions": {
+        "other_agent->other_agent": 10,
+        "other_agent->queried_belief": 2,
+        "queried_belief->other_agent": 11,
+        "queried_belief->queried_belief": 438,
+        "queried_belief->reality": 21,
+        "reality->other_agent": 6,
+        "reality->queried_belief": 4,
+        "reality->reality": 228
+      },
+      "variant": {
+        "path": "runs/coling2027_fresh_bridge_replication_20261009/phi35_location_only_bridge_merged.csv",
+        "rates": {
+          "generation_error_given_hidden": 0.43137254901960786,
+          "generation_error_given_no_hidden": 0.16330645161290322,
+          "hidden_failures": 51,
+          "mapped": 720,
+          "mapping_rate": 1.0,
+          "pairwise_correct": 547,
+          "risk_difference": 0.2680660974067046
+        },
+        "sha256": "46199ba2692e92ec5ae5a7f83620378ea7525e75a9dfef92f6a2cfb37e64059f"
+      }
+    }
+  ]
+}

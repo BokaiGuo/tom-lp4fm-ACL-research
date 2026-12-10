@@ -23,6 +23,9 @@ Research collaboration repository for the submitted LP4FM study and its long-ter
 9. [ACL 2027 progress update (2026-12-11)](research/acl2027_progress_update_20261211.md)
 10. [Current evidence state](research/acl2027_evidence_state_20261209.md)
 11. [Compact machine-readable evidence](evidence/acl2027_20261211/README.md)
+12. [Research code snapshot](code/README.md)
+13. [COLING 2027 manuscript](manuscript/coling2027/main.pdf)
+14. [COLING 2027 evidence snapshot](evidence/coling2027/README.md)
 
 ## Repository Structure
 
@@ -30,7 +33,10 @@ Research collaboration repository for the submitted LP4FM study and its long-ter
 .
 ├── MASTER_RESEARCH_PLAN.md        # Canonical 4–5 year program
 ├── manuscript/lp4fm2026/          # Submitted manuscript, PDF and Chinese reading version
+├── manuscript/coling2027/         # COLING manuscript source and rendered PDF
+├── code/                          # Shareable experiment and analysis source
 ├── evidence/                      # Verified, partial and negative LP4FM evidence
+│   └── coling2027/                # COLING aggregate reports and figures
 ├── research/                      # Current study designs and exact-neighbor audits
 ├── proposals/                     # Candidate oral branches; not evidence
 ├── theory/                        # Theory notes tied to the submitted LP4FM line

@@ -1,0 +1,121 @@
+{
+  "allowed_now": "Report output-level hidden capture only for named profiles whose gate passes.",
+  "bootstrap_resamples": 20000,
+  "complete_cross_model": true,
+  "cross_model_gate_pass": false,
+  "decision": "typed_output_hidden_capture_partial_or_model_conditional",
+  "forbidden_now": "Do not claim naturalistic dialogue robustness, internal source routing, or unrestricted model-family generality.",
+  "independent_sampling_unit": "crossed_item_id",
+  "models": [
+    {
+      "generated_wrong_source_counts_given_binary": {
+        "other_agent": 10,
+        "reality": 71
+      },
+      "metrics": {
+        "binary_sequence_accuracy": {
+          "ci_high": 0.7583333333333333,
+          "ci_low": 0.6305555555555555,
+          "estimate": 0.6958333333333333,
+          "n_bootstrap_valid": 20000,
+          "n_worlds": 20
+        },
+        "generated_wrong_given_binary": {
+          "ci_high": 0.20593376331970198,
+          "ci_low": 0.11316872427983539,
+          "estimate": 0.16167664670658682,
+          "n_bootstrap_valid": 20000,
+          "n_worlds": 20
+        },
+        "generated_wrong_given_high_margin_binary": {
+          "ci_high": 0.19238630137973778,
+          "ci_low": 0.09977827050997783,
+          "estimate": 0.14814814814814814,
+          "n_bootstrap_valid": 20000,
+          "n_worlds": 20
+        },
+        "generated_wrong_joint": {
+          "ci_high": 0.15138888888888888,
+          "ci_low": 0.07361111111111111,
+          "estimate": 0.1125,
+          "n_bootstrap_valid": 20000,
+          "n_worlds": 20
+        },
+        "mapping_rate": {
+          "ci_high": 1.0,
+          "ci_low": 1.0,
+          "estimate": 1.0,
+          "n_bootstrap_valid": 20000,
+          "n_worlds": 20
+        },
+        "sequence_generation_agreement_given_mapped": {
+          "ci_high": 0.7805555555555556,
+          "ci_low": 0.6652777777777777,
+          "estimate": 0.7222222222222222,
+          "n_bootstrap_valid": 20000,
+          "n_worlds": 20
+        }
+      },
+      "model": "Qwen2.5-7B-Instruct",
+      "n_rows": 720,
+      "n_worlds": 20,
+      "output_bridge_gate_pass": true,
+      "path": "runs/stage77_qwen25_greedy_generation_20261001/qwen25_greedy_generations.csv"
+    },
+    {
+      "generated_wrong_source_counts_given_binary": {
+        "other_agent": 12,
+        "reality": 31
+      },
+      "metrics": {
+        "binary_sequence_accuracy": {
+          "ci_high": 0.8111111111111111,
+          "ci_low": 0.5263888888888889,
+          "estimate": 0.675,
+          "n_bootstrap_valid": 20000,
+          "n_worlds": 20
+        },
+        "generated_wrong_given_binary": {
+          "ci_high": 0.15011593781151508,
+          "ci_low": 0.03893796242564921,
+          "estimate": 0.08847736625514403,
+          "n_bootstrap_valid": 20000,
+          "n_worlds": 20
+        },
+        "generated_wrong_given_high_margin_binary": {
+          "ci_high": 0.1323529411764706,
+          "ci_low": 0.03260869565217391,
+          "estimate": 0.07589285714285714,
+          "n_bootstrap_valid": 20000,
+          "n_worlds": 20
+        },
+        "generated_wrong_joint": {
+          "ci_high": 0.10138888888888889,
+          "ci_low": 0.02638888888888889,
+          "estimate": 0.059722222222222225,
+          "n_bootstrap_valid": 20000,
+          "n_worlds": 20
+        },
+        "mapping_rate": {
+          "ci_high": 1.0,
+          "ci_low": 1.0,
+          "estimate": 1.0,
+          "n_bootstrap_valid": 20000,
+          "n_worlds": 20
+        },
+        "sequence_generation_agreement_given_mapped": {
+          "ci_high": 0.5916666666666667,
+          "ci_low": 0.3527777777777778,
+          "estimate": 0.4708333333333333,
+          "n_bootstrap_valid": 20000,
+          "n_worlds": 20
+        }
+      },
+      "model": "Llama-3.2-3B-Instruct",
+      "n_rows": 720,
+      "n_worlds": 20,
+      "output_bridge_gate_pass": false,
+      "path": "runs/coling2027_typed_generation_bridge_20261008/llama32_3b_greedy_generations.csv"
+    }
+  ]
+}

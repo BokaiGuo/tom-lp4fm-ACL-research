@@ -1,0 +1,38 @@
+{
+  "decision": "stage72_mistral_multitoken_measurement_gap_validated",
+  "complete": true,
+  "primary_gap_pass": true,
+  "model_id": "LLM-Research/Mistral-7B-Instruct-v0.3",
+  "structural_checks": {
+    "manifest_rows": 720,
+    "score_rows": 720,
+    "unique_manifest_ids": 720,
+    "unique_score_ids": 720,
+    "score_ids_match_manifest": true,
+    "n_worlds": 20,
+    "n_parent_groups": 120,
+    "finite_score_rows": 720,
+    "exact_prompt_match_rows": 720,
+    "exact_context_length_rows": 720,
+    "distinct_candidate_rows": 720,
+    "two_token_candidate_rows": 720,
+    "sequence_score_type_rows": 720,
+    "model_identity_rows": 720
+  },
+  "n_rows": 720,
+  "n_worlds": 20,
+  "n_parent_groups": 120,
+  "score_type": "summed_autoregressive_logprob",
+  "primary_inference": "95% world-bootstrap CI lower bound above zero",
+  "input_sha256": {
+    "runs/stage72_mistral_multitoken_20261001/manifest.jsonl": "324298c49f95b655b535c027d24304dddf8b3ccd7480eed5b9c91699e98263ee",
+    "results/coling2027/stage72_mistral_multitoken_20261001/manifest_decision.json": "fb6ed3e73bcec88ff472eb849ce9161caecd4f9372dd909eb462d202438cd9e9",
+    "runs/stage72_mistral_multitoken_20261001/mistral7b_instruct_v03_multitoken_scores.csv": "b3918bd84add37a664722408956b7bcc5653d8968e015a705cb432e85e0a0100"
+  },
+  "output_sha256": {
+    "stage72_source_summary.csv": "4804f7c5d7ab2f6701a6ab26505bb5821f38ebd11c95629cc470b3eb3e2db1ed",
+    "stage72_topology_diagnostic.csv": "45e399338a03819c25046924b91d160ea3db2684f4c368028b13f84f060d17ed"
+  },
+  "allowed_now": "If the primary gate passes, report that typed wrong-source capture survives this fixed complete two-token interface in the named checkpoint.",
+  "forbidden_now": "Do not claim arbitrary-vocabulary invariance, natural-language prevalence, population-level model-family generality, internal causal source selection, or a causal effect of checkpoint differences, architecture, scale, or instruction tuning."
+}

@@ -1,0 +1,130 @@
+{
+  "decision": "legacy_candidate_set_translation_complete",
+  "analysis_status": "post_hoc_metric_translation",
+  "protocol": {
+    "path": "docs/research/coling2027_legacy_to_candidate_set_translation_protocol_20261008.md",
+    "sha256": "d18fa0809abe4e562d21a8b9e8ff621474df56c85c81e32f34618f7c22a0238d"
+  },
+  "stage44_input": {
+    "path": "runs/stage44_linguistic_smoke_20260801/stage44_linguistic_full_scores.csv",
+    "sha256": "53127a1e69cca88e210a9457e1f497a301606fae3c229cb9fabac76732bde08c",
+    "n_rows": 880
+  },
+  "stage52_input": {
+    "path": "runs/stage52_independent_saturation_20260804/stage52_independent_saturation_scores.csv",
+    "sha256": "dd312f174f0228704ecb6260a7b1f86c8343f7738e1508bb89921b0e9d638a74",
+    "n_rows": 1440
+  },
+  "bootstrap_resamples": 20000,
+  "stage44_contrasts": [
+    {
+      "linguistic_axis": "description_order",
+      "contrast": "state_first_minus_role_first",
+      "n_parent_groups": 80,
+      "mean_delta_v": 2.132324240170419,
+      "ci_low": 1.4759692277992147,
+      "ci_high": 2.7998072173446418,
+      "reference_displacement_rate": 0.0,
+      "treatment_displacement_rate": 0.0,
+      "displacement_rate_difference": 0.0,
+      "direction": "vulnerability_increase"
+    },
+    {
+      "linguistic_axis": "negation_evidential_wording",
+      "contrast": "negated_exclusion_minus_affirmative_direct",
+      "n_parent_groups": 80,
+      "mean_delta_v": -0.5406248837709426,
+      "ci_low": -1.439948611482978,
+      "ci_high": 0.3598169329017399,
+      "reference_displacement_rate": 0.075,
+      "treatment_displacement_rate": 0.0,
+      "displacement_rate_difference": -0.075,
+      "direction": "unresolved"
+    },
+    {
+      "linguistic_axis": "negation_evidential_wording",
+      "contrast": "source_explicit_minus_affirmative_direct",
+      "n_parent_groups": 80,
+      "mean_delta_v": -1.6851804912090302,
+      "ci_low": -2.327588394731283,
+      "ci_high": -1.043672350198031,
+      "reference_displacement_rate": 0.075,
+      "treatment_displacement_rate": 0.025,
+      "displacement_rate_difference": -0.05,
+      "direction": "vulnerability_decrease"
+    },
+    {
+      "linguistic_axis": "coreference_pronoun_ambiguity",
+      "contrast": "pronoun_resolved_minus_name_explicit",
+      "n_parent_groups": 80,
+      "mean_delta_v": -0.31215817034244536,
+      "ci_low": -0.7998168625682592,
+      "ci_high": 0.15786508522927728,
+      "reference_displacement_rate": 0.0375,
+      "treatment_displacement_rate": 0.025,
+      "displacement_rate_difference": -0.0125,
+      "direction": "unresolved"
+    },
+    {
+      "linguistic_axis": "coreference_pronoun_ambiguity",
+      "contrast": "pronoun_ambiguous_minus_name_explicit",
+      "n_parent_groups": 80,
+      "mean_delta_v": -0.7050780549645423,
+      "ci_low": -1.148146906122565,
+      "ci_high": -0.28725461568683397,
+      "reference_displacement_rate": 0.0375,
+      "treatment_displacement_rate": 0.025,
+      "displacement_rate_difference": -0.0125,
+      "direction": "vulnerability_decrease"
+    },
+    {
+      "linguistic_axis": "role_label_vs_name",
+      "contrast": "role_label_minus_name_explicit",
+      "n_parent_groups": 80,
+      "mean_delta_v": -0.328125087916851,
+      "ci_low": -1.1570337991043926,
+      "ci_high": 0.4786644330248234,
+      "reference_displacement_rate": 0.0375,
+      "treatment_displacement_rate": 0.0,
+      "displacement_rate_difference": -0.0375,
+      "direction": "unresolved"
+    }
+  ],
+  "stage52_composition": [
+    {
+      "predicate": "factive",
+      "n_worlds": 20,
+      "mean_rho_v": 1.9555969754854838,
+      "ci_low": 1.3563966890672843,
+      "ci_high": 2.535749752496679,
+      "mean_rho_query_belief_displacement": 0.041666666666666664,
+      "composition_class": "superadditive_vulnerability"
+    },
+    {
+      "predicate": "reportative",
+      "n_worlds": 20,
+      "mean_rho_v": 2.3264689703782397,
+      "ci_low": 1.613167382503549,
+      "ci_high": 3.0459662208706137,
+      "mean_rho_query_belief_displacement": -0.004166666666666667,
+      "composition_class": "superadditive_vulnerability"
+    },
+    {
+      "predicate": "pooled",
+      "n_worlds": 20,
+      "mean_rho_v": 2.141032972931862,
+      "ci_low": 1.5088510069499415,
+      "ci_high": 2.7695672776301694,
+      "mean_rho_query_belief_displacement": 0.018749999999999996,
+      "composition_class": "superadditive_vulnerability"
+    }
+  ],
+  "outputs": {
+    "results/coling2027/legacy_candidate_set_translation_20261008/stage44_rewrite_contrasts.csv": "85935fd5be931969605d61826806b0f0d340a341f1f02ec762c85ff6cf3f6f10",
+    "results/coling2027/legacy_candidate_set_translation_20261008/stage44_winner_provenance.csv": "ce60bdcd108fc2402c19da24d8c4b32477f003bff8c9682b1063083b92452b47",
+    "results/coling2027/legacy_candidate_set_translation_20261008/stage52_vulnerability_composition.csv": "f9d42896c82d877294165747a602296363ba572e4bbed09eea02731d93e06a21",
+    "results/coling2027/legacy_candidate_set_translation_20261008/stage52_vulnerability_composition_detail.csv": "2a650b2026ad5a4e38bfc187aac8e8ec049215ae19ae182feebc484c4f9c6999"
+  },
+  "allowed_now": "Use typed arbitration and language rewriting as operational candidate-rank diagnostics; use composition wording only at the translated metric and audited checkpoint scope.",
+  "forbidden_now": "Do not claim internal routing, model-family generality, natural-benchmark prevalence, that query-belief displacement in redirected prompts is benchmark correctness, or that this post-hoc translation was prospectively confirmed."
+}

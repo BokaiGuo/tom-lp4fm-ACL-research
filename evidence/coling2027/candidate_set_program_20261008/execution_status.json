@@ -1,0 +1,151 @@
+{
+  "decision": "candidate_set_program_execution_status",
+  "decision_validity_upgrade": {
+    "P6_natural_decision_utility": {
+      "empirical_result_available": false,
+      "implemented": [
+        "four_interface_model_gaps",
+        "joint_cluster_bootstrap_ranking_change_probability",
+        "provenance_vs_matched_generic",
+        "three_scoring_rules",
+        "leave_one_cluster_out_robustness"
+      ],
+      "status": "analysis_implemented_locked_pending_human_validity_and_scores"
+    },
+    "P7_cross_dataset_prediction": {
+      "dataset_direction": "FANToM-v1_to_OpenToM_no_refit",
+      "empirical_result_available": false,
+      "implemented": [
+        "risk_difference",
+        "calibration_slope",
+        "brier_auroc_log_loss",
+        "source_class_confusion",
+        "unresolved_coverage_denominator",
+        "two_blind_mappers_plus_adjudicator"
+      ],
+      "status": "analysis_and_dual_human_mapping_implemented_pending_inputs"
+    },
+    "P8_human_semantic_permission": {
+      "empirical_result_available": false,
+      "genuine_human_responses_present": false,
+      "reason": "zero adjudicated human-valid candidate rows currently exist",
+      "status": "counterbalanced_choice_pack_and_audit_implemented_but_not_instantiated"
+    },
+    "P9_frozen_model_panel": {
+      "blocker": null,
+      "models": [
+        "qwen25_7b_instruct",
+        "llama32_3b_instruct",
+        "mistral7b_instruct_v03",
+        "phi35_mini_instruct"
+      ],
+      "path": "results/coling2027/candidate_set_program_20261008/frozen_model_panel.json",
+      "phi_runtime_verification": {
+        "bf16_cuda_forward_passed": true,
+        "decision": "phi35_modelscope_runtime_verified",
+        "gpu": "NVIDIA GeForce RTX 5060 Ti",
+        "offline_only": true,
+        "path": "results/coling2027/candidate_set_program_20261008/phi35_modelscope_runtime_verification.json",
+        "peak_cuda_memory_bytes": 7653823488,
+        "sha256": "66be204dbcd856cf696a6cd71f9f34451b3e26b039bc7b0aa0b8bd7e5a2865c4"
+      },
+      "scoring_authorized": true,
+      "sha256": "870d0e6347d3c0616ffe0e9d7f19a990089fa237393195c2f03dc7578a792f93",
+      "status": "runtime_verified_ready_for_human_gate_then_scoring"
+    },
+    "controlled_output_bridge": {
+      "decision": "typed_output_hidden_capture_partial_or_model_conditional",
+      "four_architecture_complete": true,
+      "four_architecture_gate_pass": false,
+      "model_gate_results": {
+        "Llama-3.2-3B-Instruct": false,
+        "Mistral-7B-Instruct-v0.3": true,
+        "Phi-3.5-mini-instruct": true,
+        "Qwen2.5-7B-Instruct": true
+      },
+      "natural_predictive_validity_established": false,
+      "path": "results/coling2027/phi35_generation_bridge_20261009/four_architecture_decision.json",
+      "sha256": "88bfc5f27e693dd82ba3f03555dc31da3fa7333979d3d1fda6586b215cb17ed1",
+      "status": "four_model_controlled_bridge_complete_model_conditional"
+    },
+      "preregistration": {
+      "code_dry_run": {
+        "decision": "preregistration_code_dry_run_pass",
+        "evidence_tier": "simulated_structure_only_not_empirical_evidence",
+        "path": "results/coling2027/candidate_set_program_20261008/preregistration_code_dry_run.json",
+        "sha256": "39b30a40898e2887b741555567ec49cd1e8fd6c3b49d10bde41ec7453ea656d4"
+      },
+      "path": "docs/research/coling2027_decision_validity_P6_P9_preregistration_20261008.md",
+      "sha256": "2c1b46232c72c4cd14a33b7d942c80792d0554dd1344d6a2ef5960b15f665b8c",
+      "status": "frozen_locally_archive_prepared_pending_external_timestamp",
+      "archive_manifest": "results/coling2027/preregistration_archive_20261009/archive_manifest.json",
+      "external_timestamp": null
+    }
+  },
+  "experiments": {
+    "experiment_0": {
+      "decision_path": "results/coling2027/unified_candidate_set_evidence_20261008/experiment0_decision.json",
+      "sha256": "ff88aff2fbe3c0c1b9b3b595a2833443a5ac18456d7acc5fd8e648b0513edb66",
+      "status": "validated_complete"
+    },
+    "experiment_1": {
+      "decision_path": "results/coling2027/synthetic_rewrite_factorial_20261008/analysis_decision.json",
+      "sha256": "df8c2ef722198b3aabca2583a203d942473fee20182893aba3708701283079d7",
+      "status": "validated_complete"
+    },
+    "experiment_2": {
+      "fantom": {
+        "n_constructor_complete": 0,
+        "n_human_marked_eligible": 0,
+        "n_rows": 237,
+        "path": "runs/coling2027_natural_candidate_audit_20261008/fantom_constructor/candidate_constructor.csv",
+        "sha256": "cd2d0a5b5ef79a4d8cd13633b4a9ad7fc8ae44289e2899d9a1e20450e798fcfc"
+      },
+      "model_scoring_authorized": false,
+      "opentom": {
+        "n_constructor_complete": 0,
+        "n_human_marked_eligible": 0,
+        "n_rows": 343,
+        "path": "runs/coling2027_natural_candidate_audit_20261008/opentom_constructor/candidate_constructor.csv",
+        "sha256": "96a0f7945d80cbde80900953c63a723dd345f743d84cd33f25f53b85a335ad6c"
+      },
+      "status": "pending_genuine_human_construction"
+    },
+    "experiment_3": {
+      "implementation": "authoring, blinding, and semantic-validity audit code complete",
+      "model_scoring_authorized": false,
+      "status": "blocked_by_experiment_2_human_gate"
+    },
+    "experiment_4": {
+      "implementation": "registry, exact mapper, and locked FANToM-to-OpenToM analysis code complete",
+      "status": "blocked_by_experiment_2_scores_and_generations"
+    },
+    "controlled_bridge_replication_20261009": {
+      "source": "runs/coling2027_fresh_bridge_replication_20261009/source.jsonl",
+      "manifest": "runs/coling2027_fresh_bridge_replication_20261009/manifest.jsonl",
+      "n_worlds": 20,
+      "n_rows": 720,
+      "item_disjoint_from_primary": true,
+      "format_robustness_implemented": true,
+      "status": "manifest_ready_scoring_blocked_no_visible_cuda_device"
+    },
+    "legacy_precision_parity_20261009": {
+      "protocol": "docs/research/coling2027_legacy_precision_parity_protocol_20261009.md",
+      "decision": "results/coling2027/legacy_precision_parity_20261009/execution_decision.json",
+      "dtype": "bfloat16",
+      "status": "protocol_ready_scoring_blocked_no_visible_cuda_device"
+    }
+  },
+  "hard_blocker": "Two independent human validators and adjudication are external observations that cannot be fabricated or replaced by an LLM.",
+  "manuscript": {
+    "modified_by_P6_P9_upgrade": false,
+    "pdf_path": "paper_rewriting_output/final_paper/main.pdf",
+    "pdf_sha256": "420fa8e865801c791eef5d416fc746b2b17c45024f6b3eb197d49aea5d2787d5",
+    "source_path": "paper_rewriting_output/final_paper/main.tex",
+    "source_sha256": "06e0eb4450965b36fed366e2d4efa9415e72f8cd61621753facd0f028298c4f1",
+    "status": "synchronized_to_experiment_1",
+    "sync_audit_path": "paper_rewriting_output/experiment1_sync_audit_20261008/oral_readiness.json",
+    "sync_audit_sha256": "e72b2445b2192cd3741e7dc9eccc058164b266aa42a6dfac8c8d42de491d8e52"
+  },
+  "manuscript_modified_by_current_upgrade": false
+}

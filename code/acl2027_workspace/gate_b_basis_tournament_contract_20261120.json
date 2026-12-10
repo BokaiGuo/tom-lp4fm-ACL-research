@@ -1,0 +1,217 @@
+{
+  "schema_version": "acl2027_gate_b_basis_tournament_contract_v1",
+  "contract_id": "acl2027_gate_b_basis_tournament_contract_20261120",
+  "status": "local_draft_not_externally_timestamped",
+  "created_at": "2026-11-20T00:00:00+08:00",
+  "claim_eligible": false,
+  "scientific_role": "CPU-side validation and analysis contract for a future matched four-basis Gate-B tournament. This file contains no model result and cannot pass Gate B.",
+  "active_protocol": {
+    "path": "docs/research/acl2027_error_complete_mechanistic_plan_20261119.md",
+    "sha256": "49c6253998c0d561064da132874a28003eb241425273cf7b723d0a6d87a6144e"
+  },
+  "parent_design_contract": {
+    "path": "acl2027_workspace/acl2027_inference_only_design_contract_20261120.json",
+    "sha256_required_in_future_run_manifest": true
+  },
+  "scope": {
+    "fixed_target_checkpoint": true,
+    "target_model_parameter_updates_allowed": false,
+    "pretraining_allowed": false,
+    "continued_pretraining_allowed": false,
+    "fine_tuning_allowed": false,
+    "lora_or_adapter_training_allowed": false,
+    "weight_editing_allowed": false,
+    "target_model_optimizer_steps_allowed": false,
+    "executor_runs_model": false,
+    "executor_fits_basis": false,
+    "executor_role": "validate already materialized real activation/basis artifacts and analyze paired validation-world effects",
+    "learned_feature_policy": "Only a separately frozen feature artifact with discovery-only provenance may be supplied. This executor never fits it and never updates target-model weights.",
+    "developmental_or_pretraining_origin_claim_allowed": false
+  },
+  "authorization": {
+    "external_timestamp": null,
+    "external_timestamp_required": true,
+    "gate_a_pass_required": true,
+    "scoring_authorized": false,
+    "activation_extraction_authorized": false,
+    "intervention_authorized": false,
+    "fixture_can_be_claim_eligible": false,
+    "required_successor_status_for_scientific_gate": "externally_timestamped_and_authorized"
+  },
+  "bases": [
+    "native_post_gating_mlp_neurons",
+    "neuron_communities",
+    "learned_features",
+    "residual_subspaces"
+  ],
+  "matched_controls": [
+    "random_same_layer",
+    "high_activation",
+    "magnitude_matched"
+  ],
+  "outcome_classes": [
+    "correct",
+    "hidden_error"
+  ],
+  "stability_comparisons": [
+    "bootstrap",
+    "seed",
+    "rewrite"
+  ],
+  "split_contract": {
+    "selection_split": "discovery",
+    "tuning_split": "validation",
+    "gate_b_effect_evaluation_split": "validation",
+    "locked_test_may_select_components": false,
+    "locked_test_may_tune_hyperparameters": false,
+    "locked_test_may_enter_gate_b_effect_rows": false,
+    "locked_test_labels_must_remain_sealed": true,
+    "component_freeze_required_before_gate_c_locked_test_unlock": true,
+    "required_disjoint_axes": [
+      "world_id",
+      "template_family",
+      "lexicon_family"
+    ]
+  },
+  "basis_manifest_required_fields": [
+    "basis_id",
+    "basis_artifact_path",
+    "basis_artifact_sha256",
+    "activation_artifact_path",
+    "activation_artifact_sha256",
+    "activation_metadata_path",
+    "activation_metadata_sha256",
+    "model_id",
+    "model_revision",
+    "tokenizer_sha256",
+    "precision",
+    "data_class",
+    "fixture",
+    "mock_fallback_used",
+    "target_model_weights_modified",
+    "selection_split",
+    "tuning_split",
+    "locked_test_used_for_selection_or_tuning",
+    "selection_freeze_sha256",
+    "layer_scope",
+    "causal_budget_units",
+    "effective_rank_or_scalar_units",
+    "discovery_prompt_count",
+    "intervention_compute_units",
+    "intervention_position",
+    "alternative_equivalent_selection_count"
+  ],
+  "activation_metadata_required_fields": [
+    "schema_version",
+    "data_class",
+    "fixture",
+    "mock_fallback_used",
+    "model_id",
+    "model_revision",
+    "tokenizer_sha256",
+    "precision",
+    "extraction_position",
+    "activation_row_count",
+    "prompt_manifest_sha256"
+  ],
+  "stability_record_required_fields": [
+    "basis_id",
+    "comparison_type",
+    "outcome_class",
+    "pair_id",
+    "split_used",
+    "component_similarity",
+    "functional_effect_correlation",
+    "effect_sign_agreement",
+    "source_artifact_sha256"
+  ],
+  "effect_row_required_fields": [
+    "basis_id",
+    "comparison_arm",
+    "outcome_class",
+    "split",
+    "world_id",
+    "template_family",
+    "lexicon_family",
+    "rewrite_family",
+    "seed",
+    "observed_winner",
+    "intervention_winner",
+    "exact_winner_match",
+    "effect_value",
+    "selection_freeze_sha256",
+    "budget_signature_sha256",
+    "layer_scope",
+    "causal_budget_units",
+    "effective_rank_or_scalar_units",
+    "discovery_prompt_count",
+    "intervention_compute_units",
+    "intervention_position",
+    "prompt_sha256",
+    "component_set_sha256"
+  ],
+  "matched_budget_fields": [
+    "layer_scope",
+    "causal_budget_units",
+    "effective_rank_or_scalar_units",
+    "discovery_prompt_count",
+    "intervention_compute_units",
+    "intervention_position"
+  ],
+  "analysis": {
+    "independent_unit": "world",
+    "confidence_level": 0.95,
+    "world_cluster_bootstrap_seed": 20261120,
+    "world_cluster_bootstrap_resamples": 2000,
+    "minimum_validation_worlds_per_basis_outcome": 20,
+    "minimum_seeds": 2,
+    "minimum_rewrite_families": 2,
+    "minimum_stability_pairs_per_basis_outcome_comparison": 2,
+    "selection_similarity_min": 0.5,
+    "functional_effect_correlation_min": 0.5,
+    "effect_sign_agreement_min": 0.8,
+    "seed_sign_consistency_min": 0.8,
+    "rewrite_sign_consistency_min": 0.8,
+    "matched_control_effect_lift_lcb_min": 0.0,
+    "threshold_status": "provisional_local_draft_not_preregistered",
+    "thresholds_must_be_externally_timestamped_before_claim_eligible_run": true,
+    "basis_ranking_is_primary": false,
+    "at_least_one_stable_basis_required_to_proceed": true,
+    "correct_and_hidden_error_fidelity_must_be_reported_separately": true,
+    "pooled_fidelity_prohibited": true,
+    "unique_localization_is_separate_from_detection": true
+  },
+  "gate_rule": {
+    "diagnostic_basis_stable_if_all": [
+      "all bootstrap/seed/rewrite stability summaries meet provisional thresholds for both outcome classes",
+      "selected-arm effect signs are stable across seeds and rewrite families for both outcome classes",
+      "world-cluster bootstrap lower bound of selected-minus-control effect is above the frozen threshold for every required control and outcome class",
+      "correct and hidden-error exact-winner fidelity are reported separately"
+    ],
+    "scientific_gate_b_pass_additionally_requires": [
+      "exact contract hash match",
+      "externally timestamped authorization",
+      "claim-eligible Gate-A pass",
+      "real fixed-checkpoint activations with complete metadata and matching hashes",
+      "fixture=false and mock_fallback_used=false",
+      "no locked-test access during selection, tuning, or Gate-B effect evaluation"
+    ],
+    "on_no_stable_basis": "Stop the mechanistic escalation and report that the tested bases do not stably localize the phenomenon.",
+    "on_partial_basis_stability": "Freeze only the qualifying named basis or bases for Gate C; do not declare a universal or uniquely privileged basis.",
+    "claim_boundary": "Code presence, fixture success, or descriptive stability cannot pass Gate B. Detection does not establish unique localization."
+  },
+  "planned_output": {
+    "artifact_type": "acl2027_gate_b_basis_tournament_verdict",
+    "claim_eligible_by_default": false,
+    "required_fields": [
+      "authorization",
+      "input_audit",
+      "matched_budget_audit",
+      "basis_results",
+      "separate_fidelity",
+      "diagnostic_stable_bases",
+      "scientific_gate_b_pass",
+      "claim_boundary"
+    ]
+  }
+}

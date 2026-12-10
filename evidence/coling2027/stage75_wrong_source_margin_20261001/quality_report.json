@@ -1,0 +1,23 @@
+{
+  "chart_type": "small-multiple point-and-interval curves on a log odds-ratio axis",
+  "comparison": "whether hidden wrong-source capture survives increasing odds margins",
+  "complete": true,
+  "decision": "stage75_figure_quality_pass",
+  "grayscale_preview_created": true,
+  "manual_visual_review_checks": {
+    "all_prespecified_threshold_points_present": true,
+    "axes_units_explicit": true,
+    "grayscale_interpretable": true,
+    "no_text_clipping": true,
+    "no_text_or_interval_overlap": true,
+    "primary_threshold_visible": true
+  },
+  "manual_visual_review_iteration": 3,
+  "manual_visual_review_status": "passed",
+  "minimum_text_pt": 8.0,
+  "raster_dpi": 400,
+  "vector_outputs": [
+    "pdf",
+    "svg"
+  ]
+}

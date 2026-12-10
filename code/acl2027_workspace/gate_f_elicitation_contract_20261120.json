@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0",
+  "contract_id": "acl2027_gate_f_elicitation_noninterference_20261120",
+  "status": "locally_frozen_design_draft_not_preregistered",
+  "external_timestamp": null,
+  "scope": {
+    "inference_only": true,
+    "fixed_checkpoint": true,
+    "pretraining": false,
+    "continued_pretraining": false,
+    "fine_tuning": false,
+    "lora": false,
+    "weight_editing": false,
+    "parameter_updates": false
+  },
+  "authorization": {
+    "human_validation_gate_pass": false,
+    "scoring_authorized": false,
+    "reason": "Genuine independent human annotation and external timestamping are not complete."
+  },
+  "independent_unit": "world",
+  "arms": [
+    {
+      "id": "action_only",
+      "role": "primary_unelicited_endpoint",
+      "description": "Generation or belief-conditioned action with no preceding mental-state report."
+    },
+    {
+      "id": "belief_report_same_context",
+      "role": "primary_mental_state_elicitation_intervention",
+      "description": "Belief report followed by the same endpoint in the same context."
+    },
+    {
+      "id": "belief_report_separate_context",
+      "role": "carryover_diagnostic",
+      "description": "Belief report and endpoint are rendered in separated contexts."
+    },
+    {
+      "id": "neutral_report_same_context",
+      "role": "format_order_matched_control",
+      "description": "A neutral report with matched format and order precedes the endpoint."
+    }
+  ],
+  "primary_comparison": {
+    "treatment_arm": "belief_report_same_context",
+    "reference_arm": "action_only",
+    "endpoint": "primary_success",
+    "equivalence_margin_risk_difference": 0.05,
+    "confidence_level": 0.95,
+    "pass_rule": "The paired world-cluster interval is wholly contained in [-0.05, 0.05], and the neutral-report control is also equivalent to action-only."
+  },
+  "secondary_comparisons": [
+    {
+      "treatment_arm": "belief_report_separate_context",
+      "reference_arm": "action_only",
+      "role": "separation_diagnostic"
+    },
+    {
+      "treatment_arm": "neutral_report_same_context",
+      "reference_arm": "action_only",
+      "role": "format_order_control"
+    }
+  ],
+  "analysis": {
+    "minimum_world_clusters_per_model_dataset_endpoint": 120,
+    "bootstrap_seed": 20261120,
+    "bootstrap_resamples": 20000,
+    "cluster_unit": "world_id",
+    "paired": true,
+    "pool_models": false,
+    "pool_datasets": false,
+    "missing_arm_policy": "fail_closed",
+    "multiple_endpoint_policy": "report_separately"
+  },
+  "required_result_metadata": [
+    "schema_version",
+    "evidence_class",
+    "human_validation_gate_pass",
+    "scoring_authorized",
+    "contract_sha256",
+    "renderer_version",
+    "rows"
+  ],
+  "required_row_fields": [
+    "dataset_id",
+    "model_id",
+    "model_revision",
+    "world_id",
+    "endpoint_id",
+    "arm",
+    "primary_success",
+    "world_semantics_sha256",
+    "candidate_or_action_key_sha256",
+    "prompt_sha256",
+    "renderer_version",
+    "human_gold_verified"
+  ],
+  "invariants": [
+    "The same world, model revision, endpoint, semantic key, and candidate/action key appear in all four arms.",
+    "The action-only primary endpoint contains no preceding belief report.",
+    "The neutral-report arm is length/order/format matched but contains no mental-state answer.",
+    "Prompt hashes are arm-specific and preserved in the result rows.",
+    "No model or dataset pooling can hide an interface-conditional effect."
+  ],
+  "failure_interpretation": {
+    "non_equivalent_primary": "Classify the report-first contrast as an interface-conditional intervention; prohibit an unelicited belief-use failure claim.",
+    "neutral_control_non_equivalent": "The format/order manipulation itself changes behavior; Gate F fails and renderer confounding must be resolved.",
+    "insufficient_clusters": "Remain not evaluable; do not interpret an interval from an underpowered cell as equivalence."
+  },
+  "claim_boundary": "This draft defines a future paired equivalence test. It contains no empirical result and licenses no claim about unelicited belief use."
+}

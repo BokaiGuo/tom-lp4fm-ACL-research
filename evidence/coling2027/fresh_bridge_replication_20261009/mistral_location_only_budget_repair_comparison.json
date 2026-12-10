@@ -1,0 +1,23 @@
+{
+  "decision": "mistral_mapping_failure_repaired_by_output_budget_sensitivity",
+  "model": "Mistral-7B-Instruct-v0.3",
+  "rows": 720,
+  "original_preregistered_variant": {
+    "max_new_tokens": 4,
+    "mapping_rate": 0.8875,
+    "mapped_rows": 639,
+    "unmapped_rows": 81,
+    "status": "gate_failed"
+  },
+  "repair_variant": {
+    "max_new_tokens": 16,
+    "mapping_rate": 1.0,
+    "mapped_rows": 720,
+    "unmapped_rows": 0,
+    "status": "mapping_gate_passed",
+    "analysis": "results/coling2027/fresh_bridge_replication_20261009/mistral_location_only_max16_analysis.json",
+    "merged": "runs/coling2027_fresh_bridge_replication_20261009/mistral7b_location_only_max16_bridge_merged.csv"
+  },
+  "diagnosis": "The original failures were incomplete natural-language action continuations under a four-token budget, not candidate-alias or mapping-parser failures. On the 81 original failures, max-16 mapped 81/81.",
+  "claim_boundary": "The max-16 result is a post hoc output-budget sensitivity/repair and does not replace the frozen max-4 preregistered result."
+}

@@ -1,0 +1,68 @@
+{
+  "decision": "location_only_robustness_complete_model_conditional",
+  "models": [
+    {
+      "model": "Qwen2.5-7B-Instruct",
+      "n_rows": 720,
+      "mapping_rate_frozen": 1.0,
+      "mapping_rate_location_only": 1.0,
+      "mapping_rate_delta": 0.0,
+      "pairwise_accuracy_frozen": 0.7138888888888889,
+      "pairwise_accuracy_location_only": 0.7138888888888889,
+      "full_set_accuracy_frozen": 0.6361111111111111,
+      "full_set_accuracy_location_only": 0.6361111111111111,
+      "risk_difference_frozen": -0.1344354335620711,
+      "risk_difference_location_only": -0.1653930131004367,
+      "risk_difference_delta": -0.030957579538365587,
+      "location_only_gate_pass": true
+    },
+    {
+      "model": "Llama-3.2-3B-Instruct",
+      "n_rows": 720,
+      "mapping_rate_frozen": 1.0,
+      "mapping_rate_location_only": 1.0,
+      "mapping_rate_delta": 0.0,
+      "pairwise_accuracy_frozen": 0.7097222222222223,
+      "pairwise_accuracy_location_only": 0.7097222222222223,
+      "full_set_accuracy_frozen": 0.4847222222222222,
+      "full_set_accuracy_location_only": 0.4847222222222222,
+      "risk_difference_frozen": 0.03947787328876154,
+      "risk_difference_location_only": 0.1486080158477484,
+      "risk_difference_delta": 0.10913014255898687,
+      "location_only_gate_pass": true
+    },
+    {
+      "model": "Mistral-7B-Instruct-v0.3",
+      "n_rows": 720,
+      "mapping_rate_frozen": 1.0,
+      "mapping_rate_location_only": 0.8875,
+      "mapping_rate_delta": -0.11250000000000004,
+      "pairwise_accuracy_frozen": 0.8361111111111111,
+      "pairwise_accuracy_location_only": 0.8361111111111111,
+      "full_set_accuracy_frozen": 0.825,
+      "full_set_accuracy_location_only": 0.825,
+      "risk_difference_frozen": 0.21759259259259262,
+      "risk_difference_location_only": 0.02104377104377103,
+      "risk_difference_delta": -0.19654882154882158,
+      "location_only_gate_pass": false
+    },
+    {
+      "model": "Phi-3.5-mini-instruct",
+      "n_rows": 720,
+      "mapping_rate_frozen": 1.0,
+      "mapping_rate_location_only": 1.0,
+      "mapping_rate_delta": 0.0,
+      "pairwise_accuracy_frozen": 0.7597222222222222,
+      "pairwise_accuracy_location_only": 0.7597222222222222,
+      "full_set_accuracy_frozen": 0.6888888888888889,
+      "full_set_accuracy_location_only": 0.6888888888888889,
+      "risk_difference_frozen": 0.19623655913978494,
+      "risk_difference_location_only": 0.2680660974067046,
+      "risk_difference_delta": 0.07182953826691968,
+      "location_only_gate_pass": true
+    }
+  ],
+  "all_rows_complete": true,
+  "gate_pass": false,
+  "claim_boundary": "Controlled representation robustness only; Mistral mapping coverage fails the preregistered gate, and no naturalistic or universal claim is licensed."
+}

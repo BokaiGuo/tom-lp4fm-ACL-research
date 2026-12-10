@@ -1,0 +1,328 @@
+{
+  "decision": "negative_result_diagnosis_and_repair_audit_complete_exploratory_probes_pending",
+  "environment": {
+    "gpu": {
+      "nvidia_smi": "NVIDIA-SMI has failed because it couldn't communicate with the NVIDIA driver. Make sure that the latest NVIDIA driver is installed and running.",
+      "torch_cuda_available": false,
+      "torch_cuda_version": "12.8"
+    },
+    "platform": "Linux-7.0.0-34-generic-x86_64-with-glibc2.39"
+  },
+  "generated_on": "2026-10-11",
+  "global_claim_boundary": "Negative risk directions in the frozen bridge remain real model-dependent results. Formatting repairs address coverage; typed labels address an interface ambiguity. Neither licenses a universal source-routing law or natural-benchmark claim.",
+  "llama_named_residual_fullset_audit": {
+    "full_set_winners": [
+      "other_agent"
+    ],
+    "hidden_failures": 2,
+    "path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/repair_probes_20261011/llama_named_residual_fullset_audit_2row.csv",
+    "rows": 2,
+    "sha256": "d2f03cfe64e047e1c4dbbc395dc7737bd7bf30f4e7aa66f9b544527e228422a9",
+    "status": "two_exact_named_prompt_rows_confirmed_semantic_failure"
+  },
+  "pending": {
+    "mistral_typed_choices_120_row_probe": "not_completed_gpu_driver_unavailable_cpu_run_terminated_before_first_checkpoint",
+    "phi_typed_choices_120_row_probe": "12_row_object_decoy_probe_complete; full_120_row_probe remains out of scope"
+  },
+  "repairs": {
+    "mistral_output_budget": {
+      "claim_boundary": "The max-16 sensitivity repairs measurement coverage but does not replace the frozen max-4 preregistered result.",
+      "diagnosis": "Natural-language action continuations were truncated before a location token; this is an output-budget failure, not a candidate-alias failure.",
+      "evidence": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/mistral_location_only_budget_repair_comparison.json",
+      "original_mapping_rate": 0.8875,
+      "original_variant": "location_only, max_new_tokens=4",
+      "repair_mapping_rate": 1.0,
+      "repair_variant": "location_only, max_new_tokens=16"
+    },
+    "qwen_typed_interface": {
+      "claim_boundary": "The repair is controlled and model/interface conditional until independent models and natural data reproduce it.",
+      "diagnosis": "The Qwen object-decoy failure is primarily an information-state interpretation error; explicit BELIEF targeting is an interface intervention, not evidence of universal ToM repair.",
+      "evidence": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/qwen_typed_choice_interface_factor_probe_20261010.json",
+      "explicit_typed_choice_120_row_probe": "all three controlled topologies reached 40/40 queried-belief outputs",
+      "neutral_and_fixed_controls": "object-decoy remained vulnerable (24/40 and 29/40 queried-belief, respectively), while role-decoy was 40/40"
+    }
+  },
+  "scope": "research assets only; manuscript and submission trees untouched",
+  "targeted_llama_named_probe": {
+    "interpretation": "Explicit queried-agent naming improves the previously weakest role-decoy/coreference slice, but residual OTHER outputs remain; this is a partial interface repair.",
+    "matched_baseline_queried_belief": 2,
+    "matched_baseline_rows": 7,
+    "matched_named_queried_belief": 5,
+    "queried_belief_outputs": 9,
+    "rows": 12
+  },
+  "targeted_phi_object_probe": {
+    "interpretation": "Typed labels are tested only as an interface smoke check; this does not replace the frozen free-generation result.",
+    "queried_belief_outputs": 8,
+    "queried_belief_rate": 0.6666666666666666,
+    "rows": 12,
+    "status": "complete_12_row_object_decoy_probe"
+  },
+  "typed_choice_probes": {
+    "llama_named_targeted": {
+      "path": "/tmp/llama_named_probe_generations.csv",
+      "rows": 12,
+      "sha256": "fd17f23df33b5c10cc35c83468c03b4d31def06795f035ba93c54992431633bb",
+      "topology_profiles": {
+        "object_decoy": {
+          "queried_belief_rate": null,
+          "rows": 0,
+          "source_counts": {}
+        },
+        "role_decoy": {
+          "queried_belief_rate": 0.75,
+          "rows": 12,
+          "source_counts": {
+            "other_agent": 3,
+            "queried_belief": 9
+          }
+        },
+        "role_object_decoy": {
+          "queried_belief_rate": null,
+          "rows": 0,
+          "source_counts": {}
+        }
+      }
+    },
+    "llama_typed_choices": {
+      "path": "/tmp/llama_typed_probe_generations.csv",
+      "rows": 120,
+      "sha256": "1ea4569fe49fa5db5cc82b75c4f02e55953002102668acd57c759e25441ae260",
+      "topology_profiles": {
+        "object_decoy": {
+          "queried_belief_rate": 0.925,
+          "rows": 40,
+          "source_counts": {
+            "other_agent": 1,
+            "queried_belief": 37,
+            "reality": 2
+          }
+        },
+        "role_decoy": {
+          "queried_belief_rate": 0.65,
+          "rows": 40,
+          "source_counts": {
+            "other_agent": 12,
+            "queried_belief": 26,
+            "reality": 1,
+            "unmapped": 1
+          }
+        },
+        "role_object_decoy": {
+          "queried_belief_rate": 0.8,
+          "rows": 40,
+          "source_counts": {
+            "other_agent": 7,
+            "queried_belief": 32,
+            "reality": 1
+          }
+        }
+      }
+    },
+    "mistral_option_label_4row": {
+      "path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/repair_probes_20261011/mistral_option_label_probe_4row.csv",
+      "rows": 4,
+      "sha256": "feeb9ee2011bfd03dfc246f357921eb956df86ab11c56ac3dfb7cf52d358bdfa",
+      "topology_profiles": {
+        "object_decoy": {
+          "queried_belief_rate": 0.5,
+          "rows": 4,
+          "source_counts": {
+            "queried_belief": 2,
+            "reality": 2
+          }
+        },
+        "role_decoy": {
+          "queried_belief_rate": null,
+          "rows": 0,
+          "source_counts": {}
+        },
+        "role_object_decoy": {
+          "queried_belief_rate": null,
+          "rows": 0,
+          "source_counts": {}
+        }
+      }
+    },
+    "mistral_typed_choice_4row": {
+      "path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/repair_probes_20261011/mistral_typed_probe_generations_4row.csv",
+      "rows": 4,
+      "sha256": "c2a8007bcb5227dc6cf93211122557e91940f28f348f0cbe852267a65c7005e9",
+      "topology_profiles": {
+        "object_decoy": {
+          "queried_belief_rate": 0.25,
+          "rows": 4,
+          "source_counts": {
+            "queried_belief": 1,
+            "reality": 3
+          }
+        },
+        "role_decoy": {
+          "queried_belief_rate": null,
+          "rows": 0,
+          "source_counts": {}
+        },
+        "role_object_decoy": {
+          "queried_belief_rate": null,
+          "rows": 0,
+          "source_counts": {}
+        }
+      }
+    },
+    "phi_typed_object_smoke": {
+      "path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/repair_probes_20261011/phi_typed_object_probe_generations.csv",
+      "rows": 12,
+      "sha256": "1ffb9cc3fd4a3e3aa3f5616a8c3497c83ebc846ae45841262f2701d24fd5e87c",
+      "topology_profiles": {
+        "object_decoy": {
+          "queried_belief_rate": 0.6666666666666666,
+          "rows": 12,
+          "source_counts": {
+            "queried_belief": 8,
+            "reality": 4
+          }
+        },
+        "role_decoy": {
+          "queried_belief_rate": null,
+          "rows": 0,
+          "source_counts": {}
+        },
+        "role_object_decoy": {
+          "queried_belief_rate": null,
+          "rows": 0,
+          "source_counts": {}
+        }
+      }
+    },
+    "qwen_typed_choices": {
+      "path": "/tmp/qwen_typed_probe_generations.csv",
+      "rows": 120,
+      "sha256": "16838497eeb56ff6e4111499d86e93e43a5a270a4a2d06b0e16532d28c8c7b9f",
+      "topology_profiles": {
+        "object_decoy": {
+          "queried_belief_rate": 1.0,
+          "rows": 40,
+          "source_counts": {
+            "queried_belief": 40
+          }
+        },
+        "role_decoy": {
+          "queried_belief_rate": 1.0,
+          "rows": 40,
+          "source_counts": {
+            "queried_belief": 40
+          }
+        },
+        "role_object_decoy": {
+          "queried_belief_rate": 1.0,
+          "rows": 40,
+          "source_counts": {
+            "queried_belief": 40
+          }
+        }
+      }
+    },
+    "qwen_typed_epistemic": {
+      "path": "/tmp/qwen_typed_epistemic_probe_generations.csv",
+      "rows": 120,
+      "sha256": "ec2b717f1b763aa0d035789ce0802b2268829787cde21dc2ff286b9c9d66dfd1",
+      "topology_profiles": {
+        "object_decoy": {
+          "queried_belief_rate": 0.3,
+          "rows": 40,
+          "source_counts": {
+            "queried_belief": 12,
+            "reality": 28
+          }
+        },
+        "role_decoy": {
+          "queried_belief_rate": 1.0,
+          "rows": 40,
+          "source_counts": {
+            "queried_belief": 40
+          }
+        },
+        "role_object_decoy": {
+          "queried_belief_rate": 0.95,
+          "rows": 40,
+          "source_counts": {
+            "other_agent": 2,
+            "queried_belief": 38
+          }
+        }
+      }
+    },
+    "qwen_typed_fixed": {
+      "path": "/tmp/qwen_typed_fixed_probe_generations.csv",
+      "rows": 120,
+      "sha256": "c54a1d835eee5e43a1061344553690502e0d0e99c54ef82a6223c98afa3ef52d",
+      "topology_profiles": {
+        "object_decoy": {
+          "queried_belief_rate": 0.725,
+          "rows": 40,
+          "source_counts": {
+            "queried_belief": 29,
+            "reality": 11
+          }
+        },
+        "role_decoy": {
+          "queried_belief_rate": 1.0,
+          "rows": 40,
+          "source_counts": {
+            "queried_belief": 40
+          }
+        },
+        "role_object_decoy": {
+          "queried_belief_rate": 1.0,
+          "rows": 40,
+          "source_counts": {
+            "queried_belief": 40
+          }
+        }
+      }
+    },
+    "qwen_typed_neutral": {
+      "path": "/tmp/qwen_typed_neutral_probe_generations.csv",
+      "rows": 120,
+      "sha256": "5b6fb3995610f35c1647c14075caa329199ac973f4cec9ab30f8cc000aed8253",
+      "topology_profiles": {
+        "object_decoy": {
+          "queried_belief_rate": 0.6,
+          "rows": 40,
+          "source_counts": {
+            "queried_belief": 24,
+            "reality": 16
+          }
+        },
+        "role_decoy": {
+          "queried_belief_rate": 1.0,
+          "rows": 40,
+          "source_counts": {
+            "queried_belief": 40
+          }
+        },
+        "role_object_decoy": {
+          "queried_belief_rate": 0.975,
+          "rows": 40,
+          "source_counts": {
+            "queried_belief": 39,
+            "reality": 1
+          }
+        }
+      }
+    }
+  },
+  "universal_candidate_set_audit": {
+    "path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/repair_probes_20261011/universal_candidate_audit_llama_one.csv",
+    "protocol": "candidate-continuation scoring with summed and mean-token logprob; no free-generation mapping",
+    "rows": 1,
+    "sha256": "cbaafdf3a52b094b1ba6fea9422bee21211b1509dcd942ca5c695100010f1461",
+    "smoke_metrics": {
+      "sum_full_set_pass": 0,
+      "sum_full_set_winner": "other_agent",
+      "sum_hidden_failure": 1,
+      "sum_pairwise_pass": 1
+    },
+    "status": "one_row_end_to_end_cpu_smoke"
+  }
+}

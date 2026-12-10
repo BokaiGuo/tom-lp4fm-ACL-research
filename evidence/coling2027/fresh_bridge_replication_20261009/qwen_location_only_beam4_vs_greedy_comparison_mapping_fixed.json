@@ -1,0 +1,51 @@
+{
+  "claim_boundary": "Descriptive interface sensitivity only; do not replace a frozen gate or infer a universal generation law from a favourable variant.",
+  "decision": "paired_generation_interface_variant_diagnosis",
+  "interpretation": "The score rows and hidden-failure labels are held fixed within each model; changes therefore diagnose the generation interface, not a new candidate-set score.",
+  "models": [
+    {
+      "baseline": {
+        "path": "runs/coling2027_fresh_bridge_replication_20261009/qwen25_7b_location_only_max16_bridge_merged.csv",
+        "rates": {
+          "generation_error_given_hidden": 0.125,
+          "generation_error_given_no_hidden": 0.2903930131004367,
+          "hidden_failures": 56,
+          "mapped": 720,
+          "mapping_rate": 1.0,
+          "pairwise_correct": 514,
+          "risk_difference": -0.1653930131004367
+        },
+        "sha256": "95b6212a25441bc4f0ff09382c22140c3514adfc477359f7a7a967dfb85ed9ae"
+      },
+      "label": "Qwen2.5-7B-Instruct",
+      "n_rows": 720,
+      "paired_source_decision_change_rate": 0.008333333333333333,
+      "paired_source_decision_changes": 6,
+      "risk_difference_delta": 0.05793824079850282,
+      "transitions": {
+        "other_agent->other_agent": 15,
+        "other_agent->queried_belief": 1,
+        "other_agent->reality": 1,
+        "queried_belief->other_agent": 2,
+        "queried_belief->queried_belief": 423,
+        "queried_belief->reality": 3,
+        "reality->other_agent": 2,
+        "reality->queried_belief": 5,
+        "reality->reality": 268
+      },
+      "variant": {
+        "path": "runs/coling2027_fresh_bridge_replication_20261009/qwen25_7b_location_only_beam4_full12g_generations.csv",
+        "rates": {
+          "generation_error_given_hidden": 0.17857142857142858,
+          "generation_error_given_no_hidden": 0.28602620087336245,
+          "hidden_failures": 56,
+          "mapped": 720,
+          "mapping_rate": 1.0,
+          "pairwise_correct": 514,
+          "risk_difference": -0.10745477230193387
+        },
+        "sha256": "c2213d122912b7dcb80da6e8781e287ceee85f0d7d5f1916af725861155cdc90"
+      }
+    }
+  ]
+}

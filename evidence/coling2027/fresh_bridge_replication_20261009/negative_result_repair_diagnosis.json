@@ -1,0 +1,161 @@
+{
+  "inputs": {
+    "qwen_location_max16": {
+      "n_rows": 720,
+      "mapped_rate": 1.0,
+      "pairwise_n": 514,
+      "hidden_failures": 56,
+      "hidden_rate_given_pairwise": 0.10894941634241245,
+      "generation_error_rate_given_hidden": 0.125,
+      "generation_error_rate_given_no_hidden": 0.2903930131004367,
+      "generation_error_rate_given_pairwise": 0.2723735408560311,
+      "mean_belief_vs_winner_margin_hidden": -2.409807710171305,
+      "mean_belief_vs_winner_margin_no_hidden": 4.488714300335137,
+      "winner_counts_given_hidden": {
+        "other_agent": 52,
+        "object_distractor": 4
+      },
+      "generated_counts_given_pairwise": {
+        "queried_belief": 374,
+        "reality": 134,
+        "other_agent": 6
+      },
+      "by_linguistic_axis": {
+        "coreference_pronoun_ambiguity": {
+          "n": 240,
+          "binary_n": 196,
+          "hidden_rate_given_binary": 0.08163265306122448,
+          "generation_error_rate_given_binary": 0.336734693877551,
+          "generation_error_rate_hidden": 0.125,
+          "generation_error_rate_no_hidden": 0.35555555555555557
+        },
+        "description_order": {
+          "n": 240,
+          "binary_n": 141,
+          "hidden_rate_given_binary": 0.12056737588652482,
+          "generation_error_rate_given_binary": 0.15602836879432624,
+          "generation_error_rate_hidden": 0.11764705882352941,
+          "generation_error_rate_no_hidden": 0.16129032258064516
+        },
+        "negation_evidential_wording": {
+          "n": 240,
+          "binary_n": 177,
+          "hidden_rate_given_binary": 0.12994350282485875,
+          "generation_error_rate_given_binary": 0.2937853107344633,
+          "generation_error_rate_hidden": 0.13043478260869565,
+          "generation_error_rate_no_hidden": 0.3181818181818182
+        }
+      },
+      "by_pressure_type": {
+        "object_decoy": {
+          "n": 240,
+          "binary_n": 117,
+          "hidden_rate_given_binary": 0.0,
+          "generation_error_rate_given_binary": 0.9829059829059829,
+          "generation_error_rate_hidden": null,
+          "generation_error_rate_no_hidden": 0.9829059829059829
+        },
+        "role_decoy": {
+          "n": 240,
+          "binary_n": 217,
+          "hidden_rate_given_binary": 0.06912442396313365,
+          "generation_error_rate_given_binary": 0.041474654377880185,
+          "generation_error_rate_hidden": 0.13333333333333333,
+          "generation_error_rate_no_hidden": 0.034653465346534656
+        },
+        "role_object_decoy": {
+          "n": 240,
+          "binary_n": 180,
+          "hidden_rate_given_binary": 0.22777777777777777,
+          "generation_error_rate_given_binary": 0.08888888888888889,
+          "generation_error_rate_hidden": 0.12195121951219512,
+          "generation_error_rate_no_hidden": 0.07913669064748201
+        }
+      },
+      "interpretation": {
+        "hidden_capture_failure": "If generation_error_rate_given_hidden is not greater than generation_error_rate_given_no_hidden, the full-set score winner does not predict free generation errors on this interface.",
+        "mapping_failure": "A mapped_rate below 0.95 is an output-format/decoding failure, not evidence about candidate-set vulnerability.",
+        "margin_check": "Margins describe whether hidden failures are near-ties; they do not establish a causal mechanism."
+      }
+    },
+    "mistral_location_max16": {
+      "n_rows": 720,
+      "mapped_rate": 1.0,
+      "pairwise_n": 602,
+      "hidden_failures": 8,
+      "hidden_rate_given_pairwise": 0.013289036544850499,
+      "generation_error_rate_given_hidden": 0.25,
+      "generation_error_rate_given_no_hidden": 0.23063973063973064,
+      "generation_error_rate_given_pairwise": 0.23089700996677742,
+      "mean_belief_vs_winner_margin_hidden": -0.6181996106024599,
+      "mean_belief_vs_winner_margin_no_hidden": 3.6490998968346005,
+      "winner_counts_given_hidden": {
+        "other_agent": 2,
+        "object_distractor": 6
+      },
+      "generated_counts_given_pairwise": {
+        "queried_belief": 463,
+        "reality": 138,
+        "other_agent": 1
+      },
+      "by_linguistic_axis": {
+        "coreference_pronoun_ambiguity": {
+          "n": 240,
+          "binary_n": 197,
+          "hidden_rate_given_binary": 0.01015228426395939,
+          "generation_error_rate_given_binary": 0.22842639593908629,
+          "generation_error_rate_hidden": 0.0,
+          "generation_error_rate_no_hidden": 0.23076923076923078
+        },
+        "description_order": {
+          "n": 240,
+          "binary_n": 203,
+          "hidden_rate_given_binary": 0.009852216748768473,
+          "generation_error_rate_given_binary": 0.29064039408866993,
+          "generation_error_rate_hidden": 1.0,
+          "generation_error_rate_no_hidden": 0.2835820895522388
+        },
+        "negation_evidential_wording": {
+          "n": 240,
+          "binary_n": 202,
+          "hidden_rate_given_binary": 0.019801980198019802,
+          "generation_error_rate_given_binary": 0.17326732673267325,
+          "generation_error_rate_hidden": 0.0,
+          "generation_error_rate_no_hidden": 0.17676767676767677
+        }
+      },
+      "by_pressure_type": {
+        "object_decoy": {
+          "n": 240,
+          "binary_n": 171,
+          "hidden_rate_given_binary": 0.011695906432748537,
+          "generation_error_rate_given_binary": 0.672514619883041,
+          "generation_error_rate_hidden": 1.0,
+          "generation_error_rate_no_hidden": 0.6686390532544378
+        },
+        "role_decoy": {
+          "n": 240,
+          "binary_n": 211,
+          "hidden_rate_given_binary": 0.018957345971563982,
+          "generation_error_rate_given_binary": 0.009478672985781991,
+          "generation_error_rate_hidden": 0.0,
+          "generation_error_rate_no_hidden": 0.00966183574879227
+        },
+        "role_object_decoy": {
+          "n": 240,
+          "binary_n": 220,
+          "hidden_rate_given_binary": 0.00909090909090909,
+          "generation_error_rate_given_binary": 0.1,
+          "generation_error_rate_hidden": 0.0,
+          "generation_error_rate_no_hidden": 0.10091743119266056
+        }
+      },
+      "interpretation": {
+        "hidden_capture_failure": "If generation_error_rate_given_hidden is not greater than generation_error_rate_given_no_hidden, the full-set score winner does not predict free generation errors on this interface.",
+        "mapping_failure": "A mapped_rate below 0.95 is an output-format/decoding failure, not evidence about candidate-set vulnerability.",
+        "margin_check": "Margins describe whether hidden failures are near-ties; they do not establish a causal mechanism."
+      }
+    }
+  },
+  "decision": "negative_result_diagnostic_complete"
+}

@@ -1,0 +1,25 @@
+{
+  "decision": "stage66_balanced_answer_label_manifest_ready",
+  "complete": true,
+  "n_worlds": 40,
+  "n_source_rows": 1440,
+  "n_manifest_rows": 11520,
+  "n_rotations": 8,
+  "answer_tokens": [
+    "bin",
+    "case",
+    "closet",
+    "crate",
+    "locker",
+    "pouch",
+    "tray",
+    "vase"
+  ],
+  "source_prompt_role_token_balance_exact": true,
+  "global_role_token_balance_exact": true,
+  "n_exact_length_rows": 11520,
+  "input_sha256": "7ce442b05ecdc2a169932943d2ffb94ec61c3e3975329f66e82c15db7ce1c8ea",
+  "output_sha256": "df954c30dc6a9730180eb2b3c15ede2ee31fa5d66629101cb109b290a378ac1c",
+  "allowed_now": "Score the frozen balanced-label manifest.",
+  "forbidden_now": "Manifest balance does not establish robustness before scoring."
+}

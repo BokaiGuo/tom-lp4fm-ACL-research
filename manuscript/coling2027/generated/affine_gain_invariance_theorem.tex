@@ -1,0 +1,41 @@
+\begin{proposition}[Affine-gain invariance]
+\label{prop:affine-gain-invariance}
+Let checkpoints $A$ and $B$ satisfy
+$\Gamma_i^B(c)=\alpha\Gamma_i^A(c)+\beta$ for every item and construction,
+with $\alpha>0$. Then
+\begin{equation}
+S_i^B(c_1,c_2)=\alpha S_i^A(c_1,c_2)
+\end{equation}
+and $C_i^B(c)=\alpha C_i^A(c)$. Consequently, the sign of every nonzero
+saturation residual is preserved, and
+\begin{equation}
+\begin{aligned}
+&\frac{S_i^B}{|C_i^B(c_1)|+|C_i^B(c_2)|}\\
+&\qquad=\frac{S_i^A}{|C_i^A(c_1)|+|C_i^A(c_2)|}
+\end{aligned}
+\end{equation}
+whenever the denominator is nonzero.
+\end{proposition}
+
+\begin{proof}
+The coefficients in the saturation contrast sum to zero, so the additive
+offset cancels:
+\begin{align}
+S_i^B
+&=\Gamma_i^B(c_{12})-\Gamma_i^B(c_1)\\
+&\quad-\Gamma_i^B(c_2)+\Gamma_i^B(c_0)\\
+&=\alpha[\Gamma_i^A(c_{12})-\Gamma_i^A(c_1)\\
+&\quad-\Gamma_i^A(c_2)+\Gamma_i^A(c_0)]\\
+&=\alpha S_i^A.
+\end{align}
+Likewise,
+$C_i^B(c)=\Gamma_i^B(c_0)-\Gamma_i^B(c)=\alpha C_i^A(c)$.
+Positive $\alpha$ preserves signs, and cancellation of $\alpha$ proves the
+normalized identity.
+\end{proof}
+
+\begin{remark}[Functional-shape boundary]
+Failure of Proposition~\ref{prop:affine-gain-invariance} rules out a scalar
+readout-gain explanation of cross-checkpoint differences. It does not by
+itself identify where the downstream composition function is changed.
+\end{remark}

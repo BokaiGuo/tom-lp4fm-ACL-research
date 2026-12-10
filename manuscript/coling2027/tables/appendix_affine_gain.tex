@@ -1,0 +1,15 @@
+\begin{table}[H]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\caption{Affine transfer from Qwen2.5-7B-Instruct to Qwen3-8B, fitted on individual constructions. The error change compares the aligned compound prediction with the training-fold target mean; positive values favor the aligned prediction.}
+\label{tab:affine-gain}
+\begin{tabularx}{\columnwidth}{>{\raggedright\arraybackslash}Xrrrr}
+\toprule
+Predicate & Slope & \shortstack{Compound\\error} & \shortstack{Residual\\error} & \shortstack{Error change\\vs. mean} \\ 
+\midrule
+Reportative & 0.068 & 0.483 & 0.841 & -0.055 \\
+Factive & 0.061 & 0.491 & 0.963 & -0.130 \\
+\bottomrule
+\end{tabularx}
+\end{table}

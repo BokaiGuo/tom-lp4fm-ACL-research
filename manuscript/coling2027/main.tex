@@ -1,0 +1,63 @@
+\documentclass[11pt]{article}
+
+\usepackage[review]{acl}
+\usepackage{times}
+\usepackage{latexsym}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype}
+\usepackage{courier}
+\usepackage{booktabs}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{multirow}
+\usepackage{tabularx}
+\usepackage{xcolor}
+\usepackage{url}
+
+\title{When Pairwise ToM Scores Mislead:\\
+Candidate-Set Audits Reveal Model-Dependent Rewrite Sensitivity}
+
+\author{Anonymous Authors}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+False-belief evaluations often compare only the queried agent's belief with
+reality. Such a pairwise win does not identify the model's highest-ranked answer
+when other semantically licensed candidates are present. We separate this
+candidate-set omission from stronger explanations based on candidate provenance
+or linguistic form. In a prospective factorial, we score 6,912 matched rows for
+each of Qwen2.5-7B-Instruct and Llama-3.2-3B-Instruct across 144 new worlds,
+three event schemas, twelve disjoint lexical packs, three provenance conditions,
+two description orders, two reference forms, and four answer rotations. Llama's
+pairwise accuracy is 38.24\%, but full-set accuracy is 17.36\%, yielding 20.88\%
+pairwise-correct/full-set-wrong decisions. Qwen's corresponding rates are
+32.44\%, 31.03\%, and 1.40\%. Controlled pronouns reduce audit vulnerability in
+Llama by 0.261 log-probability units (95\% world-bootstrap CI
+$[-0.305,-0.218]$) but increase it in Qwen by 2.114 units
+($[1.818,2.411]$). Event-first descriptions decrease vulnerability in both
+models, contrary to the preregistered positive direction. The new worlds also
+fail to confirm an earlier Qwen-positive provenance prediction, and the
+order--reference interaction is not directionally stable across lexical packs.
+Pairwise ToM scores therefore underidentify full candidate-set decisions.
+Typed source arbitration describes the omitted behavioral competition,
+language rewriting tests its representation sensitivity, and composition is
+metric-indexed rather than portable.
+\end{abstract}
+
+\input{sections/introduction}
+\input{sections/related_work}
+\input{sections/methods}
+\input{sections/results}
+\input{sections/discussion}
+\input{sections/conclusion}
+\input{sections/limitations}
+
+\bibliography{references}
+
+\appendix
+\input{sections/appendix}
+
+\end{document}

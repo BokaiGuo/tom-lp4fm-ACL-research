@@ -1,0 +1,322 @@
+{
+  "artifacts": [
+    {
+      "path": "external/fantom-main/data/fantom/fantom_v1.json",
+      "resolved_path": "/home/gbk/code/ToM/external/fantom-main/data/fantom/fantom_v1.json",
+      "sha256": "6a898e95df9fa48608232e45a8eb8f531e4d633aaf1a023a2b910991a6bc7c6e",
+      "size_bytes": 14034926
+    },
+    {
+      "path": "runs/coling2027_fantom_source_consistency_20261006/manifest.jsonl",
+      "resolved_path": "/home/gbk/code/ToM/runs/coling2027_fantom_source_consistency_20261006/manifest.jsonl",
+      "sha256": "58f3db247e5436e1f3308c3cf6920ebc331e0d16702490b14c165a198a727955",
+      "size_bytes": 12128264
+    },
+    {
+      "path": "runs/coling2027_fantom_semantic_demand_20261008/qwen25_7b_instruct_full_8bit_scores.csv",
+      "resolved_path": "/home/gbk/code/ToM/runs/coling2027_fantom_semantic_demand_20261008/qwen25_7b_instruct_full_8bit_scores.csv",
+      "sha256": "cfeaf1563e593dd27d7f399f747fe4c514ae495262492c4b8c0aaffeb1cc1327",
+      "size_bytes": 7394861
+    },
+    {
+      "path": "runs/coling2027_fantom_semantic_demand_20261008/qwen25_7b_instruct_full_8bit_analysis.json",
+      "resolved_path": "/home/gbk/code/ToM/runs/coling2027_fantom_semantic_demand_20261008/qwen25_7b_instruct_full_8bit_analysis.json",
+      "sha256": "d31cc9c286e361373f846c2b9e154feb56409b5e7beffe26a6c74fefe7d95d31",
+      "size_bytes": 24996
+    },
+    {
+      "path": "runs/coling2027_fantom_semantic_demand_20261008/qwen25_7b_instruct_full_8bit_joint_contingency.json",
+      "resolved_path": "/home/gbk/code/ToM/runs/coling2027_fantom_semantic_demand_20261008/qwen25_7b_instruct_full_8bit_joint_contingency.json",
+      "sha256": "5b69875e4f3b0170f6215854193acf484a12f832dd699a6dc4a2cd45a6fefd98",
+      "size_bytes": 27998
+    },
+    {
+      "path": "runs/coling2027_fantom_semantic_demand_20261008/llama32_3b_instruct_full_fp16_scores.csv",
+      "resolved_path": "/home/gbk/code/ToM/runs/coling2027_fantom_semantic_demand_20261008/llama32_3b_instruct_full_fp16_scores.csv",
+      "sha256": "fc36789a108e657aa6ea0c748acc800b2ca4111fb6665d9885d9c3667c1390b1",
+      "size_bytes": 6633313
+    },
+    {
+      "path": "runs/coling2027_fantom_semantic_demand_20261008/llama32_3b_instruct_full_fp16_analysis.json",
+      "resolved_path": "/home/gbk/code/ToM/runs/coling2027_fantom_semantic_demand_20261008/llama32_3b_instruct_full_fp16_analysis.json",
+      "sha256": "b23e0e453d526a7db1475536e7889c3cdc896f3075b0a7a654e7fa65e188417a",
+      "size_bytes": 24813
+    },
+    {
+      "path": "runs/coling2027_fantom_semantic_demand_20261008/llama32_3b_instruct_full_fp16_joint_contingency.json",
+      "resolved_path": "/home/gbk/code/ToM/runs/coling2027_fantom_semantic_demand_20261008/llama32_3b_instruct_full_fp16_joint_contingency.json",
+      "sha256": "01b73c7ecddf3e12997a097cd7394f407cf363919f790ccd64b08898c9e98443",
+      "size_bytes": 27974
+    },
+    {
+      "path": "runs/coling2027_fantom_semantic_demand_20261008/cross_model_semantic_demand_verdict.json",
+      "resolved_path": "/home/gbk/code/ToM/runs/coling2027_fantom_semantic_demand_20261008/cross_model_semantic_demand_verdict.json",
+      "sha256": "9d18dc8166bda38909b31ac34df7573a4afe31d5a5ad20094805fefe97817d90",
+      "size_bytes": 14865
+    },
+    {
+      "path": "runs/stage77_qwen25_greedy_generation_20261001/qwen25_greedy_generations.csv",
+      "resolved_path": "/home/gbk/code/ToM/runs/stage77_qwen25_greedy_generation_20261001/qwen25_greedy_generations.csv",
+      "sha256": "dbfa54d04c1775ec0885450489518e29ef107b8c66322a84e08dc2fdab9ca421",
+      "size_bytes": 17072382
+    },
+    {
+      "path": "runs/coling2027_typed_generation_bridge_20261008/llama32_3b_greedy_generations.csv",
+      "resolved_path": "/home/gbk/code/ToM/runs/coling2027_typed_generation_bridge_20261008/llama32_3b_greedy_generations.csv",
+      "sha256": "bdf03a78a0c36bd627b92abe20c57166c08e5a964850598d114d1016108f9e60",
+      "size_bytes": 16989188
+    },
+    {
+      "path": "results/coling2027/typed_generation_bridge_20261008/cross_model_decision.json",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/typed_generation_bridge_20261008/cross_model_decision.json",
+      "sha256": "efb24aee243ca9697a6da1d1590cb4796d327159e80b7ea26325bfafa2397142",
+      "size_bytes": 3983
+    },
+    {
+      "path": "results/coling2027/stage69_provenance_discriminator_20261008/provenance_discriminator_decision.json",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/stage69_provenance_discriminator_20261008/provenance_discriminator_decision.json",
+      "sha256": "e4ff72770d688dfda3bfcdd54b5d543078da3a3e78f73c6b8b3ba4a4fa1ccb10",
+      "size_bytes": 8127
+    },
+    {
+      "path": "results/coling2027/binary_typed_model_ranking_20261008/binary_typed_ranking_decision.json",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/binary_typed_model_ranking_20261008/binary_typed_ranking_decision.json",
+      "sha256": "945b29a3d5a04aa3b5a46836c208bac1adee1cd66ce8312a75821dab90021df6",
+      "size_bytes": 2046
+    },
+    {
+      "path": "results/coling2027/missing_evidence_closure_20261008/Figure_3_generation_bridge.pdf",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/missing_evidence_closure_20261008/Figure_3_generation_bridge.pdf",
+      "sha256": "5f10175b408485b07a38eff0f9e342cadf6ad4d3ca126bb9168e8c8167d2a88f",
+      "size_bytes": 22013
+    },
+    {
+      "path": "results/coling2027/missing_evidence_closure_20261008/Figure_3_generation_bridge.svg",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/missing_evidence_closure_20261008/Figure_3_generation_bridge.svg",
+      "sha256": "666a041a458e08fc9c68894255e00e0bd97c9421d1f00142945feb48b5c7bd52",
+      "size_bytes": 14403
+    },
+    {
+      "path": "results/coling2027/missing_evidence_closure_20261008/Figure_3_generation_bridge.png",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/missing_evidence_closure_20261008/Figure_3_generation_bridge.png",
+      "sha256": "266f1b623f85aad08a131effb15a04839b7e37648ad8cf41a21798fedc4e4f31",
+      "size_bytes": 153262
+    },
+    {
+      "path": "scripts/run_fantom_semantic_demand_control.py",
+      "resolved_path": "/home/gbk/code/ToM/scripts/run_fantom_semantic_demand_control.py",
+      "sha256": "7dec91e30219e2e1a5091031212f5dad2fbfb2ca442d912ad0ecd224427bedbb",
+      "size_bytes": 8707
+    },
+    {
+      "path": "scripts/analyze_fantom_semantic_demand_control.py",
+      "resolved_path": "/home/gbk/code/ToM/scripts/analyze_fantom_semantic_demand_control.py",
+      "sha256": "5dac7e577674e026df60ea9d72078497c066599e6b5425cd369f63cbdfd4c3e2",
+      "size_bytes": 9985
+    },
+    {
+      "path": "scripts/analyze_fantom_joint_contingency.py",
+      "resolved_path": "/home/gbk/code/ToM/scripts/analyze_fantom_joint_contingency.py",
+      "sha256": "c25f346399f20ff9165a3d096a918dcfd2bfc5cd278b0e2d4900b1bde25235f9",
+      "size_bytes": 8259
+    },
+    {
+      "path": "scripts/build_fantom_semantic_demand_verdict.py",
+      "resolved_path": "/home/gbk/code/ToM/scripts/build_fantom_semantic_demand_verdict.py",
+      "sha256": "fcb4297be61a20f5e7a0e3a6dace2f3ca99581eef07e09f5d87f79ec3c70e516",
+      "size_bytes": 9718
+    },
+    {
+      "path": "scripts/run_typed_generation_bridge.py",
+      "resolved_path": "/home/gbk/code/ToM/scripts/run_typed_generation_bridge.py",
+      "sha256": "1904a9e65a9594641e2b147222f998127c57ed5a9ba8bb7bd754e09600c985d0",
+      "size_bytes": 6571
+    },
+    {
+      "path": "scripts/analyze_typed_generation_bridge.py",
+      "resolved_path": "/home/gbk/code/ToM/scripts/analyze_typed_generation_bridge.py",
+      "sha256": "1afac40225104bce12d27d30c976f4748a479e2608e54aa763bb0383129fc0af",
+      "size_bytes": 8326
+    },
+    {
+      "path": "scripts/analyze_stage69_provenance_discriminator.py",
+      "resolved_path": "/home/gbk/code/ToM/scripts/analyze_stage69_provenance_discriminator.py",
+      "sha256": "fe2ec0cec9b8e1f66fc34e1790f24b8a394b025fd22e391b17cee017502c959b",
+      "size_bytes": 12886
+    },
+    {
+      "path": "scripts/analyze_binary_typed_model_ranking.py",
+      "resolved_path": "/home/gbk/code/ToM/scripts/analyze_binary_typed_model_ranking.py",
+      "sha256": "0403e51267de90005c6d29bb89cadf90ff3efb3a1c48625faaf58dacdc45cac5",
+      "size_bytes": 8284
+    },
+    {
+      "path": "scripts/plot_missing_evidence_closure.py",
+      "resolved_path": "/home/gbk/code/ToM/scripts/plot_missing_evidence_closure.py",
+      "sha256": "cf41b1fdf9502b47a9320c6d7d537f7245fe83e4b28b6ff0a6eda22e7f34bcaf",
+      "size_bytes": 7653
+    },
+    {
+      "path": "scripts/build_research_environment_lock.py",
+      "resolved_path": "/home/gbk/code/ToM/scripts/build_research_environment_lock.py",
+      "sha256": "4fe50e7715e1316e39dcaf8a7a3e318f12c0c26aa1ef7773f5485e59368f8fe7",
+      "size_bytes": 4369
+    },
+    {
+      "path": "tests/test_typed_generation_bridge.py",
+      "resolved_path": "/home/gbk/code/ToM/tests/test_typed_generation_bridge.py",
+      "sha256": "4347c1c7d509625195bd838d6c8cf4b2a48bfd321bbf46a19c34e1c21b76e62e",
+      "size_bytes": 1180
+    },
+    {
+      "path": "tests/test_research_environment_lock.py",
+      "resolved_path": "/home/gbk/code/ToM/tests/test_research_environment_lock.py",
+      "sha256": "7977b80c2ceb890458a18a8367837e2d3624cb8e6045912e22e53a0beff7e158",
+      "size_bytes": 984
+    },
+    {
+      "path": "docs/research/coling2027_cross_model_generation_bridge_protocol_20261008.md",
+      "resolved_path": "/home/gbk/code/ToM/docs/research/coling2027_cross_model_generation_bridge_protocol_20261008.md",
+      "sha256": "b6a80ee85c3474fe681baef92cb269b960b5f48bd865c13d9dfdfba696e17d0a",
+      "size_bytes": 2459
+    },
+    {
+      "path": "docs/research/coling2027_reproducibility_lock_protocol_20261008.md",
+      "resolved_path": "/home/gbk/code/ToM/docs/research/coling2027_reproducibility_lock_protocol_20261008.md",
+      "sha256": "32ddc2076daf15dfb5bc0c7e6d091f4a677a5f25a80780df41526675a0b9ab60",
+      "size_bytes": 1655
+    },
+    {
+      "path": "docs/research/coling2027_missing_evidence_closure_20261008.md",
+      "resolved_path": "/home/gbk/code/ToM/docs/research/coling2027_missing_evidence_closure_20261008.md",
+      "sha256": "f67742cb8f007a3ffe8da59bf65e574383b9a1cc1df74cc19bf4cc42f1621d8a",
+      "size_bytes": 11214
+    },
+    {
+      "path": "docs/research/coling2027_fantom_semantic_demand_verdict_20261008.md",
+      "resolved_path": "/home/gbk/code/ToM/docs/research/coling2027_fantom_semantic_demand_verdict_20261008.md",
+      "sha256": "2fe1a1095ef792c513901ebbdfec000cb5d95cb3045dd6b71f1422d347311734",
+      "size_bytes": 2654
+    },
+    {
+      "path": "runs/stage44_linguistic_smoke_20260801/model_slot/hf/hub/models--Qwen--Qwen2.5-7B-Instruct/snapshots/a09a35458c702b33eeacc393d103063234e8bc28/config.json",
+      "resolved_path": "/home/gbk/code/ToM/runs/stage44_linguistic_smoke_20260801/model_slot/hf/hub/models--Qwen--Qwen2.5-7B-Instruct/snapshots/a09a35458c702b33eeacc393d103063234e8bc28/config.json",
+      "sha256": "7463bb0ea78315365e6c6b74de4e73bbcc8359dfb0c5a737584e077d42c0b03c",
+      "size_bytes": 663
+    },
+    {
+      "path": "runs/stage44_linguistic_smoke_20260801/model_slot/hf/hub/models--Qwen--Qwen2.5-7B-Instruct/snapshots/a09a35458c702b33eeacc393d103063234e8bc28/tokenizer.json",
+      "resolved_path": "/home/gbk/code/ToM/runs/stage44_linguistic_smoke_20260801/model_slot/hf/hub/models--Qwen--Qwen2.5-7B-Instruct/snapshots/a09a35458c702b33eeacc393d103063234e8bc28/tokenizer.json",
+      "sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+      "size_bytes": 7031645
+    },
+    {
+      "path": "runs/stage44_linguistic_smoke_20260801/model_slot/hf/hub/models--Qwen--Qwen2.5-7B-Instruct/snapshots/a09a35458c702b33eeacc393d103063234e8bc28/model.safetensors.index.json",
+      "resolved_path": "/home/gbk/code/ToM/runs/stage44_linguistic_smoke_20260801/model_slot/hf/hub/models--Qwen--Qwen2.5-7B-Instruct/snapshots/a09a35458c702b33eeacc393d103063234e8bc28/model.safetensors.index.json",
+      "sha256": "624bf7c47cd12468fdc16e38a47cf4f19e0415b859a223ba3c027eed2f0e1028",
+      "size_bytes": 27752
+    },
+    {
+      "path": "runs/stage44_linguistic_smoke_20260801/model_slot/hf/hub/models--Qwen--Qwen2.5-7B-Instruct/snapshots/a09a35458c702b33eeacc393d103063234e8bc28/model-00001-of-00004.safetensors",
+      "resolved_path": "/home/gbk/code/ToM/runs/stage44_linguistic_smoke_20260801/model_slot/hf/hub/models--Qwen--Qwen2.5-7B-Instruct/snapshots/a09a35458c702b33eeacc393d103063234e8bc28/model-00001-of-00004.safetensors",
+      "sha256": "a1333e6293854747c481288ea83b348226af178dd565c49b6f9495ba1966aba7",
+      "size_bytes": 3945441440
+    },
+    {
+      "path": "runs/stage44_linguistic_smoke_20260801/model_slot/hf/hub/models--Qwen--Qwen2.5-7B-Instruct/snapshots/a09a35458c702b33eeacc393d103063234e8bc28/model-00002-of-00004.safetensors",
+      "resolved_path": "/home/gbk/code/ToM/runs/stage44_linguistic_smoke_20260801/model_slot/hf/hub/models--Qwen--Qwen2.5-7B-Instruct/snapshots/a09a35458c702b33eeacc393d103063234e8bc28/model-00002-of-00004.safetensors",
+      "sha256": "f5d25a2772cb825164a2a2c0fb6d51a87e282abf21e4dd75bc5cfb3cd0ea6185",
+      "size_bytes": 3864726352
+    },
+    {
+      "path": "runs/stage44_linguistic_smoke_20260801/model_slot/hf/hub/models--Qwen--Qwen2.5-7B-Instruct/snapshots/a09a35458c702b33eeacc393d103063234e8bc28/model-00003-of-00004.safetensors",
+      "resolved_path": "/home/gbk/code/ToM/runs/stage44_linguistic_smoke_20260801/model_slot/hf/hub/models--Qwen--Qwen2.5-7B-Instruct/snapshots/a09a35458c702b33eeacc393d103063234e8bc28/model-00003-of-00004.safetensors",
+      "sha256": "8efdec4c1bc12317ae1a38dc42b595ce777738a64deea3fcb8a0a91381bcdfd5",
+      "size_bytes": 3864726424
+    },
+    {
+      "path": "runs/stage44_linguistic_smoke_20260801/model_slot/hf/hub/models--Qwen--Qwen2.5-7B-Instruct/snapshots/a09a35458c702b33eeacc393d103063234e8bc28/model-00004-of-00004.safetensors",
+      "resolved_path": "/home/gbk/code/ToM/runs/stage44_linguistic_smoke_20260801/model_slot/hf/hub/models--Qwen--Qwen2.5-7B-Instruct/snapshots/a09a35458c702b33eeacc393d103063234e8bc28/model-00004-of-00004.safetensors",
+      "sha256": "1a72d403cdf0c1ec3cb7f289f17b394a01e64394c2e9b3c0f94dbce3faf879bd",
+      "size_bytes": 3556377672
+    },
+    {
+      "path": "runs/stage65_llama32_3b_cross_family_20260930/model/config.json",
+      "resolved_path": "/home/gbk/code/ToM/runs/stage65_llama32_3b_cross_family_20260930/model/config.json",
+      "sha256": "39fb36dc5416f445ebc4e71cb71fbcf6727e80a35836d8ba1a1474c318467b7a",
+      "size_bytes": 878
+    },
+    {
+      "path": "runs/stage65_llama32_3b_cross_family_20260930/model/tokenizer.json",
+      "resolved_path": "/home/gbk/code/ToM/runs/stage65_llama32_3b_cross_family_20260930/model/tokenizer.json",
+      "sha256": "79e3e522635f3171300913bb421464a87de6222182a0570b9b2ccba2a964b2b4",
+      "size_bytes": 9085657
+    },
+    {
+      "path": "runs/stage65_llama32_3b_cross_family_20260930/model/model.safetensors.index.json",
+      "resolved_path": "/home/gbk/code/ToM/runs/stage65_llama32_3b_cross_family_20260930/model/model.safetensors.index.json",
+      "sha256": "0a57c30afc07c81610ae7fe013bea3b9d50365f9a8145ae98e8714220f3d7c7c",
+      "size_bytes": 20919
+    },
+    {
+      "path": "runs/stage65_llama32_3b_cross_family_20260930/model/model-00001-of-00002.safetensors",
+      "resolved_path": "/home/gbk/code/ToM/runs/stage65_llama32_3b_cross_family_20260930/model/model-00001-of-00002.safetensors",
+      "sha256": "13cbd6d16e927a0c5bad54102514e6e18b4a47b3a6eb911e39d678d328d19f55",
+      "size_bytes": 4965799096
+    },
+    {
+      "path": "runs/stage65_llama32_3b_cross_family_20260930/model/model-00002-of-00002.safetensors",
+      "resolved_path": "/home/gbk/code/ToM/runs/stage65_llama32_3b_cross_family_20260930/model/model-00002-of-00002.safetensors",
+      "sha256": "7b770216613ac5c34d7c54bdff1fa616bc4e338a9d0b20af6303e48c295ee23c",
+      "size_bytes": 1459729952
+    }
+  ],
+  "captured_at_utc": "2026-10-08T04:31:23.006749+00:00",
+  "command_logs": [
+    {
+      "path": "results/coling2027/reproducibility_lock_20261008/run_commands.md",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/reproducibility_lock_20261008/run_commands.md",
+      "sha256": "946611193b6262a2a419db2aaf6f543e8732f21990e273e10ef3eac02489543b",
+      "size_bytes": 1977
+    }
+  ],
+  "cuda_runtime": {
+    "available": true,
+    "returncode": 0,
+    "stderr": "",
+    "stdout": "12.8\nTrue"
+  },
+  "gpu": {
+    "available": true,
+    "returncode": 0,
+    "stderr": "",
+    "stdout": "NVIDIA GeForce RTX 5060 Ti, GPU-4e8973ff-0278-53f3-2bae-2615d461e441, 595.84, 16311, 12.0"
+  },
+  "packages": {
+    "accelerate": "1.10.1",
+    "bitsandbytes": "0.49.2",
+    "matplotlib": "3.10.7",
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "pytest": "9.0.3",
+    "scipy": "1.16.2",
+    "seaborn": "0.13.2",
+    "torch": "2.8.0",
+    "transformers": "4.57.0"
+  },
+  "platform": {
+    "libc": [
+      "glibc",
+      "2.39"
+    ],
+    "machine": "x86_64",
+    "platform": "Linux-7.0.0-34-generic-x86_64-with-glibc2.39"
+  },
+  "python": {
+    "executable": "/usr/bin/python3",
+    "implementation": "CPython",
+    "version": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]"
+  },
+  "schema_version": 1,
+  "working_directory": "/home/gbk/code/ToM"
+}

@@ -1,0 +1,23 @@
+\section*{Limitations}
+
+The primary studies use synthetic English event schemas and two open-weight
+checkpoints. The prospective factorial covers 144 worlds, three event schemas,
+and twelve disjoint lexical packs, but these remain controlled
+movement-and-information settings rather than independent natural domains.
+Qwen is evaluated in 8-bit precision and Llama in FP16; all contrasts are
+matched within checkpoint, but cross-checkpoint differences cannot be
+attributed to architecture alone.
+
+Token length, candidate identity, answer position, and proposition inventory are
+controlled programmatically. Human judgments have not established that the
+provenance sentences and rewrite variants are equally natural or semantically
+plausible. Candidate-set effects also depend on lexical choice: the aggregate
+composition residual reverses direction in one lexical pack per checkpoint.
+
+Generation is restricted to short location answers over 20 worlds per model and
+does not demonstrate naturalistic open-generation validity. FANToM is
+human-authored external context but does not instantiate the same four-candidate
+estimand. Direct natural-benchmark candidate-set evaluation still requires
+independent human validation of candidate provenance, plausibility, and semantic
+preservation. Finally, the study is behavioral: it does not identify a source
+representation, causal routing mechanism, or human-like ToM.

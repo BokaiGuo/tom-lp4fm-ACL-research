@@ -1,0 +1,28 @@
+{
+  "decision": "stage62_qwen25_3b_scale_replication_partial",
+  "complete": true,
+  "n_score_rows": 2640,
+  "n_unique_stimulus_ids": 2640,
+  "n_parent_groups": 240,
+  "n_independent_worlds": 40,
+  "confirmatory_axes_passed": 1,
+  "confirmatory_axes_required": 2,
+  "confirmatory_directions": {
+    "description_order": 1,
+    "negation_evidential_wording": 1
+  },
+  "descriptive_axis": "coreference_pronoun_ambiguity",
+  "duplicate_stimulus_ids": 0,
+  "prompt_hash_mismatches_vs_7b": 0,
+  "nonfinite_scored_values": 0,
+  "non_single_token_candidate_values": 0,
+  "multiplicity_control": "Holm correction over two directional world sign-flip tests",
+  "input_sha256": {
+    "qwen25_3b_scores": "a3449f36ab23ee6da4e1c0ecebbc6b4fcba72e7e18d6be4f8ad1b95264c281ae",
+    "qwen25_7b_reference": "d297c4ea753c81d759756087a26bb7458ec9b2819369c49860ad4317658ad959",
+    "matrix": "db0a6e1231933bb2d32a7dec7220bd350033fcbb1858021ee0cc0ecf28fc9264",
+    "paired_descriptive": "741f5bbf3eb9cadf5e27990174f73696ccd9c09422abeacb1082258ff27807cc"
+  },
+  "allowed_now": "Report only the independently passed effects as within-Qwen2.5 scale transport.",
+  "forbidden_now": "Do not claim model-family transfer, a causal parameter-count effect, human psycholinguistic universality, or an internal causal source-selection mechanism."
+}

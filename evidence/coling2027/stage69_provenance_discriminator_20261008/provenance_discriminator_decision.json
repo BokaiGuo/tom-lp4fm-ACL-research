@@ -1,0 +1,238 @@
+{
+  "allowed_now": "Retain the general pairwise-versus-multi-candidate gap and report source-provenance amplification as checkpoint-conditional.",
+  "analysis_role": "retrospective_reviewer_discriminator",
+  "bootstrap_resamples": 10000,
+  "complete": true,
+  "cross_model_reviewer_gate_pass": false,
+  "decision": "stage69_agent_provenance_amplification_not_portable",
+  "forbidden_now": "Do not infer an internal source representation, causal routing, human-like theory of mind, or unrestricted model-family generality.",
+  "independent_sampling_unit": "crossed_item_id",
+  "models": [
+    {
+      "agent_conditional_excess_by_context_length": {
+        "1024": 0.01460062448293347,
+        "2048": 0.008013578328717158
+      },
+      "input": "runs/stage69_query_aligned_control_20261001/qwen25_7b_query_aligned_scores.csv",
+      "input_sha256": "256408e3bba3df4022a01dda205914aef959c9c63a93f0ebb93a9e5e33ae0030",
+      "metrics": {
+        "agent_active_conditional": {
+          "ci_high": 0.06552129570648088,
+          "ci_low": 0.039566051920748344,
+          "estimate": 0.05214305214305214,
+          "n_bootstrap_valid": 10000,
+          "n_worlds": 40
+        },
+        "agent_active_joint": {
+          "ci_high": 0.062239583333333334,
+          "ci_low": 0.03801432291666667,
+          "estimate": 0.04973958333333333,
+          "n_bootstrap_valid": 10000,
+          "n_worlds": 40
+        },
+        "agent_conditional_excess": {
+          "ci_high": 0.032402275445440124,
+          "ci_low": -0.0078002720339183824,
+          "estimate": 0.01232004329349462,
+          "n_bootstrap_valid": 10000,
+          "n_worlds": 40
+        },
+        "agent_control_conditional": {
+          "ci_high": 0.055,
+          "ci_low": 0.025999913344887347,
+          "estimate": 0.03982300884955752,
+          "n_bootstrap_valid": 10000,
+          "n_worlds": 40
+        },
+        "agent_control_joint": {
+          "ci_high": 0.016666666666666666,
+          "ci_low": 0.007552083333333333,
+          "estimate": 0.01171875,
+          "n_bootstrap_valid": 10000,
+          "n_worlds": 40
+        },
+        "agent_joint_excess": {
+          "ci_high": 0.0515625,
+          "ci_low": 0.025,
+          "estimate": 0.03802083333333333,
+          "n_bootstrap_valid": 10000,
+          "n_worlds": 40
+        },
+        "agent_margin_gain": {
+          "ci_high": -2.1240795732114934,
+          "ci_low": -3.0170893248319044,
+          "estimate": -2.56929689803704,
+          "n_bootstrap_valid": 10000,
+          "n_worlds": 40
+        },
+        "object_active_conditional": {
+          "ci_high": 0.06366763439886151,
+          "ci_low": 0.027303378719415468,
+          "estimate": 0.04424778761061947,
+          "n_bootstrap_valid": 10000,
+          "n_worlds": 40
+        },
+        "object_active_joint": {
+          "ci_high": 0.018489583333333334,
+          "ci_low": 0.008072916666666667,
+          "estimate": 0.013020833333333334,
+          "n_bootstrap_valid": 10000,
+          "n_worlds": 40
+        },
+        "object_conditional_excess": {
+          "ci_high": 0.0424368075184508,
+          "ci_low": 0.011373108400380465,
+          "estimate": 0.025956769319601176,
+          "n_bootstrap_valid": 10000,
+          "n_worlds": 40
+        },
+        "object_control_conditional": {
+          "ci_high": 0.025285733540676057,
+          "ci_low": 0.012291723572794318,
+          "estimate": 0.018291018291018292,
+          "n_bootstrap_valid": 10000,
+          "n_worlds": 40
+        },
+        "object_control_joint": {
+          "ci_high": 0.02421875,
+          "ci_low": 0.01171875,
+          "estimate": 0.017447916666666667,
+          "n_bootstrap_valid": 10000,
+          "n_worlds": 40
+        },
+        "object_joint_excess": {
+          "ci_high": 0.0015624999999999997,
+          "ci_low": -0.010156250000000002,
+          "estimate": -0.004427083333333333,
+          "n_bootstrap_valid": 10000,
+          "n_worlds": 40
+        },
+        "object_margin_gain": {
+          "ci_high": 6.087544706841292,
+          "ci_low": 5.526762074103463,
+          "estimate": 5.812767219167048,
+          "n_bootstrap_valid": 10000,
+          "n_worlds": 40
+        }
+      },
+      "model": "Qwen2.5-7B-Instruct",
+      "n_matched_pressure_groups": 3840,
+      "n_score_rows": 11520,
+      "n_worlds": 40,
+      "reviewer_gate_pass": false
+    },
+    {
+      "agent_conditional_excess_by_context_length": {
+        "1024": 0.5175585101737838,
+        "2048": 0.6267908216147214
+      },
+      "input": "runs/stage69_query_aligned_control_20261001/llama32_3b_query_aligned_qwen_manifest_scores.csv",
+      "input_sha256": "15d1a3d3dadc19c663e83fc3b40694e3217f46930fa32ab5c5ac80eb454272fc",
+      "metrics": {
+        "agent_active_conditional": {
+          "ci_high": 0.6255897986566523,
+          "ci_low": 0.5304729275964383,
+          "estimate": 0.5760147601476014,
+          "n_bootstrap_valid": 10000,
+          "n_worlds": 40
+        },
+        "agent_active_joint": {
+          "ci_high": 0.4356770833333333,
+          "ci_low": 0.375,
+          "estimate": 0.40651041666666665,
+          "n_bootstrap_valid": 10000,
+          "n_worlds": 40
+        },
+        "agent_conditional_excess": {
+          "ci_high": 0.6197312633347687,
+          "ci_low": 0.5254773998069311,
+          "estimate": 0.5707188099918382,
+          "n_bootstrap_valid": 10000,
+          "n_worlds": 40
+        },
+        "agent_control_conditional": {
+          "ci_high": 0.008571472312133671,
+          "ci_low": 0.0027247956403269754,
+          "estimate": 0.00529595015576324,
+          "n_bootstrap_valid": 10000,
+          "n_worlds": 40
+        },
+        "agent_control_joint": {
+          "ci_high": 0.007291666666666667,
+          "ci_low": 0.00234375,
+          "estimate": 0.004427083333333333,
+          "n_bootstrap_valid": 10000,
+          "n_worlds": 40
+        },
+        "agent_joint_excess": {
+          "ci_high": 0.4315104166666667,
+          "ci_low": 0.3703125,
+          "estimate": 0.4020833333333333,
+          "n_bootstrap_valid": 10000,
+          "n_worlds": 40
+        },
+        "agent_margin_gain": {
+          "ci_high": 6.592927672468747,
+          "ci_low": 5.947753547315176,
+          "estimate": 6.269034127891064,
+          "n_bootstrap_valid": 10000,
+          "n_worlds": 40
+        },
+        "object_active_conditional": {
+          "ci_high": 0.0009475679090334807,
+          "ci_low": 0.0,
+          "estimate": 0.00031152647975077883,
+          "n_bootstrap_valid": 10000,
+          "n_worlds": 40
+        },
+        "object_active_joint": {
+          "ci_high": 0.00078125,
+          "ci_low": 0.0,
+          "estimate": 0.00026041666666666666,
+          "n_bootstrap_valid": 10000,
+          "n_worlds": 40
+        },
+        "object_conditional_excess": {
+          "ci_high": -0.007511042340689016,
+          "ci_low": -0.02289484612487813,
+          "estimate": -0.014448621121725236,
+          "n_bootstrap_valid": 10000,
+          "n_worlds": 40
+        },
+        "object_control_conditional": {
+          "ci_high": 0.023128223984953428,
+          "ci_low": 0.00786762384790117,
+          "estimate": 0.014760147601476014,
+          "n_bootstrap_valid": 10000,
+          "n_worlds": 40
+        },
+        "object_control_joint": {
+          "ci_high": 0.016145833333333335,
+          "ci_low": 0.00546875,
+          "estimate": 0.010416666666666666,
+          "n_bootstrap_valid": 10000,
+          "n_worlds": 40
+        },
+        "object_joint_excess": {
+          "ci_high": -0.005208333333333333,
+          "ci_low": -0.016145833333333335,
+          "estimate": -0.010156249999999999,
+          "n_bootstrap_valid": 10000,
+          "n_worlds": 40
+        },
+        "object_margin_gain": {
+          "ci_high": -1.9550334337415793,
+          "ci_low": -2.260390467069423,
+          "estimate": -2.105714285622041,
+          "n_bootstrap_valid": 10000,
+          "n_worlds": 40
+        }
+      },
+      "model": "Llama-3.2-3B-Instruct",
+      "n_matched_pressure_groups": 3840,
+      "n_score_rows": 11520,
+      "n_worlds": 40,
+      "reviewer_gate_pass": true
+    }
+  ]
+}

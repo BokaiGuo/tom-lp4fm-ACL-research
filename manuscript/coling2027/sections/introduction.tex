@@ -1,0 +1,71 @@
+\section{Introduction}
+
+Many Theory-of-Mind (ToM) evaluations reduce a false-belief item to one
+relation: does the model prefer the queried agent's belief to reality? This is a
+useful comparison, but it is not a complete decision. If the story also licenses
+an answer associated with another agent or another mentioned location, the
+queried belief may beat reality while losing to that omitted alternative. A
+pairwise score then certifies one edge in the model's preference relation, not
+the answer that would win under a richer candidate set.
+
+This distinction is easy to state and easy to overinterpret. Adding candidates
+mechanically makes top-one correctness more demanding. A scientifically useful
+audit must therefore reveal structured failures rather than merely lower
+accuracy. It should identify which omitted candidate wins, test whether that
+competition changes under meaning-preserving linguistic rewrites, and separate
+candidate provenance from a portable account of model behavior. Existing work
+has shown that average ToM performance can conceal
+cross-question inconsistency and brittle behavior
+\citep{kim-etal-2023-fantom,ullman2023trivial,shapira2024cleverhans}. Behavioral
+test suites and contrast sets likewise argue for controlled diagnostics beyond
+one aggregate score \citep{ribeiro-etal-2020-beyond,gardner-etal-2020-evaluating}.
+The unresolved issue here is narrower: what does a pairwise belief--reality
+judgment identify about the model's full candidate-set decision?
+
+We study this issue as \emph{candidate-set identifiability}. In a controlled
+four-candidate audit, pairwise correctness requires the queried belief to beat
+reality, while full-set correctness requires it to beat every semantically
+licensed alternative. The difference exposes answers that are pairwise-correct
+but full-set-wrong. Earlier controlled profiles establish that this omission can
+survive label, query, sequence-length, margin, and world-concentration controls.
+The central question is whether the same phenomenon appears in new event
+structures and how it changes when the underlying world and candidate strings
+are fixed but their linguistic realization changes.
+
+We therefore construct a prospective 144-world factorial with three previously
+unused event schemas and twelve disjoint lexical packs. Each world is crossed
+with three focal-candidate provenance assignments, belief-first versus
+event-first descriptions, explicit names versus controlled pronouns, and all
+four answer rotations. Candidate identities and token lengths remain fixed
+within each matched block. The analyses are hierarchical: candidate-set
+identifiability is the evaluation object, typed source arbitration describes
+the omitted competition, language rewriting supplies the intervention, and
+metric-indexed composition tests departure from additivity.
+
+The result is a sharper boundary than the earlier provenance account. Hidden
+failure appears in both named checkpoints but differs by more than an order of
+magnitude. A controlled-pronoun rewrite reduces vulnerability in Llama and
+increases it in Qwen; event-first descriptions decrease vulnerability in both,
+opposite to the preregistered direction. The new schemas also fail to confirm
+the earlier Qwen-positive focal-versus-belief provenance prediction. Thus
+candidate-set underidentification replicates, while the direction and score
+carrier of rewrite and provenance effects do not form a portable law.
+
+Our contributions are threefold:
+
+\begin{enumerate}
+    \item We formalize candidate-set identifiability and audit vulnerability,
+    then independently quantify pairwise-correct/full-set-wrong behavior across
+    144 new worlds with world-level uncertainty.
+    \item We use a fully crossed rewrite design to show that description order
+    and reference form can substantially change full-set vulnerability, with
+    directions that differ by checkpoint and reject a universal linguistic
+    heuristic.
+    \item We organize typed source arbitration, language rewriting, and
+    metric-indexed composition as subordinate analyses of the same evaluation
+    object, while showing that none supports a portable behavioral law.
+\end{enumerate}
+
+The claims are behavioral. Candidate provenance is assigned by the experimenter;
+it does not imply an internal source representation, causal routing mechanism,
+or human-like ToM.

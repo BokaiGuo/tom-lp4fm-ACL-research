@@ -1,0 +1,20 @@
+{
+  "decision": "stage59_two_checkpoint_linguistic_matrix_partial_local_assets",
+  "complete": false,
+  "models": [
+    "Qwen2.5-7B-Instruct",
+    "Qwen2.5-7B Base"
+  ],
+  "missing_checkpoint": "Qwen3-8B weights absent locally",
+  "axes": [
+    "description_order",
+    "coreference_pronoun_ambiguity",
+    "negation_evidential_wording"
+  ],
+  "confirmatory_axes_passed_by_model": {
+    "Qwen2.5-7B-Instruct": 3,
+    "Qwen2.5-7B Base": 1
+  },
+  "allowed_now": "Report the focal-versus-base typed-arbitration comparison as a partial local-asset result.",
+  "forbidden_now": "Three Qwen checkpoints do not establish broad model-family generality; the Llama typed-axis matrix was not run because its cleaned model copy is unavailable."
+}

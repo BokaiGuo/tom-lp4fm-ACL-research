@@ -1,0 +1,37 @@
+{
+  "decision": "stage71_deepseek_multitoken_measurement_gap_validated",
+  "complete": true,
+  "primary_gap_pass": true,
+  "structural_checks": {
+    "manifest_rows": 720,
+    "score_rows": 720,
+    "unique_manifest_ids": 720,
+    "unique_score_ids": 720,
+    "score_ids_match_manifest": true,
+    "n_worlds": 20,
+    "n_parent_groups": 120,
+    "finite_score_rows": 720,
+    "exact_prompt_match_rows": 720,
+    "exact_context_length_rows": 720,
+    "distinct_candidate_rows": 720,
+    "two_token_candidate_rows": 720,
+    "sequence_score_type_rows": 720,
+    "model_identity_rows": 720
+  },
+  "n_rows": 720,
+  "n_worlds": 20,
+  "n_parent_groups": 120,
+  "score_type": "summed_autoregressive_logprob",
+  "primary_inference": "95% world-bootstrap CI lower bound above zero",
+  "input_sha256": {
+    "runs/stage71_deepseek_multitoken_20261001/manifest.jsonl": "9f84b36e66b167819fd8d8ed572d154cd559dec2bbbd39b6b09431ec2647baf4",
+    "results/coling2027/stage71_deepseek_multitoken_20261001/manifest_decision.json": "5769825edbdebf69618804020198afc74f1e393cd8d426f62e0fda619f2484d7",
+    "runs/stage71_deepseek_multitoken_20261001/deepseek_r1_distill_qwen_7b_multitoken_scores.csv": "54c3edde47e8fb8698fed13fb3abcbd0146d769fc2c7b7e0c5176fa9e543eb5f"
+  },
+  "output_sha256": {
+    "stage71_source_summary.csv": "87fde60e2dbb0e1c8457dbc84cb6b6bfb3f5d8a09f30736657846a4531e9b605",
+    "stage71_topology_diagnostic.csv": "67e2ecf5a69e19604deedf972d4667130131cb7b0733c14486efd9faa2184116"
+  },
+  "allowed_now": "If the primary gate passes, report that typed wrong-source capture survives this fixed complete two-token interface in the named DeepSeek checkpoint.",
+  "forbidden_now": "Do not claim independent-family transport, arbitrary-vocabulary invariance, natural-language prevalence, internal causal source selection, or a causal effect of distillation or instruction tuning."
+}

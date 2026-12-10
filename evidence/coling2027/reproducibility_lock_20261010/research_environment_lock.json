@@ -1,0 +1,519 @@
+{
+  "artifacts": [
+    {
+      "path": "results/coling2027/candidate_set_program_20261008/frozen_model_panel.json",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/candidate_set_program_20261008/frozen_model_panel.json",
+      "sha256": "72ab3437c237254c30617bcc6037ec6aceffc15c13afd5e2436e8c1ea69513c5",
+      "size_bytes": 17872
+    },
+    {
+      "path": "runs/coling2027_fresh_bridge_replication_20261009/qwen25_7b_location_only_bridge_merged.csv",
+      "resolved_path": "/home/gbk/code/ToM/runs/coling2027_fresh_bridge_replication_20261009/qwen25_7b_location_only_bridge_merged.csv",
+      "sha256": "1d73e642029addbf6d0b9f15f330036b06b69b61046412f966e0620ab7f988e6",
+      "size_bytes": 15546808
+    },
+    {
+      "path": "runs/coling2027_fresh_bridge_replication_20261009/qwen25_7b_location_only_max16_bridge_merged.csv",
+      "resolved_path": "/home/gbk/code/ToM/runs/coling2027_fresh_bridge_replication_20261009/qwen25_7b_location_only_max16_bridge_merged.csv",
+      "sha256": "95b6212a25441bc4f0ff09382c22140c3514adfc477359f7a7a967dfb85ed9ae",
+      "size_bytes": 15673925
+    },
+    {
+      "path": "runs/coling2027_fresh_bridge_replication_20261009/qwen25_7b_location_only_beam4_full12g_generations.csv",
+      "resolved_path": "/home/gbk/code/ToM/runs/coling2027_fresh_bridge_replication_20261009/qwen25_7b_location_only_beam4_full12g_generations.csv",
+      "sha256": "c2213d122912b7dcb80da6e8781e287ceee85f0d7d5f1916af725861155cdc90",
+      "size_bytes": 15546452
+    },
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/qwen_location_only_beam4_vs_greedy_comparison.json",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/qwen_location_only_beam4_vs_greedy_comparison.json",
+      "sha256": "8d219d0dafb1bd2f3e49d4048ca54f03edf86ecd26b5455e858b453e011288e2",
+      "size_bytes": 3384
+    },
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/negative_result_repair_diagnosis_beam4.json",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/negative_result_repair_diagnosis_beam4.json",
+      "sha256": "86bcafd48349b5732916d95b6e6aba5a103c1f643ab1c8e853c8f8201e74cf95",
+      "size_bytes": 1657
+    },
+    {
+      "path": "runs/coling2027_fresh_bridge_replication_20261009/qwen25_7b_query_aligned_stage69_20world_scores.csv",
+      "resolved_path": "/home/gbk/code/ToM/runs/coling2027_fresh_bridge_replication_20261009/qwen25_7b_query_aligned_stage69_20world_scores.csv",
+      "sha256": "b3faec83d28e4290c3b0bf12b6958848e7b1bb2f532ca9886d2d8f9ceaaf250b",
+      "size_bytes": 8676443
+    },
+    {
+      "path": "runs/coling2027_fresh_bridge_replication_20261009/qwen25_7b_query_aligned_stage69_20world_generations.csv",
+      "resolved_path": "/home/gbk/code/ToM/runs/coling2027_fresh_bridge_replication_20261009/qwen25_7b_query_aligned_stage69_20world_generations.csv",
+      "sha256": "a45030ff7c05991f606d7d3b7a7b68ea66d2f18ce9de0f6124241e767877d628",
+      "size_bytes": 8994880
+    },
+    {
+      "path": "runs/coling2027_fresh_bridge_replication_20261009/qwen25_7b_query_aligned_stage69_20world_manifest.jsonl",
+      "resolved_path": "/home/gbk/code/ToM/runs/coling2027_fresh_bridge_replication_20261009/qwen25_7b_query_aligned_stage69_20world_manifest.jsonl",
+      "sha256": "2acd5eae2fdbb9e056450c30d0bba0a51642bad79bd153f9bef7a0a8b797dc6b",
+      "size_bytes": 15870542
+    },
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/qwen_query_aligned_subset_decision.json",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/qwen_query_aligned_subset_decision.json",
+      "sha256": "c1300bad285a5d8f7a59d6fc5814d87fa6ffaa9a5a33c432d2726efea1d5c744",
+      "size_bytes": 4395
+    },
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/qwen_query_aligned_stage69_20world_analysis.json",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/qwen_query_aligned_stage69_20world_analysis.json",
+      "sha256": "1ee21f22d6b8fe3a652fd0a8e4a59a313823fcc672fa389cbe7b122993416626",
+      "size_bytes": 4809
+    },
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/qwen_query_aligned_stage69_20world_interface_strata.json",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/qwen_query_aligned_stage69_20world_interface_strata.json",
+      "sha256": "96746cbae3cdfb83f32eea86df1e13947f935a5c8749eed33f0a39b3fc403d61",
+      "size_bytes": 2514
+    },
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/query_aligned_generation_repair_diagnosis.json",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/query_aligned_generation_repair_diagnosis.json",
+      "sha256": "bc3212f8cb8aeaaa848f751243354e7b06fdb05f6497b0385a8ee1862b32378d",
+      "size_bytes": 1384
+    },
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/qwen_query_aligned_complete_scoring_status.json",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/qwen_query_aligned_complete_scoring_status.json",
+      "sha256": "fe26f51099619d71493ea8ffb67728cd8d2a24e53227a45116a9f6d3f6509c59",
+      "size_bytes": 993
+    },
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/qwen_query_aligned_stage69_20world_complete_analysis.json",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/qwen_query_aligned_stage69_20world_complete_analysis.json",
+      "sha256": "1630ad2206b881bdc329a3f35156a4c092f83000ad43767d2a7a9e18d1062247",
+      "size_bytes": 4793
+    },
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/qwen_query_aligned_stage69_20world_complete_interface_strata.json",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/qwen_query_aligned_stage69_20world_complete_interface_strata.json",
+      "sha256": "bdc7c2a86411c1c6da27407234454e509071d76ecd4fc8249bd4e64e1a2a5253",
+      "size_bytes": 2503
+    },
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/generation_negative_result_repair_diagnosis_complete.json",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/generation_negative_result_repair_diagnosis_complete.json",
+      "sha256": "db8588758092397f02accbe255b5533ff14d07f63376bed4b30bed3bbadf6a83",
+      "size_bytes": 7806
+    },
+    {
+      "path": "runs/coling2027_fresh_bridge_replication_20261009/qwen25_7b_query_aligned_stage69_20world_complete_scores.csv",
+      "resolved_path": "/home/gbk/code/ToM/runs/coling2027_fresh_bridge_replication_20261009/qwen25_7b_query_aligned_stage69_20world_complete_scores.csv",
+      "sha256": "0bd5bf017418629170c0eac9feedea3af212c440e2bab4a3ff82376f6895e109",
+      "size_bytes": 15093107
+    },
+    {
+      "path": "runs/coling2027_fresh_bridge_replication_20261009/qwen25_7b_query_aligned_stage69_20world_complete_merged.csv",
+      "resolved_path": "/home/gbk/code/ToM/runs/coling2027_fresh_bridge_replication_20261009/qwen25_7b_query_aligned_stage69_20world_complete_merged.csv",
+      "sha256": "7355062af9b8f821d5448fca4258d58a30a6c4c64efd6270cc8b46ea0dac2821",
+      "size_bytes": 15682743
+    },
+    {
+      "path": "docs/research/coling2027_generation_negative_result_repair_20261010.md",
+      "resolved_path": "/home/gbk/code/ToM/docs/research/coling2027_generation_negative_result_repair_20261010.md",
+      "sha256": "c4541f75c4a19df22c92d3496002387c8a132cc0fd1f30d884e6a8b007d7a561",
+      "size_bytes": 3346
+    },
+    {
+      "path": "docs/research/coling2027_query_aligned_generation_repair_20261010.md",
+      "resolved_path": "/home/gbk/code/ToM/docs/research/coling2027_query_aligned_generation_repair_20261010.md",
+      "sha256": "4a2ca7c8347549f5884590c29b07724207a096af122ed047a3f2b6ac736bbb2f",
+      "size_bytes": 4545
+    },
+    {
+      "path": "docs/research/coling2027_negative_result_repair_addendum_20261010.md",
+      "resolved_path": "/home/gbk/code/ToM/docs/research/coling2027_negative_result_repair_addendum_20261010.md",
+      "sha256": "9616f800d6737ff495c332c6f87776ffa193291f2ef8813ca1eaeca53bad6669",
+      "size_bytes": 2971
+    },
+    {
+      "path": "docs/research/coling2027_cross_model_negative_result_diagnosis_20261010.md",
+      "resolved_path": "/home/gbk/code/ToM/docs/research/coling2027_cross_model_negative_result_diagnosis_20261010.md",
+      "sha256": "fc9b217f2d23cf8893595243bb40c020ff773498f6d9d959bb734ceb548c2182",
+      "size_bytes": 3407
+    },
+    {
+      "path": "docs/research/coling2027_query_aligned_remaining_negative_diagnosis_20261010.md",
+      "resolved_path": "/home/gbk/code/ToM/docs/research/coling2027_query_aligned_remaining_negative_diagnosis_20261010.md",
+      "sha256": "b722a9cc9181d4fd6ba3b1010f1f6961ffd279c43b4a9c2c6f2bb7adfd09531f",
+      "size_bytes": 2639
+    },
+    {
+      "path": "scripts/build_generation_negative_result_repair_diagnosis.py",
+      "resolved_path": "/home/gbk/code/ToM/scripts/build_generation_negative_result_repair_diagnosis.py",
+      "sha256": "25a09b6c88d79f20b93e5082932f90d635309ea00dba683de991829faa5e2cef",
+      "size_bytes": 6623
+    },
+    {
+      "path": "scripts/analyze_generation_interface_strata.py",
+      "resolved_path": "/home/gbk/code/ToM/scripts/analyze_generation_interface_strata.py",
+      "sha256": "89c2045c144ebb210a6a288255e821e21e26d8a61106b121d6c3b8c1f2f734fa",
+      "size_bytes": 5700
+    },
+    {
+      "path": "scripts/compare_generation_decoding.py",
+      "resolved_path": "/home/gbk/code/ToM/scripts/compare_generation_decoding.py",
+      "sha256": "31948efd3fe279d4c3e749776319313a4e9c75710e9086fbdf030f8b91a210bf",
+      "size_bytes": 2922
+    },
+    {
+      "path": "scripts/build_query_aligned_generation_subset.py",
+      "resolved_path": "/home/gbk/code/ToM/scripts/build_query_aligned_generation_subset.py",
+      "sha256": "da5063704cc74f9a4a834705a561ef3c3c13294a196bc61946c140d65efa68a6",
+      "size_bytes": 3494
+    },
+    {
+      "path": "scripts/score_sequence_logprobs.py",
+      "resolved_path": "/home/gbk/code/ToM/scripts/score_sequence_logprobs.py",
+      "sha256": "588971e0d944b0b90b1bfe26745db59c7bf7089f2910648b89a8e940fcfbc365",
+      "size_bytes": 6973
+    },
+    {
+      "path": "scripts/compare_generation_interface_variants.py",
+      "resolved_path": "/home/gbk/code/ToM/scripts/compare_generation_interface_variants.py",
+      "sha256": "2c13176f745f140b9fc503a4943fa7c52fa88840a5ab693b9e9d5ac5a37b5a48",
+      "size_bytes": 5813
+    },
+    {
+      "path": "scripts/analyze_query_aligned_generation_mechanism.py",
+      "resolved_path": "/home/gbk/code/ToM/scripts/analyze_query_aligned_generation_mechanism.py",
+      "sha256": "007cc1fb80db92802b7977c0a5fef15a4e2a41033c7ee1966d7fe3d2defff4a2",
+      "size_bytes": 5319
+    },
+    {
+      "path": "scripts/analyze_explicit_target_smoke.py",
+      "resolved_path": "/home/gbk/code/ToM/scripts/analyze_explicit_target_smoke.py",
+      "sha256": "b0cb0689e1bd576873c5e26b3d07a9f58179d30b0f2221613b807aa6a44cd92f",
+      "size_bytes": 4449
+    },
+    {
+      "path": "scripts/analyze_qwen_language_factor_negative.py",
+      "resolved_path": "/home/gbk/code/ToM/scripts/analyze_qwen_language_factor_negative.py",
+      "sha256": "59ac09ff694e289b9cd56fd425d3d788a5aa62948d91f31270cadee551de3c56",
+      "size_bytes": 3542
+    },
+    {
+      "path": "scripts/run_typed_generation_bridge.py",
+      "resolved_path": "/home/gbk/code/ToM/scripts/run_typed_generation_bridge.py",
+      "sha256": "76e6bbeacea78ab3b21f4aed24f7a6fc734c3d292e230a4e02f30c3f6dea7e26",
+      "size_bytes": 15495
+    },
+    {
+      "path": "runs/coling2027_fresh_bridge_replication_20261009/llama32_3b_query_aligned_stage69_20world_scores.csv",
+      "resolved_path": "/home/gbk/code/ToM/runs/coling2027_fresh_bridge_replication_20261009/llama32_3b_query_aligned_stage69_20world_scores.csv",
+      "sha256": "6ac6dfe7fb2ba603bdf0de0c420b042b0e0bc110bea84636f885caaf8377a583",
+      "size_bytes": 8611617
+    },
+    {
+      "path": "runs/coling2027_fresh_bridge_replication_20261009/llama32_3b_query_aligned_stage69_20world_manifest.jsonl",
+      "resolved_path": "/home/gbk/code/ToM/runs/coling2027_fresh_bridge_replication_20261009/llama32_3b_query_aligned_stage69_20world_manifest.jsonl",
+      "sha256": "d3efb7f04107ce2bc0003bc654ad808239cabab145e3b0dda5d76175ddccba96",
+      "size_bytes": 15870542
+    },
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/llama_query_aligned_subset_decision.json",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/llama_query_aligned_subset_decision.json",
+      "sha256": "89548a4341139da27ec6dcea5323c4388e6cb2a996ed14fbf5d1f76ba5049e40",
+      "size_bytes": 4398
+    },
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/generation_interface_variant_diagnosis.json",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/generation_interface_variant_diagnosis.json",
+      "sha256": "320c7e0c7572713172113a60cf42d4862dda958ebb7738e51f3df9e6667c2b6c",
+      "size_bytes": 7197
+    },
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/mistral_max16_interface_diagnosis.json",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/mistral_max16_interface_diagnosis.json",
+      "sha256": "978858ca37498964fbda60ee38b392e9780275d8a20e0230a0854a687c0f324f",
+      "size_bytes": 1974
+    },
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/llama_query_aligned_generation_status.json",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/llama_query_aligned_generation_status.json",
+      "sha256": "e9f2a44b80ddb62f58ae00f88fa74254df86b394a2f52fbec63ae97f69111238",
+      "size_bytes": 695
+    },
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/qwen_query_aligned_generation_mechanism_diagnosis.json",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/qwen_query_aligned_generation_mechanism_diagnosis.json",
+      "sha256": "28353f3f208a47809a3ae9a63475ba2cc680da0702956682405185805ad2808d",
+      "size_bytes": 3314
+    },
+    {
+      "path": "runs/coling2027_fresh_bridge_replication_20261009/qwen_query_source_explicit_cpu_8_smoke.csv",
+      "resolved_path": "/home/gbk/code/ToM/runs/coling2027_fresh_bridge_replication_20261009/qwen_query_source_explicit_cpu_8_smoke.csv",
+      "sha256": "8e4c8e8234025040bf5edac8b8f9ceb2561e539ba2c434de8e0e36e3c7fa4a9e",
+      "size_bytes": 21699
+    },
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/qwen_query_source_explicit_cpu_8_smoke_analysis.json",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/qwen_query_source_explicit_cpu_8_smoke_analysis.json",
+      "sha256": "4f7f96dc09ac62c9c818c9c25c0d08bcc5eb1fe35e869d98038b81f7ef944be8",
+      "size_bytes": 1289
+    },
+    {
+      "path": "docs/research/coling2027_query_source_explicit_smoke_20261010.md",
+      "resolved_path": "/home/gbk/code/ToM/docs/research/coling2027_query_source_explicit_smoke_20261010.md",
+      "sha256": "df41fc597d5e8d6d12c0aea3a394c46c480919f5035ddd50ac7826a1c7b515a0",
+      "size_bytes": 2087
+    },
+    {
+      "path": "docs/research/coling2027_qwen_language_factor_negative_diagnosis_20261010.md",
+      "resolved_path": "/home/gbk/code/ToM/docs/research/coling2027_qwen_language_factor_negative_diagnosis_20261010.md",
+      "sha256": "473924cbf5d4ac2481137a068f86cfdfb7fc03897803a9d347beac59fb262861",
+      "size_bytes": 2003
+    },
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/qwen_complete_language_factor_negative_diagnosis.json",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/qwen_complete_language_factor_negative_diagnosis.json",
+      "sha256": "4e5683d33eb910745df8dcb1e61b765fcc3aeb9c6539f2a7865b9c01de790550",
+      "size_bytes": 6512
+    },
+    {
+      "path": "scripts/merge_generation_variant_with_scores.py",
+      "resolved_path": "/home/gbk/code/ToM/scripts/merge_generation_variant_with_scores.py",
+      "sha256": "1a0571f9d104e8d428abe014a9cc995e126fa180ee5ffca1139b56ea3fe7a55b",
+      "size_bytes": 1943
+    },
+    {
+      "path": "runs/coling2027_fresh_bridge_replication_20261009/qwen25_7b_query_aligned_stage69_20world_explicit_target_generations.csv",
+      "resolved_path": "/home/gbk/code/ToM/runs/coling2027_fresh_bridge_replication_20261009/qwen25_7b_query_aligned_stage69_20world_explicit_target_generations.csv",
+      "sha256": "b0e01c7cb4e0c4ddcf5d175a0f98e697980c072bb4cbe59a5c091d2eeeba7f06",
+      "size_bytes": 9066349
+    },
+    {
+      "path": "runs/coling2027_fresh_bridge_replication_20261009/qwen25_7b_query_aligned_stage69_20world_complete_explicit_target_merged.csv",
+      "resolved_path": "/home/gbk/code/ToM/runs/coling2027_fresh_bridge_replication_20261009/qwen25_7b_query_aligned_stage69_20world_complete_explicit_target_merged.csv",
+      "sha256": "41614b2a63cf2f932e3061325b9d7720ad3e410c0e6355e6924926ed9826439e",
+      "size_bytes": 15754212
+    },
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/qwen_query_source_explicit_interface_diagnosis.json",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/qwen_query_source_explicit_interface_diagnosis.json",
+      "sha256": "6fea9e250c99dc4ce0f848ed8d940e25c6f45e41cf0d901403798f910f4056f3",
+      "size_bytes": 2169
+    },
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/qwen_query_source_explicit_language_factor_diagnosis.json",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/qwen_query_source_explicit_language_factor_diagnosis.json",
+      "sha256": "b2836cd23a8b0a6c958acec61093bba237090f1121ef072afb58b189a3f7b832",
+      "size_bytes": 7008
+    },
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/qwen_query_source_explicit_complete_topology_diagnosis.json",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/qwen_query_source_explicit_complete_topology_diagnosis.json",
+      "sha256": "8a78ab7d1f01a4b3865ce5165d00921cfec0daaf4756855a9c129a0f820ebac0",
+      "size_bytes": 3407
+    },
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/qwen_query_source_explicit_complete_language_factor_diagnosis.json",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/qwen_query_source_explicit_complete_language_factor_diagnosis.json",
+      "sha256": "cf92a45e9ba118f587c66f54dec17c85e82d9c196dd7166070d7d26bed310758",
+      "size_bytes": 6996
+    },
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/qwen_query_source_explicit_complete_bridge_analysis.json",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/qwen_query_source_explicit_complete_bridge_analysis.json",
+      "sha256": "cfab7f5e116ffce742a59e16b3bd2d17cdc4d0a88ae2b5462c861ea1106526dc",
+      "size_bytes": 4900
+    },
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/qwen_query_source_explicit_complete_interface_diagnosis.json",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/qwen_query_source_explicit_complete_interface_diagnosis.json",
+      "sha256": "fe9fcbb5258770e7b972b394a4eec1d50242fed759cd38a89c0cf1b8d0dc2d5e",
+      "size_bytes": 2191
+    },
+    {
+      "path": "docs/research/coling2027_query_source_explicit_gpu_replay_20261010.md",
+      "resolved_path": "/home/gbk/code/ToM/docs/research/coling2027_query_source_explicit_gpu_replay_20261010.md",
+      "sha256": "47ab9a7f3c6937405b63eeed00378533142ee02ceba9e345185dea086d9384cd",
+      "size_bytes": 2271
+    },
+    {
+      "path": "scripts/analyze_typed_generation_bridge.py",
+      "resolved_path": "/home/gbk/code/ToM/scripts/analyze_typed_generation_bridge.py",
+      "sha256": "4c60bd0222c4a14761533276032db8e6ea7804a4237d4fa0a4ed38400e283c91",
+      "size_bytes": 12276
+    },
+    {
+      "path": "scripts/analyze_typed_generation_repair.py",
+      "resolved_path": "/home/gbk/code/ToM/scripts/analyze_typed_generation_repair.py",
+      "sha256": "47109beb50ff5e9b03ba77c2a8a8e21235f27a3df09bc38b9e4913cd293ca497",
+      "size_bytes": 3106
+    },
+    {
+      "path": "runs/coling2027_fresh_bridge_replication_20261009/qwen25_7b_query_aligned_stage69_20world_typed_choices_target_generations.csv",
+      "resolved_path": "/home/gbk/code/ToM/runs/coling2027_fresh_bridge_replication_20261009/qwen25_7b_query_aligned_stage69_20world_typed_choices_target_generations.csv",
+      "sha256": "54f4e1f18b859a64c793d2a3dddb65f484a6fdbd578b9bb8276f26c6876cdeb3",
+      "size_bytes": 9159751
+    },
+    {
+      "path": "runs/coling2027_fresh_bridge_replication_20261009/qwen25_7b_query_aligned_stage69_20world_typed_choices_target_generations_v2.csv",
+      "resolved_path": "/home/gbk/code/ToM/runs/coling2027_fresh_bridge_replication_20261009/qwen25_7b_query_aligned_stage69_20world_typed_choices_target_generations_v2.csv",
+      "sha256": "ca61cf0df7a09e81275b39f514de8a7a83479ff383f3106e5a6615c3c0d8da1b",
+      "size_bytes": 9159753
+    },
+    {
+      "path": "runs/coling2027_fresh_bridge_replication_20261009/qwen25_7b_query_aligned_stage69_20world_complete_typed_choices_target_v2_merged.csv",
+      "resolved_path": "/home/gbk/code/ToM/runs/coling2027_fresh_bridge_replication_20261009/qwen25_7b_query_aligned_stage69_20world_complete_typed_choices_target_v2_merged.csv",
+      "sha256": "7a53fd06c286db82e3c2ff0f893d0ba0c141edde5f9749b40552055e52cedc31",
+      "size_bytes": 15847616
+    },
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/qwen_typed_choices_target_v2_repair_verdict.json",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/qwen_typed_choices_target_v2_repair_verdict.json",
+      "sha256": "3d752d100c5aca92726e0ef7f72c3fad57a9c169a1e3f04e2e25ea7d638a640a",
+      "size_bytes": 1857
+    },
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/qwen_typed_choices_target_v2_mechanism.json",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/qwen_typed_choices_target_v2_mechanism.json",
+      "sha256": "de22bc5914f6601da304f8a73430d26ef490d8090e9caaf406e2e13d4e5feea3",
+      "size_bytes": 3226
+    },
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/qwen_typed_choices_target_v2_bridge_analysis.json",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/qwen_typed_choices_target_v2_bridge_analysis.json",
+      "sha256": "cd543fe7f932ad5a13046863edfd1fa4a63055437634b934cbc60631947b7457",
+      "size_bytes": 4492
+    },
+    {
+      "path": "docs/research/coling2027_typed_choice_interface_repair_20261010.md",
+      "resolved_path": "/home/gbk/code/ToM/docs/research/coling2027_typed_choice_interface_repair_20261010.md",
+      "sha256": "c2ce31db1490d3e14386c1024ac9cf97d968043cb947a8ef6ec4c8023428532c",
+      "size_bytes": 3513
+    },
+    {
+      "path": "docs/research/coling2027_typed_choice_gpu_preflight_20261010.md",
+      "resolved_path": "/home/gbk/code/ToM/docs/research/coling2027_typed_choice_gpu_preflight_20261010.md",
+      "sha256": "1aae98cfc00f717afb77fd5572e899c4d60e9218cdbfc942c38b4b9863c14ad4",
+      "size_bytes": 564
+    },
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/qwen_typed_choice_interface_factor_probe_20261010.json",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/qwen_typed_choice_interface_factor_probe_20261010.json",
+      "sha256": "a755b793a95370618f1b32e0cc14e62456b760d1221cbd3689257c817dc8cefb",
+      "size_bytes": 3400
+    },
+    {
+      "path": "runs/coling2027_fresh_bridge_replication_20261009/qwen_typed_neutral_probe_generations_20261010.csv",
+      "resolved_path": "/home/gbk/code/ToM/runs/coling2027_fresh_bridge_replication_20261009/qwen_typed_neutral_probe_generations_20261010.csv",
+      "sha256": "5b6fb3995610f35c1647c14075caa329199ac973f4cec9ab30f8cc000aed8253",
+      "size_bytes": 1489485
+    },
+    {
+      "path": "runs/coling2027_fresh_bridge_replication_20261009/qwen_typed_fixed_probe_generations_20261010.csv",
+      "resolved_path": "/home/gbk/code/ToM/runs/coling2027_fresh_bridge_replication_20261009/qwen_typed_fixed_probe_generations_20261010.csv",
+      "sha256": "c54a1d835eee5e43a1061344553690502e0d0e99c54ef82a6223c98afa3ef52d",
+      "size_bytes": 1488498
+    },
+    {
+      "path": "runs/coling2027_fresh_bridge_replication_20261009/qwen_typed_epistemic_probe_generations_20261010.csv",
+      "resolved_path": "/home/gbk/code/ToM/runs/coling2027_fresh_bridge_replication_20261009/qwen_typed_epistemic_probe_generations_20261010.csv",
+      "sha256": "ec2b717f1b763aa0d035789ce0802b2268829787cde21dc2ff286b9c9d66dfd1",
+      "size_bytes": 1498448
+    }
+  ],
+  "captured_at_utc": "2026-10-10T08:05:52.026886+00:00",
+  "command_logs": [
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/qwen_beam4_repair_command_20261010.md",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/qwen_beam4_repair_command_20261010.md",
+      "sha256": "e781d4ff6bb872bca4dd83032d6ad0f1d90b69849ca2473ec37bb945b06194af",
+      "size_bytes": 1034
+    },
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/qwen_query_aligned_repair_command_20261010.md",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/qwen_query_aligned_repair_command_20261010.md",
+      "sha256": "ab0384b4735864c5fda1bcc9b0a6302f2b89c5f2f50d6ef46efd75a5546087ec",
+      "size_bytes": 1294
+    },
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/qwen_query_aligned_complete_repair_command_20261010.md",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/qwen_query_aligned_complete_repair_command_20261010.md",
+      "sha256": "f324d51d51d17591ad98a36fdc4830f978b9ed30340fcbed4a804423ee2c45d7",
+      "size_bytes": 2241
+    },
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/qwen_query_source_explicit_repair_command_20261010.md",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/qwen_query_source_explicit_repair_command_20261010.md",
+      "sha256": "45ae51cb6cbd5b9ddeaa2eb9ac0c0366c93e8e07f560aaac761f904bc074fd5f",
+      "size_bytes": 1411
+    },
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/qwen_query_source_explicit_cpu_smoke_command_20261010.md",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/qwen_query_source_explicit_cpu_smoke_command_20261010.md",
+      "sha256": "19c99f77dba8f0087676fa1c940f11429dc97f5e9f3dabbeb38ebd5bddbf2353",
+      "size_bytes": 1242
+    },
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/qwen_query_source_explicit_gpu_replay_command_20261010.md",
+      "resolved_path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/qwen_query_source_explicit_gpu_replay_command_20261010.md",
+      "sha256": "f159f2cc2948b6f8f3891f2d3275bb300a703c758ceb7bbbce440faf3cc06d37",
+      "size_bytes": 1263
+    },
+    {
+      "path": "docs/research/coling2027_typed_choice_interface_repair_20261010.md",
+      "resolved_path": "/home/gbk/code/ToM/docs/research/coling2027_typed_choice_interface_repair_20261010.md",
+      "sha256": "c2ce31db1490d3e14386c1024ac9cf97d968043cb947a8ef6ec4c8023428532c",
+      "size_bytes": 3513
+    },
+    {
+      "path": "docs/research/coling2027_typed_choice_gpu_preflight_20261010.md",
+      "resolved_path": "/home/gbk/code/ToM/docs/research/coling2027_typed_choice_gpu_preflight_20261010.md",
+      "sha256": "1aae98cfc00f717afb77fd5572e899c4d60e9218cdbfc942c38b4b9863c14ad4",
+      "size_bytes": 564
+    }
+  ],
+  "cuda_gpu": {
+    "gpus": [],
+    "host_preflight": {
+      "available": true,
+      "device_count": 1,
+      "device_name": "NVIDIA GeForce RTX 5060 Ti",
+      "nvml_caveat": "userspace 595.99 vs kernel 595.84; CUDA inference remained available"
+    },
+    "nvidia_smi": {
+      "available": false,
+      "returncode": 9,
+      "stderr": "",
+      "stdout": "NVIDIA-SMI has failed because it couldn't communicate with the NVIDIA driver. Make sure that the latest NVIDIA driver is installed and running."
+    },
+    "torch_cuda_available": true,
+    "torch_cuda_version": "12.8"
+  },
+  "packages": {
+    "accelerate": "1.10.1",
+    "bitsandbytes": "0.49.2",
+    "matplotlib": "3.10.7",
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "pytest": "9.0.3",
+    "scipy": "1.16.2",
+    "seaborn": "0.13.2",
+    "torch": "2.8.0",
+    "transformers": "4.57.0"
+  },
+  "platform": {
+    "libc": [
+      "glibc",
+      "2.39"
+    ],
+    "machine": "x86_64",
+    "platform": "Linux-7.0.0-34-generic-x86_64-with-glibc2.39"
+  },
+  "python": {
+    "executable": "/usr/bin/python3",
+    "implementation": "CPython",
+    "version": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]"
+  },
+  "schema_version": 1,
+  "working_directory": "/home/gbk/code/ToM"
+}

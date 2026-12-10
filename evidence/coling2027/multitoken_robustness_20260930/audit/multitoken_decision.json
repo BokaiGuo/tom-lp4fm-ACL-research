@@ -1,0 +1,19 @@
+{
+  "decision": "multitoken_narrow_claim_robustness_validated",
+  "complete": true,
+  "n_score_rows": 720,
+  "n_parent_groups": 120,
+  "n_worlds": 20,
+  "axis_passes": {
+    "description_order": true,
+    "coreference_pronoun_ambiguity": false,
+    "negation_evidential_wording": true
+  },
+  "central_axes_required": [
+    "description_order",
+    "negation_evidential_wording"
+  ],
+  "multiplicity_control": "Holm correction over all three directional sign-flip tests",
+  "allowed_now": "Report full-sequence robustness only for axes meeting the frozen criteria.",
+  "forbidden_now": "Do not use this 20-world focal-checkpoint test as model-family or natural-language generality evidence."
+}

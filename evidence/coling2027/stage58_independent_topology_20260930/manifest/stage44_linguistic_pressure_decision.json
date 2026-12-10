@@ -1,0 +1,15 @@
+{
+  "decision": "stage44_linguistic_pressure_manifest_ready",
+  "n_parent_rows": 240,
+  "n_manifest_rows": 2640,
+  "n_exact_length_rows": 2640,
+  "axes": [
+    "coreference_pronoun_ambiguity",
+    "description_order",
+    "negation_evidential_wording",
+    "original_description",
+    "role_label_vs_name"
+  ],
+  "allowed_now": "Run balanced behavioral and typed-arbitration audits with parent-item paired comparisons after exact-length coverage is verified.",
+  "forbidden_now": "Manifest readiness does not establish a linguistic effect or causal belief mediation."
+}

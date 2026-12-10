@@ -1,0 +1,19 @@
+{
+  "complete": true,
+  "decision": "stage76_figure_quality_pass",
+  "grayscale_preview_created": true,
+  "manual_visual_review_checks": {
+    "axes_units_explicit": true,
+    "no_text_or_marker_clipping": true,
+    "profile_identity_distinguishable_in_color": true,
+    "profile_identity_distinguishable_in_grayscale": true,
+    "uniform_reference_distinguished_from_data": true
+  },
+  "manual_visual_review_iteration": 2,
+  "manual_visual_review_status": "passed",
+  "raster_dpi": 400,
+  "vector_outputs": [
+    "pdf",
+    "svg"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-10-09T11:29:22.317671+00:00",
+  "archive_status": "prepared_for_external_timestamp",
+  "timestamp_authority": "pending_external_registry_or_TSA",
+  "inputs": [
+    {
+      "path": "docs/research/coling2027_decision_validity_P6_P9_preregistration_20261008.md",
+      "size_bytes": 9505,
+      "sha256": "2c1b46232c72c4cd14a33b7d942c80792d0554dd1344d6a2ef5960b15f665b8c"
+    },
+    {
+      "path": "results/coling2027/candidate_set_program_20261008/frozen_model_panel.json",
+      "size_bytes": 17872,
+      "sha256": "72ab3437c237254c30617bcc6037ec6aceffc15c13afd5e2436e8c1ea69513c5"
+    },
+    {
+      "path": "results/coling2027/candidate_set_program_20261008/preregistration_code_dry_run.json",
+      "size_bytes": 954,
+      "sha256": "39b30a40898e2887b741555567ec49cd1e8fd6c3b49d10bde41ec7453ea656d4"
+    },
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/execution_decision.json",
+      "size_bytes": 1180,
+      "sha256": "35e509613d322de400acee560d83c473ea9daf20a19702c3b742a97fe0ab9437"
+    },
+    {
+      "path": "results/coling2027/fresh_bridge_replication_20261009/manifest_decision.json",
+      "size_bytes": 389,
+      "sha256": "57a0f1a1d2594dc0013125707a52ee0e9784eb4a82c029e2dd49107e8ca00b0a"
+    },
+    {
+      "path": "runs/coling2027_fresh_bridge_replication_20261009/source_decision.json",
+      "size_bytes": 874,
+      "sha256": "2b7947a6026e6c7ff9c1bafb95b72acedea8481cc0f4e7d92e3bd58b41f04fc0"
+    },
+    {
+      "path": "scripts/build_coling_multitoken_manifest.py",
+      "size_bytes": 7829,
+      "sha256": "d79991961fecfb260f32996eb17d9b913a964a9fe87ca17bd8528dd305fceff5"
+    },
+    {
+      "path": "scripts/build_fresh_bridge_source.py",
+      "size_bytes": 2168,
+      "sha256": "c80d6a5f53384ad2f34824d781ab0c0a443a89acccc21488061722e20aab9022"
+    },
+    {
+      "path": "scripts/dry_run_decision_validity_preregistration.py",
+      "size_bytes": 7008,
+      "sha256": "28590621c8382e24a8c64c41bf8f63637d3b82198a25f3e695c19dc7c741f1a2"
+    },
+    {
+      "path": "scripts/freeze_candidate_set_model_panel.py",
+      "size_bytes": 9728,
+      "sha256": "564d781d245fd670c670353cece420f5408c03f3169d5632776f31a69db9c8d8"
+    }
+  ]
+}

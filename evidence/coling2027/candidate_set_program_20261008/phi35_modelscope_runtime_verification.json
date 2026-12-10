@@ -1,0 +1,35 @@
+{
+  "all_logits_finite": true,
+  "architecture": [
+    "Phi3ForCausalLM"
+  ],
+  "bf16_cuda_forward_passed": true,
+  "compute_capability": [
+    12,
+    0
+  ],
+  "cuda_runtime": "12.8",
+  "decision": "phi35_modelscope_runtime_verified",
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "input_shape": [
+    1,
+    14
+  ],
+  "logits_dtype": "torch.bfloat16",
+  "logits_shape": [
+    1,
+    14,
+    32064
+  ],
+  "model_path": "/home/gbk/code/ToM/runs/coling2027_frozen_model_panel_20261008/phi35_model",
+  "model_type": "phi3",
+  "offline_only": true,
+  "parameter_dtype": "torch.bfloat16",
+  "peak_cuda_memory_bytes": 7653823488,
+  "python_version": "3.12.3",
+  "tokenizer_class": "LlamaTokenizerFast",
+  "tokenizer_size": 32011,
+  "torch_version": "2.8.0+cu128",
+  "transformers_version": "4.57.0",
+  "verified_at_utc": "2026-10-09T05:45:53.923372+00:00"
+}

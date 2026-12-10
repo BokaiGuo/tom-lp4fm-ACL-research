@@ -1,0 +1,147 @@
+{
+  "schema_version": "acl2027_gate_e_conjunction_contract_v1",
+  "contract_id": "acl2027_gate_e_conjunction_20261120",
+  "status": "locally_frozen_pending_external_timestamp",
+  "authorization": {
+    "scientific_gate_pass_authorized": false,
+    "external_timestamp": null,
+    "reason": "The conjunction logic is implemented, but genuine human validation and externally timestamped E1-E4 inputs do not yet exist."
+  },
+  "inference_only": true,
+  "target_model_parameter_updates_allowed": false,
+  "required_subgates": [
+    "E1",
+    "E2",
+    "E3",
+    "E4"
+  ],
+  "subgates": {
+    "E1": {
+      "name": "natural_decision_consequence",
+      "artifact_type": "acl2027_gate_e1_decision_consequence_verdict",
+      "evidence_class": "human_validated_natural_decision_consequence_analysis",
+      "pass_field": "gate_e1_pass",
+      "decision_field": "decision",
+      "pass_decision": "natural_candidate_decision_utility_gate_pass",
+      "dependencies": [],
+      "requires_genuine_human_validation": true
+    },
+    "E2": {
+      "name": "cross_dataset_option_free_prediction",
+      "artifact_type": "acl2027_gate_e2_option_free_prediction_verdict",
+      "evidence_class": "human_validated_cross_dataset_option_free_prediction_analysis",
+      "pass_field": "gate_e2_pass",
+      "decision_field": "decision",
+      "pass_decision": "cross_dataset_option_free_prediction_pass",
+      "dependencies": [
+        "E1"
+      ],
+      "requires_genuine_human_validation": false
+    },
+    "E3": {
+      "name": "independently_verifiable_action_validity",
+      "artifact_type": "acl2027_gate_e3_action_validity_verdict",
+      "evidence_class": "human_validated_action_validity_analysis",
+      "pass_field": "gate_e3_pass",
+      "decision_field": null,
+      "pass_decision": null,
+      "dependencies": [
+        "E1"
+      ],
+      "requires_genuine_human_validation": false
+    },
+    "E4": {
+      "name": "renderer_interface_and_model_family_transport",
+      "artifact_type": "acl2027_gate_e4_transport_verdict",
+      "evidence_class": "human_validated_renderer_interface_model_transport_analysis",
+      "pass_field": "gate_e4_pass",
+      "decision_field": "decision",
+      "pass_decision": "renderer_interface_model_family_transport_pass",
+      "dependencies": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "requires_genuine_human_validation": false
+    }
+  },
+  "input_manifest_contract": {
+    "schema_version": "acl2027_gate_e_conjunction_input_manifest_v1",
+    "status": "frozen_gate_e_input_manifest",
+    "scientific_gate_evaluation_authorized_required": true,
+    "fixture_must_be_false": true,
+    "external_timestamp_fields": [
+      "kind",
+      "uri",
+      "timestamp_utc"
+    ],
+    "repo_relative_paths_required": true,
+    "artifact_sha256_match_required": true,
+    "expected_boundary_hashes_required": true
+  },
+  "artifact_contract": {
+    "claim_eligible_required": true,
+    "fixture_must_be_false": true,
+    "target_model_parameters_updated_must_be_false": true,
+    "renderer_model_boundary_verified_required": true,
+    "evaluated_model_ids_must_equal_frozen_panel": true,
+    "resolvable_hashed_input_artifacts_required": true,
+    "dependency_hashes_must_match_supplied_verdicts": true
+  },
+  "genuine_human_validation_contract": {
+    "decision": "natural_candidate_human_validity_gate_pass",
+    "gate_pass_required": true,
+    "genuine_independent_humans_required": true,
+    "independent_annotators_min": 2,
+    "human_adjudicators_min": 1,
+    "provenance_cohen_kappa_min": 0.8,
+    "insertion_validity_agreement_min": 0.8
+  },
+  "study_boundary_contract": {
+    "required_sections": [
+      "renderer",
+      "model_panel",
+      "natural_data"
+    ],
+    "renderer_required_fields": [
+      "renderer_id",
+      "renderer_version",
+      "renderer_sha256",
+      "prompt_schema_sha256"
+    ],
+    "model_panel_required_fields": [
+      "panel_id",
+      "panel_sha256",
+      "models"
+    ],
+    "model_required_fields": [
+      "model_id",
+      "model_family",
+      "exact_revision",
+      "config_sha256",
+      "tokenizer_sha256"
+    ],
+    "natural_data_required_fields": [
+      "candidate_key_sha256",
+      "human_validation_gate_sha256",
+      "adjudication_sha256",
+      "dataset_ids"
+    ],
+    "minimum_distinct_model_families": 2,
+    "exact_boundary_equality_across_e1_e2_e3_e4_required": true,
+    "manifest_boundary_hash_match_required": true
+  },
+  "e4_transport_boundary_contract": {
+    "renderer_interface_boundary_predeclared_required": true,
+    "model_family_boundary_predeclared_required": true,
+    "renderer_hash_match_required": true,
+    "interface_transport_pass_required": true,
+    "model_family_transport_pass_required": true,
+    "minimum_tested_interfaces": 2,
+    "evaluated_model_families_must_equal_frozen_panel": true,
+    "boundary_manifest_sha256_required": true
+  },
+  "conjunction_rule": "Gate E passes if and only if the contract and input manifest authorize a non-fixture scientific evaluation, all four separately reported subgates are hash-valid and claim-eligible under one identical frozen renderer/model/natural-data boundary, E1 has a genuine passed human-validity gate, all declared dependency hashes match, and E1, E2, E3, and E4 each pass.",
+  "failure_policy": "Any missing artifact, hash mismatch, unexpected evidence class, ineligible claim, renderer/model-boundary mismatch, unresolved human gate, failed dependency, or failed subgate makes Gate E fail closed while preserving all four subgate reports.",
+  "current_claim_boundary": "This contract and validator are infrastructure only. They contain no human observations and cannot pass Gate E before external timestamping and real E1-E4 verdicts."
+}

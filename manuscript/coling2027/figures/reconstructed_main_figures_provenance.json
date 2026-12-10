@@ -1,0 +1,95 @@
+{
+  "inputs": {
+    "runs/coling2027_generic_distractor_20261008/cross_model_verdict.json": "2c39e2b88e4500d5178d5a77dd430a8ef789655031862cddb47efcbe3fbe9db8",
+    "results/coling2027/binary_typed_model_ranking_20261008/binary_typed_ranking_decision.json": "945b29a3d5a04aa3b5a46836c208bac1adee1cd66ce8312a75821dab90021df6"
+  },
+  "figures": {
+    "provenance_sign_reversal": {
+      "rows": [
+        {
+          "checkpoint": "Qwen2.5-7B",
+          "estimate": 0.05625000000000001,
+          "ci_low": 0.03854166666666667,
+          "ci_high": 0.075,
+          "n_worlds": 120,
+          "bootstrap_resamples": 20000,
+          "color": "#0072B2",
+          "marker": "o"
+        },
+        {
+          "checkpoint": "Llama-3.2-3B",
+          "estimate": -0.19791666666666669,
+          "ci_low": -0.23958333333333334,
+          "ci_high": -0.1572916666666667,
+          "n_worlds": 120,
+          "bootstrap_resamples": 20000,
+          "color": "#D55E00",
+          "marker": "s"
+        }
+      ],
+      "output_sha256": {
+        "pdf": "1e4269f608f666e14622a1f5d8a7af99afee128ad8f7ada04ed9b1e7581a74af",
+        "svg": "bed489b226749e80b0a3a2b231e1a7e55510b507d65f3364d5b3ca568bfa9b3f",
+        "png": "ec106d85875545982a2243a33a7bf1502de47374cc27c47ad7b1d53c411dbdaf"
+      }
+    },
+    "pairwise_fullset_separation": {
+      "rows": [
+        {
+          "panel": "accuracy",
+          "checkpoint": "Qwen2.5-7B",
+          "metric": "Pairwise",
+          "ci_high": 0.6802951388888889,
+          "ci_low": 0.6426215277777778,
+          "estimate": 0.6611979166666667
+        },
+        {
+          "panel": "accuracy",
+          "checkpoint": "Qwen2.5-7B",
+          "metric": "Full set",
+          "ci_high": 0.5942708333333333,
+          "ci_low": 0.5506944444444445,
+          "estimate": 0.5719618055555555
+        },
+        {
+          "panel": "accuracy",
+          "checkpoint": "Llama-3.2-3B",
+          "metric": "Pairwise",
+          "ci_high": 0.7060785590277776,
+          "ci_low": 0.6425347222222222,
+          "estimate": 0.67421875
+        },
+        {
+          "panel": "accuracy",
+          "checkpoint": "Llama-3.2-3B",
+          "metric": "Full set",
+          "ci_high": 0.4365451388888889,
+          "ci_low": 0.37447916666666664,
+          "estimate": 0.4053819444444444
+        },
+        {
+          "panel": "paired_difference",
+          "checkpoint": "Qwen minus Llama",
+          "metric": "Pairwise",
+          "ci_high": 0.02256944444444442,
+          "ci_low": -0.04843750000000002,
+          "estimate": -0.01302083333333326
+        },
+        {
+          "panel": "paired_difference",
+          "checkpoint": "Qwen minus Llama",
+          "metric": "Full set",
+          "ci_high": 0.20399305555555558,
+          "ci_low": 0.12977430555555552,
+          "estimate": 0.16657986111111112
+        }
+      ],
+      "output_sha256": {
+        "pdf": "7fce8e2444c9053c5cc1f70fb36bdf29070b958edbd46a37cd7d953ee8fdd62b",
+        "svg": "c199f8286eb5f4c5c872682474aeeaf1c9aa86e20b0d379e53d0a953d307bae6",
+        "png": "1ce8150c109654c9943150431246fbb155515365490137cd0133c8aee77530da"
+      }
+    }
+  },
+  "claim_boundary": "Named-checkpoint behavioral contrasts only; no model-family law, internal mechanism, or natural-benchmark ranking claim."
+}

@@ -1,0 +1,30 @@
+{
+  "decision": "stage67_two_checkpoint_balanced_measurement_replication_validated",
+  "complete": true,
+  "both_primary_measurement_gates_pass": true,
+  "models": [
+    "Qwen2.5-7B-Instruct",
+    "Llama-3.2-3B-Instruct"
+  ],
+  "n_rows_per_model": 11520,
+  "n_worlds": 40,
+  "shared_manifest_sha256": "df954c30dc6a9730180eb2b3c15ede2ee31fa5d66629101cb109b290a378ac1c",
+  "analysis_role": "named_two_checkpoint_cross_family_replication",
+  "input_sha256": {
+    "results/coling2027/stage66_balanced_answer_labels_20260930/audit/balanced_answer_label_decision.json": "e6680891326f3e969b82a684fc4a871af324b840c0c42da0c2e25366e8ba0467",
+    "results/coling2027/stage66_balanced_answer_labels_20260930/audit/balanced_source_gap.csv": "aecb604cd8a1a1e3051cde73319b57c2aa198fd8d8d764bb5537f80fafa26bd8",
+    "results/coling2027/stage66_balanced_answer_labels_20260930/audit/balanced_topology_matrix.csv": "6211413c3a3aa167db125fc5746f06c0666d819616c2608c008dd725d52c8f67",
+    "results/coling2027/stage67_llama32_balanced_answer_labels_20261001/audit/balanced_answer_label_decision.json": "681abd1c92e55ee9a5a75eededd31292130e4882e959b97041529812876e2751",
+    "results/coling2027/stage67_llama32_balanced_answer_labels_20261001/audit/balanced_source_gap.csv": "4f55341a4622f1092f4619a6edae71ce7e4e3b0ab476186a3fa055446d80da7c",
+    "results/coling2027/stage67_llama32_balanced_answer_labels_20261001/audit/balanced_topology_matrix.csv": "1a046aa3b252cc17bec0ee1d999be7b8df0fbe2e1570f1a8cfe7a764fd291b7f"
+  },
+  "output_sha256": {
+    "cross_family_balanced_source_gap.csv": "db9c691699940207e96e0543979ff72db52141a244aff2075ebf54c19003dc18",
+    "cross_family_balanced_topology.csv": "e37722645da815a178f085a6a349ddce87c7b73ca8971779f6b735368a1e1879",
+    "cross_family_balanced_comparison.pdf": "7ff37b8f0cdb7710097158cd3427f0197f3ee8a48f4a92c9c0654d68538334c2",
+    "cross_family_balanced_comparison.svg": "9d1c8524fb6d1f4df97a28ae8a2b8ff1accf570d4a39cd37d5a6596c0606f4a0",
+    "cross_family_balanced_comparison.png": "8907ef373089511934b1078900244e4c04680f9ff03bae0a52c62341a6da7021"
+  },
+  "allowed_now": "Report exact-balanced-label replication of the behavioral measurement gap in the named Qwen2.5-7B-Instruct and Llama-3.2-3B-Instruct checkpoints.",
+  "forbidden_now": "Do not claim universal model-family transport, arbitrary-vocabulary invariance, internal causal source selection, or human-like theory of mind."
+}

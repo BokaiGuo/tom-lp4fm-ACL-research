@@ -1,0 +1,92 @@
+{
+  "decision": "query_aligned_generation_topology_mechanism_diagnosis",
+  "input": "runs/coling2027_fresh_bridge_replication_20261009/qwen25_7b_query_aligned_stage69_20world_complete_typed_choices_target_v2_merged.csv",
+  "input_sha256": "7a53fd06c286db82e3c2ff0f893d0ba0c141edde5f9749b40552055e52cedc31",
+  "interpretation": {
+    "claim_boundary": "Descriptive mechanism diagnosis only. Do not replace the pooled query-aligned gate with a favourable topology subset.",
+    "object_decoy": "A reality-dominated generation error with no corresponding pooled hidden-score failure is an interface/topology dissociation; it is not evidence that the mapping parser failed."
+  },
+  "reports": {
+    "object_decoy": {
+      "emitted_source_counts": {
+        "object_distractor": 0,
+        "other_agent": 0,
+        "queried_belief": 90,
+        "reality": 0,
+        "unmapped": 0
+      },
+      "error_source_counts": {
+        "object_distractor": 0,
+        "other_agent": 0,
+        "reality": 0,
+        "unmapped": 0
+      },
+      "generation_error_given_hidden": 0.0,
+      "generation_error_given_no_hidden": 0.0,
+      "generation_error_rate": 0.0,
+      "generation_errors": 0,
+      "hidden_failures": 8,
+      "mean_belief_minus_reality": 2.878472207652198,
+      "mean_belief_minus_reality_error": null,
+      "mean_belief_minus_reality_no_error": 2.878472207652198,
+      "mean_binding_margin_error": null,
+      "mean_binding_margin_no_error": 2.5426215238041348,
+      "pairwise_correct": 90,
+      "rows": 240
+    },
+    "role_decoy": {
+      "emitted_source_counts": {
+        "object_distractor": 0,
+        "other_agent": 0,
+        "queried_belief": 231,
+        "reality": 0,
+        "unmapped": 0
+      },
+      "error_source_counts": {
+        "object_distractor": 0,
+        "other_agent": 0,
+        "reality": 0,
+        "unmapped": 0
+      },
+      "generation_error_given_hidden": 0.0,
+      "generation_error_given_no_hidden": 0.0,
+      "generation_error_rate": 0.0,
+      "generation_errors": 0,
+      "hidden_failures": 14,
+      "mean_belief_minus_reality": 7.258613636741391,
+      "mean_belief_minus_reality_error": null,
+      "mean_belief_minus_reality_no_error": 7.258613636741391,
+      "mean_binding_margin_error": null,
+      "mean_binding_margin_no_error": 5.938058034424142,
+      "pairwise_correct": 231,
+      "rows": 240
+    },
+    "role_object_decoy": {
+      "emitted_source_counts": {
+        "object_distractor": 0,
+        "other_agent": 0,
+        "queried_belief": 181,
+        "reality": 0,
+        "unmapped": 0
+      },
+      "error_source_counts": {
+        "object_distractor": 0,
+        "other_agent": 0,
+        "reality": 0,
+        "unmapped": 0
+      },
+      "generation_error_given_hidden": 0.0,
+      "generation_error_given_no_hidden": 0.0,
+      "generation_error_rate": 0.0,
+      "generation_errors": 0,
+      "hidden_failures": 25,
+      "mean_belief_minus_reality": 4.925133811834767,
+      "mean_belief_minus_reality_error": null,
+      "mean_belief_minus_reality_no_error": 4.925133811834767,
+      "mean_binding_margin_error": null,
+      "mean_binding_margin_no_error": 3.382337713768469,
+      "pairwise_correct": 181,
+      "rows": 240
+    }
+  }
+}

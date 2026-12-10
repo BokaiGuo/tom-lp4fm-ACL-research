@@ -1,0 +1,141 @@
+{
+  "schema_version": "acl2027_external_benchmark_registry_v1",
+  "status": "planning_and_ingestion_registry_not_scientific_evidence",
+  "frozen_at": "2026-11-21",
+  "policy": {
+    "reuse_released_annotations_by_default": true,
+    "no_benchmark_rewritten_into_four_way_by_default": true,
+    "new_annotation_scope": "only provenance and insertion-validity fields missing from an otherwise eligible released item",
+    "human_gate_required_before_natural_claim": true,
+    "independent_unit_is_story_or_conversation": true
+  },
+  "benchmarks": [
+    {
+      "id": "FANToM-v1",
+      "tier": "A/B",
+      "role": "primary_natural_interaction_discovery",
+      "parent_dataset": null,
+      "official_source": "https://arxiv.org/abs/2310.15421",
+      "license_or_version_status": "official_release_verified; local archive hash recorded in coling2027_fantom_source_consistency_protocol_20261006.md",
+      "candidate_overlay": "new provenance/generic insertion layer required",
+      "independent_unit": "conversation",
+      "model_scoring_status": "blocked_until_genuine_human_validation"
+    },
+    {
+      "id": "OpenToM-normal",
+      "tier": "A/B",
+      "role": "primary_narrative_transfer_and_locked_test",
+      "parent_dataset": null,
+      "official_source": "https://aclanthology.org/2024.acl-long.466/",
+      "official_repository": "https://github.com/seacowx/OpenToM",
+      "official_data_hashes": {
+        "meta_data.json": "db3a568059c665fcf924f67af00d77bcce8a6a587b034fa0476b954a66e259c8",
+        "location_fg_fo_new.json": "957b153a8dd55aa1495a82bda59397004bbf83c87c1039bd917ee6d02f7f29c2"
+      },
+      "license_or_version_status": "CC BY-NC 4.0; official snapshot audited",
+      "directly_supported_false_belief_units": 343,
+      "candidate_overlay": "new provenance/generic insertion layer required",
+      "independent_unit": "normal_story_id",
+      "model_scoring_status": "blocked_until_genuine_human_validation"
+    },
+    {
+      "id": "ToMi",
+      "tier": "B/C",
+      "role": "templated_protocol_replication_and_format_control",
+      "parent_dataset": null,
+      "official_source": "https://aclanthology.org/D19-1598/",
+      "official_repository": "https://github.com/facebookresearch/ToMi",
+      "official_data_hashes": {
+        "tomi_balanced_story_types.zip": "d8389ecf09749b4a49c56752a8ce44afac8c3d363391b5c29c8fa7032613ece6"
+      },
+      "license_or_version_status": "official archive audited; CC BY-NC 4.0",
+      "candidate_overlay": "new provenance/generic insertion layer required; not an untouched four-source benchmark",
+      "independent_unit": "story_context",
+      "model_scoring_status": "not_started"
+    },
+    {
+      "id": "ToMBench",
+      "tier": "B/C",
+      "role": "external_ranking_and_decision_utility",
+      "parent_dataset": null,
+      "official_source": "https://aclanthology.org/2024.acl-long.847/",
+      "official_repository": "https://github.com/zhchen18/ToMBench",
+      "official_data_hashes": {
+        "ToMBench_release_v1_0618.xlsx": "472ac9749910d62ae1fe4ea00a59ea9f6864baaac66e31b6b5486f04ffbd093d"
+      },
+      "license_or_version_status": "official repository snapshot audited; release workbook and license hash recorded",
+      "candidate_overlay": "preserve original multiple-choice format; offline audit only where eligibility is explicit",
+      "independent_unit": "benchmark_item_with_task_cluster",
+      "model_scoring_status": "not_started"
+    },
+    {
+      "id": "Hi-ToM",
+      "tier": "C",
+      "role": "higher_order_belief_stress_control",
+      "parent_dataset": null,
+      "official_source": "https://lit.eecs.umich.edu/Hi-ToM/",
+      "official_repository": "https://huggingface.co/datasets/Hi-ToM/Hi-ToM_Dataset",
+      "mirror_used": "https://hf-mirror.com/Hi-ToM/Hi-ToM_Dataset",
+      "official_data_hashes": {
+        "Hi-ToM_data.json": "e64492527ac15119b4a60aacb2803a615b3fbc13bc37bbbceba6e339f42f3810",
+        "Hi-ToM.py": "94fa6a1e69d2e854c1888da95cda9aaead1583b6a149baec714fcf50e49bc711",
+        "README.md": "cc5d146cf0bd3d38ad4046d2750d31f6495aeb3559b0614e52fe5c47e46eab61"
+      },
+      "license_or_version_status": "data downloaded via hf-mirror; no standalone license file found; legal verification pending",
+      "candidate_overlay": "no provenance claim without explicit source eligibility",
+      "independent_unit": "benchmark_item_with_story_cluster",
+      "model_scoring_status": "not_started"
+    },
+    {
+      "id": "BigToM",
+      "tier": "C",
+      "role": "social_reasoning_and_difficulty_control",
+      "parent_dataset": null,
+      "official_source": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/2b9efb085d3829a2aadffab63ba206de-Abstract-Datasets_and_Benchmarks.html",
+      "license_or_version_status": "official artifact retrieval pending; do not substitute a mirror",
+      "candidate_overlay": "no third-source label presumed",
+      "independent_unit": "causal_template",
+      "model_scoring_status": "not_started"
+    },
+    {
+      "id": "COMMON-ToM",
+      "tier": "B",
+      "role": "natural_dialogue_option_free_external_check",
+      "parent_dataset": null,
+      "official_source": "https://aclanthology.org/2024.findings-acl.880/",
+      "license_or_version_status": "release/version audit pending",
+      "candidate_overlay": "open-generation evaluation; no guessed provenance labels",
+      "independent_unit": "dialogue_context",
+      "model_scoring_status": "not_started"
+    },
+    {
+      "id": "MuSeToM",
+      "tier": "C",
+      "role": "human_validated_evidence_sufficiency_control",
+      "parent_dataset": ["BigToM", "OpenToM"],
+      "official_source": "https://arxiv.org/abs/2611.16662",
+      "license_or_version_status": "schema/license audit pending",
+      "candidate_overlay": "use released belief-revision labels; do not count as independent parent dataset",
+      "independent_unit": "parent_benchmark_cluster",
+      "model_scoring_status": "not_started"
+    },
+    {
+      "id": "Percept-ToM-extensions",
+      "tier": "C",
+      "role": "access_annotation_codebook_precedent",
+      "parent_dataset": ["ToMi", "FANToM-v1"],
+      "official_source": "https://arxiv.org/abs/2407.06004",
+      "license_or_version_status": "official downloadable artifact not yet verified",
+      "candidate_overlay": "access labels are not third answer values",
+      "independent_unit": "parent_story_or_conversation",
+      "model_scoring_status": "not_started"
+    }
+  ],
+  "promotion_rules": [
+    "Only Tier-A items with frozen source fields may enter primary H/W/V estimands.",
+    "Tier-B/C items can establish external validity, prediction, or controls but cannot manufacture a provenance effect.",
+    "Derived benchmarks inherit parent clustering and cannot be counted as independent replication.",
+    "Every external artifact requires a version, license, checksum, and split manifest before scoring.",
+    "No natural-benchmark claim is eligible until genuine independent human annotation and adjudication are present."
+  ]
+}

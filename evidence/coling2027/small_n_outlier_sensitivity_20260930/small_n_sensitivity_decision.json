@@ -1,0 +1,30 @@
+{
+  "decision": "small_n_world_sensitivity_audited",
+  "complete": true,
+  "analysis_unit": "crossed world; each effect averages 1024 and 2048 token contexts",
+  "n_models": 4,
+  "n_axes": 3,
+  "n_worlds_per_model_axis": 40,
+  "score_ids_align": true,
+  "prompt_hashes_align": true,
+  "bootstrap_samples": 20000,
+  "n_model_axis_cells": 12,
+  "n_non_null_full_interval_cells": 7,
+  "all_12_signs_preserved_after_every_single_world_omission": true,
+  "all_non_null_interval_classes_preserved_after_every_omission": true,
+  "llama_description_null_class_preserved_fraction": 1.0,
+  "largest_single_world_absolute_share_across_cells": 0.1340569985263522,
+  "input_sha256": {
+    "runs/stage58_coling_independent_topology_20260930/stage58_independent_topology_scores.csv": "d297c4ea753c81d759756087a26bb7458ec9b2819369c49860ad4317658ad959",
+    "runs/stage62_qwen25_3b_independent_topology_20260930/qwen25_3b_stage58_scores.csv": "a3449f36ab23ee6da4e1c0ecebbc6b4fcba72e7e18d6be4f8ad1b95264c281ae",
+    "runs/stage63_qwen3_06b_independent_topology_20260930/qwen3_06b_stage58_scores.csv": "9733e05b8bdf80a6b1f2329b8617bf856a8e38bdcca3914f10d08b24da6c10d7",
+    "runs/stage65_llama32_3b_cross_family_20260930/llama32_3b_stage58_scores.csv": "3c88c3497e2fca82f00ca9c9ad0dc8d82a331d4d9887572ed56871aa79f19280"
+  },
+  "data_output_sha256": {
+    "world_effects.csv": "ee26a80ee9cc16cf5e128f64fa19140a27b633dbd24ccc9e28bbb471300755c1",
+    "leave_one_world_out.csv": "1cab08cf25e45dd5a67b5b4d7c5527cd5f7f8bc40afae0f992884f37e454391e",
+    "small_n_sensitivity_summary.csv": "a55b36b656f0c039838b7a545e749e00e383f94f9dd596a7c5d97f90f5326bc5"
+  },
+  "allowed_now": "Report world-level dispersion, leave-one-world-out mean ranges, and whether the full bootstrap interval class survives each omission.",
+  "forbidden_now": "Do not turn leave-one-world-out stability into model-family generality or a causal mechanism claim."
+}

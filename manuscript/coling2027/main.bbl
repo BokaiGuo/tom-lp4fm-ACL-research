@@ -1,0 +1,123 @@
+\begin{thebibliography}{16}
+\providecommand{\natexlab}[1]{#1}
+
+\bibitem[{{DeepSeek-AI}(2025)}]{deepseek2025r1}
+{DeepSeek-AI}. 2025.
+\newblock \href {https://arxiv.org/abs/2501.12948} {{DeepSeek-R1}:
+  Incentivizing reasoning capability in {LLMs} via reinforcement learning}.
+\newblock \emph{arXiv preprint arXiv:2501.12948}.
+
+\bibitem[{Du et~al.(2026)Du, K{\"u}mpel, Wastl, and
+  Warstadt}]{du2026expressions}
+Kevin Du, Clara K{\"u}mpel, Michelle Wastl, and Alex Warstadt. 2026.
+\newblock \href {https://arxiv.org/abs/2607.18232} {It's not what you say, it's
+  how you say it: Evaluating {LLM} responses to expressions of belief}.
+\newblock \emph{arXiv preprint arXiv:2607.18232}.
+
+\bibitem[{Gardner et~al.(2020)Gardner, Artzi, Basmov, Berant
+  et~al.}]{gardner-etal-2020-evaluating}
+Matt Gardner, Yoav Artzi, Victoria Basmov, Jonathan Berant, and 1 others. 2020.
+\newblock \href {https://doi.org/10.18653/v1/2020.findings-emnlp.117}
+  {Evaluating models' local decision boundaries via contrast sets}.
+\newblock In \emph{Findings of EMNLP}, pages 1307--1323.
+
+\bibitem[{Grattafiori et~al.(2024)Grattafiori, Dubey, Jauhri, Pandey, Kadian,
+  Al-Dahle, Letman, Mathur, Schelten, Vaughan et~al.}]{grattafiori2024llama3}
+Aaron Grattafiori, Abhimanyu Dubey, Abhinav Jauhri, Abhinav Pandey, Abhishek
+  Kadian, Ahmad Al-Dahle, Aiesha Letman, Akhil Mathur, Alan Schelten, Alex
+  Vaughan, and 1 others. 2024.
+\newblock The {Llama 3} herd of models.
+\newblock \emph{arXiv preprint arXiv:2407.21783}.
+
+\bibitem[{Grosz et~al.(1995)Grosz, Joshi, and Weinstein}]{grosz1995centering}
+Barbara~J. Grosz, Aravind~K. Joshi, and Scott Weinstein. 1995.
+\newblock Centering: A framework for modeling the local coherence of discourse.
+\newblock \emph{Computational Linguistics}, 21(2):203--225.
+
+\bibitem[{Gundel et~al.(1993)Gundel, Hedberg, and
+  Zacharski}]{gundel1993givenness}
+Jeanette~K. Gundel, Nancy Hedberg, and Ron Zacharski. 1993.
+\newblock \href {https://doi.org/10.2307/416535} {Cognitive status and the form
+  of referring expressions in discourse}.
+\newblock \emph{Language}, 69(2):274--307.
+
+\bibitem[{Jiang et~al.(2023)Jiang, Sablayrolles, Mensch, Bamford, Chaplot,
+  de~las Casas, Bressand, Lengyel, Lample, Saulnier, Lavaud, Lachaux, Stock,
+  Le~Scao, Lavril, Wang, Lacroix, and El~Sayed}]{jiang2023mistral}
+Albert~Q. Jiang, Alexandre Sablayrolles, Arthur Mensch, Chris Bamford,
+  Devendra~Singh Chaplot, Diego de~las Casas, Florian Bressand, Gianna Lengyel,
+  Guillaume Lample, Lucile Saulnier, L{\'e}lio~Renard Lavaud, Marie-Anne
+  Lachaux, Pierre Stock, Teven Le~Scao, Thibaut Lavril, Thomas Wang,
+  Timoth{\'e}e Lacroix, and William El~Sayed. 2023.
+\newblock \href {https://arxiv.org/abs/2310.06825} {Mistral 7b}.
+\newblock \emph{arXiv preprint arXiv:2310.06825}.
+
+\bibitem[{Kim et~al.(2023)Kim, Sclar, Zhou, Le~Bras, Kim, Choi, and
+  Sap}]{kim-etal-2023-fantom}
+Hyunwoo Kim, Melanie Sclar, Xuhui Zhou, Ronan Le~Bras, Gunhee Kim, Yejin Choi,
+  and Maarten Sap. 2023.
+\newblock \href {https://doi.org/10.18653/v1/2023.emnlp-main.890} {{FANT}o{M}:
+  A benchmark for stress-testing machine theory of mind in interactions}.
+\newblock In \emph{Proceedings of EMNLP}, pages 14397--14413.
+
+\bibitem[{Le et~al.(2019)Le, Boureau, and Nickel}]{le-etal-2019-revisiting}
+Matthew Le, Y-Lan Boureau, and Maximilian Nickel. 2019.
+\newblock \href {https://doi.org/10.18653/v1/D19-1598} {Revisiting the
+  evaluation of theory of mind through question answering}.
+\newblock In \emph{Proceedings of EMNLP-IJCNLP}, pages 5872--5877.
+
+\bibitem[{{Qwen Team}(2024)}]{qwen2024qwen25}
+{Qwen Team}. 2024.
+\newblock {Qwen2.5} technical report.
+\newblock \emph{arXiv preprint arXiv:2412.15115}.
+
+\bibitem[{Ribeiro et~al.(2020)Ribeiro, Wu, Guestrin, and
+  Singh}]{ribeiro-etal-2020-beyond}
+Marco~Tulio Ribeiro, Tongshuang Wu, Carlos Guestrin, and Sameer Singh. 2020.
+\newblock \href {https://doi.org/10.18653/v1/2020.acl-main.442} {Beyond
+  accuracy: Behavioral testing of {NLP} models with {C}heck{L}ist}.
+\newblock In \emph{Proceedings of ACL}, pages 4902--4912.
+
+\bibitem[{Shapira et~al.(2024)Shapira, Levy, Alavi, Zhou, Choi, Goldberg, Sap,
+  and Shwartz}]{shapira2024cleverhans}
+Natalie Shapira, Mosh Levy, Seyed~Hossein Alavi, Xuhui Zhou, Yejin Choi, Yoav
+  Goldberg, Maarten Sap, and Vered Shwartz. 2024.
+\newblock \href {https://doi.org/10.18653/v1/2024.eacl-long.138} {Clever hans
+  or neural theory of mind? stress testing social reasoning in large language
+  models}.
+\newblock In \emph{Proceedings of the 18th Conference of the European Chapter
+  of the Association for Computational Linguistics}, pages 2257--2273.
+
+\bibitem[{Trott et~al.(2026)Trott, Taylor, Jones, Michaelov, and
+  Rivi{\`e}re}]{trott2026language}
+Sean Trott, Samuel Taylor, Cameron Jones, James~A. Michaelov, and Pamela~D.
+  Rivi{\`e}re. 2026.
+\newblock \href {https://arxiv.org/abs/2602.16085} {Language statistics and
+  false belief reasoning: Evidence from 41 open-weight {LMs}}.
+\newblock \emph{arXiv preprint arXiv:2602.16085}.
+
+\bibitem[{Ullman(2023)}]{ullman2023trivial}
+Tomer Ullman. 2023.
+\newblock Large language models fail on trivial alterations to theory-of-mind
+  tasks.
+\newblock \emph{arXiv preprint arXiv:2302.08399}.
+
+\bibitem[{Warstadt et~al.(2020)Warstadt, Parrish, Liu, Mohananey, Peng, Wang,
+  and Bowman}]{warstadt-etal-2020-blimp-benchmark}
+Alex Warstadt, Alicia Parrish, Haokun Liu, Anhad Mohananey, Wei Peng, Sheng-Fu
+  Wang, and Samuel~R. Bowman. 2020.
+\newblock \href {https://doi.org/10.1162/tacl_a_00321} {{BL}i{MP}: The
+  benchmark of linguistic minimal pairs for {E}nglish}.
+\newblock \emph{Transactions of the Association for Computational Linguistics},
+  8:377--392.
+
+\bibitem[{Xu et~al.(2026)Xu, Shi, Shan, Liu, Bai, Li, and
+  Liu}]{xu2026trustmargin}
+Jingyan Xu, Hong Shi, Yi~Shan, Penghui Liu, Yunhao Bai, Ningyuan Li, and
+  Xueyang Liu. 2026.
+\newblock \href {https://arxiv.org/abs/2606.08397} {{TrustMargin}:
+  Training-free arbitration between parametric memory and retrieved evidence in
+  large language models}.
+\newblock \emph{arXiv preprint arXiv:2606.08397}.
+
+\end{thebibliography}

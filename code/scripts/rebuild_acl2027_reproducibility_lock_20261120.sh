@@ -1,0 +1,50 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+python3 scripts/build_research_environment_lock.py \
+  --output results/coling2027/reproducibility_lock_20261120/research_environment_lock.json \
+  --requirements-output results/coling2027/reproducibility_lock_20261120/requirements.txt \
+  --artifact-dir runs/stage44_linguistic_smoke_20260801/model_slot/hf/hub/models--Qwen--Qwen2.5-7B-Instruct/snapshots/a09a35458c702b33eeacc393d103063234e8bc28 \
+  --artifact-dir runs/stage65_llama32_3b_cross_family_20260930/model \
+  --artifact-dir runs/stage64_mistral7b_independent_topology_20260930/model \
+  --artifact-dir runs/coling2027_frozen_model_panel_20261008/phi35_model \
+  --artifact results/coling2027/candidate_set_program_20261008/frozen_model_panel.json \
+  --artifact results/coling2027/candidate_set_program_20261008/execution_status.json \
+  --artifact results/coling2027/reproducibility_lock_20261011/model_panel_modelscope_manifest_audit.json \
+  --artifact runs/coling2027_fresh_bridge_replication_20261009/qwen25_7b_bf16_complete_sequence_scores.csv \
+  --artifact runs/coling2027_fresh_bridge_replication_20261009/llama32_3b_bf16_complete_sequence_scores.csv \
+  --artifact runs/coling2027_fresh_bridge_replication_20261009/mistral7b_bf16_complete_sequence_scores.csv \
+  --artifact runs/coling2027_fresh_bridge_replication_20261009/phi35_bf16_joint_v2_reconciled_complete_sequence_scores.csv \
+  --artifact runs/coling2027_fresh_bridge_replication_20261009/phi35_bf16_joint_v2_bridge_merged.csv \
+  --artifact runs/coling2027_fresh_bridge_replication_20261009/phi35_location_only_joint_v2_bridge_merged.csv \
+  --artifact results/coling2027/fresh_bridge_replication_20261009/model_conditional_landscape_joint_v2.json \
+  --artifact results/coling2027/fresh_bridge_replication_20261009/four_model_generation_bridge_analysis_joint_v2.json \
+  --artifact results/coling2027/fresh_bridge_replication_20261009/location_only_robustness_analysis_joint_v2.json \
+  --artifact results/coling2027/fresh_bridge_replication_20261009/generation_interface_variant_diagnosis_joint_v2_mapping_fixed.json \
+  --artifact results/coling2027/fresh_bridge_replication_20261009/mistral_max16_interface_diagnosis_mapping_fixed.json \
+  --artifact acl2027_workspace/evidence_status_20261119.json \
+  --artifact acl2027_workspace/fu_zheng_inference_only_design_20261120.json \
+  --artifact docs/research/acl2027_error_complete_mechanistic_plan_20261119.md \
+  --artifact docs/research/acl2027_recent_literature_202608_11.md \
+  --artifact scripts/score_sequence_logprobs.py \
+  --artifact scripts/reconcile_sequence_score_token_counts.py \
+  --artifact scripts/rebind_generation_outputs_to_scores.py \
+  --artifact scripts/analyze_fresh_bridge_model_landscape.py \
+  --artifact scripts/analyze_typed_generation_bridge.py \
+  --artifact scripts/analyze_generation_interface_strata.py \
+  --artifact scripts/compare_generation_interface_variants.py \
+  --artifact scripts/build_oral_asset_readiness_audit.py \
+  --artifact scripts/audit_acl2027_evidence_registry.py \
+  --artifact scripts/validate_fu_zheng_inference_only_design.py \
+  --artifact scripts/verify_research_environment_lock.py \
+  --artifact acl2027_workspace/error_complete_smoke/experiment.py \
+  --artifact acl2027_workspace/error_complete_smoke/paired_patching.py \
+  --artifact tests/test_sequence_scoring_token_boundary.py \
+  --artifact tests/test_rebind_generation_outputs_to_scores.py \
+  --artifact tests/test_generation_interface_mapping_risk.py \
+  --artifact tests/test_acl2027_error_complete_smoke.py \
+  --artifact tests/test_acl2027_paired_patching.py \
+  --artifact tests/test_acl2027_evidence_registry.py \
+  --artifact tests/test_fu_zheng_inference_only_design.py \
+  --artifact tests/test_verify_research_environment_lock.py \
+  --command-log scripts/rebuild_acl2027_reproducibility_lock_20261120.sh

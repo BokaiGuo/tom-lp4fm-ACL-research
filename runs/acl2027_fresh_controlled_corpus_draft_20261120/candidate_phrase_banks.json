@@ -1,0 +1,2584 @@
+{
+  "artifact_status": "locally_frozen_design_draft_not_externally_preregistered",
+  "banks": {
+    "discovery": {
+      "audit": {
+        "available_quadruples": 386,
+        "boundary_rejections": [],
+        "curated_pool_size": 1600,
+        "selected_phrase_sha256": "e0048ee5cd1d19dedfd5b9eca80c2391081913895de665ed1a449e0c6d7f35ad",
+        "selected_quadruples": 120,
+        "selected_unique_phrases": 480,
+        "signature_usable_phrase_counts": {
+          "2,3,2,3,2,3,2,3": 140,
+          "2,3,2,3,3,4,2,3": 208,
+          "2,3,2,3,4,5,2,3": 72,
+          "2,3,2,3,5,6,2,3": 4,
+          "2,3,3,4,2,3,2,3": 20,
+          "2,3,3,4,3,4,2,3": 220,
+          "2,3,3,4,4,5,2,3": 164,
+          "2,3,3,4,5,6,2,3": 8,
+          "2,3,4,5,3,4,2,3": 24,
+          "2,3,4,5,4,5,2,3": 80,
+          "2,3,4,5,5,6,2,3": 12,
+          "2,3,4,5,6,7,2,3": 0,
+          "2,3,5,6,3,4,2,3": 0,
+          "2,3,5,6,4,5,2,3": 8,
+          "2,3,5,6,5,6,2,3": 4,
+          "2,3,6,7,5,6,2,3": 0,
+          "3,4,3,4,3,4,3,4": 168,
+          "3,4,3,4,4,5,3,4": 112,
+          "3,4,3,4,5,6,3,4": 4,
+          "3,4,4,5,3,4,3,4": 16,
+          "3,4,4,5,4,5,3,4": 132,
+          "3,4,4,5,5,6,3,4": 12,
+          "3,4,4,5,6,7,3,4": 0,
+          "3,4,5,6,4,5,3,4": 16,
+          "3,4,5,6,5,6,3,4": 24,
+          "3,4,5,6,6,7,3,4": 0,
+          "3,4,6,7,5,6,3,4": 4,
+          "3,4,7,8,5,6,3,4": 0,
+          "4,5,4,5,4,5,4,5": 60,
+          "4,5,4,5,5,6,4,5": 4,
+          "4,5,5,6,4,5,4,5": 0,
+          "4,5,5,6,5,6,4,5": 16,
+          "4,5,6,7,5,6,4,5": 8,
+          "4,5,6,7,6,7,4,5": 0,
+          "5,6,5,6,5,6,5,6": 4,
+          "5,6,6,7,6,7,5,6": 0,
+          "5,6,7,8,6,7,5,6": 0
+        },
+        "split": "discovery"
+      },
+      "component_vocabulary": {
+        "adjectives": [
+          "amber",
+          "aqua",
+          "azure",
+          "beige",
+          "black",
+          "blue",
+          "bronze",
+          "brown",
+          "burgundy",
+          "charcoal",
+          "coral",
+          "cream",
+          "crimson",
+          "cyan",
+          "gold",
+          "gray",
+          "green",
+          "indigo",
+          "ivory",
+          "lavender",
+          "lilac",
+          "lime",
+          "magenta",
+          "maroon",
+          "navy",
+          "ochre",
+          "olive",
+          "orange",
+          "peach",
+          "pink",
+          "plum",
+          "purple",
+          "red",
+          "rose",
+          "ruby",
+          "scarlet",
+          "silver",
+          "tan",
+          "teal",
+          "white"
+        ],
+        "nouns": [
+          "cabinet",
+          "cupboard",
+          "locker",
+          "drawer",
+          "basket",
+          "crate",
+          "trunk",
+          "closet",
+          "shelf",
+          "pantry",
+          "garage",
+          "attic",
+          "cellar",
+          "kitchen",
+          "hallway",
+          "office",
+          "studio",
+          "workshop",
+          "warehouse",
+          "alcove",
+          "storeroom",
+          "bookcase",
+          "sideboard",
+          "counter",
+          "table",
+          "bench",
+          "cart",
+          "chest",
+          "booth",
+          "shed",
+          "porch",
+          "foyer",
+          "cabana",
+          "carport",
+          "hutch",
+          "mantel",
+          "platform",
+          "room",
+          "stall",
+          "workroom"
+        ]
+      },
+      "lexicon_bank_id": "discovery_candidate_phrase_bank_v1",
+      "selected_quadruples": [
+        [
+          "cyan warehouse",
+          "ivory warehouse",
+          "plum warehouse",
+          "teal warehouse"
+        ],
+        [
+          "magenta basket",
+          "gray alcove",
+          "scarlet cabinet",
+          "bronze sideboard"
+        ],
+        [
+          "blue workshop",
+          "pink shed",
+          "green porch",
+          "tan booth"
+        ],
+        [
+          "lilac locker",
+          "lilac cellar",
+          "burgundy trunk",
+          "charcoal sideboard"
+        ],
+        [
+          "aqua cabinet",
+          "magenta shed",
+          "magenta cabinet",
+          "gray workroom"
+        ],
+        [
+          "rose foyer",
+          "ruby pantry",
+          "red foyer",
+          "ruby locker"
+        ],
+        [
+          "pink trunk",
+          "purple crate",
+          "pink drawer",
+          "purple shelf"
+        ],
+        [
+          "pink hutch",
+          "purple workroom",
+          "indigo garage",
+          "ochre workshop"
+        ],
+        [
+          "orange cupboard",
+          "coral cart",
+          "ivory cart",
+          "crimson cabinet"
+        ],
+        [
+          "black counter",
+          "gold office",
+          "green table",
+          "bronze office"
+        ],
+        [
+          "coral trunk",
+          "plum porch",
+          "plum closet",
+          "plum chest"
+        ],
+        [
+          "coral platform",
+          "gray stall",
+          "peach office",
+          "ivory platform"
+        ],
+        [
+          "plum booth",
+          "beige chest",
+          "crimson bench",
+          "crimson hallway"
+        ],
+        [
+          "red studio",
+          "tan cart",
+          "silver shed",
+          "black cabinet"
+        ],
+        [
+          "cyan chest",
+          "plum garage",
+          "navy locker",
+          "amber closet"
+        ],
+        [
+          "indigo sideboard",
+          "magenta sideboard",
+          "scarlet carport",
+          "indigo bookcase"
+        ],
+        [
+          "magenta foyer",
+          "burgundy cabinet",
+          "burgundy basket",
+          "scarlet foyer"
+        ],
+        [
+          "bronze locker",
+          "plum shed",
+          "lavender cabinet",
+          "rose pantry"
+        ],
+        [
+          "orange drawer",
+          "rose booth",
+          "cream basket",
+          "purple studio"
+        ],
+        [
+          "navy porch",
+          "cream workshop",
+          "rose warehouse",
+          "pink closet"
+        ],
+        [
+          "white counter",
+          "brown kitchen",
+          "bronze kitchen",
+          "green studio"
+        ],
+        [
+          "aqua hutch",
+          "scarlet alcove",
+          "orange storeroom",
+          "scarlet hutch"
+        ],
+        [
+          "silver room",
+          "bronze studio",
+          "brown basket",
+          "red room"
+        ],
+        [
+          "tan cabana",
+          "maroon platform",
+          "indigo studio",
+          "bronze cabana"
+        ],
+        [
+          "azure bookcase",
+          "ruby mantel",
+          "ruby sideboard",
+          "ruby carport"
+        ],
+        [
+          "olive cart",
+          "cream platform",
+          "black closet",
+          "cream kitchen"
+        ],
+        [
+          "purple cart",
+          "gray drawer",
+          "white crate",
+          "white shelf"
+        ],
+        [
+          "burgundy cupboard",
+          "burgundy locker",
+          "burgundy attic",
+          "burgundy pantry"
+        ],
+        [
+          "burgundy drawer",
+          "burgundy booth",
+          "burgundy porch",
+          "burgundy chest"
+        ],
+        [
+          "maroon cart",
+          "brown sideboard",
+          "white carport",
+          "gray cabana"
+        ],
+        [
+          "beige mantel",
+          "lavender sideboard",
+          "plum alcove",
+          "amber sideboard"
+        ],
+        [
+          "bronze bench",
+          "white trunk",
+          "white drawer",
+          "brown crate"
+        ],
+        [
+          "orange alcove",
+          "indigo counter",
+          "bronze carport",
+          "red bookcase"
+        ],
+        [
+          "gold cellar",
+          "silver cupboard",
+          "green cellar",
+          "crimson studio"
+        ],
+        [
+          "lime garage",
+          "cyan garage",
+          "teal trunk",
+          "crimson closet"
+        ],
+        [
+          "plum counter",
+          "rose stall",
+          "cyan cart",
+          "gold cupboard"
+        ],
+        [
+          "gold bookcase",
+          "maroon room",
+          "black hutch",
+          "tan bookcase"
+        ],
+        [
+          "green alcove",
+          "maroon office",
+          "white bookcase",
+          "rose workroom"
+        ],
+        [
+          "lime office",
+          "black locker",
+          "teal counter",
+          "amber kitchen"
+        ],
+        [
+          "bronze garage",
+          "rose shelf",
+          "blue drawer",
+          "silver hallway"
+        ],
+        [
+          "silver sideboard",
+          "ochre table",
+          "scarlet table",
+          "indigo table"
+        ],
+        [
+          "brown bookcase",
+          "rose hutch",
+          "blue hutch",
+          "blue carport"
+        ],
+        [
+          "bronze alcove",
+          "maroon shed",
+          "ochre shed",
+          "tan alcove"
+        ],
+        [
+          "blue counter",
+          "white shed",
+          "gray kitchen",
+          "gray studio"
+        ],
+        [
+          "indigo shed",
+          "gold mantel",
+          "gray sideboard",
+          "magenta room"
+        ],
+        [
+          "amber crate",
+          "purple cellar",
+          "cyan hallway",
+          "coral shelf"
+        ],
+        [
+          "lavender workshop",
+          "pink cellar",
+          "teal garage",
+          "lime booth"
+        ],
+        [
+          "charcoal hallway",
+          "charcoal drawer",
+          "charcoal bench",
+          "charcoal crate"
+        ],
+        [
+          "plum carport",
+          "magenta attic",
+          "cyan hutch",
+          "crimson alcove"
+        ],
+        [
+          "lavender mantel",
+          "lilac office",
+          "lime workroom",
+          "ochre cellar"
+        ],
+        [
+          "rose attic",
+          "beige room",
+          "rose locker",
+          "amber office"
+        ],
+        [
+          "lavender office",
+          "coral table",
+          "coral room",
+          "crimson basket"
+        ],
+        [
+          "charcoal carport",
+          "burgundy closet",
+          "charcoal mantel",
+          "charcoal cabana"
+        ],
+        [
+          "purple booth",
+          "navy shelf",
+          "olive booth",
+          "orange warehouse"
+        ],
+        [
+          "crimson workshop",
+          "navy attic",
+          "purple cupboard",
+          "beige porch"
+        ],
+        [
+          "blue locker",
+          "tan locker",
+          "plum table",
+          "cyan platform"
+        ],
+        [
+          "tan storeroom",
+          "indigo mantel",
+          "maroon sideboard",
+          "gray storeroom"
+        ],
+        [
+          "indigo porch",
+          "maroon drawer",
+          "ochre hallway",
+          "scarlet bench"
+        ],
+        [
+          "magenta hutch",
+          "magenta bookcase",
+          "red storeroom",
+          "magenta carport"
+        ],
+        [
+          "scarlet shelf",
+          "magenta hallway",
+          "pink workroom",
+          "magenta garage"
+        ],
+        [
+          "burgundy cabana",
+          "burgundy alcove",
+          "burgundy sideboard",
+          "burgundy carport"
+        ],
+        [
+          "blue cellar",
+          "peach cabinet",
+          "crimson platform",
+          "crimson office"
+        ],
+        [
+          "bronze hallway",
+          "tan garage",
+          "gold porch",
+          "bronze booth"
+        ],
+        [
+          "black carport",
+          "silver cabana",
+          "bronze mantel",
+          "indigo room"
+        ],
+        [
+          "gray cabinet",
+          "bronze platform",
+          "orange kitchen",
+          "bronze room"
+        ],
+        [
+          "orange trunk",
+          "gray booth",
+          "white hallway",
+          "navy shed"
+        ],
+        [
+          "black warehouse",
+          "olive trunk",
+          "olive bench",
+          "blue warehouse"
+        ],
+        [
+          "azure cart",
+          "azure basket",
+          "ruby office",
+          "azure cabinet"
+        ],
+        [
+          "plum attic",
+          "beige pantry",
+          "ivory cellar",
+          "charcoal cart"
+        ],
+        [
+          "teal mantel",
+          "teal bookcase",
+          "lime mantel",
+          "lilac counter"
+        ],
+        [
+          "ivory workshop",
+          "beige closet",
+          "amber hallway",
+          "teal crate"
+        ],
+        [
+          "teal shed",
+          "ivory table",
+          "bronze stall",
+          "beige cabinet"
+        ],
+        [
+          "gray shelf",
+          "pink table",
+          "cream room",
+          "gray garage"
+        ],
+        [
+          "crimson drawer",
+          "cream cellar",
+          "coral crate",
+          "ruby warehouse"
+        ],
+        [
+          "magenta alcove",
+          "rose storeroom",
+          "maroon hutch",
+          "scarlet cabana"
+        ],
+        [
+          "silver studio",
+          "gray counter",
+          "silver cart",
+          "gray platform"
+        ],
+        [
+          "black attic",
+          "black cupboard",
+          "lavender basket",
+          "orange locker"
+        ],
+        [
+          "navy bench",
+          "navy closet",
+          "cream trunk",
+          "navy crate"
+        ],
+        [
+          "tan hutch",
+          "ochre kitchen",
+          "gray carport",
+          "scarlet room"
+        ],
+        [
+          "olive cabana",
+          "cream alcove",
+          "cream cabana",
+          "magenta shelf"
+        ],
+        [
+          "scarlet drawer",
+          "navy mantel",
+          "ochre bench",
+          "purple mantel"
+        ],
+        [
+          "gold platform",
+          "brown cabinet",
+          "rose office",
+          "black basket"
+        ],
+        [
+          "plum kitchen",
+          "amber basket",
+          "orange stall",
+          "beige platform"
+        ],
+        [
+          "black stall",
+          "gray pantry",
+          "ivory office",
+          "lavender shed"
+        ],
+        [
+          "beige drawer",
+          "teal drawer",
+          "navy cupboard",
+          "navy stall"
+        ],
+        [
+          "lilac garage",
+          "lilac shelf",
+          "lilac trunk",
+          "lilac porch"
+        ],
+        [
+          "magenta trunk",
+          "aqua chest",
+          "indigo closet",
+          "maroon workshop"
+        ],
+        [
+          "lavender table",
+          "teal room",
+          "ivory room",
+          "coral counter"
+        ],
+        [
+          "magenta workroom",
+          "aqua alcove",
+          "scarlet workroom",
+          "gold storeroom"
+        ],
+        [
+          "orange hallway",
+          "red hallway",
+          "silver drawer",
+          "blue garage"
+        ],
+        [
+          "green cart",
+          "gold kitchen",
+          "gray cart",
+          "rose counter"
+        ],
+        [
+          "green workroom",
+          "brown carport",
+          "aqua table",
+          "black cabana"
+        ],
+        [
+          "cream hallway",
+          "silver warehouse",
+          "olive workshop",
+          "pink crate"
+        ],
+        [
+          "ruby garage",
+          "brown stall",
+          "beige shed",
+          "gold stall"
+        ],
+        [
+          "olive platform",
+          "navy cabinet",
+          "gray hallway",
+          "purple room"
+        ],
+        [
+          "ochre crate",
+          "ochre chest",
+          "cream mantel",
+          "olive sideboard"
+        ],
+        [
+          "cyan closet",
+          "amber garage",
+          "crimson trunk",
+          "coral garage"
+        ],
+        [
+          "orange platform",
+          "orange cabinet",
+          "red shed",
+          "tan platform"
+        ],
+        [
+          "lavender pantry",
+          "cyan cellar",
+          "plum pantry",
+          "charcoal table"
+        ],
+        [
+          "peach shelf",
+          "lavender porch",
+          "ivory trunk",
+          "pink pantry"
+        ],
+        [
+          "peach basket",
+          "coral cabinet",
+          "coral office",
+          "azure garage"
+        ],
+        [
+          "lilac crate",
+          "lilac hallway",
+          "lilac chest",
+          "lilac drawer"
+        ],
+        [
+          "lime drawer",
+          "lavender crate",
+          "lavender shelf",
+          "peach closet"
+        ],
+        [
+          "lime room",
+          "ruby hallway",
+          "azure closet",
+          "amber studio"
+        ],
+        [
+          "aqua closet",
+          "maroon closet",
+          "olive bookcase",
+          "purple sideboard"
+        ],
+        [
+          "teal kitchen",
+          "tan cellar",
+          "black pantry",
+          "gray attic"
+        ],
+        [
+          "ochre office",
+          "tan workroom",
+          "magenta kitchen",
+          "indigo platform"
+        ],
+        [
+          "cream drawer",
+          "pink garage",
+          "pink porch",
+          "olive porch"
+        ],
+        [
+          "charcoal workroom",
+          "lilac attic",
+          "burgundy shelf",
+          "burgundy bench"
+        ],
+        [
+          "cyan cabana",
+          "lilac room",
+          "coral alcove",
+          "beige cabana"
+        ],
+        [
+          "brown pantry",
+          "lime cart",
+          "ruby crate",
+          "white cupboard"
+        ],
+        [
+          "orange cart",
+          "rose basket",
+          "brown table",
+          "gold cart"
+        ],
+        [
+          "beige alcove",
+          "amber carport",
+          "indigo stall",
+          "peach mantel"
+        ],
+        [
+          "orange workroom",
+          "brown cabana",
+          "black sideboard",
+          "black mantel"
+        ],
+        [
+          "olive shelf",
+          "navy trunk",
+          "navy hallway",
+          "olive drawer"
+        ],
+        [
+          "amber foyer",
+          "crimson foyer",
+          "cyan foyer",
+          "coral foyer"
+        ],
+        [
+          "olive counter",
+          "white porch",
+          "orange shelf",
+          "tan hallway"
+        ],
+        [
+          "lime stall",
+          "charcoal office",
+          "peach pantry",
+          "crimson cellar"
+        ],
+        [
+          "bronze attic",
+          "lavender room",
+          "azure workshop",
+          "blue cupboard"
+        ],
+        [
+          "blue cabinet",
+          "blue basket",
+          "white office",
+          "orange counter"
+        ]
+      ]
+    },
+    "locked_test": {
+      "audit": {
+        "available_quadruples": 393,
+        "boundary_rejections": [],
+        "curated_pool_size": 1600,
+        "selected_phrase_sha256": "26c51508ffb55cea95cc5a3cbb3ea116456718daa26820a2e37678f7ce12016b",
+        "selected_quadruples": 180,
+        "selected_unique_phrases": 720,
+        "signature_usable_phrase_counts": {
+          "2,3,2,3,2,3,2,3": 180,
+          "2,3,2,3,3,4,2,3": 80,
+          "2,3,2,3,4,5,2,3": 76,
+          "2,3,2,3,5,6,2,3": 4,
+          "2,3,3,4,3,4,2,3": 112,
+          "2,3,3,4,4,5,2,3": 44,
+          "2,3,3,4,5,6,2,3": 4,
+          "2,3,4,5,4,5,2,3": 80,
+          "2,3,4,5,5,6,2,3": 40,
+          "2,3,4,5,6,7,2,3": 4,
+          "2,3,5,6,5,6,2,3": 4,
+          "2,3,5,6,6,7,2,3": 0,
+          "2,3,6,7,6,7,2,3": 0,
+          "2,3,6,7,7,8,2,3": 0,
+          "3,4,3,4,3,4,3,4": 504,
+          "3,4,3,4,4,5,3,4": 100,
+          "3,4,3,4,5,6,3,4": 4,
+          "3,4,4,5,4,5,3,4": 48,
+          "3,4,4,5,5,6,3,4": 4,
+          "3,4,5,6,5,6,3,4": 12,
+          "3,4,5,6,6,7,3,4": 0,
+          "3,4,6,7,6,7,3,4": 0,
+          "4,5,4,5,4,5,4,5": 216,
+          "4,5,4,5,5,6,4,5": 12,
+          "4,5,5,6,5,6,4,5": 40,
+          "4,5,5,6,6,7,4,5": 0,
+          "4,5,6,7,6,7,4,5": 4,
+          "4,5,7,8,7,8,4,5": 0
+        },
+        "split": "locked_test"
+      },
+      "component_vocabulary": {
+        "adjectives": [
+          "ancient",
+          "bright",
+          "broad",
+          "carved",
+          "clean",
+          "closed",
+          "compact",
+          "deep",
+          "eastern",
+          "empty",
+          "fancy",
+          "flat",
+          "front",
+          "hidden",
+          "high",
+          "large",
+          "little",
+          "narrow",
+          "nearby",
+          "northern",
+          "open",
+          "polished",
+          "quiet",
+          "rear",
+          "round",
+          "sealed",
+          "small",
+          "tall",
+          "western",
+          "wide",
+          "upper",
+          "lower",
+          "central",
+          "distant",
+          "double",
+          "inner",
+          "outer",
+          "plain",
+          "square",
+          "sturdy"
+        ],
+        "nouns": [
+          "anteroom",
+          "conservatory",
+          "corridor",
+          "entryway",
+          "lobby",
+          "parlor",
+          "salon",
+          "theater",
+          "atrium",
+          "cafeteria",
+          "dormitory",
+          "infirmary",
+          "nursery",
+          "observatory",
+          "rotunda",
+          "sanctuary",
+          "terrace",
+          "veranda",
+          "washroom",
+          "armory",
+          "barn",
+          "hangar",
+          "mill",
+          "bakery",
+          "foundry",
+          "dock",
+          "station",
+          "terminal",
+          "mezzanine",
+          "tower",
+          "belfry",
+          "boathouse",
+          "greenhouse",
+          "gatehouse",
+          "guardroom",
+          "lanternroom",
+          "refectory",
+          "schoolroom",
+          "sunroom",
+          "vestiary"
+        ]
+      },
+      "lexicon_bank_id": "locked_test_candidate_phrase_bank_v1",
+      "selected_quadruples": [
+        [
+          "deep bakery",
+          "open nursery",
+          "nearby bakery",
+          "hidden nursery"
+        ],
+        [
+          "central dormitory",
+          "sealed guardroom",
+          "carved atrium",
+          "clean dormitory"
+        ],
+        [
+          "polished conservatory",
+          "polished parlor",
+          "plain lanternroom",
+          "round lanternroom"
+        ],
+        [
+          "compact refectory",
+          "hidden vestiary",
+          "compact anteroom",
+          "empty refectory"
+        ],
+        [
+          "outer conservatory",
+          "round conservatory",
+          "round guardroom",
+          "wide entryway"
+        ],
+        [
+          "inner cafeteria",
+          "outer cafeteria",
+          "plain cafeteria",
+          "quiet cafeteria"
+        ],
+        [
+          "front conservatory",
+          "tall hangar",
+          "ancient sunroom",
+          "quiet rotunda"
+        ],
+        [
+          "square infirmary",
+          "hidden anteroom",
+          "tall vestiary",
+          "front boathouse"
+        ],
+        [
+          "high mezzanine",
+          "round mezzanine",
+          "distant mezzanine",
+          "quiet mezzanine"
+        ],
+        [
+          "large station",
+          "wide mill",
+          "upper tower",
+          "quiet tower"
+        ],
+        [
+          "open cafeteria",
+          "hidden cafeteria",
+          "flat cafeteria",
+          "northern cafeteria"
+        ],
+        [
+          "rear salon",
+          "western greenhouse",
+          "hidden salon",
+          "bright salon"
+        ],
+        [
+          "plain entryway",
+          "clean rotunda",
+          "hidden sunroom",
+          "eastern rotunda"
+        ],
+        [
+          "broad infirmary",
+          "inner infirmary",
+          "rear anteroom",
+          "outer vestiary"
+        ],
+        [
+          "northern terrace",
+          "inner terrace",
+          "wide greenhouse",
+          "clean greenhouse"
+        ],
+        [
+          "open belfry",
+          "northern vestiary",
+          "round vestiary",
+          "deep belfry"
+        ],
+        [
+          "little schoolroom",
+          "open gatehouse",
+          "lower entryway",
+          "small foundry"
+        ],
+        [
+          "rear corridor",
+          "large lobby",
+          "hidden corridor",
+          "central lobby"
+        ],
+        [
+          "fancy nursery",
+          "compact nursery",
+          "western bakery",
+          "upper nursery"
+        ],
+        [
+          "carved vestiary",
+          "sealed boathouse",
+          "sealed vestiary",
+          "sealed anteroom"
+        ],
+        [
+          "quiet atrium",
+          "northern armory",
+          "little observatory",
+          "deep hangar"
+        ],
+        [
+          "tall atrium",
+          "compact foundry",
+          "double rotunda",
+          "nearby veranda"
+        ],
+        [
+          "clean refectory",
+          "northern anteroom",
+          "plain vestiary",
+          "narrow refectory"
+        ],
+        [
+          "open mill",
+          "square terminal",
+          "closed terminal",
+          "fancy terminal"
+        ],
+        [
+          "fancy atrium",
+          "rear conservatory",
+          "flat parlor",
+          "central atrium"
+        ],
+        [
+          "narrow mill",
+          "narrow dock",
+          "empty tower",
+          "high station"
+        ],
+        [
+          "upper parlor",
+          "little gatehouse",
+          "outer foundry",
+          "ancient conservatory"
+        ],
+        [
+          "plain hangar",
+          "upper conservatory",
+          "open schoolroom",
+          "bright veranda"
+        ],
+        [
+          "nearby salon",
+          "flat terrace",
+          "outer greenhouse",
+          "plain salon"
+        ],
+        [
+          "closed atrium",
+          "high foundry",
+          "eastern veranda",
+          "wide hangar"
+        ],
+        [
+          "hidden entryway",
+          "broad observatory",
+          "open parlor",
+          "wide schoolroom"
+        ],
+        [
+          "double dormitory",
+          "hidden dormitory",
+          "bright washroom",
+          "carved armory"
+        ],
+        [
+          "eastern foundry",
+          "quiet guardroom",
+          "small conservatory",
+          "quiet schoolroom"
+        ],
+        [
+          "closed theater",
+          "plain barn",
+          "compact theater",
+          "rear theater"
+        ],
+        [
+          "compact veranda",
+          "square observatory",
+          "western conservatory",
+          "outer hangar"
+        ],
+        [
+          "empty nursery",
+          "closed nursery",
+          "double nursery",
+          "flat bakery"
+        ],
+        [
+          "double mezzanine",
+          "northern mezzanine",
+          "front mezzanine",
+          "polished infirmary"
+        ],
+        [
+          "double parlor",
+          "quiet sunroom",
+          "inner armory",
+          "eastern armory"
+        ],
+        [
+          "small hangar",
+          "northern parlor",
+          "bright sunroom",
+          "closed armory"
+        ],
+        [
+          "compact guardroom",
+          "large schoolroom",
+          "plain conservatory",
+          "empty veranda"
+        ],
+        [
+          "distant foundry",
+          "northern veranda",
+          "little parlor",
+          "double atrium"
+        ],
+        [
+          "rear rotunda",
+          "tall sunroom",
+          "fancy foundry",
+          "clean gatehouse"
+        ],
+        [
+          "inner gatehouse",
+          "narrow schoolroom",
+          "hidden observatory",
+          "clean foundry"
+        ],
+        [
+          "high conservatory",
+          "deep parlor",
+          "high parlor",
+          "double gatehouse"
+        ],
+        [
+          "carved theater",
+          "open lobby",
+          "closed lobby",
+          "northern corridor"
+        ],
+        [
+          "compact washroom",
+          "sealed observatory",
+          "distant washroom",
+          "open dormitory"
+        ],
+        [
+          "broad theater",
+          "carved tower",
+          "western theater",
+          "eastern barn"
+        ],
+        [
+          "open theater",
+          "central theater",
+          "double barn",
+          "outer theater"
+        ],
+        [
+          "sturdy dock",
+          "quiet nursery",
+          "square bakery",
+          "rear bakery"
+        ],
+        [
+          "carved sunroom",
+          "sealed foundry",
+          "nearby washroom",
+          "inner dormitory"
+        ],
+        [
+          "fancy greenhouse",
+          "central salon",
+          "polished station",
+          "hidden terrace"
+        ],
+        [
+          "ancient guardroom",
+          "wide rotunda",
+          "inner schoolroom",
+          "wide sunroom"
+        ],
+        [
+          "western sunroom",
+          "front guardroom",
+          "nearby sunroom",
+          "inner guardroom"
+        ],
+        [
+          "compact tower",
+          "distant mill",
+          "fancy mill",
+          "eastern station"
+        ],
+        [
+          "fancy tower",
+          "northern mill",
+          "western terminal",
+          "lower mill"
+        ],
+        [
+          "compact lobby",
+          "central corridor",
+          "front corridor",
+          "high corridor"
+        ],
+        [
+          "quiet barn",
+          "carved terminal",
+          "deep barn",
+          "large barn"
+        ],
+        [
+          "fancy washroom",
+          "sealed parlor",
+          "flat washroom",
+          "carved gatehouse"
+        ],
+        [
+          "open veranda",
+          "upper guardroom",
+          "small parlor",
+          "distant schoolroom"
+        ],
+        [
+          "tall cafeteria",
+          "eastern cafeteria",
+          "high cafeteria",
+          "round cafeteria"
+        ],
+        [
+          "bright tower",
+          "upper mill",
+          "upper dock",
+          "ancient terminal"
+        ],
+        [
+          "little dormitory",
+          "clean washroom",
+          "deep washroom",
+          "carved veranda"
+        ],
+        [
+          "small infirmary",
+          "lower vestiary",
+          "closed refectory",
+          "quiet refectory"
+        ],
+        [
+          "clean dock",
+          "small station",
+          "central terminal",
+          "quiet dock"
+        ],
+        [
+          "upper theater",
+          "sealed dock",
+          "nearby barn",
+          "open barn"
+        ],
+        [
+          "eastern refectory",
+          "front vestiary",
+          "little infirmary",
+          "clean vestiary"
+        ],
+        [
+          "round tower",
+          "deep mill",
+          "wide dock",
+          "high tower"
+        ],
+        [
+          "carved schoolroom",
+          "high dormitory",
+          "distant dormitory",
+          "sealed hangar"
+        ],
+        [
+          "fancy hangar",
+          "outer observatory",
+          "front rotunda",
+          "square guardroom"
+        ],
+        [
+          "quiet terrace",
+          "narrow greenhouse",
+          "double terrace",
+          "eastern terrace"
+        ],
+        [
+          "flat atrium",
+          "wide parlor",
+          "upper armory",
+          "ancient hangar"
+        ],
+        [
+          "bright belfry",
+          "round boathouse",
+          "plain boathouse",
+          "double refectory"
+        ],
+        [
+          "central veranda",
+          "compact conservatory",
+          "high observatory",
+          "bright hangar"
+        ],
+        [
+          "western terrace",
+          "small terrace",
+          "polished mill",
+          "flat salon"
+        ],
+        [
+          "sealed infirmary",
+          "carved boathouse",
+          "carved refectory",
+          "sealed belfry"
+        ],
+        [
+          "rear foundry",
+          "empty rotunda",
+          "deep conservatory",
+          "narrow veranda"
+        ],
+        [
+          "upper sunroom",
+          "tall schoolroom",
+          "narrow foundry",
+          "narrow sunroom"
+        ],
+        [
+          "little terminal",
+          "clean mill",
+          "plain dock",
+          "little station"
+        ],
+        [
+          "front salon",
+          "clean salon",
+          "narrow salon",
+          "upper salon"
+        ],
+        [
+          "nearby greenhouse",
+          "high greenhouse",
+          "distant salon",
+          "large terrace"
+        ],
+        [
+          "deep sunroom",
+          "lower parlor",
+          "empty atrium",
+          "northern conservatory"
+        ],
+        [
+          "ancient bakery",
+          "inner nursery",
+          "narrow nursery",
+          "round nursery"
+        ],
+        [
+          "rear atrium",
+          "flat conservatory",
+          "empty hangar",
+          "small guardroom"
+        ],
+        [
+          "fancy terrace",
+          "open greenhouse",
+          "lower greenhouse",
+          "central terrace"
+        ],
+        [
+          "empty infirmary",
+          "front anteroom",
+          "little refectory",
+          "closed belfry"
+        ],
+        [
+          "carved corridor",
+          "sealed lobby",
+          "sealed corridor",
+          "carved lobby"
+        ],
+        [
+          "nearby conservatory",
+          "ancient veranda",
+          "fancy sunroom",
+          "narrow guardroom"
+        ],
+        [
+          "polished entryway",
+          "polished atrium",
+          "little lanternroom",
+          "eastern lanternroom"
+        ],
+        [
+          "bright sanctuary",
+          "eastern sanctuary",
+          "outer sanctuary",
+          "empty sanctuary"
+        ],
+        [
+          "ancient armory",
+          "nearby parlor",
+          "open atrium",
+          "upper entryway"
+        ],
+        [
+          "plain terrace",
+          "eastern salon",
+          "little salon",
+          "broad terrace"
+        ],
+        [
+          "square theater",
+          "sealed mill",
+          "broad barn",
+          "narrow barn"
+        ],
+        [
+          "flat boathouse",
+          "fancy boathouse",
+          "square anteroom",
+          "narrow infirmary"
+        ],
+        [
+          "closed conservatory",
+          "double foundry",
+          "large guardroom",
+          "eastern conservatory"
+        ],
+        [
+          "ancient entryway",
+          "plain sunroom",
+          "rear sunroom",
+          "fancy observatory"
+        ],
+        [
+          "bright guardroom",
+          "nearby observatory",
+          "round observatory",
+          "open rotunda"
+        ],
+        [
+          "compact armory",
+          "western hangar",
+          "broad sunroom",
+          "little atrium"
+        ],
+        [
+          "polished rotunda",
+          "inner lanternroom",
+          "rear lanternroom",
+          "quiet lanternroom"
+        ],
+        [
+          "square boathouse",
+          "nearby anteroom",
+          "broad anteroom",
+          "round refectory"
+        ],
+        [
+          "inner boathouse",
+          "closed infirmary",
+          "high boathouse",
+          "upper refectory"
+        ],
+        [
+          "wide washroom",
+          "lower washroom",
+          "little washroom",
+          "sealed rotunda"
+        ],
+        [
+          "inner observatory",
+          "nearby gatehouse",
+          "plain armory",
+          "ancient foundry"
+        ],
+        [
+          "wide nursery",
+          "empty bakery",
+          "eastern nursery",
+          "deep nursery"
+        ],
+        [
+          "open infirmary",
+          "narrow boathouse",
+          "empty belfry",
+          "upper boathouse"
+        ],
+        [
+          "little theater",
+          "lower barn",
+          "empty barn",
+          "carved dock"
+        ],
+        [
+          "deep mezzanine",
+          "wide mezzanine",
+          "polished belfry",
+          "polished vestiary"
+        ],
+        [
+          "western lobby",
+          "little lobby",
+          "plain lobby",
+          "closed corridor"
+        ],
+        [
+          "sealed gatehouse",
+          "quiet washroom",
+          "empty dormitory",
+          "tall dormitory"
+        ],
+        [
+          "compact hangar",
+          "empty entryway",
+          "rear hangar",
+          "inner parlor"
+        ],
+        [
+          "outer guardroom",
+          "lower schoolroom",
+          "nearby entryway",
+          "flat hangar"
+        ],
+        [
+          "sealed refectory",
+          "carved anteroom",
+          "carved infirmary",
+          "carved belfry"
+        ],
+        [
+          "carved rotunda",
+          "plain dormitory",
+          "square dormitory",
+          "hidden washroom"
+        ],
+        [
+          "compact entryway",
+          "double sunroom",
+          "closed veranda",
+          "broad gatehouse"
+        ],
+        [
+          "little dock",
+          "narrow tower",
+          "northern terminal",
+          "small terminal"
+        ],
+        [
+          "quiet lobby",
+          "fancy lobby",
+          "inner lobby",
+          "square corridor"
+        ],
+        [
+          "eastern tower",
+          "central dock",
+          "tall mill",
+          "lower terminal"
+        ],
+        [
+          "closed boathouse",
+          "closed vestiary",
+          "little boathouse",
+          "clean infirmary"
+        ],
+        [
+          "plain guardroom",
+          "central gatehouse",
+          "high entryway",
+          "hidden foundry"
+        ],
+        [
+          "clean atrium",
+          "little conservatory",
+          "quiet foundry",
+          "closed gatehouse"
+        ],
+        [
+          "broad station",
+          "rear mill",
+          "ancient tower",
+          "rear terminal"
+        ],
+        [
+          "nearby theater",
+          "small barn",
+          "round theater",
+          "deep theater"
+        ],
+        [
+          "open conservatory",
+          "plain rotunda",
+          "rear guardroom",
+          "double conservatory"
+        ],
+        [
+          "nearby tower",
+          "empty station",
+          "small tower",
+          "small mill"
+        ],
+        [
+          "high barn",
+          "sealed tower",
+          "front theater",
+          "northern barn"
+        ],
+        [
+          "western schoolroom",
+          "bright atrium",
+          "clean guardroom",
+          "square parlor"
+        ],
+        [
+          "outer belfry",
+          "central refectory",
+          "empty anteroom",
+          "ancient refectory"
+        ],
+        [
+          "outer barn",
+          "distant barn",
+          "wide barn",
+          "central barn"
+        ],
+        [
+          "plain veranda",
+          "nearby schoolroom",
+          "little armory",
+          "central entryway"
+        ],
+        [
+          "little veranda",
+          "western armory",
+          "clean parlor",
+          "broad schoolroom"
+        ],
+        [
+          "plain tower",
+          "front station",
+          "wide terminal",
+          "quiet station"
+        ],
+        [
+          "quiet anteroom",
+          "ancient vestiary",
+          "western infirmary",
+          "fancy anteroom"
+        ],
+        [
+          "empty mill",
+          "lower station",
+          "open dock",
+          "distant terminal"
+        ],
+        [
+          "double theater",
+          "clean theater",
+          "bright theater",
+          "tall theater"
+        ],
+        [
+          "flat nursery",
+          "outer nursery",
+          "hidden bakery",
+          "plain nursery"
+        ],
+        [
+          "bright foundry",
+          "plain gatehouse",
+          "compact rotunda",
+          "narrow observatory"
+        ],
+        [
+          "tall corridor",
+          "quiet corridor",
+          "square lobby",
+          "flat lobby"
+        ],
+        [
+          "fancy dormitory",
+          "outer dormitory",
+          "narrow washroom",
+          "inner washroom"
+        ],
+        [
+          "hidden armory",
+          "compact schoolroom",
+          "hidden guardroom",
+          "hidden schoolroom"
+        ],
+        [
+          "polished anteroom",
+          "rear mezzanine",
+          "little mezzanine",
+          "nearby mezzanine"
+        ],
+        [
+          "distant infirmary",
+          "front infirmary",
+          "narrow belfry",
+          "wide vestiary"
+        ],
+        [
+          "nearby guardroom",
+          "high atrium",
+          "lower observatory",
+          "large veranda"
+        ],
+        [
+          "lower terrace",
+          "central greenhouse",
+          "inner greenhouse",
+          "empty terrace"
+        ],
+        [
+          "compact terrace",
+          "tall terrace",
+          "round greenhouse",
+          "round terrace"
+        ],
+        [
+          "narrow hangar",
+          "tall observatory",
+          "large atrium",
+          "nearby foundry"
+        ],
+        [
+          "double corridor",
+          "nearby corridor",
+          "northern lobby",
+          "round lobby"
+        ],
+        [
+          "little sanctuary",
+          "carved greenhouse",
+          "fancy sanctuary",
+          "small sanctuary"
+        ],
+        [
+          "central station",
+          "wide station",
+          "lower dock",
+          "little mill"
+        ],
+        [
+          "high belfry",
+          "high refectory",
+          "double anteroom",
+          "large refectory"
+        ],
+        [
+          "central sanctuary",
+          "hidden sanctuary",
+          "flat sanctuary",
+          "high sanctuary"
+        ],
+        [
+          "ancient atrium",
+          "round veranda",
+          "large rotunda",
+          "broad guardroom"
+        ],
+        [
+          "outer bakery",
+          "clean bakery",
+          "distant nursery",
+          "tall bakery"
+        ],
+        [
+          "tall refectory",
+          "flat anteroom",
+          "western refectory",
+          "lower boathouse"
+        ],
+        [
+          "sturdy corridor",
+          "carved cafeteria",
+          "sealed cafeteria",
+          "sturdy lobby"
+        ],
+        [
+          "flat dock",
+          "ancient mill",
+          "compact station",
+          "outer tower"
+        ],
+        [
+          "little nursery",
+          "polished terrace",
+          "large nursery",
+          "wide bakery"
+        ],
+        [
+          "flat observatory",
+          "broad foundry",
+          "flat gatehouse",
+          "clean hangar"
+        ],
+        [
+          "empty vestiary",
+          "narrow vestiary",
+          "outer anteroom",
+          "compact boathouse"
+        ],
+        [
+          "open lanternroom",
+          "clean lanternroom",
+          "polished schoolroom",
+          "double lanternroom"
+        ],
+        [
+          "fancy veranda",
+          "hidden veranda",
+          "clean veranda",
+          "quiet gatehouse"
+        ],
+        [
+          "outer corridor",
+          "high lobby",
+          "clean corridor",
+          "large corridor"
+        ],
+        [
+          "carved terrace",
+          "carved salon",
+          "sealed greenhouse",
+          "quiet sanctuary"
+        ],
+        [
+          "bright anteroom",
+          "bright infirmary",
+          "upper belfry",
+          "open vestiary"
+        ],
+        [
+          "central observatory",
+          "high rotunda",
+          "northern sunroom",
+          "front parlor"
+        ],
+        [
+          "compact atrium",
+          "lower veranda",
+          "flat schoolroom",
+          "compact parlor"
+        ],
+        [
+          "central lanternroom",
+          "large lanternroom",
+          "nearby lanternroom",
+          "front lanternroom"
+        ],
+        [
+          "deep entryway",
+          "closed hangar",
+          "ancient parlor",
+          "bright gatehouse"
+        ],
+        [
+          "wide terrace",
+          "deep terrace",
+          "wide salon",
+          "upper terrace"
+        ],
+        [
+          "rear schoolroom",
+          "large armory",
+          "large parlor",
+          "eastern schoolroom"
+        ],
+        [
+          "closed schoolroom",
+          "hidden rotunda",
+          "upper schoolroom",
+          "double guardroom"
+        ],
+        [
+          "clean conservatory",
+          "distant parlor",
+          "open guardroom",
+          "northern hangar"
+        ],
+        [
+          "hidden lanternroom",
+          "polished foundry",
+          "polished gatehouse",
+          "bright lanternroom"
+        ],
+        [
+          "quiet bakery",
+          "rear nursery",
+          "small bakery",
+          "small nursery"
+        ],
+        [
+          "closed salon",
+          "double greenhouse",
+          "ancient terrace",
+          "deep greenhouse"
+        ],
+        [
+          "broad sanctuary",
+          "compact sanctuary",
+          "nearby sanctuary",
+          "western sanctuary"
+        ],
+        [
+          "large sanctuary",
+          "front sanctuary",
+          "deep sanctuary",
+          "upper sanctuary"
+        ],
+        [
+          "flat mezzanine",
+          "polished refectory",
+          "ancient mezzanine",
+          "tall mezzanine"
+        ],
+        [
+          "outer salon",
+          "quiet greenhouse",
+          "little terrace",
+          "inner salon"
+        ],
+        [
+          "flat rotunda",
+          "little foundry",
+          "broad conservatory",
+          "quiet conservatory"
+        ],
+        [
+          "deep anteroom",
+          "wide boathouse",
+          "broad refectory",
+          "plain infirmary"
+        ],
+        [
+          "front terrace",
+          "broad salon",
+          "tall salon",
+          "rear greenhouse"
+        ]
+      ]
+    },
+    "validation": {
+      "audit": {
+        "available_quadruples": 386,
+        "boundary_rejections": [],
+        "curated_pool_size": 1600,
+        "selected_phrase_sha256": "7322d7de56c8feb726e24b4ee30d4058a802b83d1a83bc9bf050872c31976e69",
+        "selected_quadruples": 60,
+        "selected_unique_phrases": 240,
+        "signature_usable_phrase_counts": {
+          "2,3,2,3,2,3,2,3": 120,
+          "2,3,2,3,3,4,2,3": 200,
+          "2,3,2,3,4,5,2,3": 76,
+          "2,3,3,4,3,4,2,3": 200,
+          "2,3,3,4,4,5,2,3": 196,
+          "2,3,3,4,5,6,2,3": 60,
+          "2,3,3,4,6,7,2,3": 16,
+          "2,3,4,5,3,4,2,3": 12,
+          "2,3,4,5,4,5,2,3": 96,
+          "2,3,4,5,5,6,2,3": 44,
+          "2,3,4,5,6,7,2,3": 20,
+          "2,3,4,5,7,8,2,3": 4,
+          "2,3,4,5,8,9,2,3": 0,
+          "2,3,5,6,4,5,2,3": 4,
+          "2,3,5,6,5,6,2,3": 8,
+          "2,3,5,6,6,7,2,3": 4,
+          "2,3,5,6,7,8,2,3": 0,
+          "3,4,3,4,3,4,3,4": 52,
+          "3,4,3,4,4,5,3,4": 88,
+          "3,4,3,4,5,6,3,4": 40,
+          "3,4,4,5,3,4,3,4": 12,
+          "3,4,4,5,4,5,3,4": 84,
+          "3,4,4,5,5,6,3,4": 80,
+          "3,4,4,5,6,7,3,4": 8,
+          "3,4,4,5,7,8,3,4": 4,
+          "3,4,5,6,4,5,3,4": 20,
+          "3,4,5,6,5,6,3,4": 52,
+          "3,4,5,6,6,7,3,4": 4,
+          "3,4,5,6,7,8,3,4": 0,
+          "3,4,6,7,5,6,3,4": 12,
+          "3,4,6,7,6,7,3,4": 4,
+          "3,4,6,7,7,8,3,4": 0,
+          "3,4,7,8,5,6,3,4": 0,
+          "3,4,7,8,6,7,3,4": 0,
+          "4,5,4,5,4,5,4,5": 4,
+          "4,5,4,5,5,6,4,5": 8,
+          "4,5,4,5,6,7,4,5": 0,
+          "4,5,5,6,4,5,4,5": 0,
+          "4,5,5,6,5,6,4,5": 8,
+          "4,5,5,6,6,7,4,5": 0,
+          "4,5,6,7,5,6,4,5": 4,
+          "4,5,6,7,6,7,4,5": 0,
+          "4,5,7,8,5,6,4,5": 0
+        },
+        "split": "validation"
+      },
+      "component_vocabulary": {
+        "adjectives": [
+          "bamboo",
+          "birch",
+          "brass",
+          "cedar",
+          "ceramic",
+          "copper",
+          "cotton",
+          "crystal",
+          "felt",
+          "glass",
+          "granite",
+          "iron",
+          "jade",
+          "linen",
+          "maple",
+          "marble",
+          "oak",
+          "paper",
+          "pine",
+          "plastic",
+          "porcelain",
+          "rubber",
+          "satin",
+          "steel",
+          "stone",
+          "suede",
+          "velvet",
+          "walnut",
+          "wicker",
+          "wooden",
+          "woolen",
+          "canvas",
+          "cork",
+          "leather",
+          "mesh",
+          "plaster",
+          "rattan",
+          "resin",
+          "silk",
+          "tin"
+        ],
+        "nouns": [
+          "archive",
+          "gallery",
+          "lounge",
+          "courtyard",
+          "garden",
+          "balcony",
+          "vestibule",
+          "vault",
+          "depot",
+          "library",
+          "classroom",
+          "laboratory",
+          "basement",
+          "loft",
+          "pavilion",
+          "kiosk",
+          "gazebo",
+          "chamber",
+          "recess",
+          "niche",
+          "cubby",
+          "compartment",
+          "bin",
+          "case",
+          "box",
+          "safe",
+          "rack",
+          "stand",
+          "desk",
+          "island",
+          "bureau",
+          "console",
+          "wardrobe",
+          "armoire",
+          "credenza",
+          "sidehouse",
+          "toolbox",
+          "wardroom",
+          "mailroom",
+          "showroom"
+        ]
+      },
+      "lexicon_bank_id": "validation_candidate_phrase_bank_v1",
+      "selected_quadruples": [
+        [
+          "tin courtyard",
+          "ceramic gallery",
+          "plaster basement",
+          "jade bureau"
+        ],
+        [
+          "maple box",
+          "plaster chamber",
+          "paper depot",
+          "cork console"
+        ],
+        [
+          "plastic lounge",
+          "glass wardrobe",
+          "silk lounge",
+          "cotton balcony"
+        ],
+        [
+          "woolen archive",
+          "rattan rack",
+          "woolen box",
+          "copper mailroom"
+        ],
+        [
+          "suede lounge",
+          "cork courtyard",
+          "walnut lounge",
+          "ceramic showroom"
+        ],
+        [
+          "crystal balcony",
+          "marble balcony",
+          "oak courtyard",
+          "bamboo archive"
+        ],
+        [
+          "resin cubby",
+          "iron vestibule",
+          "mesh vestibule",
+          "jade sidehouse"
+        ],
+        [
+          "iron console",
+          "iron box",
+          "paper island",
+          "wooden safe"
+        ],
+        [
+          "felt library",
+          "canvas case",
+          "paper bin",
+          "iron chamber"
+        ],
+        [
+          "plastic chamber",
+          "rubber box",
+          "crystal stand",
+          "leather library"
+        ],
+        [
+          "rattan wardroom",
+          "wicker credenza",
+          "woolen sidehouse",
+          "woolen mailroom"
+        ],
+        [
+          "walnut wardrobe",
+          "resin wardrobe",
+          "maple wardrobe",
+          "satin wardrobe"
+        ],
+        [
+          "tin desk",
+          "wooden bureau",
+          "rubber stand",
+          "brass chamber"
+        ],
+        [
+          "stone vestibule",
+          "paper kiosk",
+          "stone gazebo",
+          "satin sidehouse"
+        ],
+        [
+          "glass console",
+          "glass stand",
+          "steel chamber",
+          "tin library"
+        ],
+        [
+          "iron garden",
+          "wooden stand",
+          "felt safe",
+          "stone archive"
+        ],
+        [
+          "steel laboratory",
+          "oak stand",
+          "paper classroom",
+          "pine box"
+        ],
+        [
+          "brass mailroom",
+          "iron wardroom",
+          "copper sidehouse",
+          "plastic cubby"
+        ],
+        [
+          "felt stand",
+          "glass gallery",
+          "paper archive",
+          "glass chamber"
+        ],
+        [
+          "tin chamber",
+          "stone island",
+          "wooden library",
+          "paper garden"
+        ],
+        [
+          "wooden vestibule",
+          "canvas vestibule",
+          "wicker depot",
+          "birch basement"
+        ],
+        [
+          "iron balcony",
+          "walnut classroom",
+          "plaster rack",
+          "ceramic box"
+        ],
+        [
+          "leather bureau",
+          "brass vault",
+          "cotton desk",
+          "plastic basement"
+        ],
+        [
+          "plastic stand",
+          "wooden rack",
+          "cotton safe",
+          "tin laboratory"
+        ],
+        [
+          "cotton showroom",
+          "maple laboratory",
+          "cotton loft",
+          "granite laboratory"
+        ],
+        [
+          "mesh vault",
+          "tin classroom",
+          "canvas bureau",
+          "mesh classroom"
+        ],
+        [
+          "brass compartment",
+          "velvet bureau",
+          "pine depot",
+          "rubber compartment"
+        ],
+        [
+          "resin showroom",
+          "jade niche",
+          "granite niche",
+          "velvet showroom"
+        ],
+        [
+          "crystal loft",
+          "walnut basement",
+          "paper courtyard",
+          "linen classroom"
+        ],
+        [
+          "stone box",
+          "mesh stand",
+          "iron case",
+          "felt case"
+        ],
+        [
+          "cedar vestibule",
+          "resin pavilion",
+          "maple pavilion",
+          "suede pavilion"
+        ],
+        [
+          "wooden credenza",
+          "glass armoire",
+          "stone wardroom",
+          "tin credenza"
+        ],
+        [
+          "crystal wardrobe",
+          "cotton wardrobe",
+          "bamboo basement",
+          "copper wardrobe"
+        ],
+        [
+          "rubber case",
+          "marble stand",
+          "glass desk",
+          "steel basement"
+        ],
+        [
+          "stone rack",
+          "plastic console",
+          "crystal library",
+          "mesh bureau"
+        ],
+        [
+          "marble niche",
+          "mesh balcony",
+          "plastic toolbox",
+          "silk toolbox"
+        ],
+        [
+          "copper loft",
+          "paper balcony",
+          "suede bureau",
+          "maple classroom"
+        ],
+        [
+          "canvas mailroom",
+          "rattan archive",
+          "wicker bin",
+          "iron sidehouse"
+        ],
+        [
+          "resin wardroom",
+          "leather vestibule",
+          "woolen compartment",
+          "woolen loft"
+        ],
+        [
+          "oak classroom",
+          "pine bureau",
+          "pine classroom",
+          "cotton laboratory"
+        ],
+        [
+          "resin classroom",
+          "velvet basement",
+          "resin desk",
+          "resin vault"
+        ],
+        [
+          "pine stand",
+          "marble console",
+          "stone desk",
+          "oak console"
+        ],
+        [
+          "ceramic gazebo",
+          "porcelain credenza",
+          "porcelain wardroom",
+          "ceramic kiosk"
+        ],
+        [
+          "bamboo credenza",
+          "bamboo wardroom",
+          "woolen wardrobe",
+          "bamboo armoire"
+        ],
+        [
+          "porcelain garden",
+          "jade depot",
+          "maple compartment",
+          "plaster compartment"
+        ],
+        [
+          "paper laboratory",
+          "cotton library",
+          "glass classroom",
+          "pine chamber"
+        ],
+        [
+          "satin laboratory",
+          "wooden balcony",
+          "iron courtyard",
+          "silk recess"
+        ],
+        [
+          "crystal chamber",
+          "stone bureau",
+          "silk box",
+          "crystal box"
+        ],
+        [
+          "satin library",
+          "plaster library",
+          "wooden loft",
+          "cork case"
+        ],
+        [
+          "plaster case",
+          "maple bin",
+          "walnut bin",
+          "stone recess"
+        ],
+        [
+          "walnut laboratory",
+          "resin basement",
+          "ceramic case",
+          "cotton niche"
+        ],
+        [
+          "steel desk",
+          "brass island",
+          "cotton gallery",
+          "pine bin"
+        ],
+        [
+          "jade case",
+          "iron niche",
+          "maple chamber",
+          "paper compartment"
+        ],
+        [
+          "glass lounge",
+          "maple rack",
+          "suede classroom",
+          "copper showroom"
+        ],
+        [
+          "bamboo safe",
+          "leather courtyard",
+          "iron wardrobe",
+          "marble lounge"
+        ],
+        [
+          "birch laboratory",
+          "rattan toolbox",
+          "walnut mailroom",
+          "glass gazebo"
+        ],
+        [
+          "jade wardroom",
+          "crystal vestibule",
+          "maple armoire",
+          "woolen toolbox"
+        ],
+        [
+          "canvas loft",
+          "suede console",
+          "suede library",
+          "granite island"
+        ],
+        [
+          "copper desk",
+          "crystal laboratory",
+          "cotton bureau",
+          "copper basement"
+        ],
+        [
+          "walnut stand",
+          "walnut console",
+          "maple console",
+          "felt compartment"
+        ]
+      ]
+    }
+  },
+  "build_id": "acl2027_fresh_controlled_corpus_20261120",
+  "claim_eligible": false,
+  "model_execution_performed": false,
+  "schema_version": "1.0.0",
+  "scoring_authorized": false
+}

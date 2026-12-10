@@ -1,0 +1,8 @@
+{
+  "phase": "complete",
+  "detail": "Stage 73 Qwen2.5-3B complete-sequence scoring and audit completed.",
+  "updated_at": "2026-10-01T01:32:15.924609+00:00",
+  "model_id": "Qwen/Qwen2.5-3B-Instruct",
+  "protocol": "stage73_qwen25_3b_complete_two_token_sequence",
+  "scientific_result_available": true
+}

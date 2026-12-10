@@ -1,0 +1,35 @@
+{
+  "decision": "stage67_llama32_3b_balanced_answer_label_primary_gap_validated",
+  "complete": true,
+  "primary_measurement_gate_pass": true,
+  "n_score_rows": 11520,
+  "n_worlds": 40,
+  "n_parent_rotation_groups": 1920,
+  "role_token_balance_exact": true,
+  "hidden_wrong_source_rate": 0.26883680555555556,
+  "hidden_wrong_source_world_ci": [
+    0.25243055555555555,
+    0.2846354166666667
+  ],
+  "description_order_secondary_pass": false,
+  "negation_evidence_secondary_pass": false,
+  "analysis_role": "cross_family_exact_label_balance_replication",
+  "score_sha256": "efd974f4f40cdc7855611fdbf4975e4c6472f29221afec1addcd2c9680f0394f",
+  "manifest_sha256": "df954c30dc6a9730180eb2b3c15ede2ee31fa5d66629101cb109b290a378ac1c",
+  "manifest_decision_sha256": "3be8aa6a6d1952169b248a2a5541a14c04240c886ae25b01d522099feb3c096c",
+  "score_ids_unique": true,
+  "manifest_ids_unique": true,
+  "score_manifest_ids_align": true,
+  "score_manifest_prompt_hashes_align": true,
+  "multiplicity_control": "Holm correction over three directional sign-flip tests",
+  "output_sha256": {
+    "balanced_source_gap.csv": "4f55341a4622f1092f4619a6edae71ce7e4e3b0ab476186a3fa055446d80da7c",
+    "balanced_world_source_rates.csv": "eda9505619089dab1c84d23e228c55c50b06f8cec02c14ea08e21dc1fbd1c06e",
+    "balanced_topology_matrix.csv": "1a046aa3b252cc17bec0ee1d999be7b8df0fbe2e1570f1a8cfe7a764fd291b7f",
+    "balanced_topology_by_world.csv": "301238e99d46268c58dc0252d196e1b88a70aa7f498894e029b900615626f3b9",
+    "topology_by_rotation.csv": "458c6b853f175f904352543a6d6f8043a2b7960d5b80047e1648a07d0bcaf77b",
+    "role_token_balance.csv": "95914d2537c1780c95aaaf51a1cae897bc4691d8454ea5a33f9096dd15938643"
+  },
+  "allowed_now": "Report persistence of the binary-correct/typed-wrong gap under the exact cyclic answer-label balance intervention in Llama-3.2-3B-Instruct.",
+  "forbidden_now": "Do not claim all lexical confounds are eliminated, arbitrary-vocabulary generality, internal causal source selection, or universal model-family transport."
+}

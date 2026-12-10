@@ -1,0 +1,18 @@
+\begin{table*}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{6pt}
+\caption{Bidirectional construction-response transport. The four middle
+columns report the reduction in response-reconstruction error relative to the
+named control; positive values favor same-scenario transport. The final column
+is the change in intended-source selection relative to item shuffling.}
+\label{tab:construction-transport-boundary}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}Xrrrrr}
+\toprule
+Direction & vs. shuffled & vs. wrong channel & vs. random & vs. zero & Source-selection change \\
+\midrule
+Clause order $\rightarrow$ coreference & 3.765 & 3.309 & 2.559 & 2.533 & -0.142 \\
+Coreference $\rightarrow$ clause order & 1.991 & 1.895 & 2.552 & 2.598 & -0.118 \\
+\bottomrule
+\end{tabularx}
+\end{table*}

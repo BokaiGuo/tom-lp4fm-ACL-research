@@ -1,0 +1,50 @@
+{
+  "claim_boundary": "Descriptive interface sensitivity only; do not replace a frozen gate or infer a universal generation law from a favourable variant.",
+  "decision": "paired_generation_interface_variant_diagnosis",
+  "interpretation": "The score rows and hidden-failure labels are held fixed within each model; changes therefore diagnose the generation interface, not a new candidate-set score.",
+  "models": [
+    {
+      "baseline": {
+        "path": "runs/coling2027_fresh_bridge_replication_20261009/qwen25_7b_query_aligned_stage69_20world_complete_merged.csv",
+        "rates": {
+          "generation_error_given_hidden": 0.2127659574468085,
+          "generation_error_given_no_hidden": 0.15604395604395604,
+          "hidden_failures": 47,
+          "mapped": 720,
+          "mapping_rate": 1.0,
+          "pairwise_correct": 502,
+          "risk_difference": 0.05672200140285247
+        },
+        "sha256": "7355062af9b8f821d5448fca4258d58a30a6c4c64efd6270cc8b46ea0dac2821"
+      },
+      "label": "qwen_query_source_explicit_complete",
+      "n_rows": 720,
+      "paired_source_decision_change_rate": 0.006944444444444444,
+      "paired_source_decision_changes": 5,
+      "risk_difference_delta": 0.31096563011456624,
+      "transitions": {
+        "other_agent->other_agent": 5,
+        "queried_belief->other_agent": 45,
+        "queried_belief->queried_belief": 428,
+        "queried_belief->unmapped": 17,
+        "reality->other_agent": 1,
+        "reality->queried_belief": 72,
+        "reality->reality": 147,
+        "reality->unmapped": 5
+      },
+      "variant": {
+        "path": "runs/coling2027_fresh_bridge_replication_20261009/qwen25_7b_query_aligned_stage69_20world_complete_explicit_target_merged.csv",
+        "rates": {
+          "generation_error_given_hidden": 0.44680851063829785,
+          "generation_error_given_no_hidden": 0.07912087912087912,
+          "hidden_failures": 47,
+          "mapped": 698,
+          "mapping_rate": 0.9694444444444444,
+          "pairwise_correct": 502,
+          "risk_difference": 0.36768763151741873
+        },
+        "sha256": "41614b2a63cf2f932e3061325b9d7720ad3e410c0e6355e6924926ed9826439e"
+      }
+    }
+  ]
+}

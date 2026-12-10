@@ -1,0 +1,58 @@
+{
+  "script_report": {
+    "files": [
+      {
+        "path": "scripts/plot_coling2027_internal_main_displays.py",
+        "findings": [
+          {
+            "code": "figure_title",
+            "line": 227,
+            "message": "In-figure titles are often removed for manuscript figures.",
+            "snippet": ".set_title("
+          },
+          {
+            "code": "fonttype_missing",
+            "line": 11,
+            "message": "For matplotlib vector export, consider pdf.fonttype=42 and svg.fonttype='none'.",
+            "snippet": "matplotlib"
+          },
+          {
+            "code": "pdf_fonttype_not_set",
+            "line": null,
+            "message": "Matplotlib script does not visibly set pdf.fonttype=42; vector text may be less editable.",
+            "snippet": ""
+          }
+        ],
+        "finding_count": 3
+      }
+    ]
+  },
+  "figure_report": {
+    "files": [
+      {
+        "path": "results/coling2027/internal_main_displays_20261001/complete_sequence_topology_boundary.png",
+        "exists": true,
+        "bytes": 154774,
+        "format": "png",
+        "width_px": 2606,
+        "height_px": 1391,
+        "mode": "RGBA",
+        "dpi": [
+          400.0,
+          400.0
+        ],
+        "width_in": 6.515,
+        "height_in": 3.478
+      }
+    ],
+    "has_vector": false,
+    "missing": []
+  },
+  "polish": {
+    "score": 7,
+    "penalties": [
+      "pdf_fonttype_not_set",
+      "no_vector_output"
+    ]
+  }
+}

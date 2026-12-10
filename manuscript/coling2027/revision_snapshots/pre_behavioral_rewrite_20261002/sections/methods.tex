@@ -1,0 +1,215 @@
+\section{Method}
+
+Our design isolates two behavioral dependencies. We first vary how a belief is
+described while holding the underlying event and answer candidates fixed. We
+then vary which alternative source conflicts with that belief while holding the
+linguistic contrast fixed. The first comparison measures sensitivity to form;
+the second measures whether that sensitivity depends on the identity of the
+competing source. Hypothesis-forming scenarios, held-out compounds, and
+independently generated confirmation scenarios are kept separate. Appendix
+\ref{app:evidence-inventory} lists the scenario pools used by each analysis.
+
+\subsection{Typed answer-source competition}
+
+Each synthetic scenario is generated from a structured record
+that specifies a queried agent, a comparison agent, an object, an initial
+location, a true final location, and agent-indexed information states. This
+record determines the textual description but is not shown to the model.
+The event sequence is generated once and reused across all surface forms. Its
+answer candidates are typed as the queried agent's belief, reality, the
+comparison agent's state, or an object distractor. We construct role conflict,
+object conflict, and joint role-plus-object conflict by changing which typed
+competitors challenge the belief source specified by the final query. The
+description can promote a competing source, but the final question and its
+queried agent remain fixed. Candidate strings remain
+invariant within a matched scenario block. Consequently, a changing margin cannot
+be attributed to a changing ground truth or answer vocabulary; it records
+which source defeats which competitor at the answer position.
+
+Within each matched block, the event sequence, queried target, candidate set,
+and description-promoted competitor are identical across conditions. The within-instance,
+multi-realization, factorial, and first compound analyses use 30 scenario
+records that satisfy these invariances. The independent confirmation uses 20
+new records with no normalized state-signature overlap with those 30 records;
+the cross-pool comparison likewise uses disjoint scenario sets.
+
+We separately replicate the three prespecified typed-conflict interactions on
+40 newly generated worlds. This pool contributes 240 scenario--length parents
+and 2,640 scored prompts, all at their exact target length. Its normalized
+world-state signatures have zero overlap with the original typed-conflict pool,
+the earlier hypothesis-forming pool, and the independent compound-confirmation
+pool. Contrast orientations and expected signs are frozen from the original
+analysis; no axis is selected or reoriented after observing the replication.
+
+\subsection{Controlled linguistic contrasts}
+
+The first intervention family varies description order, reference form,
+negation/evidential wording, and role labels. These contrasts manipulate which
+source is introduced first, how explicitly its discourse referent is resolved,
+and whether competing sources are excluded or the target evidence is
+affirmatively licensed. The full inventory contains 10 controlled arms plus the
+original description (Appendix~\ref{app:linguistic-arms}). Description order,
+reference form, and negation/evidential wording are specified a priori for the
+conflict comparison; role label versus name is exploratory.
+
+To test whether the source effects depend on surface realization, we express the
+same event structure as a canonical narrative,
+structured event log, event-wise report, or compact indirect report. The
+construction analysis crosses active versus passive voice,
+global versus event-local embedding, and reportative versus factive predicates.
+These contrasts are designed to jointly vary discourse prominence, grammatical
+argument realization, embedding locality, and source commitment without
+changing the event sequence. We do not assume that each contrast isolates one
+pure linguistic primitive. Programmatic checks establish event-state,
+answer-target, and source-identity invariance. Two independently prompted,
+blinded model-based assessments also reviewed 120 construction pairs using
+grammaticality and semantic-invariance rubrics. They retained all pairs and gave
+a mean grammaticality rating of 4.57 on a five-point scale, but agreed on a
+single changed linguistic dimension for only 20 pairs. We therefore analyze
+controlled construction contrasts rather than treating each contrast as an
+isolated linguistic primitive; the assessments are stimulus checks rather than
+human judgments.
+The compound test holds out all passive-by-embedding combinations while
+estimating the individual voice and locality effects from the non-compound cells.
+
+We evaluate target context lengths of 1,024 and 2,048 tokens. The two settings
+create a twofold difference in neutral surrounding context while leaving the
+answer-bearing event unchanged, providing lower- and higher-pressure conditions
+rather than a general context-scaling study. Neutral padding is inserted outside
+the answer-bearing event block, and exact length is checked with the model
+tokenizer after the complete description and target block are assembled. All
+evaluated prompts satisfy their target length. Confirmatory answer candidates
+are required to be single tokens, preventing
+multi-token normalization or stopping decisions from entering the margin.
+
+\subsection{Answer-source margin}
+
+Experiments use a fixed Qwen2.5-7B-Instruct checkpoint
+\citep{qwen2024qwen25}. No weights are updated and no free-text decoding is
+used for the primary analyses. The scorer obtains next-token logits at the
+answer position and evaluates every typed candidate under the same prompt. The
+checkpoint, tokenizer, numerical precision, and stimulus manifests are held
+fixed across comparisons; implementation details appear in
+Appendix~\ref{app:reproducibility}.
+
+Let $i$ index a scenario, $c$ a construction, $T$ a conflict structure, and
+$a$ an arm of a linguistic contrast. For prompt $x_i(c,T,a)$, let $\ell_i(y)$
+be the next-token log probability of candidate token $y$. If $y_i^\star$ is the
+candidate corresponding to the queried belief source specified by the final
+question and
+$\mathcal{Y}_i^{-}$ contains the remaining typed candidates, the answer-source
+margin is
+\begin{equation}
+M_i(a,T,c)=\ell_i(y_i^\star)-\max_{y\in\mathcal{Y}_i^{-}}\ell_i(y).
+\label{eq:binding-margin}
+\end{equation}
+A positive margin means that the queried belief wins the answer interface;
+its magnitude is the log-probability distance from the strongest typed
+competitor. Thus $M_i$ measures answer-interface preference without requiring a
+probe of internal activations.
+
+For a linguistic contrast with arms $a^+$ and $a^-$, whose orientation is fixed
+before analysis, define
+\begin{equation}
+\Delta_i(T,c)=M_i(a^-,T,c)-M_i(a^+,T,c).
+\label{eq:language-effect}
+\end{equation}
+Our primary topology estimand is the excess effect under joint conflict,
+\begin{equation}
+\begin{aligned}
+\Gamma_i(c)={}&\Delta_i(T_{\mathrm{role+object}},c)\\
+&-\tfrac{1}{2}\left[\Delta_i(T_{\mathrm{role}},c)
++\Delta_i(T_{\mathrm{object}},c)\right].
+\end{aligned}
+\label{eq:topology-interaction}
+\end{equation}
+This difference-in-differences removes the average single-conflict effect and
+isolates how language form responds to concurrent typed competitors.
+
+\subsection{Compound construction estimand}
+\label{sec:composition-estimand}
+
+Let $c_0$ be the active, unembedded baseline and define the construction cost
+$C_i(c)=\Gamma_i(c_0)-\Gamma_i(c)$. For individual constraints $c_1,c_2$ and
+their compound $c_{12}$, the frozen additive prediction and residual are
+\begin{align}
+\Gamma_i^{\mathrm{add}}(c_{12})
+&=\Gamma_i(c_1)+\Gamma_i(c_2)-\Gamma_i(c_0),\\
+S_i&=\Gamma_i(c_{12})-\Gamma_i^{\mathrm{add}}(c_{12}).
+\end{align}
+Equivalently, $S_i=C_i(c_1)+C_i(c_2)-C_i(c_{12})$; therefore $S_i>0$ means
+that the compound cost is smaller than the sum of its individual costs. The
+formal bound and proof appear in Appendix~\ref{app:statistics}.
+
+The additive predictor uses the two separately estimated construction costs.
+For comparison, the weakest-link predictor uses the smaller of the two
+single-construction responses, and the average-saturation predictor uses their
+arithmetic mean. Predictor error is the absolute difference between the
+predicted and observed compound response. Positive $S_i$ indicates that the
+additive predictor overstates the combined construction cost; it does not by
+itself distinguish among nonlinear composition rules.
+
+\subsection{Hypothesis formation and held-out evaluation}
+
+The analyses assign distinct roles to separate scenario sets. An item-disjoint
+pressure pool tests whether pooled wording effects transfer without conditioning
+on source identity. Matched scenarios then estimate the conflict interaction
+across four surface realizations. Voice and locality costs are estimated from
+non-compound factorial cells and fixed before passive-by-embedding compounds are
+evaluated. The first compound set is used to formulate the subadditivity
+hypothesis; its direction and two non-additive predictors are subsequently fixed
+and evaluated on 20 independently generated scenarios.
+
+Three safeguards preserve this separation. All confirmatory scenario sets are
+disjoint from the sets used to formulate their hypotheses. The role-label
+contrast remains exploratory and is excluded from the confirmatory conflict
+criterion. Finally, the first compound analysis compares
+the additive predictor with a no-voice control before it is used to motivate a
+composition hypothesis; the independent scenario set is analyzed without
+selecting a new predictor or composition operator.
+
+\subsection{Checkpoint and activation controls}
+
+The checkpoint comparison re-scores the same 1,440 prompts with the same
+candidate tokens and analysis on Qwen3-8B, Qwen2.5-7B Base, and
+Llama-3.1-8B-Instruct. No construction cost or predictor is re-estimated for a
+new checkpoint. To test whether Qwen3 differs only by a scalar readout map, we
+fit an affine map on active, passive, and local constructions in four
+folds and predict the compound responses in the fifth. The aligned prediction
+is compared with the target-fold mean, an item-shuffled map, a zero-residual
+prediction, and a map fit to the other predicate family.
+
+A separate 24-scenario intervention tests whether clause-order and coreference
+forms share a transportable response coordinate. Same-item activation
+differences are compared with shuffled, wrong-channel, random, and zero
+controls; response reconstruction and intended-source argmax are evaluated
+separately. Full details appear in Appendix~\ref{app:construction-transport}.
+
+\subsection{Uncertainty and confirmatory criteria}
+
+All estimands are first reduced within each scenario by averaging the two
+context lengths. We use a nonparametric scenario-cluster bootstrap, resampling
+scenarios while preserving every topology, construction, length, and
+instruction arm associated with that scenario. Unless stated otherwise, we
+report percentile bootstrap intervals formed by the 2.5th and 97.5th
+percentiles of 8,000 resamples with
+fixed analysis seeds. This avoids treating correlated surface realizations as
+independent observations.
+
+For the independent typed-conflict replication, we use 20,000
+scenario-cluster bootstrap resamples. We additionally perform 100,000
+directional sign-flip randomizations per prespecified axis and control the
+three tests with Holm's procedure. An axis replicates only if its pooled
+interval excludes zero in the frozen direction, its Holm-adjusted directional
+$p$-value is below .05, and both context-length estimates retain that direction.
+
+The original confirmatory conflict criterion requires the bootstrap interval to
+lie in the specified direction for all three primary axes, with the same sign at
+both context lengths. Independent replication is reported per axis rather than
+converted into an all-or-none success. The cross-realization criterion requires the aggregate interval
+to lie in the predicted direction and at least three of four realization means
+to have that sign. Independent confirmation requires positive compound
+residuals for both reportative and factive predicates, together with lower
+absolute prediction error for both the weakest-link and average-saturation
+predictors than for the frozen additive predictor. Cell-level estimates appear
+in the appendix.

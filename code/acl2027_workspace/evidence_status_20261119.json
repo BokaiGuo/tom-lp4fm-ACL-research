@@ -1,0 +1,749 @@
+{
+  "schema_version": "1.0",
+  "as_of": "2026-11-22",
+  "active_protocol": "docs/research/acl2027_behavioral_mainline_protocol_20261122.md",
+  "claim_levels": {
+    "L0": "association",
+    "L1": "locked_out_of_world_prediction",
+    "L2": "matched_control_causal_effect",
+    "L3": "error_complete_mechanistic_explanation",
+    "L4": "fixed_checkpoint_structural_transfer",
+    "L5": "human_validated_external_generalization"
+  },
+  "artifacts": [
+    {
+      "id": "fresh_four_model_candidate_landscape",
+      "path": "results/coling2027/fresh_bridge_replication_20261009/model_conditional_landscape_joint_v2.json",
+      "evidence_class": "controlled_behavioral",
+      "claim_eligible": true,
+      "claim_domain": "behavioral_measurement",
+      "max_claim_level": "L0",
+      "sha256": "6a4c4f86cf0dbb112cbad130af518690fc25e3404838dcca8b1f956d115f7fbd",
+      "scoring_contract": "joint_prompt_space_candidate_suffix_v2",
+      "supersedes": "fresh_four_model_candidate_landscape_legacy_phi_isolated_suffix",
+      "licensed_claim": "A pairwise-to-full-set gap is reproducible and model-conditional in the named controlled bridge.",
+      "forbidden_claims": [
+        "internal_source_routing_mechanism",
+        "natural_benchmark_prevalence",
+        "universal_model_family_law"
+      ]
+    },
+    {
+      "id": "fresh_four_model_candidate_landscape_legacy_phi_isolated_suffix",
+      "path": "results/coling2027/fresh_bridge_replication_20261009/model_conditional_landscape.json",
+      "evidence_class": "superseded_invalid_tokenization",
+      "claim_eligible": false,
+      "max_claim_level": "none",
+      "licensed_claim": "Historical audit record only; the Phi rows used an isolated suffix that inserted a spurious whitespace token.",
+      "forbidden_claims": [
+        "phi_candidate_set_gap",
+        "phi_hidden_failure_prevalence",
+        "current_four_model_landscape"
+      ]
+    },
+    {
+      "id": "controlled_generation_interface_boundaries",
+      "path": "docs/research/coling2027_generation_negative_result_repair_20261010.md",
+      "evidence_class": "controlled_behavioral_boundary",
+      "claim_eligible": true,
+      "claim_domain": "behavioral_measurement",
+      "max_claim_level": "L0",
+      "sha256": "c4541f75c4a19df22c92d3496002387c8a132cc0fd1f30d884e6a8b007d7a561",
+      "licensed_claim": "Generation linkage is interface-conditional; the old pooled Qwen negative direction was removed by query-target alignment, while the aligned estimate remains inconclusive.",
+      "forbidden_claims": [
+        "general_option_free_error_predictor",
+        "post_hoc_positive_subset_as_confirmatory"
+      ]
+    },
+    {
+      "id": "controlled_generation_bridge_joint_v2",
+      "path": "results/coling2027/fresh_bridge_replication_20261009/four_model_generation_bridge_analysis_joint_v2.json",
+      "evidence_class": "controlled_behavioral_boundary",
+      "claim_eligible": true,
+      "claim_domain": "behavioral_measurement",
+      "max_claim_level": "L0",
+      "sha256": "a936d9789a1980f642e23810c27669093669c57b33ce89ca6999dc96291c0c6f",
+      "scoring_contract": "joint_prompt_space_candidate_suffix_v2",
+      "licensed_claim": "Under corrected joint-boundary scoring and mapped-only generation-risk denominators, generation linkage remains model- and interface-conditional; the prespecified cross-model gate fails.",
+      "forbidden_claims": [
+        "general_option_free_error_predictor",
+        "phi_sparse_hidden_failure_as_general_effect",
+        "cross_model_gate_pass",
+        "natural_benchmark_generation_validity"
+      ]
+    },
+    {
+      "id": "fu_zheng_inference_only_design_draft",
+      "path": "acl2027_workspace/fu_zheng_inference_only_design_20261120.json",
+      "evidence_class": "design_draft_no_execution",
+      "claim_eligible": false,
+      "max_claim_level": "none",
+      "licensed_claim": "Machine-readable inference-only design contract; no model run, preregistration, or empirical result is represented.",
+      "forbidden_claims": [
+        "external_preregistration",
+        "fu_zheng_transfer_gate_pass",
+        "pretraining_origin",
+        "universal_schema_mechanism"
+      ],
+      "role_note": "Component contract for estimands, invariants, and Blocks 6A/6B under behavioral_mainline_protocol_20261122."
+    },
+    {
+      "id": "active_reproducibility_lock_20261120",
+      "path": "results/coling2027/reproducibility_lock_20261120/research_environment_lock.json",
+      "evidence_class": "reproducibility_infrastructure",
+      "claim_eligible": false,
+      "max_claim_level": "none",
+      "licensed_claim": "The listed active analysis assets, model runtime files, code, command log, and software environment are byte-locked; CUDA was unavailable at capture and is recorded as such.",
+      "forbidden_claims": [
+        "gpu_replay_completed",
+        "mechanism_gate_pass",
+        "future_environment_guarantee"
+      ]
+    },
+    {
+      "id": "fixed_checkpoint_model_identity_audit_20261120",
+      "path": "acl2027_workspace/acl2027_fixed_checkpoint_model_identity_audit_20261120.json",
+      "evidence_class": "reproducibility_infrastructure",
+      "claim_eligible": false,
+      "max_claim_level": "none",
+      "sha256": "5153cff4b08fa8802874b9b43ad02f987fff7ee1f0ee4da598f34c1f19437472",
+      "licensed_claim": "An offline audit verifies local runtime bytes and weight-index completeness for all four frozen checkpoints, reconciles captured provider manifests, and records the exact provider-specific boundary of each revision/file-set claim.",
+      "forbidden_claims": [
+        "direct_huggingface_verification_for_all_models",
+        "full_repository_snapshot_for_all_models",
+        "model_quality_result",
+        "scoring_authorized"
+      ]
+    },
+    {
+      "id": "fixed_checkpoint_model_identity_validator_20261120",
+      "path": "scripts/validate_acl2027_fixed_checkpoint_model_identities.py",
+      "evidence_class": "reproducibility_infrastructure",
+      "claim_eligible": false,
+      "max_claim_level": "none",
+      "sha256": "b78f003e2f3609f1a26891d0dd438125ba24eeeeaa58fcf2c6a9fc230dad7957",
+      "licensed_claim": "A network-free validator checks local runtime files, provider-manifest reconciliation, weight-index completeness, and optionally rehashes all large shards without changing model files.",
+      "forbidden_claims": [
+        "network_verification",
+        "model_files_modified",
+        "scoring_authorized",
+        "scientific_gate_pass"
+      ]
+    },
+    {
+      "id": "qwen25_a09_hf_mirror_revision_manifest_20261120",
+      "path": "acl2027_workspace/model_identity_manifests/qwen25_7b_instruct_a09_hf_mirror_api_blobs_20261120.json",
+      "evidence_class": "reproducibility_infrastructure",
+      "claim_eligible": false,
+      "max_claim_level": "none",
+      "sha256": "2a2f22be421c869ee6ce5a270990504e521c37815afbf9e35ba7bc662960ba73",
+      "licensed_claim": "The archived hf-mirror API response binds Qwen revision a09a35458c702b33eeacc393d103063234e8bc28 to the recorded LFS SHA-256/size and non-LFS Git-blob metadata; it is explicitly not a direct huggingface.co response.",
+      "forbidden_claims": [
+        "direct_huggingface_co_verification",
+        "complete_local_repository_snapshot",
+        "model_quality_result",
+        "scoring_authorized"
+      ]
+    },
+    {
+      "id": "fu_zheng_prompt_manifest_draft_20261120",
+      "path": "runs/acl2027_fu_zheng_prompt_manifest_draft_20261120/manifest_decision.json",
+      "evidence_class": "design_draft_no_execution",
+      "claim_eligible": false,
+      "max_claim_level": "none",
+      "sha256": "6f20362dc1e71e9026c23aaeab463f902b1d7057d0c3118976363944a31e7977",
+      "licensed_claim": "A deterministic inference-only prompt manifest was built and validated; missing relation-mismatched and recursive source cells remain fail-closed and model scoring is not authorized.",
+      "forbidden_claims": [
+        "scoring_authorized",
+        "heldout_relation_transfer",
+        "template_or_lexicon_disjointness",
+        "pretraining_origin"
+      ]
+    },
+    {
+      "id": "fu_zheng_fresh_block6a_builder_20261120",
+      "path": "scripts/build_acl2027_fu_zheng_fresh_block6a.py",
+      "evidence_class": "reproducibility_infrastructure",
+      "claim_eligible": false,
+      "max_claim_level": "none",
+      "sha256": "5826166944e5c0b9e71447bd82db0124c30fcc2c2b6ed2f90126ceb647d26845",
+      "licensed_claim": "A deterministic inference-only builder renders the fresh 360-world Fu-Zheng Block 6A representation, task-description, no-description sentinel, and bounded context-support prompt design without loading or updating a model.",
+      "forbidden_claims": [
+        "model_execution",
+        "scoring_authorized",
+        "representation_effect",
+        "pretraining_origin"
+      ]
+    },
+    {
+      "id": "fu_zheng_fresh_block6a_validator_20261120",
+      "path": "scripts/validate_acl2027_fu_zheng_fresh_block6a.py",
+      "evidence_class": "reproducibility_infrastructure",
+      "claim_eligible": false,
+      "max_claim_level": "none",
+      "sha256": "368f28d57ac0f81d20bd0e6cddf8acabccf222c31ed8ac32f7b175747c2585e7",
+      "licensed_claim": "A full recomputation validator checks split preservation, semantic structural invariants, target-demo disjointness, exact token-budget matching, and four-tokenizer joint candidate boundaries for the fresh Block 6A package.",
+      "forbidden_claims": [
+        "scoring_authorized",
+        "semantic_equivalence_human_validated",
+        "fu_zheng_transfer_gate_pass",
+        "pretraining_origin"
+      ]
+    },
+    {
+      "id": "fu_zheng_fresh_block6a_draft_20261120",
+      "path": "runs/acl2027_fu_zheng_fresh_block6a_draft_20261120/manifest_decision.json",
+      "evidence_class": "design_draft_no_execution",
+      "claim_eligible": false,
+      "max_claim_level": "none",
+      "sha256": "769077ee2f24d656cd4a93c204b156c89a3735e8b85224a4dc55fb20ebcadbce",
+      "licensed_claim": "A fresh, deterministic 4,608-row Block 6A prompt package preserves the 120/60/180 split, query, four candidates, and correct answer while crossing three representations and three task descriptions plus bounded sentinel and context-support subsets; all four tokenizer audits pass and no model was run.",
+      "forbidden_claims": [
+        "external_preregistration",
+        "scoring_authorized",
+        "empirical_representation_effect",
+        "universal_schema_mechanism"
+      ]
+    },
+    {
+      "id": "gate_c_power_draft_20261120",
+      "path": "results/acl2027/gate_c_power_draft_20261120/power_plan.json",
+      "evidence_class": "design_draft_no_execution",
+      "claim_eligible": false,
+      "max_claim_level": "none",
+      "sha256": "b5e23b7a397d91c7fa3c6b500c11e497c0843dc81e5d5e2bce2f720d30872f1f",
+      "licensed_claim": "A prospective world-level simulation separates the 5 pp minimum exact-transfer lift from a 15 pp design alternative and selects 180 locked-test worlds for at least 80% simulated joint power with the 5 pp correct-decision non-inferiority gate.",
+      "forbidden_claims": [
+        "external_preregistration",
+        "fresh_split_complete",
+        "scoring_authorized",
+        "gate_c_pass"
+      ]
+    },
+    {
+      "id": "fresh_controlled_corpus_split_draft_20261120",
+      "path": "runs/acl2027_fresh_controlled_corpus_draft_20261120/manifest_decision.json",
+      "evidence_class": "design_draft_no_execution",
+      "claim_eligible": false,
+      "max_claim_level": "none",
+      "sha256": "b3866d1ea0e1e4d0eb4aab1d2b310d640bc955dc909809bdc21f3e17dbb48b48",
+      "licensed_claim": "A deterministic 360-world controlled corpus with 120/60/180 discovery/validation/locked-test partitions passes world, template, lexicon, candidate-vocabulary, L8-balance, and four-tokenizer joint-boundary validation; it remains an unexecuted local design draft.",
+      "forbidden_claims": [
+        "external_preregistration",
+        "scoring_authorized",
+        "model_execution",
+        "heldout_transfer_result",
+        "gate_a_pass",
+        "gate_c_pass"
+      ]
+    },
+    {
+      "id": "gate_a_representation_value_runner_20261120",
+      "path": "scripts/run_acl2027_gate_a_representation_value.py",
+      "evidence_class": "reproducibility_infrastructure",
+      "claim_eligible": false,
+      "max_claim_level": "none",
+      "sha256": "211467a4fafd8cbfeebddf421c9fea67923b4c3afa5b8d997746cab1bde1d08f",
+      "licensed_claim": "A fail-closed Gate-A CPU analyzer implements discovery/validation selection, a frozen selection hash before locked-test label access, H and exact-W probes, surface baselines, transfer slices, reverse prediction, world bootstrap, and within-world permutation controls; no real Gate-A result is represented.",
+      "forbidden_claims": [
+        "gate_a_pass",
+        "locked_test_prediction_gain",
+        "real_activation_result",
+        "claim_eligible_fixture"
+      ]
+    },
+    {
+      "id": "fresh_joint_scoring_activation_runner_20261120",
+      "path": "scripts/run_acl2027_fresh_joint_scoring_activations.py",
+      "evidence_class": "reproducibility_infrastructure",
+      "claim_eligible": false,
+      "max_claim_level": "none",
+      "sha256": "fbaed17726bd8f5d2a31911a02d61bcc37c148bc1bd95c9661a31006c3947a53",
+      "licensed_claim": "A fail-closed one-model-per-process runner implements complete joint-sequence scoring, prompt-only pre-output activation extraction, surface baselines, immutable model checks, atomic resumable chunks, and a separately marked discovery-only engineering-smoke path.",
+      "forbidden_claims": [
+        "scoring_authorized",
+        "locked_test_executed",
+        "gate_a_pass",
+        "claim_eligible_engineering_smoke"
+      ]
+    },
+    {
+      "id": "gate_b_basis_tournament_contract_20261120",
+      "path": "acl2027_workspace/gate_b_basis_tournament_contract_20261120.json",
+      "evidence_class": "design_draft_no_execution",
+      "claim_eligible": false,
+      "max_claim_level": "none",
+      "sha256": "bdc6c7000766248185a6dcdc092bd1f0f9985b22f142e2607ea9a23da22d4ffd",
+      "licensed_claim": "A locally frozen fixed-checkpoint Gate-B tournament contract requires four matched bases, equal budgets, three control families, discovery/validation selection, seed/rewrite/bootstrap stability, and separate correct/error fidelity; no basis result is represented.",
+      "forbidden_claims": [
+        "external_preregistration",
+        "gate_b_pass",
+        "stable_basis",
+        "unique_localization",
+        "target_model_training"
+      ]
+    },
+    {
+      "id": "gate_b_basis_tournament_analyzer_20261120",
+      "path": "scripts/analyze_acl2027_gate_b_basis_tournament.py",
+      "evidence_class": "reproducibility_infrastructure",
+      "claim_eligible": false,
+      "max_claim_level": "none",
+      "sha256": "f22f1ca81a6a25c4e28b1e7cc62e67299a9e15e80bfe1e96e4eb73c1d5540a73",
+      "licensed_claim": "A fail-closed CPU analyzer can evaluate a future authorized Gate-B four-basis tournament while rejecting fixtures, missing Gate-A evidence, mismatched budgets, non-real activation metadata, and locked-test leakage.",
+      "forbidden_claims": [
+        "gate_b_pass",
+        "real_activation_result",
+        "basis_winner",
+        "claim_eligible_fixture"
+      ]
+    },
+    {
+      "id": "gate_c_exact_error_analyzer_20261120",
+      "path": "scripts/analyze_acl2027_gate_c_exact_errors.py",
+      "evidence_class": "reproducibility_infrastructure",
+      "claim_eligible": false,
+      "max_claim_level": "none",
+      "sha256": "f8ab8926ab77793322e2d0c4aec8381f41e069b093156ac633891d3aa99017ff",
+      "licensed_claim": "A fail-closed CPU analyzer can evaluate future authorized Gate-C exact correct-winner and exact hidden-wrong-winner causal replay under all three matched controls, canonical parent-artifact hashes, held-out rewrites, world bootstrap bounds, identity controls, and unchanged fixed-checkpoint weights.",
+      "forbidden_claims": [
+        "gate_c_pass",
+        "error_complete_mechanism",
+        "real_intervention_result",
+        "claim_eligible_fixture"
+      ]
+    },
+    {
+      "id": "gate_e_conjunction_contract_20261120",
+      "path": "acl2027_workspace/gate_e_conjunction_contract_20261120.json",
+      "evidence_class": "design_draft_no_execution",
+      "claim_eligible": false,
+      "max_claim_level": "none",
+      "sha256": "b188ccf4a51c2f229ae3405e03cf8ef3513b10628e9bb53093a853072a1ae2db",
+      "licensed_claim": "A locally frozen top-level Gate-E contract keeps E1 decision consequence, E2 option-free prediction, E3 action validity, and E4 transport separate and requires their conjunction under one human-validated study boundary; no external-validity result is represented.",
+      "forbidden_claims": [
+        "external_preregistration",
+        "gate_e_pass",
+        "genuine_human_validation",
+        "natural_decision_consequence",
+        "cross_dataset_prediction",
+        "action_validity"
+      ]
+    },
+    {
+      "id": "gate_e_conjunction_validator_20261120",
+      "path": "scripts/validate_acl2027_gate_e_conjunction.py",
+      "evidence_class": "reproducibility_infrastructure",
+      "claim_eligible": false,
+      "max_claim_level": "none",
+      "sha256": "17bef932ec7941c3533145aeb3e77e868cfdac2600ba24cfe1dbd20e97f461fc",
+      "licensed_claim": "A fail-closed validator requires all four Gate-E subgates, exact hashes, evidence classes, genuine-human authorization, and shared renderer/model/data boundaries before a future conjunction may pass.",
+      "forbidden_claims": [
+        "gate_e_pass",
+        "human_gate_substitution",
+        "pooled_subgate_success",
+        "claim_eligible_fixture"
+      ]
+    },
+    {
+      "id": "gate_d_g6_structural_context_contract_20261120",
+      "path": "acl2027_workspace/gate_d_g6_structural_context_contract_20261120.json",
+      "evidence_class": "design_draft_no_execution",
+      "claim_eligible": false,
+      "max_claim_level": "none",
+      "sha256": "93e1ef8a4121563b0f3ca2cfe7fda09ee1e3644dd908971f1bd2dc3885508696",
+      "licensed_claim": "A locally frozen fixed-checkpoint Gate-D/G6 contract specifies relation-over-surface prediction, hierarchy permutation nulls, three-way behavioral/representation/causal context linkage, and held-out lexicon/template/representation transfer without training or origin claims.",
+      "forbidden_claims": [
+        "external_preregistration",
+        "gate_d_pass",
+        "gate_g6_pass",
+        "geometry_proves_schema",
+        "pretraining_origin"
+      ]
+    },
+    {
+      "id": "gate_d_g6_structural_context_analyzer_20261120",
+      "path": "scripts/analyze_acl2027_gate_d_g6_structural_context.py",
+      "evidence_class": "reproducibility_infrastructure",
+      "claim_eligible": false,
+      "max_claim_level": "none",
+      "sha256": "4c0ee474df147972078ece9f5dfeda7cf4fc308708ba650f4a82b24dd22d1473",
+      "licensed_claim": "A fail-closed CPU analyzer can evaluate future authorized H/W/V relation models, permutation nulls, context regrouping coherence, transfer slices, and matched controls separately for each immutable checkpoint.",
+      "forbidden_claims": [
+        "gate_d_pass",
+        "gate_g6_pass",
+        "universal_pooled_effect",
+        "geometry_only_mechanism",
+        "claim_eligible_fixture"
+      ]
+    },
+    {
+      "id": "gate_f_elicitation_contract_20261120",
+      "path": "acl2027_workspace/gate_f_elicitation_contract_20261120.json",
+      "evidence_class": "design_draft_no_execution",
+      "claim_eligible": false,
+      "max_claim_level": "none",
+      "sha256": "1eea5c74e93ac3fde859788f490ab2121342703759eb13f4a520664e90a057b4",
+      "licensed_claim": "A locally frozen, inference-only four-arm elicitation non-interference contract and paired world-cluster analyzer exist; no human-validated result or externally timestamped preregistration is represented.",
+      "forbidden_claims": [
+        "external_preregistration",
+        "scoring_authorized",
+        "gate_f_pass",
+        "elicitation_non_interference",
+        "unelicited_belief_use_failure"
+      ]
+    },
+    {
+      "id": "gate_e3_action_validity_contract_20261120",
+      "path": "acl2027_workspace/gate_e3_action_validity_contract_20261120.json",
+      "evidence_class": "design_draft_no_execution",
+      "claim_eligible": false,
+      "max_claim_level": "none",
+      "sha256": "01e24781d0d899651ee8068edd08d2eeca8af43522b6aae53ee90774bda6a688",
+      "licensed_claim": "A locally frozen inference-only contract and fail-closed analyzer exist for held-out incremental action prediction and fixed-budget screening utility; no natural action result or scoring authorization is represented.",
+      "forbidden_claims": [
+        "external_preregistration",
+        "scoring_authorized",
+        "gate_e3_pass",
+        "action_validity",
+        "decision_utility"
+      ]
+    },
+    {
+      "id": "e3_f_natural_renderer_contract_20261120",
+      "path": "acl2027_workspace/e3_f_natural_renderer_contract_20261120.json",
+      "evidence_class": "design_draft_no_execution",
+      "claim_eligible": false,
+      "max_claim_level": "none",
+      "sha256": "f8ab12e6acdb5d366c5f1869b0d6669690b6ece83af685385f7dd45f556929ca",
+      "licensed_claim": "A deterministic shared four-arm E3/F renderer contract freezes action-only, belief-report same-context, belief-report separate-context, and neutral-report controls while prohibiting fabricated human gold and model scoring.",
+      "forbidden_claims": [
+        "human_validation_complete",
+        "scoring_authorized",
+        "gate_e3_pass",
+        "gate_f_pass"
+      ]
+    },
+    {
+      "id": "e3_f_natural_renderer_builder_20261120",
+      "path": "scripts/build_acl2027_e3_f_natural_renderer.py",
+      "evidence_class": "reproducibility_infrastructure",
+      "claim_eligible": false,
+      "max_claim_level": "none",
+      "sha256": "d7f0a6ae4e8904a3558c746e9f767ba2248f1cb08715901f1c7895a12510c88f",
+      "licensed_claim": "A deterministic renderer can materialize a human-pending four-arm package from the frozen natural constructors and draft annotations without calling or training a model.",
+      "forbidden_claims": [
+        "human_gold_creation",
+        "model_execution",
+        "gate_e3_pass",
+        "gate_f_pass"
+      ]
+    },
+    {
+      "id": "e3_f_natural_renderer_validator_20261120",
+      "path": "scripts/validate_acl2027_e3_f_natural_renderer.py",
+      "evidence_class": "reproducibility_infrastructure",
+      "claim_eligible": false,
+      "max_claim_level": "none",
+      "sha256": "6976644a4f9533792234694c3e5918d8b817e4773f57d46589ef2623c00fb9a3",
+      "licensed_claim": "A fail-closed validator checks source hashes, four-arm invariants, split disjointness, cyclic balance, human-pending status, and the prohibition on scientific readiness before genuine human validation.",
+      "forbidden_claims": [
+        "human_validation_complete",
+        "package_scoring_ready",
+        "gate_e3_pass",
+        "gate_f_pass"
+      ]
+    },
+    {
+      "id": "e3_f_natural_renderer_pending_package_20261120",
+      "path": "acl2027_workspace/e3_f_natural_renderer_pending_20261120/build_decision.json",
+      "evidence_class": "incomplete_human_gate",
+      "claim_eligible": false,
+      "max_claim_level": "none",
+      "sha256": "901434109e164027fb3eb0c48467c3ca826f4f8f81785959b7c454039a28935d",
+      "licensed_claim": "A real-data, human-pending package contains 269 OpenToM items and 1,076 balanced four-arm prompts with world/template/lexicon-disjoint splits; it remains explicitly unscored and not human validated.",
+      "forbidden_claims": [
+        "human_gold",
+        "scoring_authorized",
+        "action_validity",
+        "elicitation_non_interference"
+      ]
+    },
+    {
+      "id": "query_only_neuron_smoke_v2",
+      "path": "acl2027_workspace/error_complete_smoke/run_query_only_v2/final_info.json",
+      "evidence_class": "real_data_exploratory_smoke",
+      "claim_eligible": false,
+      "max_claim_level": "none",
+      "sha256": "c96a86f3db772d6e4b48905d1e7ebd5d37802cb0c2678162ef4a79a97408a238",
+      "licensed_claim": "The corrected query-only intervention, score replay, real activation extraction, and exploratory matched-random comparison executed on the named frozen Llama checkpoint.",
+      "forbidden_claims": [
+        "gate_b_pass",
+        "gate_c_pass",
+        "stable_neuron_basis",
+        "error_complete_mechanism"
+      ]
+    },
+    {
+      "id": "continuation_only_neuron_control_v2",
+      "path": "acl2027_workspace/error_complete_smoke/run_continuation_only_v2/final_info.json",
+      "evidence_class": "real_data_exploratory_smoke",
+      "claim_eligible": false,
+      "max_claim_level": "none",
+      "sha256": "8fef715e82be892160d0cb12507536f190e7353550d24d158dba811dbb84b122",
+      "licensed_claim": "The continuation-only negative-control intervention executed on the same rows and selected units as the query-only exploratory smoke run.",
+      "forbidden_claims": [
+        "gate_b_pass",
+        "gate_c_pass",
+        "universal_interface_repair"
+      ]
+    },
+    {
+      "id": "intervention_scope_smoke_comparison_20261120",
+      "path": "results/acl2027/intervention_scope_smoke_comparison_20261120/comparison.json",
+      "evidence_class": "real_data_exploratory_smoke_comparison",
+      "claim_eligible": false,
+      "max_claim_level": "none",
+      "sha256": "22a750ef01f8dafb041903de6d95bb006fbdc0ff8021ac6bac9373a51c29af0b",
+      "licensed_claim": "Within the small paired smoke test, the query-only hidden-margin change exceeds the continuation-only negative-control change while no winner rescue occurs.",
+      "forbidden_claims": [
+        "gate_b_pass",
+        "gate_c_pass",
+        "powered_causal_effect",
+        "mechanism_generalization"
+      ]
+    },
+    {
+      "id": "paired_patching_v2_failed_identity_gate",
+      "path": "acl2027_workspace/error_complete_smoke/paired_run_v2/heldout_self_patch_identity.csv",
+      "evidence_class": "superseded_exploratory_identity_gate_failure",
+      "claim_eligible": false,
+      "max_claim_level": "none",
+      "sha256": "89891e758af2d0c17a7ce310fa4ae6b0b9ce2cbc5d8f5ae192421b3d1847eb82",
+      "licensed_claim": "Historical fail-closed diagnostic: prompt-only capture and candidate-batch patching used different numerical forward contexts, causing the required self-patch identity gate to fail.",
+      "forbidden_claims": [
+        "identity_gate_pass",
+        "activation_transfer_effect",
+        "gate_c_pass"
+      ]
+    },
+    {
+      "id": "paired_patching_v3_corrected_smoke",
+      "path": "acl2027_workspace/error_complete_smoke/paired_run_v3/final_info.json",
+      "evidence_class": "real_data_exploratory_paired_patching",
+      "claim_eligible": false,
+      "max_claim_level": "none",
+      "sha256": "8525145ec426d8aa1b476b8258339f9c572f52e92e064cf462f28c145e051771",
+      "licensed_claim": "The corrected same-scoring-context paired patching implementation passes 36/36 baseline replay and 18/18 exact self-patch identity checks on the named frozen Llama checkpoint.",
+      "forbidden_claims": [
+        "gate_c_pass",
+        "stable_basis",
+        "error_complete_mechanism",
+        "powered_transfer_effect"
+      ]
+    },
+    {
+      "id": "paired_patching_v3_exploratory_analysis",
+      "path": "results/acl2027/paired_patching_v3_analysis_20261120/verdict.json",
+      "evidence_class": "real_data_exploratory_paired_patching_analysis",
+      "claim_eligible": false,
+      "max_claim_level": "none",
+      "sha256": "b67dd96e382666074c8cd4046d7ebce494b8b0db2e55c9048888275a4e66ed7a",
+      "licensed_claim": "On nine held-out worlds, matched patches show a positive descriptive exact-transfer advantage over a mismatched-world donor control, while the world-cluster interval includes zero and the margin advantage is absent.",
+      "forbidden_claims": [
+        "gate_c_pass",
+        "statistically_confirmed_transfer",
+        "error_complete_mechanism",
+        "pretraining_origin"
+      ]
+    },
+    {
+      "id": "week1_mock_activations",
+      "path": "acl2027_workspace/shared_data/week1_mock_metadata.json",
+      "evidence_class": "mock",
+      "claim_eligible": false,
+      "max_claim_level": "none",
+      "licensed_claim": "The serialization and integration path can be exercised on generated arrays.",
+      "forbidden_claims": [
+        "qwen_llama_difference",
+        "activation_geometry",
+        "spectral_mechanism",
+        "statistical_significance"
+      ]
+    },
+    {
+      "id": "mock_qwen_activation_payload",
+      "path": "acl2027_workspace/shared_data/qwen_activations_week1.json",
+      "evidence_class": "mock",
+      "claim_eligible": false,
+      "max_claim_level": "none"
+    },
+    {
+      "id": "mock_llama_activation_payload",
+      "path": "acl2027_workspace/shared_data/llama_activations_week1.json",
+      "evidence_class": "mock",
+      "claim_eligible": false,
+      "max_claim_level": "none"
+    },
+    {
+      "id": "spectral_pilot",
+      "path": "acl2027_workspace/task2_spectral/spectral_pilot_results.json",
+      "evidence_class": "mock_derived_invalid_scientific_axis",
+      "claim_eligible": false,
+      "max_claim_level": "none"
+    },
+    {
+      "id": "ltheory_scorecard",
+      "path": "acl2027_workspace/task3_ltheory/ltheory_scorecard.csv",
+      "evidence_class": "hand_parameterized_proxy",
+      "claim_eligible": false,
+      "max_claim_level": "none"
+    },
+    {
+      "id": "integration_results",
+      "path": "acl2027_workspace/shared_data/integration_results.json",
+      "evidence_class": "mock_derived_fixture",
+      "claim_eligible": false,
+      "max_claim_level": "none"
+    },
+    {
+      "id": "native_neuron_smoke_real_topk16",
+      "path": "acl2027_workspace/error_complete_smoke/run_1/final_info.json",
+      "evidence_class": "superseded_exploratory_estimand_mismatch",
+      "claim_eligible": false,
+      "max_claim_level": "none",
+      "licensed_claim": "Historical implementation audit only: score replay passed, but the intervention window combined the selected query token with continuation tokens and does not estimate the corrected query-only effect.",
+      "forbidden_claims": [
+        "gate_b_pass",
+        "gate_c_pass",
+        "error_complete_mechanism",
+        "query_only_causal_effect"
+      ]
+    },
+    {
+      "id": "native_neuron_smoke_real_topk64",
+      "path": "acl2027_workspace/error_complete_smoke/run_topk64/final_info.json",
+      "evidence_class": "superseded_exploratory_estimand_mismatch",
+      "claim_eligible": false,
+      "max_claim_level": "none",
+      "licensed_claim": "Historical post-hoc top-k implementation diagnosis only; it used the superseded query-plus-continuation intervention window.",
+      "forbidden_claims": [
+        "gate_b_pass",
+        "gate_c_pass",
+        "topk_robustness",
+        "query_only_causal_effect"
+      ]
+    },
+    {
+      "id": "native_neuron_smoke_real_topk256",
+      "path": "acl2027_workspace/error_complete_smoke/run_topk256/final_info.json",
+      "evidence_class": "superseded_exploratory_estimand_mismatch",
+      "claim_eligible": false,
+      "max_claim_level": "none",
+      "licensed_claim": "Historical post-hoc top-k implementation diagnosis only; it used the superseded query-plus-continuation intervention window.",
+      "forbidden_claims": [
+        "gate_b_pass",
+        "gate_c_pass",
+        "topk_robustness",
+        "query_only_causal_effect"
+      ]
+    },
+    {
+      "id": "paired_patching_smoke_real",
+      "path": "acl2027_workspace/error_complete_smoke/paired_run_1/final_info.json",
+      "evidence_class": "superseded_exploratory_missing_identity_control",
+      "claim_eligible": false,
+      "max_claim_level": "none",
+      "licensed_claim": "Historical implementation audit only: archived score replay and exploratory transfer executed, but this run predates the required self-patch identity/no-op control.",
+      "forbidden_claims": [
+        "gate_c_pass",
+        "compact_mechanism",
+        "error_complete_mechanism",
+        "patching_identity_control_pass"
+      ]
+    },
+    {
+      "id": "natural_candidate_annotations",
+      "path": "results/coling2027/natural_candidate_audit_20261010/human_annotations",
+      "evidence_class": "incomplete_human_gate",
+      "claim_eligible": false,
+      "max_claim_level": "none",
+      "forbidden_claims": [
+        "natural_benchmark_prevalence",
+        "ranking_reversal",
+        "cross_dataset_generation_prediction"
+      ]
+    },
+    {
+      "id": "behavioral_mainline_contract_20261122",
+      "path": "acl2027_workspace/behavioral_mainline_contract_20261122.json",
+      "evidence_class": "design_draft_no_execution",
+      "claim_eligible": false,
+      "max_claim_level": "none",
+      "sha256": "317359e604ba8091a2f98c8ed24a33311207d8a026b80bcb34699cf2449b5421",
+      "licensed_claim": "Pre-freeze machine-readable contract for the behavioral mainline: six-policy space, C_sep definition with edge cases and decorrelation requirement, M0/M1 locked-test prediction test, and the Experiment B four-scale residual convention; no model run or result is represented.",
+      "forbidden_claims": [
+        "external_preregistration",
+        "protocol_frozen",
+        "scoring_authorized",
+        "gate_a2_pass",
+        "gate_b1_pass",
+        "composition_law",
+        "pretraining_origin"
+      ]
+    },
+    {
+      "id": "behavioral_mainline_protocol_20261122",
+      "path": "docs/research/acl2027_behavioral_mainline_protocol_20261122.md",
+      "evidence_class": "design_draft_no_execution",
+      "claim_eligible": false,
+      "max_claim_level": "none",
+      "sha256": "e6b7dbb154e67f1e11f2f0630b42c78078e6d28785540ba8b6eba509c01cd9f4",
+      "licensed_claim": "Active ACL 2027 protocol merging the Fu-Zheng continuation program, the latent-taxonomy inference transfer, and Blocks 6A/6B; mechanism analyses are conditional supplementary material.",
+      "forbidden_claims": [
+        "external_preregistration",
+        "empirical_result",
+        "mechanism_claim_in_main_body"
+      ]
+    },
+    {
+      "id": "latent_taxonomy_inference_transfer_contract_20261122",
+      "path": "acl2027_workspace/latent_taxonomy_inference_transfer_contract_20261122.json",
+      "evidence_class": "design_draft_no_execution",
+      "claim_eligible": false,
+      "max_claim_level": "none",
+      "sha256": "85f071c976fcdbd4a8c5cdcb71e199c84d77544c4ad798832e0b05c2c7cde6ae",
+      "licensed_claim": "Superseded design draft; absorbed into behavioral_mainline_contract_20261122.",
+      "superseded_by": "behavioral_mainline_contract_20261122",
+      "forbidden_claims": [
+        "active_protocol",
+        "external_preregistration"
+      ]
+    },
+    {
+      "id": "fu_zheng_continuation_program_20261122",
+      "path": "docs/research/acl2027_fu_zheng_continuation_program_20261122.md",
+      "evidence_class": "design_draft_no_execution",
+      "claim_eligible": false,
+      "max_claim_level": "none",
+      "licensed_claim": "Superseded positioning draft; absorbed into behavioral_mainline_protocol_20261122.",
+      "superseded_by": "behavioral_mainline_protocol_20261122",
+      "forbidden_claims": [
+        "active_protocol",
+        "C_sep_definition_source"
+      ]
+    }
+  ],
+  "global_forbidden_uses": [
+    "Use a mock-derived number in a paper result or figure.",
+    "Treat an LLM-generated label as genuine human annotation.",
+    "Call a decoded source label a causal mechanism.",
+    "Pool correct and error fidelity into a single circuit score.",
+    "Use cross-architecture neuron weight transplantation."
+  ],
+  "paper_structure": {
+    "main_body": "behavioral mainline: Experiments A (policy identification), B (binary-to-ternary composition), C (representation x task description); D external validity conditional on genuine human validation",
+    "conditional_supplementary": "docs/research/acl2027_error_complete_mechanistic_plan_20261119.md Gates A-C; entered only if A2 or B1 passes on locked test, a fresh N0 confirmation passes, and execution authorization is recorded",
+    "decided": "2026-11-22"
+  }
+}

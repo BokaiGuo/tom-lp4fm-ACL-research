@@ -1,0 +1,24 @@
+{
+  "decision": "source_identifiability_cross_family_figure_validated",
+  "complete": true,
+  "n_settings": 9,
+  "n_matched_examples": 2,
+  "all_hidden_gap_ci_lower_bounds_positive": true,
+  "includes_qwen_and_llama": true,
+  "claim": "Binary belief-versus-reality accuracy exceeds typed-source correctness in all nine tested settings, with positive world-bootstrap lower bounds.",
+  "scope_boundary": "Tested forced-choice Qwen and Llama checkpoints only; no internal causal or natural-language prevalence claim.",
+  "input_sha256": {
+    "results/coling2027/claim_evidence_matrix_20260930/source_identifiability_evidence.csv": "fc7fec2e7253a169998b32fbff76c1845fe211b0689d8fea763426793f3ea2b4",
+    "runs/stage62_qwen25_3b_independent_topology_20260930/qwen25_3b_stage58_scores.csv": "a3449f36ab23ee6da4e1c0ecebbc6b4fcba72e7e18d6be4f8ad1b95264c281ae",
+    "runs/stage65_llama32_3b_cross_family_20260930/llama32_3b_stage58_scores.csv": "3c88c3497e2fca82f00ca9c9ad0dc8d82a331d4d9887572ed56871aa79f19280",
+    "results/coling2027/stage58_independent_topology_20260930/manifest/stage44_linguistic_pressure_stimuli.jsonl": "7ce442b05ecdc2a169932943d2ffb94ec61c3e3975329f66e82c15db7ce1c8ea"
+  },
+  "output_sha256": {
+    "source_identifiability_cross_family.pdf": "82a83356c6c9edf46c4c5dab6a75d712ec09621ed9bc5ca767a2bde1df949334",
+    "source_identifiability_cross_family.svg": "c743abfc735a471acf7a470be7639aa3a49db606310caf9906ca8b4ed474a95e",
+    "source_identifiability_cross_family.png": "fef4dadbbea5193f497fc4953982168bf41ebb579864dd3ad46024fb1b904e6d",
+    "figure_data.csv": "26179c3d34b2c7f5797b4bf5eb3b49cdec44a4a0a8a45eed8b7cd9e51bd07447",
+    "matched_examples.csv": "5685f8b373021c8696ccdc374248da5ab8691fcfa6e1648c7e4b94d41a637334",
+    "matched_examples.md": "7e78ee180649dafde0dca91c27b90339488990b9cf381938309028c9205e32ee"
+  }
+}

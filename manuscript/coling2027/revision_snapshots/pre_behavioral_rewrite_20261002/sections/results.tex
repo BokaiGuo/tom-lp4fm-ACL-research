@@ -1,0 +1,147 @@
+\section{Experiments}
+
+\subsection{Experimental setup}
+
+The study is organized around two linked questions. First, can a linguistic
+contrast change which typed source controls the answer while the event scaffold
+and candidate set remain fixed? Second, once that competition is visible, do
+individual construction costs compose independently in an unseen compound? The
+first question is addressed by cross-pool, within-instance, and
+cross-realization comparisons; the second by frozen construction costs,
+held-out compounds, and independently generated scenarios. A scenario, rather
+than an individual prompt row, is the sampling unit; Appendix
+Table~\ref{tab:experiment-inventory} summarizes the scenario pools.
+
+\subsection{Pooled wording effects do not transfer across scenario pools}
+
+Do linguistic forms contribute stable effects independently of the scenarios in
+which they occur? Under this account, a paired wording effect should preserve
+its direction and relative magnitude on an item-disjoint pressure pool.
+Description order instead changes from $-2.132$ to $4.678$, and reference form
+changes from $0.705$ to $-0.227$. The other two contrasts also change markedly
+in magnitude (Table~\ref{tab:main-cross-pool}). These results are inconsistent
+with assigning each wording form a portable, context-free weight.
+
+\input{tables/main_cross_pool}
+
+We therefore condition the wording effect on the identity of its competitor.
+Matched scenarios cross the same linguistic contrast with role, object, and
+joint role--object conflict while preserving the event sequence and candidate
+vocabulary. Table~\ref{tab:key-estimates} reports the excess wording effect under
+joint conflict relative to the average of the two single-source conflicts.
+Description order and negation/evidential wording have positive pooled
+interactions of $6.722$ and $3.706$, whereas reference form has an interaction
+of $-1.062$. Each contrast retains its sign at both context lengths.
+
+\input{tables/main_evidence_ladder}
+
+We then apply the frozen directions and analysis to 40 new worlds with zero
+state-signature overlap with the earlier pools. Description order replicates at
+$7.257$ (95\% CI $[6.321,8.267]$; Holm-adjusted $p<.001$), as does
+negation/evidential wording at $4.017$ ($[3.372,4.678]$; $p<.001$). Reference
+form retains its negative direction at both context lengths but its pooled
+estimate is $-0.309$ ($[-0.927,0.323]$; adjusted $p=.173$). Thus two of three
+prespecified interactions replicate independently; the broader three-axis
+claim does not. Length-specific estimates and tests are reported in Appendix
+Table~\ref{tab:independent-topology}.
+
+This pattern changes the interpretation of the original instability. The
+same description can help when the target competes with one source and hurt when
+it competes with two. Linguistic form is not simply shifting an answer score; it
+can change arbitration among typed sources for the two replicated construction
+contrasts. The object to explain is therefore
+\emph{source arbitration under conflict}, not average prompt robustness.
+
+\subsection{Source effects depend on linguistic realization}
+
+Does the conflict interaction persist when the same event is expressed in a
+different textual form? We render each scenario as a canonical narrative,
+structured event log, event-wise report, or compact indirect report. The
+aggregate interaction remains directional for the three primary language axes;
+description order and reference form also retain their signs across the four
+realization families (Appendix Table~\ref{tab:multitemplate}).
+
+One contrast departs from this invariance. Under event-wise reportative embedding,
+the negation/evidential interaction reverses direction. The event facts and
+answer candidates are unchanged, but each fact now reaches the query through an
+attributed report. The reversal is therefore associated with linguistic
+realization rather than a changed event or answer set, motivating a test of
+whether source attribution interacts with grammatical
+prominence and embedding locality.
+
+The factorial construction analysis crosses passive voice, event-local
+embedding, and reportative versus factive attribution. Relative to the active,
+unembedded form, passive voice and event-local embedding each reduce the
+conflict interaction; locality has a larger effect under reportative than under
+factive attribution (Appendix Table~\ref{tab:factorial}). Thus the observed source
+effect depends on the construction in which the source is presented, rather
+than on the event facts alone.
+
+\subsection{Compound constructions show subadditive composition}
+
+Do voice and embedding restrictions combine independently in an unseen
+construction? Section~\ref{sec:composition-estimand} defines the construction
+cost and the held-out residual $S$. Additivity predicts $S=0$; $S>0$ means that
+the compound cost is smaller than the sum of the two separately estimated
+costs.
+
+We freeze voice and locality costs before evaluating unseen
+passive-by-embedding compounds. All four compound residuals are positive: the
+additive model predicts a larger cost than is observed. Both non-additive
+predictors reduce mean absolute error relative to additivity, although the
+weakest-link predictor does not reliably separate from average saturation.
+The held-out compounds therefore depart from independent additive costs and motivate a
+subadditive class, while leaving the operator unidentified
+(Table~\ref{tab:main-heldout} and Appendix Table~\ref{tab:model-comparison}).
+
+\input{tables/main_heldout_compounds}
+
+\subsection{Independent confirmation and checkpoint specificity}
+
+Does the subadditive pattern persist on newly generated scenarios? We fix the
+residual direction and both non-additive predictors, then evaluate 20 scenarios
+per predicate with no state-signature overlap with the hypothesis-forming pool.
+The compound residual is $4.609$ for reportative constructions and $3.771$ for
+factive constructions; both bootstrap intervals exclude zero. Both non-additive
+predictors also reduce absolute error relative to additivity. This independently
+confirms the subadditive pattern within Qwen2.5-7B-Instruct
+(Appendix Table~\ref{tab:independent-saturation}).
+
+To test checkpoint transfer, we hold the manifest, prompts, candidate tokens,
+and analysis fixed and change only the checkpoint. Qwen3-8B
+\citep{yang2025qwen3} and matched Qwen2.5-7B Base do not reproduce the directional residual; their
+intervals include zero. To separate a checkpoint-specific effect from a generic
+instruction-tuning effect, we run the same manifest on Llama-3.1-8B-Instruct,
+an independently trained text-only instruction checkpoint
+\citep{grattafiori2024llama3}. Its pooled residual
+is slightly negative, $-0.134$, with its item-cluster bootstrap interval
+extending from $-0.539$ to $0.278$;
+neither reportative nor factive predicate meets the directional criterion. The
+average-based non-additive predictor retains lower error than additivity, but
+the positive residual itself does not transfer
+(Figure~\ref{fig:main}C). The complete checkpoint-level point estimates are
+reported in Appendix Table~\ref{tab:checkpoint-boundary}.
+
+Could the checkpoint contrast be a rescaled expression of the same composition
+pattern? Proposition~\ref{prop:affine-gain-invariance} shows that a positive
+affine readout map must preserve residual sign and normalized geometry. Fitting
+such a map from the Qwen2.5-7B-Instruct individual constructions to Qwen3-8B
+yields slopes of $0.068$ and $0.061$ for reportative and factive predicates.
+On held-out compounds, the aligned prediction is not better than the
+training-fold target mean: the changes in absolute error are $-0.055$ and
+$-0.130$, respectively (Appendix Table~\ref{tab:affine-gain}). Scalar readout
+compression within this affine family therefore does not explain the
+checkpoint difference. Across the evaluated checkpoints, directional
+subadditivity is specific to Qwen2.5-7B-Instruct; instruction tuning alone is
+not sufficient to produce it.
+
+\subsection{Response transport does not transfer source control}
+
+The behavioral interaction does not imply a shared causal source coordinate.
+On 24 new scenarios, same-item activation transport reconstructs the paired
+construction's margin better than shuffled, wrong-channel, random, and zero
+controls, reducing pooled error relative to item shuffling by $3.765$ and
+$1.991$ in the two directions. Yet intended-source argmax changes by $-0.142$
+and $-0.118$. The intervention therefore transfers a construction-specific
+response difference without transferring which source wins
+(Appendix~\ref{app:construction-transport}).

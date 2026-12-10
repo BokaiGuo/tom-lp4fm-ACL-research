@@ -1,0 +1,62 @@
+{
+  "closed_review_items": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7",
+    "R11"
+  ],
+  "complete": true,
+  "decision": "bounded_coling_research_program_complete_stop_new_experiments",
+  "generation_topology_transport": "split_not_universal",
+  "human_annotation_boundary": "No manipulation-purity or primitive-level claim is made; stimuli remain controlled construction packages, so a rushed human study is not required for the bounded tier.",
+  "human_annotation_started": false,
+  "input_sha256": {
+    "results/coling2027/claim_evidence_matrix_20260930/claim_evidence_decision.json": "f2a62d1e41f5b2ab9ec45a2f4d9d3d8e47432fcb53c5dbaec8942109eaa41b40",
+    "results/coling2027/stage75_wrong_source_margin_20261001/stage75_decision.json": "7db4d9fbfb840732c14eb1953ebf2983f63a9c6c62d6a0f8d77b5b3d19642b8d",
+    "results/coling2027/stage76_world_concentration_20261001/stage76_decision.json": "a094297fea2f76088d088bd354e9f25a374c95da5994e94a6c8143e88f07ccc6",
+    "results/coling2027/stage77_greedy_generation_20261001/stage77_decision.json": "64ec927d3fe29744091dbfd8538c8ffb661d30aa52d7a78c1066b1c9ad254776",
+    "results/coling2027/transfer_action_closure_20260930/action_status.csv": "32bf229a04b031d7a6da4fd90c02dca9bb3d51da939451347ef1aa3cc5783088"
+  },
+  "new_gpu_inference_authorized": false,
+  "nonexperiment_review_items": [
+    "R8",
+    "R9",
+    "R10",
+    "R12"
+  ],
+  "normal_generation_interface_agreement_validated": true,
+  "output_sha256": {
+    "docs/research/coling2027_research_stop_audit_20261001.md": "2e336cb47892484d619ff9fed2b231bbcb96d8142a8fafc888fc7b19136d6a7c",
+    "nonexperiment_action_status.csv": "d134cc916258cae8d1724d940899a71df51110ed2a628839e3b6fcc407efb2f9",
+    "scientific_action_status.csv": "530ee01541428f467945e764545ec08d2fec230b5524bb340d1caf93cd81b91b"
+  },
+  "paper_modified_or_inspected": false,
+  "reason_no_more_models": "The measurement result already has named independent-architecture replication, and Stage 77 directly tests the ordinary greedy-generation interface. Its split topology result is a substantive boundary: description order transfers, whereas negation/evidence does not. Another opportunistic checkpoint would not establish population-level generality or change the claim tier.",
+  "remaining_end_to_end_work": "Reader-facing manuscript integration and submission work remain outside the current authorized scope.",
+  "remaining_scientific_blocker": null,
+  "research_complete_for_bounded_claim_tier": true,
+  "stage75_positive_margin_profiles": [
+    "qwen25_7b_instruct",
+    "qwen25_7b_base",
+    "llama32_3b_instruct",
+    "deepseek_r1_distill_qwen_7b",
+    "qwen25_3b_instruct",
+    "mistral7b_vocab_a",
+    "mistral7b_vocab_b"
+  ],
+  "stage76_all_loo_positive_profiles": [
+    "qwen25_7b_instruct",
+    "qwen25_7b_base",
+    "llama32_3b_instruct",
+    "deepseek_r1_distill_qwen_7b",
+    "qwen25_3b_instruct",
+    "mistral7b_vocab_a",
+    "mistral7b_vocab_b"
+  ],
+  "stage77_generation_decision": "stage77_greedy_generation_interface_agreement_only_validated",
+  "submission_package_created_inspected_or_modified": false
+}

@@ -1,0 +1,133 @@
+\section{Method}
+
+\subsection{Candidate-set identifiability}
+
+For item $i$, let $b_i$ be the queried agent's belief, $r_i$ reality, $f_i$ a
+focal alternative, and $n_i$ a neutral alternative. Let
+$C_i=\{b_i,r_i,f_i,n_i\}$ and let $s_i(y)$ be the summed autoregressive log
+probability of candidate $y$. Pairwise and full-set correctness are
+\begin{align}
+P_i &= \mathbb{1}[s_i(b_i)>s_i(r_i)],\\
+F_i &= \mathbb{1}[s_i(b_i)>\max_{c\in C_i\setminus\{b_i\}}s_i(c)].
+\end{align}
+Because $F_i\Rightarrow P_i$, the hidden-failure indicator is
+$H_i=P_i(1-F_i)$. We report its joint prevalence $N^{-1}\sum_i H_i$ and its
+conditional prevalence among pairwise-correct rows. The mathematical nesting is
+not itself the contribution; the empirical work tests whether the omitted
+alternatives create stable structure and a consequential evaluation change.
+
+We additionally define audit vulnerability under linguistic realization $z$ as
+\begin{equation}
+V_i(z)=\max_{c\in C_i\setminus\{b_i\}}s_i(c\mid z)-s_i(b_i\mid z).
+\end{equation}
+$V_i(z)>0$ indicates that the queried belief loses in the complete candidate
+set.
+
+\paragraph{Terminology and claim levels.}
+\emph{Candidate-set identifiability} asks whether a pairwise preference
+identifies the top-one decision over a licensed set. \emph{Typed source
+arbitration} denotes observable score or win redistribution among
+experimenter-typed candidate provenances under a fixed world and set.
+\emph{Language rewriting} changes realization while preserving the event,
+belief, and candidates; its contrast is $\Delta V_i=V_i(z_1)-V_i(z_0)$.
+\emph{Metric-indexed composition} is departure
+from an additive null for a named outcome; \emph{subadditive} and
+\emph{superadditive} name its sign. These are behavioral terms, not claims about
+internal source modules, causal routing, or human-like ToM.
+
+\subsection{Controlled four-candidate audit}
+
+Structured worlds specify a queried agent, another agent, a mover, an object,
+an initial location, a final location, and agent-indexed information states.
+The generator deterministically maps each candidate to queried belief, reality,
+another-agent belief, or a separately mentioned location. Exact cyclic rotations
+place every role in every answer position. The principal manifest contains 40
+worlds and 11,520 rows per checkpoint after crossing rotations, controlled
+conditions, and surface realizations. Worlds, not rows, are the inferential
+units.
+
+Single-token profiles use next-token log probability. Complete-sequence
+profiles use two-token candidates and score
+\begin{equation}
+s_i(y_{1:2})=\log p(y_1\mid x_i)+\log p(y_2\mid x_i,y_1).
+\end{equation}
+All candidates have equal token length within a profile. Frozen controls balance
+answer positions, align the instruction and question to the queried belief,
+require a wrong winner to exceed belief by 1.5$\times$ odds, and recompute the
+estimate after omitting each world.
+
+\subsection{Prospective rewrite factorial}
+
+The confirmatory experiment contains 144 new worlds from three previously
+unused event schemas: a parcel redirect, a clinic room change, and a rehearsal
+relocation. Each schema has four disjoint lexical packs and each pack supplies
+12 worlds. The candidate strings contain two tokens under both model tokenizers
+and have no exact overlap with the earlier candidate pools.
+
+Every world is crossed with three assignments for the same focal candidate:
+
+\begin{enumerate}
+    \item \textbf{other agent}: the focal location is another character's
+    belief;
+    \item \textbf{irrelevant object}: it is the recorded location of an
+    irrelevant object; and
+    \item \textbf{generic mention}: it is a location mentioned by an inspection
+    note without agent provenance.
+\end{enumerate}
+
+Each provenance assignment is crossed with belief-first versus event-first
+description order, explicit-name versus controlled-pronoun reference, and four
+cyclic answer rotations. This produces
+$144\times3\times2\times2\times4=6{,}912$ rows per model, with 48 matched rows
+per world. World state, queried belief, candidate identities, proposition
+inventory, and candidate token length remain fixed across the language
+contrasts.
+
+The two frozen language estimands are
+$V(\text{event-first})-V(\text{belief-first})$, predicted positive, and
+$V(\text{controlled-pronoun})-V(\text{explicit-name})$, predicted negative.
+We control their two tests within checkpoint using Holm correction. Provenance
+contrasts are descriptive because the earlier portable-source prediction had
+already failed independent scrutiny. We report other-agent minus generic changes
+in $V$, hidden failure, and each normalized candidate score.
+
+For two interventions $A$ and $B$ and an explicitly named metric $M$, the
+composition residual is
+\begin{equation}
+\rho^{(M)}_{AB}=M(AB)-M(A)-M(B)+M(0).
+\end{equation}
+The prospective test sets $M=V$: a negative residual is subadditive
+vulnerability and a positive residual is superadditive vulnerability. We retain
+a composition pattern only if its world-bootstrap interval excludes zero and
+all twelve lexical packs share its direction. All intervals use 20,000
+percentile-bootstrap resamples of worlds, carrying all conditions and rotations
+together. Worlds are the only inferential units.
+
+We evaluate Qwen2.5-7B-Instruct in 8-bit precision and Llama-3.2-3B-Instruct in
+FP16 \citep{qwen2024qwen25,grattafiori2024llama3}. Evidence is interpreted
+within each named checkpoint and matched intervention; precision and checkpoint
+differences preclude a population model-family claim.
+
+\subsection{Earlier controls and output-level boundary}
+
+We reanalyze earlier controlled profiles with the same $B$, $F$, $H$, $V$, and
+winner-type definitions. These profiles test sequence scoring, margin,
+vocabulary, and world-concentration alternatives, but they are not independent
+replications of the new factorial. A replay-equivalent pool is excluded from
+all replication claims.
+
+\paragraph{Constrained generation.}
+For Qwen, Llama, and Mistral-7B-Instruct-v0.3
+\citep{jiang2023mistral}, 720-row profiles greedily generate short location
+answers. Outputs are mapped only when exactly one candidate location is present.
+We estimate wrong generated source among rows where the queried belief beats
+reality under sequence scoring. This is a constrained output bridge, not a
+naturalistic dialogue test.
+
+\paragraph{Adjacent FANToM analysis.}
+We separately analyze official FANToM conversations
+\citep{kim-etal-2023-fantom}, reporting unconditional target error, joint
+belief-correct/target-wrong incidence, and conditional target error by
+proposition family and truth polarity. FANToM does not supply the same frozen
+four-candidate set, so this analysis is external adjacency rather than direct
+replication.

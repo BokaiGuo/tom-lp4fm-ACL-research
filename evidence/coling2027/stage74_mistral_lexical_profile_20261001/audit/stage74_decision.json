@@ -1,0 +1,38 @@
+{
+  "decision": "stage74_mistral_second_profile_measurement_gap_validated",
+  "complete": true,
+  "primary_gap_pass": true,
+  "model_id": "LLM-Research/Mistral-7B-Instruct-v0.3",
+  "structural_checks": {
+    "manifest_rows": 720,
+    "score_rows": 720,
+    "unique_manifest_ids": 720,
+    "unique_score_ids": 720,
+    "score_ids_match_manifest": true,
+    "n_worlds": 20,
+    "n_parent_groups": 120,
+    "finite_score_rows": 720,
+    "exact_prompt_match_rows": 720,
+    "exact_context_length_rows": 720,
+    "distinct_candidate_rows": 720,
+    "two_token_candidate_rows": 720,
+    "sequence_score_type_rows": 720,
+    "model_identity_rows": 720
+  },
+  "n_rows": 720,
+  "n_worlds": 20,
+  "n_parent_groups": 120,
+  "score_type": "summed_autoregressive_logprob",
+  "primary_inference": "95% world-bootstrap CI lower bound above zero",
+  "input_sha256": {
+    "runs/stage74_mistral_lexical_profile_20261001/manifest.jsonl": "89e7d2d1da835530781a3751a4ac3fc8b1138479f72f7f545cd1c07dbada976f",
+    "results/coling2027/stage74_mistral_lexical_profile_20261001/manifest_decision.json": "3d1fa2553c1b1c7dfbe4e7f6f190c9ac7d540490d2b53ca8a1393012c7ac3cce",
+    "runs/stage74_mistral_lexical_profile_20261001/mistral7b_lexical_b_scores.csv": "22c905cff1cceca3cb9ad8cad25f71cbcf5c5cd1bd25f889d9806c921cf9be22"
+  },
+  "output_sha256": {
+    "stage74_source_summary.csv": "4b32d2dc2deafd0315fbfdd86cb71706f935c264a6b44f121c0cfb42c84fdb3f",
+    "stage74_topology_diagnostic.csv": "890e007547f2a83f0934a5399b1fc480778dc3b3afc12ffa91fa6457cb7b642a"
+  },
+  "allowed_now": "If the primary gate passes, report that typed wrong-source capture survives this fixed complete two-token interface in the named checkpoint.",
+  "forbidden_now": "Do not claim arbitrary-vocabulary invariance, natural-language prevalence, population-level model-family generality, internal causal source selection, or a causal effect of checkpoint differences, architecture, scale, or instruction tuning."
+}

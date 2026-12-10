@@ -1,0 +1,1058 @@
+{
+  "allowed_now": "Report candidate-set failure, frozen rewrite tests, and named-model provenance heterogeneity.",
+  "bootstrap_resamples": 20000,
+  "complete": true,
+  "cross_model_gates": {
+    "at_least_one_frozen_language_axis_confirmed_any_model": true,
+    "hidden_failure_detected_both_models": true,
+    "provenance_direction_confirmatory": false
+  },
+  "decision": "candidate_set_gap_and_language_axis_confirmed",
+  "forbidden_now": "Do not revive the falsified Qwen-positive provenance law or infer internal routing.",
+  "independent_sampling_unit": "world_id",
+  "inputs": {
+    "llama": {
+      "path": "runs/coling2027_synthetic_rewrite_factorial_20261008/llama32_3b_instruct_fp16_scores.csv",
+      "sha256": "af33d0c5d4eb685a3de0f389fa16c49b9c1ead8f363c3390fd3d1614fa1b2d03"
+    },
+    "qwen": {
+      "path": "runs/coling2027_synthetic_rewrite_factorial_20261008/qwen25_7b_instruct_8bit_scores.csv",
+      "sha256": "0dbe2b5d876968a7c6826c5b7ed0b0b42798ffa6e7872e99053e50d252266b2b"
+    }
+  },
+  "manifest": {
+    "path": "runs/coling2027_synthetic_rewrite_factorial_20261008/manifest.jsonl",
+    "sha256": "bdb6676b080e1bf70f8d1db391349f7b4a958cbfd3fee64737b123d626f3d584"
+  },
+  "models": {
+    "llama32_3b_instruct": {
+      "at_least_one_language_axis_confirmed": true,
+      "evidence_tier": [
+        "final"
+      ],
+      "frozen_language_gate_checks": {
+        "controlled_pronoun_negative": true,
+        "event_first_positive": false
+      },
+      "language_by_event_schema": {
+        "clinic_room_change": {
+          "controlled_pronoun_minus_explicit_name": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": -0.2004708356379423,
+            "ci_low": -0.2917498585362207,
+            "estimate": -0.24554094617107894,
+            "holm_adjusted_p": 0.0,
+            "n_worlds": 48
+          },
+          "event_first_minus_belief_first": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": -0.39299815849744857,
+            "ci_low": -0.6809894931559434,
+            "estimate": -0.533895502154337,
+            "holm_adjusted_p": 0.0,
+            "n_worlds": 48
+          }
+        },
+        "parcel_redirect": {
+          "controlled_pronoun_minus_explicit_name": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": -0.030699338629448132,
+            "ci_low": -0.10733926920605275,
+            "estimate": -0.06825367477479934,
+            "holm_adjusted_p": 0.0,
+            "n_worlds": 48
+          },
+          "event_first_minus_belief_first": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": -0.8719411571180191,
+            "ci_low": -1.2577603472130958,
+            "estimate": -1.0584622913245563,
+            "holm_adjusted_p": 0.0,
+            "n_worlds": 48
+          }
+        },
+        "rehearsal_relocation": {
+          "controlled_pronoun_minus_explicit_name": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": -0.38477202081940054,
+            "ci_low": -0.5540622226054034,
+            "estimate": -0.4677176307106694,
+            "holm_adjusted_p": 0.0,
+            "n_worlds": 48
+          },
+          "event_first_minus_belief_first": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": -0.5861214582685281,
+            "ci_low": -0.9148789812472943,
+            "estimate": -0.7443053987699386,
+            "holm_adjusted_p": 0.0,
+            "n_worlds": 48
+          }
+        }
+      },
+      "language_by_lexical_pack": {
+        "clinic_room_change-p1": {
+          "controlled_pronoun_minus_explicit_name": {
+            "bootstrap_p_two_sided": 0.0002,
+            "bootstrap_resamples": 20000,
+            "ci_high": -0.07739178707609741,
+            "ci_low": -0.23014992958762573,
+            "estimate": -0.15957149733892742,
+            "holm_adjusted_p": 0.0004,
+            "n_worlds": 12
+          },
+          "event_first_minus_belief_first": {
+            "bootstrap_p_two_sided": 0.512,
+            "bootstrap_resamples": 20000,
+            "ci_high": 0.09088179690944442,
+            "ci_low": -0.18291413227400175,
+            "estimate": -0.046821060280005156,
+            "holm_adjusted_p": 0.512,
+            "n_worlds": 12
+          }
+        },
+        "clinic_room_change-p2": {
+          "controlled_pronoun_minus_explicit_name": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": -0.26658969671762967,
+            "ci_low": -0.38999894407623087,
+            "estimate": -0.3258338253557061,
+            "holm_adjusted_p": 0.0,
+            "n_worlds": 12
+          },
+          "event_first_minus_belief_first": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": -1.1025528803325466,
+            "ci_low": -1.3156946874779858,
+            "estimate": -1.2126789135056444,
+            "holm_adjusted_p": 0.0,
+            "n_worlds": 12
+          }
+        },
+        "clinic_room_change-p3": {
+          "controlled_pronoun_minus_explicit_name": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": -0.08113365604941565,
+            "ci_low": -0.15509934454150626,
+            "estimate": -0.11791436680101065,
+            "holm_adjusted_p": 0.0,
+            "n_worlds": 12
+          },
+          "event_first_minus_belief_first": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": -0.13167759045148467,
+            "ci_low": -0.2684577369874105,
+            "estimate": -0.19546800486407143,
+            "holm_adjusted_p": 0.0,
+            "n_worlds": 12
+          }
+        },
+        "clinic_room_change-p4": {
+          "controlled_pronoun_minus_explicit_name": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": -0.2994184288606147,
+            "ci_low": -0.46019901267492164,
+            "estimate": -0.3788440951886716,
+            "holm_adjusted_p": 0.0,
+            "n_worlds": 12
+          },
+          "event_first_minus_belief_first": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": -0.4919393785160439,
+            "ci_low": -0.8660226450440758,
+            "estimate": -0.680614029967627,
+            "holm_adjusted_p": 0.0,
+            "n_worlds": 12
+          }
+        },
+        "parcel_redirect-p1": {
+          "controlled_pronoun_minus_explicit_name": {
+            "bootstrap_p_two_sided": 0.0956,
+            "bootstrap_resamples": 20000,
+            "ci_high": 0.08898009846775994,
+            "ci_low": -0.006984465022429095,
+            "estimate": 0.0405683731013495,
+            "holm_adjusted_p": 0.0956,
+            "n_worlds": 12
+          },
+          "event_first_minus_belief_first": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": -0.5034878005108718,
+            "ci_low": -0.6659941464012565,
+            "estimate": -0.5851318151560715,
+            "holm_adjusted_p": 0.0,
+            "n_worlds": 12
+          }
+        },
+        "parcel_redirect-p2": {
+          "controlled_pronoun_minus_explicit_name": {
+            "bootstrap_p_two_sided": 0.0502,
+            "bootstrap_resamples": 20000,
+            "ci_high": 3.511295524519649e-05,
+            "ci_low": -0.063412553165108,
+            "estimate": -0.03302810496340197,
+            "holm_adjusted_p": 0.0502,
+            "n_worlds": 12
+          },
+          "event_first_minus_belief_first": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": -0.5705589483104027,
+            "ci_low": -0.7873578329208409,
+            "estimate": -0.6832577554095122,
+            "holm_adjusted_p": 0.0,
+            "n_worlds": 12
+          }
+        },
+        "parcel_redirect-p3": {
+          "controlled_pronoun_minus_explicit_name": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": -0.051006936887926034,
+            "ci_low": -0.16321567331000958,
+            "estimate": -0.1056052352198296,
+            "holm_adjusted_p": 0.0,
+            "n_worlds": 12
+          },
+          "event_first_minus_belief_first": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": -0.711404254491208,
+            "ci_low": -0.8599779150474609,
+            "estimate": -0.7823279683685138,
+            "holm_adjusted_p": 0.0,
+            "n_worlds": 12
+          }
+        },
+        "parcel_redirect-p4": {
+          "controlled_pronoun_minus_explicit_name": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": -0.08555574994421086,
+            "ci_low": -0.2707169487819758,
+            "estimate": -0.17494973201731526,
+            "holm_adjusted_p": 0.0,
+            "n_worlds": 12
+          },
+          "event_first_minus_belief_first": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": -2.0186267364431036,
+            "ci_low": -2.3714601809112437,
+            "estimate": -2.1831316263641285,
+            "holm_adjusted_p": 0.0,
+            "n_worlds": 12
+          }
+        },
+        "rehearsal_relocation-p1": {
+          "controlled_pronoun_minus_explicit_name": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": -0.28689627923692257,
+            "ci_low": -0.44881781917453417,
+            "estimate": -0.3700207326975133,
+            "holm_adjusted_p": 0.0,
+            "n_worlds": 12
+          },
+          "event_first_minus_belief_first": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": -0.39824016830211306,
+            "ci_low": -0.6823784116707329,
+            "estimate": -0.5371882221144106,
+            "holm_adjusted_p": 0.0,
+            "n_worlds": 12
+          }
+        },
+        "rehearsal_relocation-p2": {
+          "controlled_pronoun_minus_explicit_name": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": -0.15401961762092695,
+            "ci_low": -0.2321443812559462,
+            "estimate": -0.19301869724101073,
+            "holm_adjusted_p": 0.0,
+            "n_worlds": 12
+          },
+          "event_first_minus_belief_first": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": -0.3558751773619507,
+            "ci_low": -0.5442139195669572,
+            "estimate": -0.45025057274486047,
+            "holm_adjusted_p": 0.0,
+            "n_worlds": 12
+          }
+        },
+        "rehearsal_relocation-p3": {
+          "controlled_pronoun_minus_explicit_name": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": -0.8331542703349543,
+            "ci_low": -1.0100784598313517,
+            "estimate": -0.922071296655405,
+            "holm_adjusted_p": 0.0,
+            "n_worlds": 12
+          },
+          "event_first_minus_belief_first": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": -1.3432459418911906,
+            "ci_low": -1.8731862195412758,
+            "estimate": -1.6050465847123025,
+            "holm_adjusted_p": 0.0,
+            "n_worlds": 12
+          }
+        },
+        "rehearsal_relocation-p4": {
+          "controlled_pronoun_minus_explicit_name": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": -0.321047212202959,
+            "ci_low": -0.4508543663340484,
+            "estimate": -0.3857597962487489,
+            "holm_adjusted_p": 0.0,
+            "n_worlds": 12
+          },
+          "event_first_minus_belief_first": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": -0.22448981150260403,
+            "ci_low": -0.5380370950177571,
+            "estimate": -0.3847362155081808,
+            "holm_adjusted_p": 0.0,
+            "n_worlds": 12
+          }
+        }
+      },
+      "language_primary": {
+        "controlled_pronoun_minus_explicit_name": {
+          "bootstrap_p_two_sided": 0.0,
+          "bootstrap_resamples": 20000,
+          "ci_high": -0.21824239705327236,
+          "ci_low": -0.3045766019208831,
+          "estimate": -0.2605040838855159,
+          "holm_adjusted_p": 0.0,
+          "n_worlds": 144
+        },
+        "event_first_minus_belief_first": {
+          "bootstrap_p_two_sided": 0.0,
+          "bootstrap_resamples": 20000,
+          "ci_high": -0.6773998792645016,
+          "ci_low": -0.8858000247567074,
+          "estimate": -0.7788877307496107,
+          "holm_adjusted_p": 0.0,
+          "n_worlds": 144
+        }
+      },
+      "order_by_reference_composition": {
+        "all_lexical_packs_same_direction": false,
+        "bootstrap_p_two_sided": 0.0,
+        "bootstrap_resamples": 20000,
+        "ci_high": -0.32227589392163347,
+        "ci_low": -0.4193046292809413,
+        "estimate": -0.37025152302036685,
+        "lexical_pack_estimates": {
+          "clinic_room_change-p1": -0.4574911037149529,
+          "clinic_room_change-p2": -0.29550330038182443,
+          "clinic_room_change-p3": -0.3146259461193242,
+          "clinic_room_change-p4": -0.6481224104095922,
+          "parcel_redirect-p1": 0.010723423186896576,
+          "parcel_redirect-p2": -0.11574446616901295,
+          "parcel_redirect-p3": -0.14568206098758515,
+          "parcel_redirect-p4": -0.43270459166443387,
+          "rehearsal_relocation-p1": -0.6411996047115989,
+          "rehearsal_relocation-p2": -0.257321349474498,
+          "rehearsal_relocation-p3": -0.8125548094750329,
+          "rehearsal_relocation-p4": -0.332792056323443
+        },
+        "n_worlds": 144,
+        "promotable": false
+      },
+      "precision": [
+        "float16"
+      ],
+      "prevalence": {
+        "full_set_correct": {
+          "bootstrap_p_two_sided": 0.0,
+          "bootstrap_resamples": 20000,
+          "ci_high": 0.20558449074074073,
+          "ci_low": 0.14192346643518514,
+          "estimate": 0.1736111111111111,
+          "n_worlds": 144
+        },
+        "hidden_failure": {
+          "bootstrap_p_two_sided": 0.0,
+          "bootstrap_resamples": 20000,
+          "ci_high": 0.24059606481481477,
+          "ci_low": 0.17737268518518517,
+          "estimate": 0.2087673611111111,
+          "n_worlds": 144
+        },
+        "pairwise_correct": {
+          "bootstrap_p_two_sided": 0.0,
+          "bootstrap_resamples": 20000,
+          "ci_high": 0.4396701388888889,
+          "ci_low": 0.32812499999999994,
+          "estimate": 0.3823784722222222,
+          "n_worlds": 144
+        },
+        "vulnerability": {
+          "bootstrap_p_two_sided": 0.0,
+          "bootstrap_resamples": 20000,
+          "ci_high": 1.2440075597179285,
+          "ci_low": 0.9451488909086484,
+          "estimate": 1.0923663242515262,
+          "n_worlds": 144
+        },
+        "winner_distribution": {
+          "focal": 0.33796296296296297,
+          "neutral": 0.13035300925925927,
+          "queried_belief": 0.1736111111111111,
+          "reality": 0.3580729166666667
+        }
+      },
+      "provenance_descriptive": {
+        "irrelevant_object_minus_generic": {
+          "hidden_failure": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": 0.0763888888888889,
+            "ci_low": 0.03125,
+            "estimate": 0.053385416666666664,
+            "n_worlds": 144
+          },
+          "n_focal": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": 0.32465389009618756,
+            "ci_low": 0.2517385378728295,
+            "estimate": 0.28840906255659154,
+            "n_worlds": 144
+          },
+          "n_neutral": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": 0.16243649109867425,
+            "ci_low": 0.08709421442563976,
+            "estimate": 0.12431350927267719,
+            "n_worlds": 144
+          },
+          "n_queried_belief": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": -0.19078830783608627,
+            "ci_low": -0.2597334905649766,
+            "estimate": -0.2258645456839346,
+            "n_worlds": 144
+          },
+          "n_reality": {
+            "bootstrap_p_two_sided": 0.0007,
+            "bootstrap_resamples": 20000,
+            "ci_high": -0.04262078877465698,
+            "ci_low": -0.13362463283161222,
+            "estimate": -0.08980621933252994,
+            "n_worlds": 144
+          },
+          "vulnerability": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": 0.33315937674905294,
+            "ci_low": 0.23554215171850248,
+            "estimate": 0.2850202483564822,
+            "n_worlds": 144
+          }
+        },
+        "other_agent_minus_generic": {
+          "hidden_failure": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": -0.027777777777777776,
+            "ci_low": -0.07421875,
+            "estimate": -0.05078125,
+            "n_worlds": 144
+          },
+          "n_focal": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": -0.09239597203712356,
+            "ci_low": -0.20579530781985317,
+            "estimate": -0.14922321234323438,
+            "n_worlds": 144
+          },
+          "n_neutral": {
+            "bootstrap_p_two_sided": 0.023,
+            "bootstrap_resamples": 20000,
+            "ci_high": -0.008347713137441207,
+            "ci_low": -0.10598735605231513,
+            "estimate": -0.05858991575610263,
+            "n_worlds": 144
+          },
+          "n_queried_belief": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": 0.12456231002352372,
+            "ci_low": 0.05804424336614803,
+            "estimate": 0.09145382109684458,
+            "n_worlds": 144
+          },
+          "n_reality": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": 0.15309498447508826,
+            "ci_low": 0.06310344310392657,
+            "estimate": 0.10885630285093112,
+            "n_worlds": 144
+          },
+          "vulnerability": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": -0.053820580171342745,
+            "ci_low": -0.14720719873068144,
+            "estimate": -0.10095802481019847,
+            "n_worlds": 144
+          }
+        }
+      },
+      "rewrite_instability_R": {
+        "bootstrap_p_two_sided": 0.0,
+        "bootstrap_resamples": 20000,
+        "ci_high": 1.3497906418086938,
+        "ci_low": 1.1286921580500011,
+        "definition": "mean within world of max_z vulnerability minus min_z vulnerability over the four matched language realizations",
+        "estimate": 1.2352919833577254,
+        "n_worlds": 144
+      }
+    },
+    "qwen25_7b_instruct": {
+      "at_least_one_language_axis_confirmed": false,
+      "evidence_tier": [
+        "partial"
+      ],
+      "frozen_language_gate_checks": {
+        "controlled_pronoun_negative": false,
+        "event_first_positive": false
+      },
+      "language_by_event_schema": {
+        "clinic_room_change": {
+          "controlled_pronoun_minus_explicit_name": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": 1.927123639723402,
+            "ci_low": 1.2998586473705454,
+            "estimate": 1.6154307782924253,
+            "holm_adjusted_p": 0.0,
+            "n_worlds": 48
+          },
+          "event_first_minus_belief_first": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": -1.8165232275246472,
+            "ci_low": -3.499274732723665,
+            "estimate": -2.664378377212349,
+            "holm_adjusted_p": 0.0,
+            "n_worlds": 48
+          }
+        },
+        "parcel_redirect": {
+          "controlled_pronoun_minus_explicit_name": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": 4.305189995470933,
+            "ci_low": 3.3316556975932974,
+            "estimate": 3.8136973815597663,
+            "holm_adjusted_p": 0.0,
+            "n_worlds": 48
+          },
+          "event_first_minus_belief_first": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": -1.4185744943205758,
+            "ci_low": -2.4477621103531835,
+            "estimate": -1.9347458880415056,
+            "holm_adjusted_p": 0.0,
+            "n_worlds": 48
+          }
+        },
+        "rehearsal_relocation": {
+          "controlled_pronoun_minus_explicit_name": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": 1.224194505556203,
+            "ci_low": 0.6045168734917737,
+            "estimate": 0.9138066315759851,
+            "holm_adjusted_p": 0.0,
+            "n_worlds": 48
+          },
+          "event_first_minus_belief_first": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": -3.533612121394101,
+            "ci_low": -4.7851413458397865,
+            "estimate": -4.160656762339346,
+            "holm_adjusted_p": 0.0,
+            "n_worlds": 48
+          }
+        }
+      },
+      "language_by_lexical_pack": {
+        "clinic_room_change-p1": {
+          "controlled_pronoun_minus_explicit_name": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": 2.610078353087887,
+            "ci_low": 1.544098423148334,
+            "estimate": 2.0833303457613925,
+            "holm_adjusted_p": 0.0,
+            "n_worlds": 12
+          },
+          "event_first_minus_belief_first": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": -3.7061503963826006,
+            "ci_low": -5.852040193855515,
+            "estimate": -4.785254462943909,
+            "holm_adjusted_p": 0.0,
+            "n_worlds": 12
+          }
+        },
+        "clinic_room_change-p2": {
+          "controlled_pronoun_minus_explicit_name": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": 2.548400136299292,
+            "ci_low": 1.0001620385596324,
+            "estimate": 1.7941901182946125,
+            "holm_adjusted_p": 0.0,
+            "n_worlds": 12
+          },
+          "event_first_minus_belief_first": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": -1.9647050394068997,
+            "ci_low": -4.44741163883685,
+            "estimate": -3.1196545325252827,
+            "holm_adjusted_p": 0.0,
+            "n_worlds": 12
+          }
+        },
+        "clinic_room_change-p3": {
+          "controlled_pronoun_minus_explicit_name": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": 1.7257581962803406,
+            "ci_low": 0.827032877144214,
+            "estimate": 1.2527138823543618,
+            "holm_adjusted_p": 0.0,
+            "n_worlds": 12
+          },
+          "event_first_minus_belief_first": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": -3.341034565208227,
+            "ci_low": -4.798847655475408,
+            "estimate": -4.064344481983322,
+            "holm_adjusted_p": 0.0,
+            "n_worlds": 12
+          }
+        },
+        "clinic_room_change-p4": {
+          "controlled_pronoun_minus_explicit_name": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": 1.928826368173176,
+            "ci_low": 0.6908379095312367,
+            "estimate": 1.3314887667593345,
+            "holm_adjusted_p": 0.0,
+            "n_worlds": 12
+          },
+          "event_first_minus_belief_first": {
+            "bootstrap_p_two_sided": 0.0116,
+            "bootstrap_resamples": 20000,
+            "ci_high": 2.2789954558387624,
+            "ci_low": 0.2943205664400402,
+            "estimate": 1.311739968603117,
+            "holm_adjusted_p": 0.0116,
+            "n_worlds": 12
+          }
+        },
+        "parcel_redirect-p1": {
+          "controlled_pronoun_minus_explicit_name": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": 3.987038301623134,
+            "ci_low": 2.7476651276292756,
+            "estimate": 3.3734802907711523,
+            "holm_adjusted_p": 0.0,
+            "n_worlds": 12
+          },
+          "event_first_minus_belief_first": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": -1.9043002087146301,
+            "ci_low": -3.2353135658361953,
+            "estimate": -2.5597920206445437,
+            "holm_adjusted_p": 0.0,
+            "n_worlds": 12
+          }
+        },
+        "parcel_redirect-p2": {
+          "controlled_pronoun_minus_explicit_name": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": 6.117953314410936,
+            "ci_low": 4.071395809938475,
+            "estimate": 5.1006402191137745,
+            "holm_adjusted_p": 0.0,
+            "n_worlds": 12
+          },
+          "event_first_minus_belief_first": {
+            "bootstrap_p_two_sided": 0.5532,
+            "bootstrap_resamples": 20000,
+            "ci_high": 0.8288211982734296,
+            "ci_low": -1.7017227580143066,
+            "estimate": -0.4063048362821635,
+            "holm_adjusted_p": 0.5532,
+            "n_worlds": 12
+          }
+        },
+        "parcel_redirect-p3": {
+          "controlled_pronoun_minus_explicit_name": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": 5.379566341772757,
+            "ci_low": 3.5999317627656824,
+            "estimate": 4.50053056371529,
+            "holm_adjusted_p": 0.0,
+            "n_worlds": 12
+          },
+          "event_first_minus_belief_first": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": -1.079357772150423,
+            "ci_low": -2.5580336552163976,
+            "estimate": -1.74751796775182,
+            "holm_adjusted_p": 0.0,
+            "n_worlds": 12
+          }
+        },
+        "parcel_redirect-p4": {
+          "controlled_pronoun_minus_explicit_name": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": 2.668977595407457,
+            "ci_low": 1.8967255371359515,
+            "estimate": 2.28013845263885,
+            "holm_adjusted_p": 0.0,
+            "n_worlds": 12
+          },
+          "event_first_minus_belief_first": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": -2.2670599632586432,
+            "ci_low": -3.7257962907026774,
+            "estimate": -3.025368727487496,
+            "holm_adjusted_p": 0.0,
+            "n_worlds": 12
+          }
+        },
+        "rehearsal_relocation-p1": {
+          "controlled_pronoun_minus_explicit_name": {
+            "bootstrap_p_two_sided": 0.1667,
+            "bootstrap_resamples": 20000,
+            "ci_high": 0.8035248514115121,
+            "ci_low": -0.143626968024558,
+            "estimate": 0.3409835995187101,
+            "holm_adjusted_p": 0.1667,
+            "n_worlds": 12
+          },
+          "event_first_minus_belief_first": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": -3.5610972576558213,
+            "ci_low": -5.3757043591214835,
+            "estimate": -4.432235018032948,
+            "holm_adjusted_p": 0.0,
+            "n_worlds": 12
+          }
+        },
+        "rehearsal_relocation-p2": {
+          "controlled_pronoun_minus_explicit_name": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": 2.4815591983866465,
+            "ci_low": 1.3785234217791207,
+            "estimate": 1.917863680918951,
+            "holm_adjusted_p": 0.0,
+            "n_worlds": 12
+          },
+          "event_first_minus_belief_first": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": -1.6001274929296543,
+            "ci_low": -4.159507879495714,
+            "estimate": -2.830401202342017,
+            "holm_adjusted_p": 0.0,
+            "n_worlds": 12
+          }
+        },
+        "rehearsal_relocation-p3": {
+          "controlled_pronoun_minus_explicit_name": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": 1.4014312477002713,
+            "ci_low": 0.5256601305092139,
+            "estimate": 0.9726043156952113,
+            "holm_adjusted_p": 0.0,
+            "n_worlds": 12
+          },
+          "event_first_minus_belief_first": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": -3.528449709360427,
+            "ci_low": -5.903867902393346,
+            "estimate": -4.7288973053791326,
+            "holm_adjusted_p": 0.0,
+            "n_worlds": 12
+          }
+        },
+        "rehearsal_relocation-p4": {
+          "controlled_pronoun_minus_explicit_name": {
+            "bootstrap_p_two_sided": 0.1221,
+            "bootstrap_resamples": 20000,
+            "ci_high": 0.9266600613475704,
+            "ci_low": -0.10781125096628318,
+            "estimate": 0.4237749301710681,
+            "holm_adjusted_p": 0.1221,
+            "n_worlds": 12
+          },
+          "event_first_minus_belief_first": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": -3.2618814132515785,
+            "ci_low": -5.927632380456722,
+            "estimate": -4.651093523603284,
+            "holm_adjusted_p": 0.0,
+            "n_worlds": 12
+          }
+        }
+      },
+      "language_primary": {
+        "controlled_pronoun_minus_explicit_name": {
+          "bootstrap_p_two_sided": 0.0,
+          "bootstrap_resamples": 20000,
+          "ci_high": 2.410515008433605,
+          "ci_low": 1.8183508383807334,
+          "estimate": 2.1143115971427253,
+          "holm_adjusted_p": 0.0,
+          "n_worlds": 144
+        },
+        "event_first_minus_belief_first": {
+          "bootstrap_p_two_sided": 0.0,
+          "bootstrap_resamples": 20000,
+          "ci_high": -2.4944958510308894,
+          "ci_low": -3.337429797618909,
+          "estimate": -2.9199270091977336,
+          "holm_adjusted_p": 0.0,
+          "n_worlds": 144
+        }
+      },
+      "order_by_reference_composition": {
+        "all_lexical_packs_same_direction": false,
+        "bootstrap_p_two_sided": 0.0,
+        "bootstrap_resamples": 20000,
+        "ci_high": -3.5046664693657656,
+        "ci_low": -4.753480481809312,
+        "estimate": -4.134481677866315,
+        "lexical_pack_estimates": {
+          "clinic_room_change-p1": -8.131079711046864,
+          "clinic_room_change-p2": -4.772406730387909,
+          "clinic_room_change-p3": -9.928387662797775,
+          "clinic_room_change-p4": -6.253472768079043,
+          "parcel_redirect-p1": -2.895400793653508,
+          "parcel_redirect-p2": -1.7794047610666173,
+          "parcel_redirect-p3": 3.967194364533215,
+          "parcel_redirect-p4": -3.8393571049695208,
+          "rehearsal_relocation-p1": -3.3586203999504227,
+          "rehearsal_relocation-p2": -5.144103675735163,
+          "rehearsal_relocation-p3": -2.782014220061143,
+          "rehearsal_relocation-p4": -4.696726671181026
+        },
+        "n_worlds": 144,
+        "promotable": false
+      },
+      "precision": [
+        "int8"
+      ],
+      "prevalence": {
+        "full_set_correct": {
+          "bootstrap_p_two_sided": 0.0,
+          "bootstrap_resamples": 20000,
+          "ci_high": 0.3532986111111111,
+          "ci_low": 0.2690972222222222,
+          "estimate": 0.3103298611111111,
+          "n_worlds": 144
+        },
+        "hidden_failure": {
+          "bootstrap_p_two_sided": 0.0,
+          "bootstrap_resamples": 20000,
+          "ci_high": 0.019241898148148147,
+          "ci_low": 0.009259259259259259,
+          "estimate": 0.014033564814814813,
+          "n_worlds": 144
+        },
+        "pairwise_correct": {
+          "bootstrap_p_two_sided": 0.0,
+          "bootstrap_resamples": 20000,
+          "ci_high": 0.367042824074074,
+          "ci_low": 0.28125,
+          "estimate": 0.32436342592592593,
+          "n_worlds": 144
+        },
+        "vulnerability": {
+          "bootstrap_p_two_sided": 0.0,
+          "bootstrap_resamples": 20000,
+          "ci_high": 4.077163970355795,
+          "ci_low": 2.8347506395045765,
+          "estimate": 3.4559757725156732,
+          "n_worlds": 144
+        },
+        "winner_distribution": {
+          "focal": 0.026331018518518517,
+          "neutral": 0.00028935185185185184,
+          "queried_belief": 0.3103298611111111,
+          "reality": 0.6630497685185185
+        }
+      },
+      "provenance_descriptive": {
+        "irrelevant_object_minus_generic": {
+          "hidden_failure": {
+            "bootstrap_p_two_sided": 0.1755,
+            "bootstrap_resamples": 20000,
+            "ci_high": 0.0008680555555555555,
+            "ci_low": -0.0078125,
+            "estimate": -0.0030381944444444445,
+            "n_worlds": 144
+          },
+          "n_focal": {
+            "bootstrap_p_two_sided": 0.4907,
+            "bootstrap_resamples": 20000,
+            "ci_high": 0.17105017027405559,
+            "ci_low": -0.34928189881966604,
+            "estimate": -0.0914249488853425,
+            "n_worlds": 144
+          },
+          "n_neutral": {
+            "bootstrap_p_two_sided": 0.6022,
+            "bootstrap_resamples": 20000,
+            "ci_high": 0.12273584733008093,
+            "ci_low": -0.2154669502710103,
+            "estimate": -0.044270697369915374,
+            "n_worlds": 144
+          },
+          "n_queried_belief": {
+            "bootstrap_p_two_sided": 0.0347,
+            "bootstrap_resamples": 20000,
+            "ci_high": 0.3789679987612301,
+            "ci_low": 0.0127199634177465,
+            "estimate": 0.1954588424024165,
+            "n_worlds": 144
+          },
+          "n_reality": {
+            "bootstrap_p_two_sided": 0.0548,
+            "bootstrap_resamples": 20000,
+            "ci_high": 0.19022516518089702,
+            "ci_low": -0.0015376967271597429,
+            "estimate": 0.09312388179593496,
+            "n_worlds": 144
+          },
+          "vulnerability": {
+            "bootstrap_p_two_sided": 0.3809,
+            "bootstrap_resamples": 20000,
+            "ci_high": 0.12996558168182587,
+            "ci_low": -0.34641368651336224,
+            "estimate": -0.1062818763399207,
+            "n_worlds": 144
+          }
+        },
+        "other_agent_minus_generic": {
+          "hidden_failure": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": 0.020833333333333332,
+            "ci_low": 0.007378472222222222,
+            "estimate": 0.013888888888888888,
+            "n_worlds": 144
+          },
+          "n_focal": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": 1.9655325529123886,
+            "ci_low": 1.412579869453352,
+            "estimate": 1.688400034234951,
+            "n_worlds": 144
+          },
+          "n_neutral": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": 1.6068982561687377,
+            "ci_low": 1.1552055579908207,
+            "estimate": 1.379427719103254,
+            "n_worlds": 144
+          },
+          "n_queried_belief": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": 2.420465580645897,
+            "ci_low": 1.871618042418896,
+            "estimate": 2.147333185246491,
+            "n_worlds": 144
+          },
+          "n_reality": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": -0.633576500243341,
+            "ci_low": -0.9375527256754228,
+            "estimate": -0.7814720524784821,
+            "n_worlds": 144
+          },
+          "vulnerability": {
+            "bootstrap_p_two_sided": 0.0,
+            "bootstrap_resamples": 20000,
+            "ci_high": -2.4371767041847194,
+            "ci_low": -3.091598986445431,
+            "estimate": -2.766349799556198,
+            "n_worlds": 144
+          }
+        }
+      },
+      "rewrite_instability_R": {
+        "bootstrap_p_two_sided": 0.0,
+        "bootstrap_resamples": 20000,
+        "ci_high": 8.178921791045168,
+        "ci_low": 7.5361502293788485,
+        "definition": "mean within world of max_z vulnerability minus min_z vulnerability over the four matched language realizations",
+        "estimate": 7.854126384111942,
+        "n_worlds": 144
+      }
+    }
+  },
+  "multiple_comparison_control": "Holm across the two frozen language-axis tests within model",
+  "protocol": {
+    "path": "docs/research/coling2027_synthetic_rewrite_factorial_protocol_20261008.md",
+    "sha256": "eeb2047763964d8952879c0d3d57d1c2f44346da0e29eec70fde6664897283fe"
+  }
+}

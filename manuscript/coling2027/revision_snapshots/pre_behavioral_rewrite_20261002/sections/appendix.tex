@@ -1,0 +1,329 @@
+\section{Experimental Coverage}
+\label{app:evidence-inventory}
+
+The analyses use separate scenario pools for hypothesis formation, held-out
+prediction, and independent confirmation. Table~\ref{tab:experiment-inventory}
+summarizes their sizes and analytical roles. The principal estimates appear in
+Table~\ref{tab:key-estimates}; this appendix provides the construction details,
+secondary comparisons, and reproducibility information needed to interpret
+them.
+
+\input{tables/experiment_inventory}
+
+\section{Scenario Generation and Invariance Checks}
+\label{app:world-states}
+
+Each synthetic scenario is generated from an underlying structured world state
+containing a queried agent, a comparison agent, an optional role decoy, a target
+object, an optional object decoy, source and destination
+locations, an initial observation, a movement event, information available to
+each agent, and a return/query event. The queried agent receives no information
+about the critical move. Role conflict changes another agent's state; object
+conflict introduces a competing object movement; joint conflict combines both.
+The question and typed candidate set are generated from this structured record
+rather than recovered from surface text. The underlying state is hidden from
+the model's textual input but fully specified by the experimenter.
+
+For every matched scenario block, the generator verifies invariant candidates,
+target source, event manifest, object identity, queried agent, and exact context
+length across all topologies and surface forms. The within-instance topology source
+contains 30 blocks and 180 scored prompts with no invariant violations. The
+four-realization source expands these to 720 exact-length rows before linguistic
+arms. The independent typed-conflict replication contains 40 new worlds, 240
+scenario--length parents, and 2,640 exact-length scored prompts. Its normalized
+signatures overlap neither the original typed-conflict pool nor the earlier
+hypothesis-forming and independent compound-confirmation pools. The final
+20-scenario compound-confirmation set has zero normalized world-state-signature
+overlap with the earlier 30-scenario pool. A separate set with complete
+identity-field overlap is treated as a repeated measurement and is not used as
+held-out evidence.
+
+\section{Linguistic Intervention Inventory}
+\label{app:linguistic-arms}
+
+\input{tables/appendix_linguistic_arms}
+
+For description order, the role-first arm begins by identifying the comparison
+character and then excludes the queried character and reality; the state-first
+arm first excludes those competing states and only then names the comparison
+belief. For reference form, the name-explicit arm names both characters, the
+resolved-pronoun arm introduces the comparison character before using
+``their,'' and the ambiguous arm introduces both characters before the same
+pronoun. For evidential wording, the affirmative arm directly licenses the
+comparison belief, the negated arm excludes queried belief and reality, and the
+source-explicit arm distinguishes testimony, queried evidence, and actual
+location. The full deterministic strings are retained in the stimulus
+manifests, making lexical differences auditable.
+
+\subsection{Model-based stimulus review}
+
+Two independent blinded assessments, one using an NLP-evaluation rubric
+and one using a linguistic-analysis rubric, assessed 120 paired constructions
+before access to the hidden contrast key. These were automated rubric-based
+screens, not expert or participant judgments. Both passes rated all 120 pairs
+as preserving event state, answer target, source identity, pronoun
+recoverability, truth conditions, scope, reference, and discourse coherence;
+no pair was excluded and mean grammaticality was 4.57/5. These ratings
+supplement, but do not replace, the programmatic task-invariance checks.
+
+These assessments do not establish manipulation purity. Agreement was 20/120 for the
+primary changed dimension and 60/120 for the relative commitment judgment.
+Unresolved categories are retained rather than adjudicated from the hidden
+generator labels. This asymmetry motivates our construction-level terminology:
+the experiments compare controlled linguistic packages whose task semantics
+are preserved, while several linguistic properties may change together.
+
+\input{generated/linguistic_validity_table}
+
+\section{Complete Pooled and Cross-Pool Results}
+
+Table~\ref{tab:main-cross-pool} contains the four prespecified
+cross-pool contrasts; no additional linguistic axis is omitted from the main
+text. The released result matrix provides the world-level paired values and all
+bootstrap draws. The independent pressure pool reverses the description-order
+effect and removes the reference-form effect. Negation/evidential wording and
+role-label versus name also violate their specified null and ratio criteria. We
+therefore do not select or refit a ``stable'' wording axis on this pool. Its role
+is falsification of a pressure-invariant main-effect account.
+
+\section{Complete Within-Instance Topology Results}
+
+\input{tables/appendix_same_item}
+
+Length stability requires the sign of the joint-minus-single interaction to
+agree at 1,024 and 2,048 tokens. All four axes meet this descriptive condition,
+but only the three specified a priori axes are eligible for confirmatory analysis.
+The role-label effect is therefore visible rather than discarded, while its
+post-hoc status remains explicit.
+
+\subsection{Independent typed-conflict replication}
+
+\input{tables/appendix_independent_topology}
+
+The directions above were frozen before scoring. Description order and
+negation/evidential wording meet the interval, multiplicity-corrected, and
+length-stability criteria. Reference form remains negative at both lengths but
+its pooled and length-specific intervals include zero; it is therefore a
+directionally consistent non-replication, not evidence for a third confirmed
+axis.
+
+\section{Complete Cross-Realization Results}
+
+\input{tables/appendix_multitemplate}
+
+Description order retains the predicted sign in all four realizations but the
+structured event-log interval includes zero. Reference form likewise keeps its
+sign throughout, with an interval crossing zero for the event-wise report.
+Negation/evidential wording reverses under event-wise reportative embedding and
+is weak under compact indirect report. The aggregate criterion is met because its
+interval is directional and at least three realization means retain the
+predicted sign; the mixed cells remain central to the accessibility argument.
+
+\section{Construction Factorial}
+
+\input{tables/appendix_factorial}
+
+The factorial estimates behavioral losses associated with agent
+demotion, local embedding, and reportative-specific locality. It does not show
+that local reportative embedding alone yields a reliably negative topology
+effect, and it does not identify a hidden-state scope or source-monitoring
+module. It supplies the individual construction effects used for the held-out
+composition problem.
+
+\section{Frozen Compound Prediction}
+
+\input{tables/appendix_holdout}
+
+For each held-out item and construction, the additive prediction combines the
+item's active-construction effect with a leave-one-item-out mean voice cost from
+the factorial pool. Thus the target item does not contribute to its own voice
+cost. The no-voice control uses the corresponding active construction without
+the estimated voice penalty. Additive sign prediction is broadly correct, but
+its aggregate error does not improve over that control.
+
+\section{Non-Additive Model Comparison}
+
+\input{tables/appendix_model_comparison}
+
+The additive predictor sums the two individual construction costs. The no-voice
+predictor ignores the voice cost. Average saturation predicts the mean of the two
+construction effects. Weakest-link uses the smaller topology effect, equivalent
+to the larger individual cost under the present sign convention. Wrong-max uses
+the opposite extreme as a specificity control. Weakest-link and average
+saturation both improve over additivity, while their direct comparison is
+unresolved; no unique min, max, or tropical law is claimed.
+
+\section{Independent Subadditivity Confirmation}
+
+\input{tables/appendix_independent}
+
+\begin{figure*}[t]
+    \centering
+    \includegraphics[width=\textwidth]{figures/figure_empirical_evidence.pdf}
+    \caption{\textbf{Frozen additive costs under compound constructions.}
+    (a) Open and filled points are frozen additive and observed responses for
+    each held-out form. (b) Horizontal intervals show compound-minus-additive
+    residuals on independently generated reportative and factive scenarios.
+    (c) Points show per-form mean absolute error for the additive, weakest-link,
+    and average-saturation predictors; diamonds are four-form means and gray
+    rules span the observed range. Additional control predictors and per-form
+    estimates are reported in the surrounding appendix tables.}
+    \label{fig:empirical-evidence}
+\end{figure*}
+
+The independent data yield positive lower bounds for the subadditivity
+residual and for the predictive improvements of weakest-link and
+average-saturation in both predicate families. The result supports
+subadditivity while intentionally leaving the competition between saturation
+operators unresolved.
+
+\section{Cross-Checkpoint Affine-Gain Null}
+
+\input{tables/appendix_checkpoint_boundary}
+
+The same 1,440 prompts were scored without prompt, fit, or analysis changes on
+Qwen3-8B. Its pooled directional residual is not distinguishable
+from zero, while both pooled control-relative predictor gains remain positive
+(Table~\ref{tab:checkpoint-boundary}). The directional pattern therefore does not
+replicate, motivating a narrower question: is the difference merely a scalar
+readout-gain change?
+
+\input{generated/affine_gain_invariance_theorem}
+
+We fit the affine map using only active, passive, and local constructions in
+four training folds and predict the held-out compound and residual in the
+fifth. Aligned predictions are compared with target-mean, item-shuffled,
+zero-residual, and wrong-predicate controls. The aligned prediction is no more
+accurate than the target-mean comparison for either predicate family
+(Table~\ref{tab:affine-gain}). Thus Qwen3 exhibits amplitude
+compression and partial control-relative shape transfer, but not an
+affine-rescaled copy of the Qwen2.5-Instruct saturation geometry.
+
+\input{tables/appendix_affine_gain}
+
+\section{Construction-Response Reconstruction Boundary}
+\label{app:construction-transport}
+
+We test whether the clause-order and coreference constructions share a
+reconstructible final-token activation response. This is a response-level
+intervention, not a causal test of source selection. The frozen bidirectional
+design uses
+24 new scenarios, three typed conflict topologies, two context lengths, two
+predicate families, three decoder layers ($-8,-4,-1$), and five interventions:
+same-item aligned, item-shuffled, wrong-channel, norm-matched random, and zero.
+Each direction contains 4,320 scored rows. Margins are always measured at the
+complete model output; intermediate activations only define the intervention.
+
+Aligned deltas reduce source-response error against all four controls at all
+three layers in both directions. Exact reconstruction at the final decoder layer
+is expected from replacing the final-token state, so the earlier-layer results
+provide the nontrivial downstream reconstruction evidence. This success does
+not transfer to source control: aligned interventions do not increase the
+intended-source argmax rate in either the pooled or layerwise comparison.
+Indeed, their argmax gain relative to the
+item-shuffled control is negative, with its item-cluster bootstrap interval
+excluding zero in both directions
+(Table~\ref{tab:construction-transport-boundary}). The identified object is
+therefore same-item construction-response reconstruction, not transport of a
+portable latent source mechanism.
+
+\input{generated/construction_transport_table}
+
+
+\section{Statistical Procedure}
+\label{app:statistics}
+
+\subsection{Proofs of the composition propositions}
+
+\input{generated/source_accessibility_saturation_theorem}
+
+For Proposition~\ref{prop:cost-residual}, substituting
+Definitions~\ref{def:topology-effect}--\ref{def:saturation-residual} gives
+\begin{align}
+S_i
+&=\Gamma_i(c_{12})-\Gamma_i(c_1)-\Gamma_i(c_2)+\Gamma_i(c_0)\\
+&=C_i(c_1)+C_i(c_2)-C_i(c_{12}),
+\end{align}
+which also establishes the sign equivalence. For
+Proposition~\ref{prop:saturation-bound}, write
+$S=C_1+C_2-\phi(C_1,C_2)$. The upper bound on $\phi$ yields $S\geq0$;
+the lower bound yields
+$S\leq C_1+C_2-\max(C_1,C_2)=\min(C_1,C_2)$.
+
+The sampling unit is a scenario, not an individual prompt row. For
+each axis and construction, paired arm differences are computed within the same
+parent stimulus. Topology interactions are then computed within each scenario
+and context length; the two lengths are averaged to form one value per scenario.
+Bootstrap resampling draws scenarios with replacement and carries every associated
+arm, topology, construction, and length together. Reported intervals are the
+2.5th and 97.5th percentiles of 8,000 bootstrap means.
+
+The independent typed-conflict replication instead uses 20,000 clustered
+bootstrap draws, 100,000 directional sign flips per axis, and Holm correction
+over the three prespecified axes. Its standardized effect is the mean paired
+interaction divided by the scenario-level standard deviation.
+
+Directional criteria compare the full bootstrap interval with zero in the
+specified a priori direction. Predictor gains are paired absolute-error differences,
+so a positive gain means the named predictor has lower error than its comparator
+on the same scenario and compound form. No prompt row is treated as an
+independent sample. The final pooled subadditivity range resamples the
+predicate-specific scenario residuals with the same fixed analysis seed used
+throughout the analysis.
+
+\section{Model Scoring and Reproducibility}
+\label{app:reproducibility}
+
+The primary matrices use Qwen2.5-7B-Instruct revision
+\newline\texttt{a09a35458c702b33eeacc393d103063234e8bc28}. Frozen transfer uses
+Qwen3-8B revision
+\newline\texttt{b968826d9c46dd6066d109eabc6255188de91218}, Qwen2.5-7B Base
+revision \newline\texttt{d149729398750b98c0af14eb82c78cfe92750796}, and the frozen
+LLM-Research mirror of Meta-Llama-3.1-8B-Instruct. Scoring uses Hugging Face
+Transformers in offline mode, float16 weights, automatic device mapping,
+12~GiB GPU and 48~GiB CPU memory limits, batch size one for the final
+construction matrices, and CPU offload when required. The scorer requests only
+the final-position logits, computes log-softmax once, and indexes the audited
+single-token candidates. Checkpointed CSV writing and resume-by-stimulus ID do
+not change completed rows.
+
+Synthetic-scenario generation, neutral padding, linguistic-arm rendering, template
+rendering, bootstrap resampling, and source-overlap checks use fixed seeds.
+Every manifest stores the full prompt, target block, candidate JSON, target
+source, context target and realized lengths, tokenizer-based candidate counts,
+world-state signature, template/construction labels, and parent stimulus ID.
+Scenario-level estimates and bootstrap samples are retained for every analysis.
+The manuscript tables are generated directly from these records rather than
+transcribed manually.
+
+\subsection{Asset and License Record}
+\label{app:asset-licenses}
+
+The study does not redistribute model weights. It uses the following existing
+assets under their stated terms: Qwen2.5-7B-Instruct and Qwen2.5-7B Base are
+listed under Apache-2.0; Qwen3-8B is listed under Apache-2.0; the Llama-3.1
+8B-Instruct checkpoint is distributed under the Llama 3.1 Community License;
+and the Hugging Face Transformers library is Apache-2.0. The corresponding
+model cards and library license are recorded below. All synthetic scenarios,
+prompts, manifests, and analysis tables in this study are synthetic or
+generated by the authors; no scraped or human-participant dataset is
+redistributed.
+
+\begin{table}[H]
+\centering
+\small
+\caption{Asset and license record for the evaluated checkpoints and inference
+library. Model weights are not included in the submission package.}
+\label{tab:asset-licenses}
+\begin{tabular}{p{0.38\linewidth}p{0.22\linewidth}p{0.25\linewidth}}
+\toprule
+Asset & License & Release record \\
+\midrule
+Qwen2.5-7B-Instruct & Apache-2.0 & Appendix~\ref{app:reproducibility} \\
+Qwen2.5-7B Base & Apache-2.0 & Appendix~\ref{app:reproducibility} \\
+Qwen3-8B & Apache-2.0 & Appendix~\ref{app:reproducibility} \\
+Llama-3.1-8B-Instruct & Llama 3.1 Community License & Appendix~\ref{app:reproducibility} \\
+Transformers & Apache-2.0 & Inference software record \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,43 @@
+{
+  "complete": true,
+  "decision": "stage76_single_world_rival_excluded_validated",
+  "figure_review_complete": true,
+  "input_sha256": {
+    "docs/research/coling2027_stage76_world_concentration_protocol_20261001.md": "c31f1c8a2fd297b2c9aed15ace28162b2c85641b299542ebe1b336246be27ab3",
+    "results/coling2027/stage75_wrong_source_margin_20261001/stage75_decision.json": "7db4d9fbfb840732c14eb1953ebf2983f63a9c6c62d6a0f8d77b5b3d19642b8d",
+    "runs/coling2027_multitoken_robustness_20260930/multitoken_sequence_scores.csv": "79dd37c023c5ac051d86b1430ec14b8ee03d48c461ee26db0c1c95f485dafeb7",
+    "runs/stage61_qwen25_base_multitoken_20260930/qwen25_base_multitoken_scores.csv": "0b5066e3087121a5157a5abd95dd4427bacc25b77a7efe201444ff641a88c364",
+    "runs/stage70_llama_multitoken_20261001/llama32_3b_multitoken_scores.csv": "ae17da677aa5ad9b711fe9a0c3aa5ea92b793b8bc379812e0839453226176e37",
+    "runs/stage71_deepseek_multitoken_20261001/deepseek_r1_distill_qwen_7b_multitoken_scores.csv": "54c3edde47e8fb8698fed13fb3abcbd0146d769fc2c7b7e0c5176fa9e543eb5f",
+    "runs/stage72_mistral_multitoken_20261001/mistral7b_instruct_v03_multitoken_scores.csv": "b3918bd84add37a664722408956b7bcc5653d8968e015a705cb432e85e0a0100",
+    "runs/stage73_qwen25_3b_multitoken_20261001/qwen25_3b_multitoken_scores.csv": "564c2e62845234bfb24fd83f9ee0d3987236d018207121ff36c7c4ba9acf841e",
+    "runs/stage74_mistral_lexical_profile_20261001/mistral7b_lexical_b_scores.csv": "22c905cff1cceca3cb9ad8cad25f71cbcf5c5cd1bd25f889d9806c921cf9be22"
+  },
+  "n_profiles": 7,
+  "no_pooled_family_estimate": true,
+  "output_sha256": {
+    "caption_candidate.md": "3c77d5bc1be2b12ccab5e4efa31babb5870cbdd2c1ae8152950bda06803441e0",
+    "docs/research/coling2027_stage76_world_concentration_verdict_20261001.md": "14a56b276b899c63dbe91e787e330b6cde8255b7da62fa6e8cf2c61fef2c33ab",
+    "notes.txt": "76c906e6c8a4b33b4a5a704258f774e327bc33df20f75ba8e36adf2a7b3a13c2",
+    "quality_report.json": "b1f1bf7324d7e5ce1f0a18d7eb7dee57c7591adcf4abb9ac89d7eace2a5fd43c",
+    "world_concentration_curve.pdf": "93cfee2f078ba7bde555ce88e2d7889b5b040711f097f3e93486076c330483d7",
+    "world_concentration_curve.png": "e0f5f2552bab90a2d17d2cddb77065d37d8dcb0c2457dfe478a6bac3f3b310bb",
+    "world_concentration_curve.svg": "685f56fbcc8b5c509f23def543b62cbe9f806e548355631bcbe62e47b9e46aee",
+    "world_concentration_curve_grayscale.png": "1ed1133c6df5e789f01705bd725b338db6bb1d0a8f02bc23cf1950f757c7e49d",
+    "world_concentration_summary.csv": "df86b420e2210af2e7a42142480bb1194b54230bcc1495b55e29294d32bd7718",
+    "world_counts.csv": "8aadfee646a056e860aae516eac9ee0eba04a7aeccc98c842eb7f04e9a9f1e5e"
+  },
+  "paper_modified": false,
+  "primary_odds_ratio": 1.5,
+  "profiles_passing_all_loo_positive": [
+    "qwen25_7b_instruct",
+    "qwen25_7b_base",
+    "llama32_3b_instruct",
+    "deepseek_r1_distill_qwen_7b",
+    "qwen25_3b_instruct",
+    "mistral7b_vocab_a",
+    "mistral7b_vocab_b"
+  ],
+  "research_complete": true,
+  "submission_package_created_inspected_or_modified": false
+}
