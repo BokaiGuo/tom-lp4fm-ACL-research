@@ -1,8 +1,8 @@
 # Public research assets
 
-This repository now includes the shareable ACL 2027 research workspace,
-synthetic corpus/run manifests, derived experiment outputs, and licensed
-third-party benchmark snapshots.
+This repository now includes shareable COLING 2027 and ACL 2027 source,
+research workspaces, manifests, run records, derived experiment outputs,
+annotation materials, and licensed third-party benchmark snapshots.
 
 ## Evidence and annotation status
 
@@ -20,10 +20,10 @@ third-party benchmark snapshots.
 
 ## Large files
 
-Large generated ACL results and run banks use Git LFS. Install Git LFS, then
-clone this repository normally to retrieve the tracked objects. The included
-activations were generated for the project’s controlled experiments; they are
-not model weights.
+Large generated COLING/ACL results and run banks use Git LFS. Install Git LFS,
+then clone this repository normally to retrieve the tracked objects. The
+included activations were generated for the project’s controlled experiments;
+they are not model weights.
 
 ## Third-party assets
 
