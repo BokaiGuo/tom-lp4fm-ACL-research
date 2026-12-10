@@ -1,0 +1,69 @@
+{
+  "artifacts": {
+    "activations": {
+      "path": "chunks/discovery/discovery__00032_00064.activations.npz",
+      "sha256": "675ea86a4f02d40aedcaab514c83f45901d663294e3adefbc7e8c19efb868d69"
+    },
+    "behavioral": {
+      "path": "chunks/discovery/discovery__00032_00064.behavior.jsonl",
+      "sha256": "c7d75bb7655e9e3fd52ad1372efa28ff89fd5d4758b642051e28a5083291c868"
+    }
+  },
+  "cell_ids": [
+    "ACL27-D-005__FF01",
+    "ACL27-D-005__FF02",
+    "ACL27-D-005__FF03",
+    "ACL27-D-005__FF04",
+    "ACL27-D-005__FF05",
+    "ACL27-D-005__FF06",
+    "ACL27-D-005__FF07",
+    "ACL27-D-005__FF08",
+    "ACL27-D-006__FF01",
+    "ACL27-D-006__FF02",
+    "ACL27-D-006__FF03",
+    "ACL27-D-006__FF04",
+    "ACL27-D-006__FF05",
+    "ACL27-D-006__FF06",
+    "ACL27-D-006__FF07",
+    "ACL27-D-006__FF08",
+    "ACL27-D-007__FF01",
+    "ACL27-D-007__FF02",
+    "ACL27-D-007__FF03",
+    "ACL27-D-007__FF04",
+    "ACL27-D-007__FF05",
+    "ACL27-D-007__FF06",
+    "ACL27-D-007__FF07",
+    "ACL27-D-007__FF08",
+    "ACL27-D-008__FF01",
+    "ACL27-D-008__FF02",
+    "ACL27-D-008__FF03",
+    "ACL27-D-008__FF04",
+    "ACL27-D-008__FF05",
+    "ACL27-D-008__FF06",
+    "ACL27-D-008__FF07",
+    "ACL27-D-008__FF08"
+  ],
+  "chunk_id": "discovery__00032_00064",
+  "claim_eligible": false,
+  "end": 64,
+  "evidence_class": "real_data_exploratory_smoke",
+  "fixture": false,
+  "microbatch_size_requested": 1,
+  "microbatch_size_used": 1,
+  "numerical_policy_id": "exploratory_variable_microbatch_bf16_diagnostic_v1",
+  "oom_attempts": [
+    {
+      "microbatch_size": 1,
+      "status": "success"
+    }
+  ],
+  "parameter_update_count": 0,
+  "row_count": 32,
+  "run_signature_sha256": "7721c77091c1af48ccd6625a668b0411c899f00b6af5cfd6a7c5c3af107d3b2a",
+  "schema_version": "acl2027_joint_scoring_chunk_manifest_v1",
+  "scientific_gate_pass": false,
+  "scientific_gate_status": "not_evaluated_chunk_artifact",
+  "scientific_gate_verdict": null,
+  "split": "discovery",
+  "start": 32
+}

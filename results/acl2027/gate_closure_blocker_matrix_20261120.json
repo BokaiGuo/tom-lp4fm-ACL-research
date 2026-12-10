@@ -1,0 +1,38 @@
+{
+  "schema_version": "acl2027_gate_closure_blocker_matrix_v1",
+  "status": "incomplete_fail_closed",
+  "code_layer_negative_result_audit": "passed",
+  "gates": {
+    "A": {
+      "local_implementation": "complete",
+      "real_discovery_assets": "complete_exploratory_only",
+      "remaining": ["externally timestamped authorization", "validation and locked-test activations/features"]
+    },
+    "B": {
+      "local_implementation": "complete",
+      "remaining": ["claim-eligible Gate-A decision", "frozen four-basis artifacts and interventions"]
+    },
+    "C": {
+      "local_implementation": "complete",
+      "remaining": ["Gate-B component freeze", "authorized 180-world locked-test intervention replay"]
+    },
+    "D": {
+      "local_implementation": "complete",
+      "remaining": ["claim-eligible A/B/C outputs", "executed structural-context and transfer runs"]
+    },
+    "E": {
+      "local_implementation": "complete_fail_closed",
+      "remaining": ["two genuine human annotators", "adjudication", "external timestamp", "authorized natural benchmark scoring and generation"]
+    },
+    "F": {
+      "local_implementation": "complete_fail_closed",
+      "remaining": ["human-verified action mapping", "authorized natural four-arm generation"]
+    }
+  },
+  "prohibited_substitutions": [
+    "AI-agent drafts cannot substitute for human annotation",
+    "exploratory smoke cannot substitute for claim-eligible execution",
+    "local timestamp cannot substitute for external immutable timestamp",
+    "additional checkpoints cannot substitute for the missing gate inputs"
+  ]
+}

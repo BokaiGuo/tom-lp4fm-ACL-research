@@ -1,0 +1,69 @@
+{
+  "artifacts": {
+    "activations": {
+      "path": "chunks/discovery/discovery__00800_00832.activations.npz",
+      "sha256": "5d1991721cac4b18c08a56b9f0ec9bbc4ee4c2e43a8931c2993b23e1db5f4aa0"
+    },
+    "behavioral": {
+      "path": "chunks/discovery/discovery__00800_00832.behavior.jsonl",
+      "sha256": "d43bc5aabe3bcccf6bb578a301dc6e312db4ca37f9ebd96fa0a4028c06623998"
+    }
+  },
+  "cell_ids": [
+    "ACL27-D-101__FF01",
+    "ACL27-D-101__FF02",
+    "ACL27-D-101__FF03",
+    "ACL27-D-101__FF04",
+    "ACL27-D-101__FF05",
+    "ACL27-D-101__FF06",
+    "ACL27-D-101__FF07",
+    "ACL27-D-101__FF08",
+    "ACL27-D-102__FF01",
+    "ACL27-D-102__FF02",
+    "ACL27-D-102__FF03",
+    "ACL27-D-102__FF04",
+    "ACL27-D-102__FF05",
+    "ACL27-D-102__FF06",
+    "ACL27-D-102__FF07",
+    "ACL27-D-102__FF08",
+    "ACL27-D-103__FF01",
+    "ACL27-D-103__FF02",
+    "ACL27-D-103__FF03",
+    "ACL27-D-103__FF04",
+    "ACL27-D-103__FF05",
+    "ACL27-D-103__FF06",
+    "ACL27-D-103__FF07",
+    "ACL27-D-103__FF08",
+    "ACL27-D-104__FF01",
+    "ACL27-D-104__FF02",
+    "ACL27-D-104__FF03",
+    "ACL27-D-104__FF04",
+    "ACL27-D-104__FF05",
+    "ACL27-D-104__FF06",
+    "ACL27-D-104__FF07",
+    "ACL27-D-104__FF08"
+  ],
+  "chunk_id": "discovery__00800_00832",
+  "claim_eligible": false,
+  "end": 832,
+  "evidence_class": "real_data_exploratory_smoke",
+  "fixture": false,
+  "microbatch_size_requested": 1,
+  "microbatch_size_used": 1,
+  "numerical_policy_id": "exploratory_variable_microbatch_bf16_diagnostic_v1",
+  "oom_attempts": [
+    {
+      "microbatch_size": 1,
+      "status": "success"
+    }
+  ],
+  "parameter_update_count": 0,
+  "row_count": 32,
+  "run_signature_sha256": "53d7f040f01a7a5e320f471b87567c769a84f89de3d7e4a56e116446dba91a62",
+  "schema_version": "acl2027_joint_scoring_chunk_manifest_v1",
+  "scientific_gate_pass": false,
+  "scientific_gate_status": "not_evaluated_chunk_artifact",
+  "scientific_gate_verdict": null,
+  "split": "discovery",
+  "start": 800
+}

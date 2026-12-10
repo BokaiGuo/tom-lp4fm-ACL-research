@@ -1,0 +1,137 @@
+{
+  "authorization": {
+    "acknowledgement_flag_present": true,
+    "authorization_mode": "explicit_exploratory_engineering_smoke_only",
+    "claim_eligible": false,
+    "evidence_class": "real_data_exploratory_smoke",
+    "external_scientific_authorization_used": false,
+    "fixture": false,
+    "selected_splits": [
+      "discovery"
+    ],
+    "world_limit": 1
+  },
+  "chunk_count": 8,
+  "claim_eligible": false,
+  "evidence_class": "real_data_exploratory_smoke",
+  "execution_mode": "engineering_smoke",
+  "fixture": false,
+  "input_hashes": {
+    "active_protocol": "98c68256ed9c96fe668b9f4a272994d2a9752853cf93b7fcc4eaee086e9f149a",
+    "corpus": "8a0af2e6c154184b3ffe5b9e352c07535f9ae296aaf08304bddaa1139156e80b",
+    "corpus_decision": "b3866d1ea0e1e4d0eb4aab1d2b310d640bc955dc909809bdc21f3e17dbb48b48",
+    "corpus_validation": "1731751e2ddd4ce436017fea570a7210c40718777b4db2db008569cc903d3e18",
+    "design_contract": "26b7e6ad5c8da9c243169530b1759e403e2eda44e83f1ad1832193bd87ee99a7",
+    "execution_contract": "eecbe4500ee2a7b8b6948744c2632180dcef884f806c62059412a778812bf514",
+    "model_panel": "72ab3437c237254c30617bcc6037ec6aceffc15c13afd5e2436e8c1ea69513c5",
+    "split_manifest": "f8a78d2d64e55ec03011d1b84715f8d636113114983e58b77fa6cd48a78ccf9d"
+  },
+  "locked_test_used_for_selection_or_tuning": false,
+  "model": {
+    "analysis_id": "qwen25_7b_instruct",
+    "forward_compatibility": {
+      "explicit_logits_to_keep_supported": true,
+      "logit_tail_policy": "native_logits_to_keep"
+    },
+    "local_path": "/home/gbk/code/ToM/runs/stage44_linguistic_smoke_20260801/model_slot/hf/hub/models--Qwen--Qwen2.5-7B-Instruct/snapshots/a09a35458c702b33eeacc393d103063234e8bc28",
+    "model_id": "Qwen/Qwen2.5-7B-Instruct",
+    "precision": "bfloat16",
+    "quantization_used": false,
+    "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "runtime_precision_audit": {
+      "accelerate_dispatch_or_offload_active": true,
+      "all_requires_grad_false": true,
+      "floating_parameter_dtype_counts": {
+        "torch.bfloat16": 339
+      },
+      "is_quantized": false,
+      "meta_parameter_content_identity_source": "pre_and_post_complete_checkpoint_file_hashes",
+      "meta_parameter_count": 50,
+      "parameter_device_type_counts": {
+        "cuda": 289,
+        "meta": 50
+      }
+    },
+    "substitution_used": false
+  },
+  "no_grad_or_inference_mode": true,
+  "numerical_policy": {
+    "adaptive_oom_allowed": true,
+    "batch_shape_claim_eligible": false,
+    "microbatch_size": 1,
+    "numerical_policy_id": "exploratory_variable_microbatch_bf16_diagnostic_v1"
+  },
+  "optimizer_steps": 0,
+  "outputs": {
+    "activation_index": {
+      "chunks": 8,
+      "path": "final/activation_index.json",
+      "sha256": "cef67203aa649fa4489d8ccb36edb9ab4beb2580245422b19d4a152b8fec3271"
+    },
+    "behavioral_discovery": {
+      "path": "final/behavioral_discovery.jsonl",
+      "rows": 8,
+      "sha256": "3e81b7281e6c9293316f0abfff8b43c492a306fb50751a616b7e415c3819d35f"
+    }
+  },
+  "parameter_update_count": 0,
+  "post_run_weight_fingerprint": {
+    "checkpoint_files": "e26e627d9a86caa28a8417f799aae0177e8fb8ddf0c65032e953279f2cd1cb7f",
+    "runtime_parameters": "f57f7af7ebc87279b188f98b2f52bee4eb90607a6f7590f98e804bb79b61d175"
+  },
+  "pre_run_weight_fingerprint": {
+    "checkpoint_files": "e26e627d9a86caa28a8417f799aae0177e8fb8ddf0c65032e953279f2cd1cb7f",
+    "runtime_parameters": "f57f7af7ebc87279b188f98b2f52bee4eb90607a6f7590f98e804bb79b61d175"
+  },
+  "run_signature": {
+    "activation_families": [
+      "residual_stream",
+      "post_gating_mlp_intermediate"
+    ],
+    "adaptive_oom_allowed": true,
+    "chunk_size": 1,
+    "corpus_sha256": "8a0af2e6c154184b3ffe5b9e352c07535f9ae296aaf08304bddaa1139156e80b",
+    "design_contract_sha256": "26b7e6ad5c8da9c243169530b1759e403e2eda44e83f1ad1832193bd87ee99a7",
+    "evidence_class": "real_data_exploratory_smoke",
+    "execution_contract_sha256": "eecbe4500ee2a7b8b6948744c2632180dcef884f806c62059412a778812bf514",
+    "execution_mode": "engineering_smoke",
+    "microbatch_size": 1,
+    "model_analysis_id": "qwen25_7b_instruct",
+    "model_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "numerical_policy_id": "exploratory_variable_microbatch_bf16_diagnostic_v1",
+    "precision": "bfloat16",
+    "selected_world_ids": [
+      "ACL27-D-001"
+    ],
+    "split_manifest_sha256": "f8a78d2d64e55ec03011d1b84715f8d636113114983e58b77fa6cd48a78ccf9d",
+    "splits": [
+      "discovery"
+    ],
+    "world_limit": 1
+  },
+  "run_signature_sha256": "397a3776412eaf9fdd699b3759a31a72bf871d76a19a32b3b6d73017549ca33b",
+  "runtime": {
+    "cuda_available": true,
+    "cuda_device": "NVIDIA GeForce RTX 5060 Ti",
+    "cuda_runtime": "12.8",
+    "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.39",
+    "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+    "torch": "2.8.0+cu128",
+    "transformers": "4.57.0"
+  },
+  "schema_version": "acl2027_joint_scoring_activation_run_manifest_v1",
+  "scientific_gate_pass": false,
+  "scientific_gate_status": "not_evaluated_exploratory_smoke",
+  "scientific_gate_status_written_by_orchestrator": false,
+  "scientific_gate_verdict": null,
+  "selected_splits": [
+    "discovery"
+  ],
+  "selected_world_ids": [
+    "ACL27-D-001"
+  ],
+  "selection_freeze": null,
+  "status": "complete",
+  "target_model_training_performed": false,
+  "world_limit": 1
+}

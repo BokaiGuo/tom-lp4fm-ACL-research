@@ -1,0 +1,17 @@
+{
+  "artifact_role": "AI-agent priority-item resolution draft for human review",
+  "n_items": 4,
+  "retained_with_completed_intervention": [
+    "OTM-CAND-008"
+  ],
+  "excluded": [
+    "FAN-CAND-121",
+    "FAN-CAND-006",
+    "OTM-CAND-007"
+  ],
+  "unresolved": [],
+  "genuine_human_resolution": false,
+  "gate_eligible": false,
+  "model_scoring_authorized": false,
+  "human_review_status": "pending"
+}

@@ -1,0 +1,31 @@
+{
+  "identity": {
+    "oracle_sha256": "87a0ec8bb607a523b130aaee2e3cde92d511cfe48299339f83a2b0806325a722",
+    "model": "llama32_3b_instruct",
+    "revision": "e443548a5da3c59ed14484f4bf4a3c61cccd7cab",
+    "evidence_class": "real_data_exploratory_pilot",
+    "targets_sha256": "cc1545bcdabda4e275b6e4101c06a1e95659f5a3d26a3f2d66482be3a35122ba",
+    "target_count": 480,
+    "chunk_size": 200
+  },
+  "chunks": [
+    {
+      "file": "chunk_00000.jsonl",
+      "rows": 200,
+      "first_row": 0,
+      "sha256": "a4acdd0a798e128202a3ff1380425bac0bc1a222539fd8a4e2a6f9c88574ca55"
+    },
+    {
+      "file": "chunk_00001.jsonl",
+      "rows": 200,
+      "first_row": 200,
+      "sha256": "4b40460deea81f329d0932c244489444cd9064424dc99402490b740162e074e0"
+    },
+    {
+      "file": "chunk_00002.jsonl",
+      "rows": 80,
+      "first_row": 400,
+      "sha256": "c6d307836f6cb8d54640966a27b857fdecef833a6761342c8307642443480218"
+    }
+  ]
+}

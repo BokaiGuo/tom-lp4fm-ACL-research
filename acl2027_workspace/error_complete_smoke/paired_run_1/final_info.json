@@ -1,0 +1,63 @@
+{
+  "baseline_replay": {
+    "gate_pass": true,
+    "max_abs_logprob_difference": 0.0,
+    "rows": 36,
+    "winner_matches": 36
+  },
+  "candidate_layers": [
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    27
+  ],
+  "claim_eligible": false,
+  "discovery": {
+    "bidirectional_mean_rate": 0.2777777777777778,
+    "correct_to_hidden_exact_rate": 0.4444444444444444,
+    "error_complete_min_rate": 0.1111111111111111,
+    "hidden_to_correct_exact_error_rate": 0.1111111111111111,
+    "mean_oriented_margin_delta": 0.7256601501463188,
+    "n_pairs": 9
+  },
+  "elapsed_seconds": 166.22453575511463,
+  "environment": {
+    "cuda_available": true,
+    "cuda_visible_devices": null,
+    "gpu": "NVIDIA GeForce RTX 5060 Ti",
+    "gpu_total_bytes": 16610820096,
+    "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.39",
+    "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+    "torch": "2.8.0+cu128",
+    "torch_cuda": "12.8",
+    "transformers": "4.57.0"
+  },
+  "evidence_class": "real_data_exploratory_paired_patching",
+  "heldout_matched_patch": {
+    "bidirectional_mean_rate": 0.3333333333333333,
+    "correct_to_hidden_exact_rate": 0.3333333333333333,
+    "error_complete_min_rate": 0.3333333333333333,
+    "hidden_to_correct_exact_error_rate": 0.3333333333333333,
+    "mean_oriented_margin_delta": 0.4490838621018661,
+    "n_pairs": 9
+  },
+  "heldout_mismatched_world_control": {
+    "bidirectional_mean_rate": 0.2222222222222222,
+    "correct_to_hidden_exact_rate": 0.3333333333333333,
+    "error_complete_min_rate": 0.1111111111111111,
+    "hidden_to_correct_exact_error_rate": 0.1111111111111111,
+    "mean_oriented_margin_delta": 0.4611757296240992,
+    "n_pairs": 9
+  },
+  "model_config_sha256": "39fb36dc5416f445ebc4e71cb71fbcf6727e80a35836d8ba1a1474c318467b7a",
+  "model_path": "runs/stage65_llama32_3b_cross_family_20260930/model",
+  "purpose": "test bidirectional exact-decision transfer with world-disjoint layer selection",
+  "scores_path": "runs/coling2027_fresh_bridge_replication_20261009/llama32_3b_bf16_complete_sequence_scores.csv",
+  "scores_sha256": "6b6bea798482b322d7a6e378d53251825d022256728d6e44f75398388f1fb4e0",
+  "seed": 20261119,
+  "selected_layer": 12,
+  "tokenizer_sha256": "79e3e522635f3171300913bb421464a87de6222182a0570b9b2ccba2a964b2b4"
+}

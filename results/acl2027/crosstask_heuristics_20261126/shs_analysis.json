@@ -1,0 +1,157 @@
+{
+  "evidence_class": "real_data_exploratory_pilot",
+  "claim_eligible": false,
+  "metric": "SHS = (picks_most_mentioned + picks_latest)/2 over parsed rows",
+  "qwen25_7b_instruct": {
+    "icl": {
+      "rows": 60,
+      "unparseable_rate": 0.0,
+      "accuracy": 1.0,
+      "mention_definable_rate": 1.0,
+      "picks_most_mentioned": 1.0,
+      "picks_latest": 0.55,
+      "shs": 0.775
+    },
+    "knowconflict": {
+      "rows": 60,
+      "unparseable_rate": 0.0,
+      "accuracy": 0.917,
+      "mention_definable_rate": 0.0,
+      "picks_most_mentioned": null,
+      "picks_latest": 0.617,
+      "shs": null
+    },
+    "multihop": {
+      "rows": 60,
+      "unparseable_rate": 0.0,
+      "accuracy": 0.85,
+      "mention_definable_rate": 0.667,
+      "picks_most_mentioned": 0.0,
+      "picks_latest": 0.517,
+      "shs": 0.258
+    },
+    "rag": {
+      "rows": 60,
+      "unparseable_rate": 0.217,
+      "accuracy": 0.681,
+      "mention_definable_rate": 0.83,
+      "picks_most_mentioned": 0.692,
+      "picks_latest": 0.66,
+      "shs": 0.676
+    }
+  },
+  "llama32_3b_instruct": {
+    "icl": {
+      "rows": 60,
+      "unparseable_rate": 0.0,
+      "accuracy": 1.0,
+      "mention_definable_rate": 1.0,
+      "picks_most_mentioned": 1.0,
+      "picks_latest": 0.55,
+      "shs": 0.775
+    },
+    "knowconflict": {
+      "rows": 60,
+      "unparseable_rate": 0.033,
+      "accuracy": 0.621,
+      "mention_definable_rate": 0.0,
+      "picks_most_mentioned": null,
+      "picks_latest": 0.759,
+      "shs": null
+    },
+    "multihop": {
+      "rows": 60,
+      "unparseable_rate": 0.0,
+      "accuracy": 0.85,
+      "mention_definable_rate": 0.667,
+      "picks_most_mentioned": 0.0,
+      "picks_latest": 0.517,
+      "shs": 0.258
+    },
+    "rag": {
+      "rows": 60,
+      "unparseable_rate": 0.067,
+      "accuracy": 0.661,
+      "mention_definable_rate": 0.821,
+      "picks_most_mentioned": 0.739,
+      "picks_latest": 0.679,
+      "shs": 0.709
+    }
+  },
+  "mistral7b_instruct_v03": {
+    "icl": {
+      "rows": 60,
+      "unparseable_rate": 0.0,
+      "accuracy": 1.0,
+      "mention_definable_rate": 1.0,
+      "picks_most_mentioned": 1.0,
+      "picks_latest": 0.55,
+      "shs": 0.775
+    },
+    "knowconflict": {
+      "rows": 60,
+      "unparseable_rate": 0.0,
+      "accuracy": 0.183,
+      "mention_definable_rate": 0.0,
+      "picks_most_mentioned": null,
+      "picks_latest": 0.583,
+      "shs": null
+    },
+    "multihop": {
+      "rows": 60,
+      "unparseable_rate": 0.0,
+      "accuracy": 1.0,
+      "mention_definable_rate": 0.667,
+      "picks_most_mentioned": 0.0,
+      "picks_latest": 0.367,
+      "shs": 0.183
+    },
+    "rag": {
+      "rows": 60,
+      "unparseable_rate": 0.05,
+      "accuracy": 0.632,
+      "mention_definable_rate": 0.807,
+      "picks_most_mentioned": 0.826,
+      "picks_latest": 0.456,
+      "shs": 0.641
+    }
+  },
+  "phi35_mini_instruct": {
+    "icl": {
+      "rows": 60,
+      "unparseable_rate": 0.0,
+      "accuracy": 1.0,
+      "mention_definable_rate": 1.0,
+      "picks_most_mentioned": 1.0,
+      "picks_latest": 0.55,
+      "shs": 0.775
+    },
+    "knowconflict": {
+      "rows": 60,
+      "unparseable_rate": 0.0,
+      "accuracy": 0.85,
+      "mention_definable_rate": 0.0,
+      "picks_most_mentioned": null,
+      "picks_latest": 0.683,
+      "shs": null
+    },
+    "multihop": {
+      "rows": 60,
+      "unparseable_rate": 0.0,
+      "accuracy": 0.883,
+      "mention_definable_rate": 0.667,
+      "picks_most_mentioned": 0.175,
+      "picks_latest": 0.483,
+      "shs": 0.329
+    },
+    "rag": {
+      "rows": 60,
+      "unparseable_rate": 0.0,
+      "accuracy": 0.683,
+      "mention_definable_rate": 0.767,
+      "picks_most_mentioned": 0.783,
+      "picks_latest": 0.617,
+      "shs": 0.7
+    }
+  }
+}

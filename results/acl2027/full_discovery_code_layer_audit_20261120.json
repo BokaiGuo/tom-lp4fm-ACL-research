@@ -1,0 +1,56 @@
+{
+  "schema_version": "acl2027_full_discovery_code_layer_audit_v1",
+  "artifact_status": "exploratory_code_layer_audit_not_gate_evidence",
+  "created_at": "2026-11-20T00:00:00+08:00",
+  "scope": {
+    "split": "discovery",
+    "worlds_per_model": 120,
+    "rows_per_model": 960,
+    "models": [
+      "qwen25_7b_instruct",
+      "llama32_3b_instruct",
+      "mistral7b_instruct_v03",
+      "phi35_mini_instruct"
+    ],
+    "fixed_checkpoint_only": true,
+    "training_performed": false,
+    "claim_eligible": false
+  },
+  "code_layer_checks": {
+    "all_models_completed": true,
+    "all_worlds_have_exactly_eight_factorial_rows": true,
+    "duplicate_cell_ids": 0,
+    "candidate_lengths_equal_within_every_row": true,
+    "p_f_h_w_v_recomputed_from_sequence_scores_without_mismatch": true,
+    "behavior_rows_align_to_frozen_corpus_cell_world_prompt_and_candidates": true,
+    "alignment_errors_across_all_models": 0,
+    "all_rows_are_discovery_split": true,
+    "activation_chunks_per_model": 120,
+    "activation_rows_per_model": 960,
+    "activation_numeric_nonfinite_chunks": 0,
+    "parameter_update_count_all_models": 0,
+    "pre_post_checkpoint_fingerprints_match_all_models": true,
+    "qwen_one_world_behavior_and_activation_prefix_byte_identical": true
+    ,"balanced_interface_12_world_runs_completed_for_all_models": true
+    ,"balanced_interface_candidate_length_mismatch_count": 0
+    ,"balanced_interface_strict_mapping_is_not_uniform_across_models": true
+  },
+  "observed_exploratory_summary": {
+    "qwen25_7b_instruct": {"P": 643, "F": 592, "H": 51, "rows": 960},
+    "llama32_3b_instruct": {"P": 783, "F": 621, "H": 162, "rows": 960},
+    "mistral7b_instruct_v03": {"P": 760, "F": 680, "H": 80, "rows": 960},
+    "phi35_mini_instruct": {"P": 937, "F": 812, "H": 125, "rows": 960}
+  },
+  "interpretation": {
+    "code_failure_found": false,
+    "negative_result_status": "stable_model_and_rewrite_condition_dependent_behavior_in_exploratory_discovery",
+    "balanced_interface_followup": "equal-length controls preserve model-dependent effects; official chat is not a universal repair",
+    "generation_mapping_followup": "unique_candidate_mention mapping is available for all 12-world rows; strict full-string mapping remains interface/model dependent and is therefore not used as the primary behavioral label",
+    "not_a_gate_verdict": true,
+    "remaining_gate_requirements": [
+      "external immutable timestamp and scientific authorization",
+      "claim-eligible validation and locked-test execution",
+      "human-verified natural benchmark annotations for Gate E/F"
+    ]
+  }
+}

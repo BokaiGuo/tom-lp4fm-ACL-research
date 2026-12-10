@@ -1,0 +1,35 @@
+{
+  "artifact_role": "annotator B remaining-even independent AI-agent constructor preannotation draft",
+  "genuine_human_annotation": false,
+  "gate_eligible": false,
+  "model_scoring_authorized": false,
+  "read_other_annotator_output": false,
+  "expected_count": 272,
+  "actual_count": 272,
+  "dataset_counts": {
+    "FANToM": 112,
+    "OpenToM": 160
+  },
+  "label_counts": {
+    "yes": 124,
+    "no": 120,
+    "uncertain": 28
+  },
+  "source_files": {
+    "runs/coling2027_natural_candidate_audit_20261008/fantom_constructor/candidate_constructor.csv": "cd2d0a5b5ef79a4d8cd13633b4a9ad7fc8ae44289e2899d9a1e20450e798fcfc",
+    "runs/coling2027_natural_candidate_audit_20261008/opentom_constructor/candidate_constructor.csv": "96a0f7945d80cbde80900953c63a723dd345f743d84cd33f25f53b85a335ad6c"
+  },
+  "covered_id_exclusion": {
+    "FANToM": "001..012, 031, 059, 061, 121, 181, 203, 211",
+    "OpenToM": "001, 004..014, 044, 087, 088, 130, 173, 177, 216, 259, 301, 302"
+  },
+  "semantic_review_notes": {
+    "FANToM": "Conservative no labels require same-question semantic distinctness; mixed-question reservoir entries and paraphrases were not counted as new candidates.",
+    "OpenToM": "Yes labels were limited to rows without an identified access, completion, contradiction, or answer-granularity defect. Exceptional no/uncertain IDs and item-specific reasons are frozen in the builder."
+  },
+  "limitations": [
+    "This is AI preannotation, not genuine human annotation.",
+    "OpenToM yes rows use a controlled matched sentence template and remain constructor drafts requiring blinded human validation.",
+    "No row may enter E1 agreement statistics or authorize model scoring from this artifact."
+  ]
+}

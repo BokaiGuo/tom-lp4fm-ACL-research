@@ -1,0 +1,3 @@
+Exploratory real-data interchange intervention. Layer selection used only
+discovery worlds; held-out test worlds were not used for selection. The
+20-world bridge remains too small for a confirmatory mechanism claim.

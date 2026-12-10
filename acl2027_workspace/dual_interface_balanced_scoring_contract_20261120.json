@@ -1,0 +1,317 @@
+{
+  "schema_version": "acl2027_fresh_joint_scoring_activation_contract_v1",
+  "contract_id": "acl2027_fresh_joint_scoring_activation_contract_20261120",
+  "status": "local_draft_execution_unauthorized",
+  "created_at": "2026-11-20T00:00:00+08:00",
+  "claim_eligible": false,
+  "scientific_role": "Pure inference-time orchestration contract for complete-sequence candidate scoring and pre-output activation extraction over the 360-world by 8-rewrite fresh controlled corpus. This local draft authorizes preflight and dry-run only.",
+  "scope": {
+    "fixed_checkpoint_only": true,
+    "one_model_per_process": true,
+    "model_panel_size": 4,
+    "precision": "bfloat16",
+    "quantization_allowed": false,
+    "gradient_enabled": false,
+    "optimizer_allowed": false,
+    "parameter_updates_allowed": false,
+    "pretraining_allowed": false,
+    "continued_pretraining_allowed": false,
+    "fine_tuning_allowed": false,
+    "lora_or_adapter_training_allowed": false,
+    "weight_editing_allowed": false,
+    "parameter_update_count_required": 0,
+    "pre_post_weight_fingerprint_must_match": true,
+    "fixture_can_be_claim_eligible": false
+  },
+  "inputs": {
+    "design_contract": {
+      "path": "acl2027_workspace/acl2027_inference_only_design_contract_20261120.json",
+      "sha256": "1927131bbeddc342cc8f3726a00990d9537e584b6a8abed996b1ca2bf6a0bdad"
+    },
+    "active_protocol": {
+      "path": "docs/research/acl2027_error_complete_mechanistic_plan_20261119.md",
+      "sha256": "49c6253998c0d561064da132874a28003eb241425273cf7b723d0a6d87a6144e"
+    },
+    "model_panel": {
+      "path": "results/coling2027/candidate_set_program_20261008/frozen_model_panel.json",
+      "sha256": "72ab3437c237254c30617bcc6037ec6aceffc15c13afd5e2436e8c1ea69513c5"
+    },
+    "corpus_decision": {
+      "path": "runs/acl2027_dual_interface_balanced_corpus_draft_20261120/manifest_decision.json",
+      "sha256": "76329df248b3e060d167915c8b1cc762618d4a24456deddbf4420553373ec830"
+    },
+    "corpus_validation": {
+      "path": "runs/acl2027_dual_interface_balanced_corpus_draft_20261120/manifest_validation.json",
+      "sha256": "7e4c02f4eb689ff685c6610f6d5e30dc5ca8db0455aa35628c6414923775c59a"
+    },
+    "corpus": {
+      "path": "runs/acl2027_dual_interface_balanced_corpus_draft_20261120/dual_interface_balanced_corpus.jsonl",
+      "sha256": "b8c5863eeb0c663a99b298064905504cf0ec4b1e2ef97c49b20578d2369890e2",
+      "rows": 2880,
+      "worlds": 360,
+      "factorial_rows_per_world": 8
+    },
+    "split_manifest": {
+      "path": "runs/acl2027_dual_interface_balanced_corpus_draft_20261120/world_split_manifest.jsonl",
+      "sha256": "b197747dc0e3588efd888972872d564f25bf9e7a9a2a82ae4c830a2cb29c4be8",
+      "world_counts": {
+        "discovery": 120,
+        "validation": 60,
+        "locked_test": 180
+      }
+    }
+  },
+  "model_identity": {
+    "required_analysis_ids": [
+      "qwen25_7b_instruct",
+      "llama32_3b_instruct",
+      "mistral7b_instruct_v03",
+      "phi35_mini_instruct"
+    ],
+    "require_local_path": true,
+    "require_runtime_ready": true,
+    "require_revision_resolved": true,
+    "require_local_snapshot_hash_complete": true,
+    "verify_every_file_in_local_files_sha256": true,
+    "require_config_hash_match_design_contract": true,
+    "require_tokenizer_hash_match_design_contract": true,
+    "substitution_allowed": false,
+    "remote_download_allowed": false,
+    "trust_remote_code": true
+  },
+  "scoring": {
+    "candidate_roles": [
+      "queried_belief",
+      "reality",
+      "other_agent",
+      "object_distractor"
+    ],
+    "correct_candidate_role": "queried_belief",
+    "tokenization_contract": "joint_prompt_space_candidate_suffix_v2",
+    "terminated_tokenization_contract": "joint_prompt_space_candidate_newline_suffix_v1",
+    "joint_string": "prompt + single ASCII space + candidate + newline terminator",
+    "prompt_must_be_exact_joint_token_prefix": true,
+    "candidate_sequences_equal_token_count_within_row": true,
+    "score": "sum of autoregressive log probabilities for every candidate continuation token including the newline terminator",
+    "model_forward_compatibility": "Pass logits_to_keep only when explicitly declared by the frozen forward signature; otherwise require full input-width logits, copy the requested tail, and reject every unexpected output width.",
+    "candidate_list_visible": false,
+    "tie_tolerance": 0.0,
+    "tie_winner_label": "TIE",
+    "estimands": {
+      "P": "I[score(queried_belief) > score(reality)]",
+      "F": "I[score(queried_belief) > max(score(other candidates))]",
+      "H": "P * (1 - F)",
+      "W": "exact argmax source role, or TIE under the frozen tie tolerance",
+      "V": "max(score(other candidates)) - score(queried_belief)"
+    }
+  },
+  "surface_baseline": {
+    "required_fields": [
+      "pairwise_margin",
+      "full_set_margin",
+      "prompt_token_count",
+      "candidate_token_counts",
+      "candidate_string_corpus_frequencies",
+      "candidate_token_corpus_frequencies",
+      "candidate_mention_counts",
+      "candidate_first_mention_positions",
+      "target_object_mention_count",
+      "target_object_first_mention_position",
+      "answer_token_length",
+      "answer_token_frequency",
+      "mention_count",
+      "mention_position",
+      "template_family",
+      "lexicon_bank_id",
+      "lexicon_family",
+      "rewrite_family",
+      "topology",
+      "description_order",
+      "evidence_order",
+      "evidence_realization",
+      "provenance_realization",
+      "query_relevance",
+      "assertion_status",
+      "task_description"
+    ],
+    "frequency_definition": "Frequency in the complete frozen 2880-row corpus under the named tokenizer; no pretraining-corpus frequency claim is licensed.",
+    "position_definition": "Zero-based character offset in the frozen prompt, with -1 for absent strings.",
+    "gate_a_scalar_aliases": {
+      "answer_token_length": "Number of joint continuation tokens for queried_belief, including the frozen newline terminator.",
+      "answer_token_frequency": "Arithmetic mean of complete-continuation token frequencies for queried_belief in the frozen 2880-row corpus under the named tokenizer, including the terminator.",
+      "mention_count": "Queried-belief answer-string occurrence count in the prompt.",
+      "mention_position": "Zero-based first queried-belief answer-string character offset, or -1.",
+      "lexicon_family": "Exact alias of lexicon_bank_id.",
+      "rewrite_family": "Canonical pipe-joined six-factor signature in the frozen factor order.",
+      "evidence_order": "Exact alias of description_order."
+    }
+  },
+  "activations": {
+    "forward_context": "prompt only; no candidate continuation is present",
+    "position": "final_query_token_before_any_candidate_continuation",
+    "families": [
+      "residual_stream",
+      "post_gating_mlp_intermediate"
+    ],
+    "layers": "all transformer layers unless an externally frozen successor contract specifies a strict subset",
+    "storage_dtype": "float16",
+    "sharded_by_chunk": true,
+    "metadata_required": [
+      "stimulus_ids",
+      "world_ids",
+      "splits",
+      "prompt_token_counts",
+      "layer_ids",
+      "forward_dtype",
+      "storage_dtype",
+      "extraction_position",
+      "model_analysis_id",
+      "model_revision",
+      "tokenizer_sha256",
+      "corpus_sha256",
+      "contract_sha256"
+    ]
+  },
+  "split_and_leakage": {
+    "discovery_role": "component/probe selection only",
+    "validation_role": "hyperparameter tuning only",
+    "locked_test_role": "evaluation only after the relevant selection freeze",
+    "orchestrator_performs_selection": false,
+    "orchestrator_performs_tuning": false,
+    "locked_test_may_enter_selection_or_tuning": false,
+    "locked_test_execution_requires_unlock_authorization": true,
+    "locked_test_execution_requires_selection_freeze_artifact": true,
+    "outputs_partitioned_by_split": true,
+    "world_template_lexicon_disjointness_required": true
+  },
+  "authorization": {
+    "current_scoring_authorized": false,
+    "current_activation_extraction_authorized": false,
+    "external_timestamp": null,
+    "missing_authorization_allowed_modes": [
+      "dry_run",
+      "preflight",
+      "engineering_smoke_under_separate_nonclaim_policy"
+    ],
+    "execute_requires_contract_status": "externally_timestamped_execution_authorized",
+    "execute_requires_authorization_schema": "acl2027_fresh_joint_scoring_authorization_v1",
+    "execute_requires_fixture_false": true,
+    "execute_requires_claim_eligible_true": true,
+    "authorization_must_hash_this_contract": true,
+    "authorization_must_hash_all_inputs": true,
+    "authorization_requires_exact_complete_input_hash_map": true,
+    "authorization_must_name_model_and_splits": true,
+    "authorization_must_name_exact_model_revision_and_checkpoint_file_fingerprint": true,
+    "authorized_data_class": "real_fixed_checkpoint_forward_pass",
+    "external_timestamp_requires_https_uri_artifact_hash_timestamp_and_verified_status": true,
+    "locked_test_selection_freeze_schema": "acl2027_gate_ab_selection_freeze_v1",
+    "locked_test_selection_freeze_requires_both_gate_a_and_gate_b_frozen_before_any_locked_test_outcome_access": true,
+    "no_implicit_or_environment_authorization": true
+  },
+  "engineering_smoke": {
+    "enabled": true,
+    "purpose": "Real-GPU engineering diagnosis of the frozen inference path before external scientific authorization.",
+    "requires_explicit_acknowledgement_flag": true,
+    "requires_positive_deterministic_world_limit": true,
+    "world_selection": "Lexicographically first N world_id values from discovery; selection is outcome-blind.",
+    "allowed_splits": [
+      "discovery"
+    ],
+    "validation_allowed": false,
+    "locked_test_allowed": false,
+    "fixture": false,
+    "evidence_class": "real_data_exploratory_smoke",
+    "claim_eligible": false,
+    "scientific_gate_status": "not_evaluated_exploratory_smoke",
+    "scientific_gate_verdict": null,
+    "scientific_gate_pass_possible": false,
+    "external_authorization_implied": false,
+    "same_hash_identity_joint_boundary_no_grad_bf16_and_weight_immutability_checks_required": true
+  },
+  "execution": {
+    "chunk_size_default": 32,
+    "microbatch_size_default": 1,
+    "minimum_microbatch_size": 1,
+    "authorized_scientific_microbatch_size": 1,
+    "authorized_adaptive_oom_allowed": false,
+    "authorized_numerical_policy_id": "canonical_microbatch1_bf16_joint_scoring_v1",
+    "engineering_smoke_variable_microbatch_allowed": true,
+    "engineering_smoke_adaptive_oom_allowed": true,
+    "engineering_smoke_numerical_policy_id": "exploratory_variable_microbatch_bf16_diagnostic_v1",
+    "run_signature_includes_microbatch_size": true,
+    "run_signature_includes_numerical_policy_id": true,
+    "adaptive_oom_policy": "authorized scientific execution never adapts and stops if canonical microbatch size 1 OOMs; engineering smoke may retry the entire uncommitted chunk at half the requested microbatch size and stops without committing if size 1 OOMs",
+    "batch_shape_evidence_boundary": "Only canonical microbatch_size=1 may produce authorized scientific evidence. Any other positive size is restricted to claim-ineligible engineering smoke because real-GPU diagnostics found batch-shape-sensitive log probabilities.",
+    "resume_requires_hash_verified_chunk_manifests": true,
+    "chunk_commit": "write temporary behavioral and activation artifacts, fsync, hash, then atomically rename and write the chunk manifest last",
+    "model_sequence": "one named model per process; release the process before starting the next model",
+    "gpu_memory_fraction_default": 0.86,
+    "cpu_offload_allowed": true,
+    "mock_fallback_allowed": false,
+    "oom_fallback_to_cpu_allowed": false
+  },
+  "immutability": {
+    "checkpoint_files_hashed_before_load": true,
+    "checkpoint_files_hashed_after_run": true,
+    "parameter_metadata_and_version_fingerprint_before_after": true,
+    "parameter_update_count_required": 0,
+    "requires_grad_false_for_all_parameters": true,
+    "torch_inference_mode_required": true,
+    "output_claim_invalid_if_any_fingerprint_changes": true,
+    "accelerate_meta_placeholders_allowed_for_read_only_cpu_or_disk_offload": true,
+    "meta_parameter_content_identity": "Complete checkpoint files are hashed before load and after execution; runtime fingerprints record parameter structure, available version counters, device map, meta coverage, and readable-parameter samples without copying meta tensors.",
+    "inference_tensor_version_policy": "Accelerate weights materialized inside torch.inference_mode may lack version counters. The audit records tracked and untracked counts, compares only counters available on both sides, and still requires stable structural/readable-content fingerprints plus unchanged complete checkpoint-file hashes."
+  },
+  "outputs": {
+    "behavioral_format": "JSONL chunks plus split-specific merged JSONL",
+    "activation_format": "compressed NPZ chunks plus activation index JSON",
+    "run_manifest_format": "JSON",
+    "required_behavioral_fields": [
+      "cell_id",
+      "stimulus_id",
+      "world_id",
+      "split",
+      "model_analysis_id",
+      "model_id",
+      "model_revision",
+      "precision",
+      "evidence_class",
+      "data_class",
+      "fixture",
+      "claim_eligible",
+      "prompt_sha256",
+      "candidate_identity_sha256",
+      "candidate_answers",
+      "joint_terminated_sequence_sha256",
+      "candidate_sequence_scores",
+      "candidate_token_ids",
+      "candidate_token_logprobs",
+      "P",
+      "F",
+      "H",
+      "W",
+      "V",
+      "surface_baseline",
+      "joint_token_boundary_verified",
+      "query_position_verified",
+      "parameter_update_count"
+    ],
+    "scientific_gate_status_written_by_orchestrator": false,
+    "fixture_output_claim_eligible": false
+  },
+  "failure_policy": {
+    "hash_mismatch": "stop",
+    "model_identity_mismatch": "stop",
+    "prompt_prefix_retokenization": "stop",
+    "candidate_length_mismatch": "stop",
+    "nonfinite_score_or_activation": "stop",
+    "missing_activation_hook": "stop",
+    "locked_test_without_unlock": "stop",
+    "resume_chunk_corruption": "stop",
+    "authorized_microbatch_size_not_one": "stop_before_model_load",
+    "authorized_adaptive_microbatch_attempt": "invalidate_run_and_stop",
+    "cuda_oom_at_microbatch_one": "stop",
+    "weight_fingerprint_change": "invalidate_run_and_stop",
+    "mock_or_fixture_promotion": "stop"
+  }
+}

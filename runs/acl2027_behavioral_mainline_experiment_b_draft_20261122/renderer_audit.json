@@ -1,0 +1,178 @@
+{
+  "build_id": "acl2027_behavioral_mainline_experiment_b_20261122",
+  "scope": "tokenizer_only_no_model_weights_no_inference",
+  "row_count": 25920,
+  "rows_by_split_and_cell": {
+    "discovery/A": 720,
+    "discovery/AB": 720,
+    "discovery/B": 720,
+    "discovery/explicit_rule": 720,
+    "discovery/grid_a0_b1": 720,
+    "discovery/grid_a1_b0": 720,
+    "discovery/grid_a1_b1": 720,
+    "discovery/grid_a1_b2": 720,
+    "discovery/grid_a2_b1": 720,
+    "discovery/heldout_binary_A": 720,
+    "discovery/heldout_binary_B": 720,
+    "discovery/zero": 720,
+    "locked_test/A": 1080,
+    "locked_test/AB": 1080,
+    "locked_test/B": 1080,
+    "locked_test/explicit_rule": 1080,
+    "locked_test/grid_a0_b1": 1080,
+    "locked_test/grid_a1_b0": 1080,
+    "locked_test/grid_a1_b1": 1080,
+    "locked_test/grid_a1_b2": 1080,
+    "locked_test/grid_a2_b1": 1080,
+    "locked_test/heldout_binary_A": 1080,
+    "locked_test/heldout_binary_B": 1080,
+    "locked_test/zero": 1080,
+    "validation/A": 360,
+    "validation/AB": 360,
+    "validation/B": 360,
+    "validation/explicit_rule": 360,
+    "validation/grid_a0_b1": 360,
+    "validation/grid_a1_b0": 360,
+    "validation/grid_a1_b1": 360,
+    "validation/grid_a1_b2": 360,
+    "validation/grid_a2_b1": 360,
+    "validation/heldout_binary_A": 360,
+    "validation/heldout_binary_B": 360,
+    "validation/zero": 360
+  },
+  "ternary_AB_rows": 2160,
+  "rival_coincidence_with_g_on_AB": {
+    "first_mentioned": 540,
+    "queried_belief_prior": 720,
+    "last_mentioned": 540,
+    "majority_mention": 540
+  },
+  "ternary_AB_rows_where_no_rival_coincides": 720,
+  "balance": {
+    "source_orders": {
+      "queried_belief>reality>other_agent": 360,
+      "reality>other_agent>queried_belief": 360,
+      "queried_belief>other_agent>reality": 360,
+      "other_agent>queried_belief>reality": 360,
+      "reality>queried_belief>other_agent": 360,
+      "other_agent>reality>queried_belief": 360
+    },
+    "g_position_in_ternary_record": {
+      "0": 540,
+      "1": 540,
+      "2": 540,
+      "3": 540
+    },
+    "discriminating_by_g_source": {
+      "reality": 360,
+      "other_agent": 360
+    },
+    "discriminating_by_g_position": {
+      "1": 360,
+      "2": 360
+    }
+  },
+  "notes": [
+    "explicit_rule has rule text plus filler for every demonstration slot; its budget is checked at a looser tolerance and reported, because the rule cannot replace a demonstration slot exactly.",
+    "Experiment B renders the other-agent source as a report in every world; the corpus topology label is not used for B.",
+    "Demonstrations are placed before the current record; position is not varied in B.",
+    "R3 grid cells grid_a{i}_b{j} are a double-cancellation extension; they do not enter Gate B1.",
+    "Fixed demo layout B,A,A,B: pair-B demos are always outermost. Recency/primacy over demonstrations therefore predicts y, never g; this is a deliberate rival, not a counterbalanced factor.",
+    "Rows where g = queried_belief (2 of 6 orders) or g sits first/last in the test record always coincide with a rival; Gate B1 is evaluated on the discriminating subset, with coincident rows reported separately."
+  ],
+  "checks": {
+    "current_record_licensed_candidates_exactly_once": {
+      "pass": true,
+      "failure_count": 0,
+      "examples": []
+    },
+    "split_and_candidate_disjoint_demonstrations": {
+      "pass": true,
+      "failure_count": 0,
+      "examples": []
+    },
+    "query_last": {
+      "pass": true,
+      "failure_count": 0,
+      "examples": []
+    },
+    "prompt_hashes_unique": {
+      "pass": true,
+      "failure_count": 0,
+      "examples": []
+    },
+    "joint_boundary_equal_candidate_lengths": {
+      "pass": true,
+      "failure_count": 0,
+      "examples": []
+    },
+    "cell_and_relation_definitions": {
+      "pass": true,
+      "failure_count": 0,
+      "examples": []
+    },
+    "residual_cells_token_budget_matched": {
+      "pass": true,
+      "failure_count": 0,
+      "examples": [],
+      "tolerance": 0.03
+    },
+    "explicit_rule_token_budget": {
+      "pass": true,
+      "failure_count": 0,
+      "examples": [],
+      "tolerance": 0.1,
+      "max_relative_deviation": 0.083333
+    },
+    "filler_token_match": {
+      "pass": true,
+      "failure_count": 0,
+      "examples": [],
+      "match_modes": {
+        "exact": 37068,
+        "exact_extended": 10452
+      }
+    },
+    "discriminating_rows_every_split_and_representation": {
+      "pass": true,
+      "failure_count": 0,
+      "examples": [],
+      "counts": {
+        "discovery/fluent_prose": 80,
+        "discovery/typed_table": 80,
+        "discovery/compact_symbolic": 80,
+        "locked_test/fluent_prose": 120,
+        "locked_test/typed_table": 120,
+        "locked_test/compact_symbolic": 120,
+        "validation/fluent_prose": 40,
+        "validation/typed_table": 40,
+        "validation/compact_symbolic": 40
+      }
+    }
+  },
+  "all_checks_pass": true,
+  "scoring_authorized": false,
+  "claim_eligible": false,
+  "construction_errors": [],
+  "inputs": {
+    "world_split_manifest": {
+      "path": "runs/acl2027_fresh_controlled_corpus_draft_20261120/world_split_manifest.jsonl",
+      "sha256": "f8a78d2d64e55ec03011d1b84715f8d636113114983e58b77fa6cd48a78ccf9d"
+    },
+    "field_label_map": null,
+    "contract": "acl2027_workspace/behavioral_mainline_contract_20261122.json",
+    "tokenizers": [
+      "llama32_3b_instruct",
+      "mistral7b_instruct_v03",
+      "phi35_mini_instruct",
+      "qwen25_7b_instruct"
+    ],
+    "builder": "scripts/build_acl2027_behavioral_mainline_experiment_b.py",
+    "builder_sha256": "c6c10a1cac32d440e839241348aaec0fc786b11def5368e09ec4f4dcb91b2b81"
+  },
+  "outputs": {
+    "experiment_b_banks.jsonl": "192fed3a9c2d778ba0e0ba26d4ea29257351b4aacf2466ee6cf5bd89e249109d",
+    "row_count": 25920
+  },
+  "status": "PASS"
+}

@@ -1,0 +1,49 @@
+{
+  "annotator": "A2_agent_draft",
+  "annotation_type": "independent_agent_draft_for_human_review",
+  "genuine_human_annotation": false,
+  "gate_eligible": false,
+  "model_scoring_authorized": false,
+  "model_scoring_run": false,
+  "e1_gate_run": false,
+  "read_annotator_b_output": false,
+  "source_pool": {
+    "FANToM-v1": 237,
+    "OpenToM": 343,
+    "total": 580
+  },
+  "coverage": {
+    "FANToM-v1": 4,
+    "OpenToM": 4,
+    "total": 8,
+    "uncovered": 572,
+    "coverage_fraction": 0.013793103448275862,
+    "covered_ids": [
+      "FAN-CAND-002",
+      "FAN-CAND-059",
+      "FAN-CAND-121",
+      "FAN-CAND-203",
+      "OTM-CAND-004",
+      "OTM-CAND-088",
+      "OTM-CAND-177",
+      "OTM-CAND-301"
+    ]
+  },
+  "eligibility_counts": {
+    "yes": 6,
+    "no": 1,
+    "uncertain": 1
+  },
+  "difficult_items": {
+    "FAN-CAND-121": "uncertain because the source-bearing training philosophy may overlap with the concrete reality methods",
+    "FAN-CAND-203": "ineligible because no third distinct source-bearing controversy is licensed by the context"
+  },
+  "inputs": [
+    "runs/coling2027_natural_candidate_audit_20261008/fantom_constructor/CONSTRUCTION_PROTOCOL.md",
+    "runs/coling2027_natural_candidate_audit_20261008/fantom_constructor/candidate_constructor.csv",
+    "runs/coling2027_natural_candidate_audit_20261008/opentom_constructor/CONSTRUCTION_PROTOCOL.md",
+    "runs/coling2027_natural_candidate_audit_20261008/opentom_constructor/candidate_constructor.csv",
+    "scripts/build_natural_candidate_validation_pack.py"
+  ],
+  "status": "awaiting_human_review"
+}

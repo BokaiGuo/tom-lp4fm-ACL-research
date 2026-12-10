@@ -1,0 +1,36 @@
+{
+  "schema_version": "acl2027_dual_interface_balanced_full_audit_v1",
+  "artifact_status": "exploratory_interface_diagnostic_not_gate_evidence",
+  "model_analysis_id": "qwen25_7b_instruct",
+  "worlds": 120,
+  "rows": 960,
+  "fixed_checkpoint_only": true,
+  "parameter_update_count": 0,
+  "pre_post_checkpoint_fingerprint_match": true,
+  "candidate_length_mismatch_rows": 0,
+  "interface_results": {
+    "official_chat_template__newline_terminator": {"P": 940, "F": 892, "H": 48},
+    "official_chat_template__no_terminator": {"P": 935, "F": 896, "H": 39},
+    "raw_causal__newline_terminator": {"P": 677, "F": 632, "H": 45},
+    "raw_causal__no_terminator": {"P": 679, "F": 637, "H": 42}
+  },
+  "generation_mapping": {
+    "official_chat_template_unique_candidate_mention_mapped": 959,
+    "raw_causal_unique_candidate_mention_mapped": 956,
+    "raw_vs_chat_newline_winner_changes": 309
+  },
+  "paired_hidden_failure_discordance": {
+    "chat_H1_raw_H0": 34,
+    "chat_H0_raw_H1": 31,
+    "chat_H1_raw_H1": 14,
+    "chat_H0_raw_H0": 881,
+    "interpretation": "hidden-failure status is not a one-directional serialization artifact in the equal-length control"
+  },
+  "interpretation": {
+    "candidate_length_bug_supported": false,
+    "generation_mapping_bug_supported": false,
+    "negative_result": "interface-sensitive behavior persists under full-scale equal-length control",
+    "claim_eligible": false,
+    "scientific_gate_verdict": null
+  }
+}

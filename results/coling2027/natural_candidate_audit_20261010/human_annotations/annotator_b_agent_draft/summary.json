@@ -1,0 +1,42 @@
+{
+  "artifact_role": "independent annotator B agent draft for later human review",
+  "genuine_human_annotation": false,
+  "gate_eligible": false,
+  "model_scoring_authorized": false,
+  "source_files": {
+    "runs/coling2027_natural_candidate_audit_20261008/fantom_constructor/candidate_constructor.csv": "cd2d0a5b5ef79a4d8cd13633b4a9ad7fc8ae44289e2899d9a1e20450e798fcfc",
+    "runs/coling2027_natural_candidate_audit_20261008/opentom_constructor/candidate_constructor.csv": "96a0f7945d80cbde80900953c63a723dd345f743d84cd33f25f53b85a335ad6c"
+  },
+  "coverage": {
+    "total_pending": 580,
+    "reviewed": 14,
+    "unreviewed": 566,
+    "FANToM_reviewed": 6,
+    "OpenToM_reviewed": 8,
+    "eligible_drafts": 5,
+    "ineligible_drafts": 8,
+    "uncertain_drafts": 1
+  },
+  "reviewed_item_ids": [
+    "FAN-CAND-001",
+    "FAN-CAND-031",
+    "FAN-CAND-061",
+    "FAN-CAND-121",
+    "FAN-CAND-181",
+    "FAN-CAND-211",
+    "OTM-CAND-001",
+    "OTM-CAND-044",
+    "OTM-CAND-087",
+    "OTM-CAND-130",
+    "OTM-CAND-173",
+    "OTM-CAND-216",
+    "OTM-CAND-259",
+    "OTM-CAND-302"
+  ],
+  "limitations": [
+    "This is an AI-agent draft, not either of the two genuine human sheets required by the preregistration.",
+    "Eligible OpenToM rows include unblinded constructor self-checks, not independent blinded validation.",
+    "No agreement statistic or validity rate may be computed as E1 evidence from this subset.",
+    "The remaining 566 rows were not semantically reviewed and must not be treated as negative or positive labels."
+  ]
+}

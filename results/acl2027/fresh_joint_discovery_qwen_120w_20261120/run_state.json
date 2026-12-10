@@ -1,0 +1,14 @@
+{
+  "claim_eligible": false,
+  "evidence_class": "real_data_exploratory_smoke",
+  "execution_mode": "engineering_smoke",
+  "fixture": false,
+  "parameter_update_count": 0,
+  "run_manifest_path": "final/run_manifest.json",
+  "run_manifest_sha256": "d163a67556de11da56a6706ff96fc214a467dbf2e6fe86b1f1bb19f15fe3c96b",
+  "run_signature_sha256": "2c1a975eff874df3d1ad5886275f6406e0175e3a53a284405f9c3a59eeebb762",
+  "scientific_gate_pass": false,
+  "scientific_gate_status": "not_evaluated_exploratory_smoke",
+  "scientific_gate_verdict": null,
+  "status": "complete"
+}

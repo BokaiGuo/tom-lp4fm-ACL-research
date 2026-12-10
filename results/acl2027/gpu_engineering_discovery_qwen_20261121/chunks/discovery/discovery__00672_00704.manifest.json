@@ -1,0 +1,69 @@
+{
+  "artifacts": {
+    "activations": {
+      "path": "chunks/discovery/discovery__00672_00704.activations.npz",
+      "sha256": "2a00c3db6a23336409d7992bef74ed414f81f05584e7ff2bbde606225bb3c20e"
+    },
+    "behavioral": {
+      "path": "chunks/discovery/discovery__00672_00704.behavior.jsonl",
+      "sha256": "aabb67b8707b5c245c951de0a31782ed3ccf02dc845ff5f80757b2e7073fdcf7"
+    }
+  },
+  "cell_ids": [
+    "ACL27-D-085__FF01",
+    "ACL27-D-085__FF02",
+    "ACL27-D-085__FF03",
+    "ACL27-D-085__FF04",
+    "ACL27-D-085__FF05",
+    "ACL27-D-085__FF06",
+    "ACL27-D-085__FF07",
+    "ACL27-D-085__FF08",
+    "ACL27-D-086__FF01",
+    "ACL27-D-086__FF02",
+    "ACL27-D-086__FF03",
+    "ACL27-D-086__FF04",
+    "ACL27-D-086__FF05",
+    "ACL27-D-086__FF06",
+    "ACL27-D-086__FF07",
+    "ACL27-D-086__FF08",
+    "ACL27-D-087__FF01",
+    "ACL27-D-087__FF02",
+    "ACL27-D-087__FF03",
+    "ACL27-D-087__FF04",
+    "ACL27-D-087__FF05",
+    "ACL27-D-087__FF06",
+    "ACL27-D-087__FF07",
+    "ACL27-D-087__FF08",
+    "ACL27-D-088__FF01",
+    "ACL27-D-088__FF02",
+    "ACL27-D-088__FF03",
+    "ACL27-D-088__FF04",
+    "ACL27-D-088__FF05",
+    "ACL27-D-088__FF06",
+    "ACL27-D-088__FF07",
+    "ACL27-D-088__FF08"
+  ],
+  "chunk_id": "discovery__00672_00704",
+  "claim_eligible": false,
+  "end": 704,
+  "evidence_class": "real_data_exploratory_smoke",
+  "fixture": false,
+  "microbatch_size_requested": 1,
+  "microbatch_size_used": 1,
+  "numerical_policy_id": "exploratory_variable_microbatch_bf16_diagnostic_v1",
+  "oom_attempts": [
+    {
+      "microbatch_size": 1,
+      "status": "success"
+    }
+  ],
+  "parameter_update_count": 0,
+  "row_count": 32,
+  "run_signature_sha256": "7721c77091c1af48ccd6625a668b0411c899f00b6af5cfd6a7c5c3af107d3b2a",
+  "schema_version": "acl2027_joint_scoring_chunk_manifest_v1",
+  "scientific_gate_pass": false,
+  "scientific_gate_status": "not_evaluated_chunk_artifact",
+  "scientific_gate_verdict": null,
+  "split": "discovery",
+  "start": 672
+}

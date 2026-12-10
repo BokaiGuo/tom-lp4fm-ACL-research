@@ -1,0 +1,9 @@
+{
+  "rows": 3480,
+  "worlds": 120,
+  "prompts_per_world": 29,
+  "full_cells_matching_mainline_zero_shot": 120,
+  "evidence_class": "real_data_exploratory_pilot",
+  "claim_eligible": false,
+  "lattice_sha256": "337a2d03df55ceb93ec7f241d57f24435095df9cfe589f3339f9b4616dfaa13d"
+}

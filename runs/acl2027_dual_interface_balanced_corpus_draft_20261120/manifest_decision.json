@@ -1,0 +1,4268 @@
+{
+  "artifact_status": "local_tokenizer_only_design_draft_not_externally_preregistered",
+  "artifact_type": "acl2027_dual_interface_balanced_controlled_corpus_bundle",
+  "authorization_boundary": "This bundle is a tokenizer-only static design artifact. It loads no model weights, performs no inference or training, uses no model outputs for phrase selection, authorizes no scoring, and supplies no scientific gate verdict.",
+  "build_id": "acl2027_dual_interface_balanced_corpus_20261120",
+  "capacity": {
+    "discovery": {
+      "available_quadruples": 384,
+      "curated_pool_size": 1600,
+      "exact_correct_string_preserved": 120,
+      "exact_correct_string_upper_bound": 120,
+      "global_upper_bound_formula": "sum over signature cells min(source_correct_string_world_count, floor(signature_phrase_count/4))",
+      "hard_constraints": {
+        "all_four_candidates_equal_in_all_16_dimensions": true,
+        "candidate_phrases_globally_unique_within_split": true,
+        "candidate_pool_split_local_and_curated": true,
+        "four_candidates_distinct_within_world": true
+      },
+      "selected_phrase_sha256": "72a1f8799d240d0fa201e1163ad01fad309d5df5ca019a88ca9f3ffedeccbe73",
+      "selected_quadruple_sha256": "663cbd370ed570f9b0966f21f4d656b07523630ae348e895bf0e28ccb9a67eea",
+      "selected_quadruples": 120,
+      "selected_unique_phrases": 480,
+      "selection_inputs": [
+        "source correct_candidate_string labels",
+        "curated split-local phrase pools",
+        "static four-tokenizer 16-D signatures"
+      ],
+      "selection_rule": "maximize exact source correct-string preservation independently within each 16-D signature cell; reserve one disjoint quadruple per preserved source target, then fill the provably unavoidable changed worlds from remaining compatible groups using deterministic SHA-256 order",
+      "selection_seed": 20261120,
+      "selection_uses_model_outputs": false,
+      "semantic_correct_role_preserved": 120,
+      "signature_cell_certificates": [
+        {
+          "achieved_exact_correct_strings_preserved": 10,
+          "max_exact_correct_strings_preservable": 10,
+          "preserved_world_ids": [
+            "ACL27-D-014",
+            "ACL27-D-021",
+            "ACL27-D-023",
+            "ACL27-D-044",
+            "ACL27-D-076",
+            "ACL27-D-082",
+            "ACL27-D-091",
+            "ACL27-D-098",
+            "ACL27-D-112",
+            "ACL27-D-120"
+          ],
+          "signature": [
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3
+          ],
+          "signature_phrase_count": 132,
+          "signature_quadruple_capacity": 33,
+          "source_correct_string_world_count": 10,
+          "source_target_world_ids": [
+            "ACL27-D-014",
+            "ACL27-D-021",
+            "ACL27-D-023",
+            "ACL27-D-044",
+            "ACL27-D-076",
+            "ACL27-D-082",
+            "ACL27-D-091",
+            "ACL27-D-098",
+            "ACL27-D-112",
+            "ACL27-D-120"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 9,
+          "max_exact_correct_strings_preservable": 9,
+          "preserved_world_ids": [
+            "ACL27-D-003",
+            "ACL27-D-019",
+            "ACL27-D-026",
+            "ACL27-D-027",
+            "ACL27-D-063",
+            "ACL27-D-066",
+            "ACL27-D-073",
+            "ACL27-D-090",
+            "ACL27-D-117"
+          ],
+          "signature": [
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            3,
+            4,
+            3,
+            4,
+            2,
+            3,
+            2,
+            3
+          ],
+          "signature_phrase_count": 177,
+          "signature_quadruple_capacity": 44,
+          "source_correct_string_world_count": 9,
+          "source_target_world_ids": [
+            "ACL27-D-003",
+            "ACL27-D-019",
+            "ACL27-D-026",
+            "ACL27-D-027",
+            "ACL27-D-063",
+            "ACL27-D-066",
+            "ACL27-D-073",
+            "ACL27-D-090",
+            "ACL27-D-117"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 3,
+          "max_exact_correct_strings_preservable": 3,
+          "preserved_world_ids": [
+            "ACL27-D-007",
+            "ACL27-D-067",
+            "ACL27-D-093"
+          ],
+          "signature": [
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            4,
+            5,
+            4,
+            5,
+            2,
+            3,
+            2,
+            3
+          ],
+          "signature_phrase_count": 48,
+          "signature_quadruple_capacity": 12,
+          "source_correct_string_world_count": 3,
+          "source_target_world_ids": [
+            "ACL27-D-007",
+            "ACL27-D-067",
+            "ACL27-D-093"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 1,
+          "max_exact_correct_strings_preservable": 1,
+          "preserved_world_ids": [
+            "ACL27-D-068"
+          ],
+          "signature": [
+            2,
+            3,
+            2,
+            3,
+            3,
+            4,
+            3,
+            4,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3
+          ],
+          "signature_phrase_count": 22,
+          "signature_quadruple_capacity": 5,
+          "source_correct_string_world_count": 1,
+          "source_target_world_ids": [
+            "ACL27-D-068"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 7,
+          "max_exact_correct_strings_preservable": 7,
+          "preserved_world_ids": [
+            "ACL27-D-012",
+            "ACL27-D-034",
+            "ACL27-D-056",
+            "ACL27-D-077",
+            "ACL27-D-104",
+            "ACL27-D-106",
+            "ACL27-D-111"
+          ],
+          "signature": [
+            2,
+            3,
+            2,
+            3,
+            3,
+            4,
+            3,
+            4,
+            3,
+            4,
+            3,
+            4,
+            2,
+            3,
+            2,
+            3
+          ],
+          "signature_phrase_count": 129,
+          "signature_quadruple_capacity": 32,
+          "source_correct_string_world_count": 7,
+          "source_target_world_ids": [
+            "ACL27-D-012",
+            "ACL27-D-034",
+            "ACL27-D-056",
+            "ACL27-D-077",
+            "ACL27-D-104",
+            "ACL27-D-106",
+            "ACL27-D-111"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 4,
+          "max_exact_correct_strings_preservable": 4,
+          "preserved_world_ids": [
+            "ACL27-D-046",
+            "ACL27-D-047",
+            "ACL27-D-071",
+            "ACL27-D-074"
+          ],
+          "signature": [
+            2,
+            3,
+            2,
+            3,
+            3,
+            4,
+            3,
+            4,
+            4,
+            5,
+            4,
+            5,
+            2,
+            3,
+            2,
+            3
+          ],
+          "signature_phrase_count": 56,
+          "signature_quadruple_capacity": 14,
+          "source_correct_string_world_count": 4,
+          "source_target_world_ids": [
+            "ACL27-D-046",
+            "ACL27-D-047",
+            "ACL27-D-071",
+            "ACL27-D-074"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 1,
+          "max_exact_correct_strings_preservable": 1,
+          "preserved_world_ids": [
+            "ACL27-D-006"
+          ],
+          "signature": [
+            2,
+            3,
+            2,
+            3,
+            4,
+            5,
+            4,
+            5,
+            3,
+            4,
+            3,
+            4,
+            2,
+            3,
+            2,
+            3
+          ],
+          "signature_phrase_count": 24,
+          "signature_quadruple_capacity": 6,
+          "source_correct_string_world_count": 1,
+          "source_target_world_ids": [
+            "ACL27-D-006"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 2,
+          "max_exact_correct_strings_preservable": 2,
+          "preserved_world_ids": [
+            "ACL27-D-010",
+            "ACL27-D-065"
+          ],
+          "signature": [
+            2,
+            3,
+            3,
+            4,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            3,
+            4
+          ],
+          "signature_phrase_count": 11,
+          "signature_quadruple_capacity": 2,
+          "source_correct_string_world_count": 2,
+          "source_target_world_ids": [
+            "ACL27-D-010",
+            "ACL27-D-065"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 3,
+          "max_exact_correct_strings_preservable": 3,
+          "preserved_world_ids": [
+            "ACL27-D-032",
+            "ACL27-D-040",
+            "ACL27-D-095"
+          ],
+          "signature": [
+            2,
+            3,
+            3,
+            4,
+            2,
+            3,
+            2,
+            3,
+            3,
+            4,
+            3,
+            4,
+            2,
+            3,
+            3,
+            4
+          ],
+          "signature_phrase_count": 34,
+          "signature_quadruple_capacity": 8,
+          "source_correct_string_world_count": 3,
+          "source_target_world_ids": [
+            "ACL27-D-032",
+            "ACL27-D-040",
+            "ACL27-D-095"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 5,
+          "max_exact_correct_strings_preservable": 5,
+          "preserved_world_ids": [
+            "ACL27-D-020",
+            "ACL27-D-054",
+            "ACL27-D-078",
+            "ACL27-D-108",
+            "ACL27-D-115"
+          ],
+          "signature": [
+            2,
+            3,
+            3,
+            4,
+            2,
+            3,
+            2,
+            3,
+            4,
+            5,
+            4,
+            5,
+            2,
+            3,
+            3,
+            4
+          ],
+          "signature_phrase_count": 25,
+          "signature_quadruple_capacity": 6,
+          "source_correct_string_world_count": 5,
+          "source_target_world_ids": [
+            "ACL27-D-020",
+            "ACL27-D-054",
+            "ACL27-D-078",
+            "ACL27-D-108",
+            "ACL27-D-115"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 14,
+          "max_exact_correct_strings_preservable": 14,
+          "preserved_world_ids": [
+            "ACL27-D-009",
+            "ACL27-D-018",
+            "ACL27-D-036",
+            "ACL27-D-039",
+            "ACL27-D-051",
+            "ACL27-D-052",
+            "ACL27-D-062",
+            "ACL27-D-072",
+            "ACL27-D-083",
+            "ACL27-D-084",
+            "ACL27-D-088",
+            "ACL27-D-094",
+            "ACL27-D-101",
+            "ACL27-D-119"
+          ],
+          "signature": [
+            2,
+            3,
+            3,
+            4,
+            3,
+            4,
+            3,
+            4,
+            3,
+            4,
+            3,
+            4,
+            2,
+            3,
+            3,
+            4
+          ],
+          "signature_phrase_count": 94,
+          "signature_quadruple_capacity": 23,
+          "source_correct_string_world_count": 14,
+          "source_target_world_ids": [
+            "ACL27-D-009",
+            "ACL27-D-018",
+            "ACL27-D-036",
+            "ACL27-D-039",
+            "ACL27-D-051",
+            "ACL27-D-052",
+            "ACL27-D-062",
+            "ACL27-D-072",
+            "ACL27-D-083",
+            "ACL27-D-084",
+            "ACL27-D-088",
+            "ACL27-D-094",
+            "ACL27-D-101",
+            "ACL27-D-119"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 9,
+          "max_exact_correct_strings_preservable": 9,
+          "preserved_world_ids": [
+            "ACL27-D-011",
+            "ACL27-D-013",
+            "ACL27-D-015",
+            "ACL27-D-035",
+            "ACL27-D-055",
+            "ACL27-D-085",
+            "ACL27-D-097",
+            "ACL27-D-100",
+            "ACL27-D-103"
+          ],
+          "signature": [
+            2,
+            3,
+            3,
+            4,
+            3,
+            4,
+            3,
+            4,
+            4,
+            5,
+            4,
+            5,
+            2,
+            3,
+            3,
+            4
+          ],
+          "signature_phrase_count": 108,
+          "signature_quadruple_capacity": 27,
+          "source_correct_string_world_count": 9,
+          "source_target_world_ids": [
+            "ACL27-D-011",
+            "ACL27-D-013",
+            "ACL27-D-015",
+            "ACL27-D-035",
+            "ACL27-D-055",
+            "ACL27-D-085",
+            "ACL27-D-097",
+            "ACL27-D-100",
+            "ACL27-D-103"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 1,
+          "max_exact_correct_strings_preservable": 1,
+          "preserved_world_ids": [
+            "ACL27-D-001"
+          ],
+          "signature": [
+            2,
+            3,
+            3,
+            4,
+            3,
+            4,
+            3,
+            4,
+            5,
+            6,
+            5,
+            6,
+            2,
+            3,
+            3,
+            4
+          ],
+          "signature_phrase_count": 8,
+          "signature_quadruple_capacity": 2,
+          "source_correct_string_world_count": 1,
+          "source_target_world_ids": [
+            "ACL27-D-001"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 3,
+          "max_exact_correct_strings_preservable": 3,
+          "preserved_world_ids": [
+            "ACL27-D-069",
+            "ACL27-D-099",
+            "ACL27-D-118"
+          ],
+          "signature": [
+            2,
+            3,
+            3,
+            4,
+            4,
+            5,
+            4,
+            5,
+            4,
+            5,
+            4,
+            5,
+            2,
+            3,
+            3,
+            4
+          ],
+          "signature_phrase_count": 61,
+          "signature_quadruple_capacity": 15,
+          "source_correct_string_world_count": 3,
+          "source_target_world_ids": [
+            "ACL27-D-069",
+            "ACL27-D-099",
+            "ACL27-D-118"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 1,
+          "max_exact_correct_strings_preservable": 1,
+          "preserved_world_ids": [
+            "ACL27-D-048"
+          ],
+          "signature": [
+            2,
+            3,
+            3,
+            4,
+            4,
+            5,
+            4,
+            5,
+            5,
+            6,
+            5,
+            6,
+            2,
+            3,
+            3,
+            4
+          ],
+          "signature_phrase_count": 12,
+          "signature_quadruple_capacity": 3,
+          "source_correct_string_world_count": 1,
+          "source_target_world_ids": [
+            "ACL27-D-048"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 1,
+          "max_exact_correct_strings_preservable": 1,
+          "preserved_world_ids": [
+            "ACL27-D-116"
+          ],
+          "signature": [
+            2,
+            3,
+            3,
+            4,
+            5,
+            6,
+            5,
+            6,
+            4,
+            5,
+            4,
+            5,
+            2,
+            3,
+            3,
+            4
+          ],
+          "signature_phrase_count": 8,
+          "signature_quadruple_capacity": 2,
+          "source_correct_string_world_count": 1,
+          "source_target_world_ids": [
+            "ACL27-D-116"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 16,
+          "max_exact_correct_strings_preservable": 16,
+          "preserved_world_ids": [
+            "ACL27-D-002",
+            "ACL27-D-005",
+            "ACL27-D-024",
+            "ACL27-D-030",
+            "ACL27-D-033",
+            "ACL27-D-037",
+            "ACL27-D-038",
+            "ACL27-D-041",
+            "ACL27-D-042",
+            "ACL27-D-043",
+            "ACL27-D-045",
+            "ACL27-D-064",
+            "ACL27-D-079",
+            "ACL27-D-092",
+            "ACL27-D-107",
+            "ACL27-D-114"
+          ],
+          "signature": [
+            3,
+            4,
+            3,
+            4,
+            3,
+            4,
+            3,
+            4,
+            3,
+            4,
+            3,
+            4,
+            3,
+            4,
+            3,
+            4
+          ],
+          "signature_phrase_count": 162,
+          "signature_quadruple_capacity": 40,
+          "source_correct_string_world_count": 16,
+          "source_target_world_ids": [
+            "ACL27-D-002",
+            "ACL27-D-005",
+            "ACL27-D-024",
+            "ACL27-D-030",
+            "ACL27-D-033",
+            "ACL27-D-037",
+            "ACL27-D-038",
+            "ACL27-D-041",
+            "ACL27-D-042",
+            "ACL27-D-043",
+            "ACL27-D-045",
+            "ACL27-D-064",
+            "ACL27-D-079",
+            "ACL27-D-092",
+            "ACL27-D-107",
+            "ACL27-D-114"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 6,
+          "max_exact_correct_strings_preservable": 6,
+          "preserved_world_ids": [
+            "ACL27-D-008",
+            "ACL27-D-058",
+            "ACL27-D-060",
+            "ACL27-D-087",
+            "ACL27-D-096",
+            "ACL27-D-105"
+          ],
+          "signature": [
+            3,
+            4,
+            3,
+            4,
+            3,
+            4,
+            3,
+            4,
+            4,
+            5,
+            4,
+            5,
+            3,
+            4,
+            3,
+            4
+          ],
+          "signature_phrase_count": 96,
+          "signature_quadruple_capacity": 24,
+          "source_correct_string_world_count": 6,
+          "source_target_world_ids": [
+            "ACL27-D-008",
+            "ACL27-D-058",
+            "ACL27-D-060",
+            "ACL27-D-087",
+            "ACL27-D-096",
+            "ACL27-D-105"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 1,
+          "max_exact_correct_strings_preservable": 1,
+          "preserved_world_ids": [
+            "ACL27-D-025"
+          ],
+          "signature": [
+            3,
+            4,
+            3,
+            4,
+            4,
+            5,
+            4,
+            5,
+            3,
+            4,
+            3,
+            4,
+            3,
+            4,
+            3,
+            4
+          ],
+          "signature_phrase_count": 16,
+          "signature_quadruple_capacity": 4,
+          "source_correct_string_world_count": 1,
+          "source_target_world_ids": [
+            "ACL27-D-025"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 3,
+          "max_exact_correct_strings_preservable": 3,
+          "preserved_world_ids": [
+            "ACL27-D-049",
+            "ACL27-D-050",
+            "ACL27-D-113"
+          ],
+          "signature": [
+            3,
+            4,
+            3,
+            4,
+            4,
+            5,
+            4,
+            5,
+            4,
+            5,
+            4,
+            5,
+            3,
+            4,
+            3,
+            4
+          ],
+          "signature_phrase_count": 60,
+          "signature_quadruple_capacity": 15,
+          "source_correct_string_world_count": 3,
+          "source_target_world_ids": [
+            "ACL27-D-049",
+            "ACL27-D-050",
+            "ACL27-D-113"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 2,
+          "max_exact_correct_strings_preservable": 2,
+          "preserved_world_ids": [
+            "ACL27-D-086",
+            "ACL27-D-102"
+          ],
+          "signature": [
+            3,
+            4,
+            3,
+            4,
+            4,
+            5,
+            4,
+            5,
+            5,
+            6,
+            5,
+            6,
+            3,
+            4,
+            4,
+            5
+          ],
+          "signature_phrase_count": 12,
+          "signature_quadruple_capacity": 3,
+          "source_correct_string_world_count": 2,
+          "source_target_world_ids": [
+            "ACL27-D-086",
+            "ACL27-D-102"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 1,
+          "max_exact_correct_strings_preservable": 1,
+          "preserved_world_ids": [
+            "ACL27-D-017"
+          ],
+          "signature": [
+            3,
+            4,
+            3,
+            4,
+            5,
+            6,
+            5,
+            6,
+            4,
+            5,
+            4,
+            5,
+            3,
+            4,
+            3,
+            4
+          ],
+          "signature_phrase_count": 17,
+          "signature_quadruple_capacity": 4,
+          "source_correct_string_world_count": 1,
+          "source_target_world_ids": [
+            "ACL27-D-017"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 1,
+          "max_exact_correct_strings_preservable": 1,
+          "preserved_world_ids": [
+            "ACL27-D-029"
+          ],
+          "signature": [
+            3,
+            4,
+            3,
+            4,
+            5,
+            6,
+            5,
+            6,
+            5,
+            6,
+            5,
+            6,
+            3,
+            4,
+            3,
+            4
+          ],
+          "signature_phrase_count": 12,
+          "signature_quadruple_capacity": 3,
+          "source_correct_string_world_count": 1,
+          "source_target_world_ids": [
+            "ACL27-D-029"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 1,
+          "max_exact_correct_strings_preservable": 1,
+          "preserved_world_ids": [
+            "ACL27-D-004"
+          ],
+          "signature": [
+            3,
+            4,
+            3,
+            4,
+            5,
+            6,
+            5,
+            6,
+            5,
+            6,
+            5,
+            6,
+            3,
+            4,
+            4,
+            5
+          ],
+          "signature_phrase_count": 6,
+          "signature_quadruple_capacity": 1,
+          "source_correct_string_world_count": 1,
+          "source_target_world_ids": [
+            "ACL27-D-004"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 1,
+          "max_exact_correct_strings_preservable": 1,
+          "preserved_world_ids": [
+            "ACL27-D-028"
+          ],
+          "signature": [
+            3,
+            4,
+            3,
+            4,
+            6,
+            7,
+            6,
+            7,
+            5,
+            6,
+            5,
+            6,
+            3,
+            4,
+            3,
+            4
+          ],
+          "signature_phrase_count": 6,
+          "signature_quadruple_capacity": 1,
+          "source_correct_string_world_count": 1,
+          "source_target_world_ids": [
+            "ACL27-D-028"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 2,
+          "max_exact_correct_strings_preservable": 2,
+          "preserved_world_ids": [
+            "ACL27-D-080",
+            "ACL27-D-081"
+          ],
+          "signature": [
+            3,
+            4,
+            4,
+            5,
+            3,
+            4,
+            3,
+            4,
+            4,
+            5,
+            4,
+            5,
+            3,
+            4,
+            4,
+            5
+          ],
+          "signature_phrase_count": 16,
+          "signature_quadruple_capacity": 4,
+          "source_correct_string_world_count": 2,
+          "source_target_world_ids": [
+            "ACL27-D-080",
+            "ACL27-D-081"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 3,
+          "max_exact_correct_strings_preservable": 3,
+          "preserved_world_ids": [
+            "ACL27-D-031",
+            "ACL27-D-070",
+            "ACL27-D-110"
+          ],
+          "signature": [
+            3,
+            4,
+            4,
+            5,
+            4,
+            5,
+            4,
+            5,
+            4,
+            5,
+            4,
+            5,
+            3,
+            4,
+            4,
+            5
+          ],
+          "signature_phrase_count": 64,
+          "signature_quadruple_capacity": 16,
+          "source_correct_string_world_count": 3,
+          "source_target_world_ids": [
+            "ACL27-D-031",
+            "ACL27-D-070",
+            "ACL27-D-110"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 2,
+          "max_exact_correct_strings_preservable": 2,
+          "preserved_world_ids": [
+            "ACL27-D-053",
+            "ACL27-D-109"
+          ],
+          "signature": [
+            3,
+            4,
+            4,
+            5,
+            5,
+            6,
+            5,
+            6,
+            5,
+            6,
+            5,
+            6,
+            3,
+            4,
+            4,
+            5
+          ],
+          "signature_phrase_count": 8,
+          "signature_quadruple_capacity": 2,
+          "source_correct_string_world_count": 2,
+          "source_target_world_ids": [
+            "ACL27-D-053",
+            "ACL27-D-109"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 6,
+          "max_exact_correct_strings_preservable": 6,
+          "preserved_world_ids": [
+            "ACL27-D-016",
+            "ACL27-D-022",
+            "ACL27-D-057",
+            "ACL27-D-059",
+            "ACL27-D-075",
+            "ACL27-D-089"
+          ],
+          "signature": [
+            4,
+            5,
+            4,
+            5,
+            4,
+            5,
+            4,
+            5,
+            4,
+            5,
+            4,
+            5,
+            4,
+            5,
+            4,
+            5
+          ],
+          "signature_phrase_count": 60,
+          "signature_quadruple_capacity": 15,
+          "source_correct_string_world_count": 6,
+          "source_target_world_ids": [
+            "ACL27-D-016",
+            "ACL27-D-022",
+            "ACL27-D-057",
+            "ACL27-D-059",
+            "ACL27-D-075",
+            "ACL27-D-089"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 1,
+          "max_exact_correct_strings_preservable": 1,
+          "preserved_world_ids": [
+            "ACL27-D-061"
+          ],
+          "signature": [
+            4,
+            5,
+            4,
+            5,
+            6,
+            7,
+            6,
+            7,
+            5,
+            6,
+            5,
+            6,
+            4,
+            5,
+            4,
+            5
+          ],
+          "signature_phrase_count": 8,
+          "signature_quadruple_capacity": 2,
+          "source_correct_string_world_count": 1,
+          "source_target_world_ids": [
+            "ACL27-D-061"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        }
+      ],
+      "source_worlds": 120,
+      "split": "discovery",
+      "unavoidable_exact_correct_string_changes": 0,
+      "unavoidable_worlds": [],
+      "unused_compatible_quadruples": 264,
+      "upper_bound_achieved": true
+    },
+    "locked_test": {
+      "available_quadruples": 379,
+      "curated_pool_size": 1600,
+      "exact_correct_string_preserved": 175,
+      "exact_correct_string_upper_bound": 175,
+      "global_upper_bound_formula": "sum over signature cells min(source_correct_string_world_count, floor(signature_phrase_count/4))",
+      "hard_constraints": {
+        "all_four_candidates_equal_in_all_16_dimensions": true,
+        "candidate_phrases_globally_unique_within_split": true,
+        "candidate_pool_split_local_and_curated": true,
+        "four_candidates_distinct_within_world": true
+      },
+      "selected_phrase_sha256": "fd1c6a8959d49669078a67239037b289aeeff3bd118deccd3095e2e15309a785",
+      "selected_quadruple_sha256": "5ad20d531b49c03f0771f5086ac4f2577fdc4f4ce6c36e064a931dbccc89ee2d",
+      "selected_quadruples": 180,
+      "selected_unique_phrases": 720,
+      "selection_inputs": [
+        "source correct_candidate_string labels",
+        "curated split-local phrase pools",
+        "static four-tokenizer 16-D signatures"
+      ],
+      "selection_rule": "maximize exact source correct-string preservation independently within each 16-D signature cell; reserve one disjoint quadruple per preserved source target, then fill the provably unavoidable changed worlds from remaining compatible groups using deterministic SHA-256 order",
+      "selection_seed": 20261120,
+      "selection_uses_model_outputs": false,
+      "semantic_correct_role_preserved": 180,
+      "signature_cell_certificates": [
+        {
+          "achieved_exact_correct_strings_preserved": 12,
+          "max_exact_correct_strings_preservable": 12,
+          "preserved_world_ids": [
+            "ACL27-T-010",
+            "ACL27-T-024",
+            "ACL27-T-026",
+            "ACL27-T-061",
+            "ACL27-T-064",
+            "ACL27-T-067",
+            "ACL27-T-078",
+            "ACL27-T-114",
+            "ACL27-T-120",
+            "ACL27-T-130",
+            "ACL27-T-147",
+            "ACL27-T-154"
+          ],
+          "signature": [
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3
+          ],
+          "signature_phrase_count": 135,
+          "signature_quadruple_capacity": 33,
+          "source_correct_string_world_count": 12,
+          "source_target_world_ids": [
+            "ACL27-T-010",
+            "ACL27-T-024",
+            "ACL27-T-026",
+            "ACL27-T-061",
+            "ACL27-T-064",
+            "ACL27-T-067",
+            "ACL27-T-078",
+            "ACL27-T-114",
+            "ACL27-T-120",
+            "ACL27-T-130",
+            "ACL27-T-147",
+            "ACL27-T-154"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 10,
+          "max_exact_correct_strings_preservable": 10,
+          "preserved_world_ids": [
+            "ACL27-T-034",
+            "ACL27-T-048",
+            "ACL27-T-057",
+            "ACL27-T-065",
+            "ACL27-T-092",
+            "ACL27-T-105",
+            "ACL27-T-121",
+            "ACL27-T-124",
+            "ACL27-T-127",
+            "ACL27-T-133"
+          ],
+          "signature": [
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            3,
+            4,
+            3,
+            4,
+            2,
+            3,
+            2,
+            3
+          ],
+          "signature_phrase_count": 59,
+          "signature_quadruple_capacity": 14,
+          "source_correct_string_world_count": 10,
+          "source_target_world_ids": [
+            "ACL27-T-034",
+            "ACL27-T-048",
+            "ACL27-T-057",
+            "ACL27-T-065",
+            "ACL27-T-092",
+            "ACL27-T-105",
+            "ACL27-T-121",
+            "ACL27-T-124",
+            "ACL27-T-127",
+            "ACL27-T-133"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 6,
+          "max_exact_correct_strings_preservable": 6,
+          "preserved_world_ids": [
+            "ACL27-T-018",
+            "ACL27-T-056",
+            "ACL27-T-107",
+            "ACL27-T-115",
+            "ACL27-T-136",
+            "ACL27-T-160"
+          ],
+          "signature": [
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            4,
+            5,
+            4,
+            5,
+            2,
+            3,
+            2,
+            3
+          ],
+          "signature_phrase_count": 56,
+          "signature_quadruple_capacity": 14,
+          "source_correct_string_world_count": 6,
+          "source_target_world_ids": [
+            "ACL27-T-018",
+            "ACL27-T-056",
+            "ACL27-T-107",
+            "ACL27-T-115",
+            "ACL27-T-136",
+            "ACL27-T-160"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 12,
+          "max_exact_correct_strings_preservable": 12,
+          "preserved_world_ids": [
+            "ACL27-T-012",
+            "ACL27-T-015",
+            "ACL27-T-074",
+            "ACL27-T-079",
+            "ACL27-T-080",
+            "ACL27-T-084",
+            "ACL27-T-091",
+            "ACL27-T-142",
+            "ACL27-T-143",
+            "ACL27-T-167",
+            "ACL27-T-173",
+            "ACL27-T-177"
+          ],
+          "signature": [
+            2,
+            3,
+            2,
+            3,
+            3,
+            4,
+            3,
+            4,
+            3,
+            4,
+            3,
+            4,
+            2,
+            3,
+            2,
+            3
+          ],
+          "signature_phrase_count": 81,
+          "signature_quadruple_capacity": 20,
+          "source_correct_string_world_count": 12,
+          "source_target_world_ids": [
+            "ACL27-T-012",
+            "ACL27-T-015",
+            "ACL27-T-074",
+            "ACL27-T-079",
+            "ACL27-T-080",
+            "ACL27-T-084",
+            "ACL27-T-091",
+            "ACL27-T-142",
+            "ACL27-T-143",
+            "ACL27-T-167",
+            "ACL27-T-173",
+            "ACL27-T-177"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 4,
+          "max_exact_correct_strings_preservable": 4,
+          "preserved_world_ids": [
+            "ACL27-T-089",
+            "ACL27-T-149",
+            "ACL27-T-174",
+            "ACL27-T-175"
+          ],
+          "signature": [
+            2,
+            3,
+            2,
+            3,
+            3,
+            4,
+            3,
+            4,
+            4,
+            5,
+            4,
+            5,
+            2,
+            3,
+            2,
+            3
+          ],
+          "signature_phrase_count": 30,
+          "signature_quadruple_capacity": 7,
+          "source_correct_string_world_count": 4,
+          "source_target_world_ids": [
+            "ACL27-T-089",
+            "ACL27-T-149",
+            "ACL27-T-174",
+            "ACL27-T-175"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 6,
+          "max_exact_correct_strings_preservable": 6,
+          "preserved_world_ids": [
+            "ACL27-T-019",
+            "ACL27-T-036",
+            "ACL27-T-049",
+            "ACL27-T-134",
+            "ACL27-T-155",
+            "ACL27-T-172"
+          ],
+          "signature": [
+            2,
+            3,
+            2,
+            3,
+            4,
+            5,
+            4,
+            5,
+            4,
+            5,
+            4,
+            5,
+            2,
+            3,
+            2,
+            3
+          ],
+          "signature_phrase_count": 54,
+          "signature_quadruple_capacity": 13,
+          "source_correct_string_world_count": 6,
+          "source_target_world_ids": [
+            "ACL27-T-019",
+            "ACL27-T-036",
+            "ACL27-T-049",
+            "ACL27-T-134",
+            "ACL27-T-155",
+            "ACL27-T-172"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 3,
+          "max_exact_correct_strings_preservable": 3,
+          "preserved_world_ids": [
+            "ACL27-T-006",
+            "ACL27-T-011",
+            "ACL27-T-060"
+          ],
+          "signature": [
+            2,
+            3,
+            2,
+            3,
+            4,
+            5,
+            4,
+            5,
+            5,
+            6,
+            5,
+            6,
+            2,
+            3,
+            2,
+            3
+          ],
+          "signature_phrase_count": 29,
+          "signature_quadruple_capacity": 7,
+          "source_correct_string_world_count": 3,
+          "source_target_world_ids": [
+            "ACL27-T-006",
+            "ACL27-T-011",
+            "ACL27-T-060"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 0,
+          "max_exact_correct_strings_preservable": 0,
+          "preserved_world_ids": [],
+          "signature": [
+            2,
+            3,
+            2,
+            3,
+            4,
+            5,
+            4,
+            5,
+            6,
+            7,
+            6,
+            7,
+            2,
+            3,
+            2,
+            3
+          ],
+          "signature_phrase_count": 1,
+          "signature_quadruple_capacity": 0,
+          "source_correct_string_world_count": 1,
+          "source_target_world_ids": [
+            "ACL27-T-153"
+          ],
+          "unavoidable_changed_world_ids": [
+            "ACL27-T-153"
+          ],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 5,
+          "max_exact_correct_strings_preservable": 5,
+          "preserved_world_ids": [
+            "ACL27-T-054",
+            "ACL27-T-055",
+            "ACL27-T-116",
+            "ACL27-T-123",
+            "ACL27-T-132"
+          ],
+          "signature": [
+            2,
+            3,
+            3,
+            4,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            3,
+            4
+          ],
+          "signature_phrase_count": 45,
+          "signature_quadruple_capacity": 11,
+          "source_correct_string_world_count": 5,
+          "source_target_world_ids": [
+            "ACL27-T-054",
+            "ACL27-T-055",
+            "ACL27-T-116",
+            "ACL27-T-123",
+            "ACL27-T-132"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 1,
+          "max_exact_correct_strings_preservable": 1,
+          "preserved_world_ids": [
+            "ACL27-T-047"
+          ],
+          "signature": [
+            2,
+            3,
+            3,
+            4,
+            2,
+            3,
+            2,
+            3,
+            3,
+            4,
+            3,
+            4,
+            2,
+            3,
+            3,
+            4
+          ],
+          "signature_phrase_count": 23,
+          "signature_quadruple_capacity": 5,
+          "source_correct_string_world_count": 1,
+          "source_target_world_ids": [
+            "ACL27-T-047"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 2,
+          "max_exact_correct_strings_preservable": 2,
+          "preserved_world_ids": [
+            "ACL27-T-045",
+            "ACL27-T-145"
+          ],
+          "signature": [
+            2,
+            3,
+            3,
+            4,
+            2,
+            3,
+            2,
+            3,
+            4,
+            5,
+            4,
+            5,
+            2,
+            3,
+            3,
+            4
+          ],
+          "signature_phrase_count": 20,
+          "signature_quadruple_capacity": 5,
+          "source_correct_string_world_count": 2,
+          "source_target_world_ids": [
+            "ACL27-T-045",
+            "ACL27-T-145"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 0,
+          "max_exact_correct_strings_preservable": 0,
+          "preserved_world_ids": [],
+          "signature": [
+            2,
+            3,
+            3,
+            4,
+            2,
+            3,
+            2,
+            3,
+            5,
+            6,
+            5,
+            6,
+            2,
+            3,
+            3,
+            4
+          ],
+          "signature_phrase_count": 2,
+          "signature_quadruple_capacity": 0,
+          "source_correct_string_world_count": 1,
+          "source_target_world_ids": [
+            "ACL27-T-086"
+          ],
+          "unavoidable_changed_world_ids": [
+            "ACL27-T-086"
+          ],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 4,
+          "max_exact_correct_strings_preservable": 4,
+          "preserved_world_ids": [
+            "ACL27-T-029",
+            "ACL27-T-051",
+            "ACL27-T-070",
+            "ACL27-T-180"
+          ],
+          "signature": [
+            2,
+            3,
+            3,
+            4,
+            3,
+            4,
+            3,
+            4,
+            3,
+            4,
+            3,
+            4,
+            2,
+            3,
+            3,
+            4
+          ],
+          "signature_phrase_count": 32,
+          "signature_quadruple_capacity": 8,
+          "source_correct_string_world_count": 4,
+          "source_target_world_ids": [
+            "ACL27-T-029",
+            "ACL27-T-051",
+            "ACL27-T-070",
+            "ACL27-T-180"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 2,
+          "max_exact_correct_strings_preservable": 2,
+          "preserved_world_ids": [
+            "ACL27-T-146",
+            "ACL27-T-161"
+          ],
+          "signature": [
+            2,
+            3,
+            3,
+            4,
+            3,
+            4,
+            3,
+            4,
+            4,
+            5,
+            4,
+            5,
+            2,
+            3,
+            3,
+            4
+          ],
+          "signature_phrase_count": 14,
+          "signature_quadruple_capacity": 3,
+          "source_correct_string_world_count": 2,
+          "source_target_world_ids": [
+            "ACL27-T-146",
+            "ACL27-T-161"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 4,
+          "max_exact_correct_strings_preservable": 4,
+          "preserved_world_ids": [
+            "ACL27-T-001",
+            "ACL27-T-082",
+            "ACL27-T-103",
+            "ACL27-T-151"
+          ],
+          "signature": [
+            2,
+            3,
+            3,
+            4,
+            4,
+            5,
+            4,
+            5,
+            4,
+            5,
+            4,
+            5,
+            2,
+            3,
+            3,
+            4
+          ],
+          "signature_phrase_count": 26,
+          "signature_quadruple_capacity": 6,
+          "source_correct_string_world_count": 4,
+          "source_target_world_ids": [
+            "ACL27-T-001",
+            "ACL27-T-082",
+            "ACL27-T-103",
+            "ACL27-T-151"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 48,
+          "max_exact_correct_strings_preservable": 48,
+          "preserved_world_ids": [
+            "ACL27-T-005",
+            "ACL27-T-007",
+            "ACL27-T-017",
+            "ACL27-T-021",
+            "ACL27-T-022",
+            "ACL27-T-025",
+            "ACL27-T-027",
+            "ACL27-T-028",
+            "ACL27-T-030",
+            "ACL27-T-031",
+            "ACL27-T-033",
+            "ACL27-T-035",
+            "ACL27-T-038",
+            "ACL27-T-039",
+            "ACL27-T-040",
+            "ACL27-T-043",
+            "ACL27-T-044",
+            "ACL27-T-052",
+            "ACL27-T-053",
+            "ACL27-T-059",
+            "ACL27-T-069",
+            "ACL27-T-071",
+            "ACL27-T-073",
+            "ACL27-T-076",
+            "ACL27-T-077",
+            "ACL27-T-081",
+            "ACL27-T-083",
+            "ACL27-T-095",
+            "ACL27-T-096",
+            "ACL27-T-109",
+            "ACL27-T-110",
+            "ACL27-T-118",
+            "ACL27-T-119",
+            "ACL27-T-122",
+            "ACL27-T-125",
+            "ACL27-T-129",
+            "ACL27-T-135",
+            "ACL27-T-138",
+            "ACL27-T-141",
+            "ACL27-T-156",
+            "ACL27-T-159",
+            "ACL27-T-163",
+            "ACL27-T-164",
+            "ACL27-T-166",
+            "ACL27-T-168",
+            "ACL27-T-169",
+            "ACL27-T-170",
+            "ACL27-T-178"
+          ],
+          "signature": [
+            3,
+            4,
+            3,
+            4,
+            3,
+            4,
+            3,
+            4,
+            3,
+            4,
+            3,
+            4,
+            3,
+            4,
+            3,
+            4
+          ],
+          "signature_phrase_count": 378,
+          "signature_quadruple_capacity": 94,
+          "source_correct_string_world_count": 48,
+          "source_target_world_ids": [
+            "ACL27-T-005",
+            "ACL27-T-007",
+            "ACL27-T-017",
+            "ACL27-T-021",
+            "ACL27-T-022",
+            "ACL27-T-025",
+            "ACL27-T-027",
+            "ACL27-T-028",
+            "ACL27-T-030",
+            "ACL27-T-031",
+            "ACL27-T-033",
+            "ACL27-T-035",
+            "ACL27-T-038",
+            "ACL27-T-039",
+            "ACL27-T-040",
+            "ACL27-T-043",
+            "ACL27-T-044",
+            "ACL27-T-052",
+            "ACL27-T-053",
+            "ACL27-T-059",
+            "ACL27-T-069",
+            "ACL27-T-071",
+            "ACL27-T-073",
+            "ACL27-T-076",
+            "ACL27-T-077",
+            "ACL27-T-081",
+            "ACL27-T-083",
+            "ACL27-T-095",
+            "ACL27-T-096",
+            "ACL27-T-109",
+            "ACL27-T-110",
+            "ACL27-T-118",
+            "ACL27-T-119",
+            "ACL27-T-122",
+            "ACL27-T-125",
+            "ACL27-T-129",
+            "ACL27-T-135",
+            "ACL27-T-138",
+            "ACL27-T-141",
+            "ACL27-T-156",
+            "ACL27-T-159",
+            "ACL27-T-163",
+            "ACL27-T-164",
+            "ACL27-T-166",
+            "ACL27-T-168",
+            "ACL27-T-169",
+            "ACL27-T-170",
+            "ACL27-T-178"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 9,
+          "max_exact_correct_strings_preservable": 9,
+          "preserved_world_ids": [
+            "ACL27-T-002",
+            "ACL27-T-032",
+            "ACL27-T-046",
+            "ACL27-T-050",
+            "ACL27-T-058",
+            "ACL27-T-062",
+            "ACL27-T-101",
+            "ACL27-T-112",
+            "ACL27-T-137"
+          ],
+          "signature": [
+            3,
+            4,
+            3,
+            4,
+            3,
+            4,
+            3,
+            4,
+            4,
+            5,
+            4,
+            5,
+            3,
+            4,
+            3,
+            4
+          ],
+          "signature_phrase_count": 68,
+          "signature_quadruple_capacity": 17,
+          "source_correct_string_world_count": 9,
+          "source_target_world_ids": [
+            "ACL27-T-002",
+            "ACL27-T-032",
+            "ACL27-T-046",
+            "ACL27-T-050",
+            "ACL27-T-058",
+            "ACL27-T-062",
+            "ACL27-T-101",
+            "ACL27-T-112",
+            "ACL27-T-137"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 3,
+          "max_exact_correct_strings_preservable": 3,
+          "preserved_world_ids": [
+            "ACL27-T-098",
+            "ACL27-T-158",
+            "ACL27-T-171"
+          ],
+          "signature": [
+            3,
+            4,
+            3,
+            4,
+            4,
+            5,
+            4,
+            5,
+            4,
+            5,
+            4,
+            5,
+            3,
+            4,
+            3,
+            4
+          ],
+          "signature_phrase_count": 27,
+          "signature_quadruple_capacity": 6,
+          "source_correct_string_world_count": 3,
+          "source_target_world_ids": [
+            "ACL27-T-098",
+            "ACL27-T-158",
+            "ACL27-T-171"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 12,
+          "max_exact_correct_strings_preservable": 12,
+          "preserved_world_ids": [
+            "ACL27-T-013",
+            "ACL27-T-041",
+            "ACL27-T-042",
+            "ACL27-T-087",
+            "ACL27-T-090",
+            "ACL27-T-094",
+            "ACL27-T-097",
+            "ACL27-T-102",
+            "ACL27-T-113",
+            "ACL27-T-128",
+            "ACL27-T-144",
+            "ACL27-T-150"
+          ],
+          "signature": [
+            3,
+            4,
+            4,
+            5,
+            3,
+            4,
+            3,
+            4,
+            3,
+            4,
+            3,
+            4,
+            3,
+            4,
+            4,
+            5
+          ],
+          "signature_phrase_count": 126,
+          "signature_quadruple_capacity": 31,
+          "source_correct_string_world_count": 12,
+          "source_target_world_ids": [
+            "ACL27-T-013",
+            "ACL27-T-041",
+            "ACL27-T-042",
+            "ACL27-T-087",
+            "ACL27-T-090",
+            "ACL27-T-094",
+            "ACL27-T-097",
+            "ACL27-T-102",
+            "ACL27-T-113",
+            "ACL27-T-128",
+            "ACL27-T-144",
+            "ACL27-T-150"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 2,
+          "max_exact_correct_strings_preservable": 2,
+          "preserved_world_ids": [
+            "ACL27-T-068",
+            "ACL27-T-108"
+          ],
+          "signature": [
+            3,
+            4,
+            4,
+            5,
+            3,
+            4,
+            3,
+            4,
+            4,
+            5,
+            4,
+            5,
+            3,
+            4,
+            4,
+            5
+          ],
+          "signature_phrase_count": 32,
+          "signature_quadruple_capacity": 8,
+          "source_correct_string_world_count": 2,
+          "source_target_world_ids": [
+            "ACL27-T-068",
+            "ACL27-T-108"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 3,
+          "max_exact_correct_strings_preservable": 3,
+          "preserved_world_ids": [
+            "ACL27-T-003",
+            "ACL27-T-088",
+            "ACL27-T-165"
+          ],
+          "signature": [
+            3,
+            4,
+            4,
+            5,
+            4,
+            5,
+            4,
+            5,
+            4,
+            5,
+            4,
+            5,
+            3,
+            4,
+            4,
+            5
+          ],
+          "signature_phrase_count": 23,
+          "signature_quadruple_capacity": 5,
+          "source_correct_string_world_count": 3,
+          "source_target_world_ids": [
+            "ACL27-T-003",
+            "ACL27-T-088",
+            "ACL27-T-165"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 19,
+          "max_exact_correct_strings_preservable": 19,
+          "preserved_world_ids": [
+            "ACL27-T-004",
+            "ACL27-T-008",
+            "ACL27-T-014",
+            "ACL27-T-016",
+            "ACL27-T-063",
+            "ACL27-T-066",
+            "ACL27-T-072",
+            "ACL27-T-085",
+            "ACL27-T-093",
+            "ACL27-T-100",
+            "ACL27-T-104",
+            "ACL27-T-117",
+            "ACL27-T-126",
+            "ACL27-T-131",
+            "ACL27-T-140",
+            "ACL27-T-148",
+            "ACL27-T-157",
+            "ACL27-T-162",
+            "ACL27-T-179"
+          ],
+          "signature": [
+            4,
+            5,
+            4,
+            5,
+            4,
+            5,
+            4,
+            5,
+            4,
+            5,
+            4,
+            5,
+            4,
+            5,
+            4,
+            5
+          ],
+          "signature_phrase_count": 162,
+          "signature_quadruple_capacity": 40,
+          "source_correct_string_world_count": 19,
+          "source_target_world_ids": [
+            "ACL27-T-004",
+            "ACL27-T-008",
+            "ACL27-T-014",
+            "ACL27-T-016",
+            "ACL27-T-063",
+            "ACL27-T-066",
+            "ACL27-T-072",
+            "ACL27-T-085",
+            "ACL27-T-093",
+            "ACL27-T-100",
+            "ACL27-T-104",
+            "ACL27-T-117",
+            "ACL27-T-126",
+            "ACL27-T-131",
+            "ACL27-T-140",
+            "ACL27-T-148",
+            "ACL27-T-157",
+            "ACL27-T-162",
+            "ACL27-T-179"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 1,
+          "max_exact_correct_strings_preservable": 1,
+          "preserved_world_ids": [
+            "ACL27-T-020"
+          ],
+          "signature": [
+            4,
+            5,
+            4,
+            5,
+            4,
+            5,
+            4,
+            5,
+            5,
+            6,
+            5,
+            6,
+            4,
+            5,
+            4,
+            5
+          ],
+          "signature_phrase_count": 6,
+          "signature_quadruple_capacity": 1,
+          "source_correct_string_world_count": 1,
+          "source_target_world_ids": [
+            "ACL27-T-020"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 3,
+          "max_exact_correct_strings_preservable": 3,
+          "preserved_world_ids": [
+            "ACL27-T-023",
+            "ACL27-T-099",
+            "ACL27-T-152"
+          ],
+          "signature": [
+            4,
+            5,
+            5,
+            6,
+            4,
+            5,
+            4,
+            5,
+            4,
+            5,
+            4,
+            5,
+            4,
+            5,
+            5,
+            6
+          ],
+          "signature_phrase_count": 54,
+          "signature_quadruple_capacity": 13,
+          "source_correct_string_world_count": 3,
+          "source_target_world_ids": [
+            "ACL27-T-023",
+            "ACL27-T-099",
+            "ACL27-T-152"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 1,
+          "max_exact_correct_strings_preservable": 1,
+          "preserved_world_ids": [
+            "ACL27-T-075"
+          ],
+          "signature": [
+            4,
+            5,
+            5,
+            6,
+            4,
+            5,
+            4,
+            5,
+            5,
+            6,
+            5,
+            6,
+            4,
+            5,
+            5,
+            6
+          ],
+          "signature_phrase_count": 6,
+          "signature_quadruple_capacity": 1,
+          "source_correct_string_world_count": 2,
+          "source_target_world_ids": [
+            "ACL27-T-075",
+            "ACL27-T-111"
+          ],
+          "unavoidable_changed_world_ids": [
+            "ACL27-T-111"
+          ],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 3,
+          "max_exact_correct_strings_preservable": 3,
+          "preserved_world_ids": [
+            "ACL27-T-037",
+            "ACL27-T-139",
+            "ACL27-T-176"
+          ],
+          "signature": [
+            4,
+            5,
+            5,
+            6,
+            5,
+            6,
+            5,
+            6,
+            5,
+            6,
+            5,
+            6,
+            4,
+            5,
+            5,
+            6
+          ],
+          "signature_phrase_count": 15,
+          "signature_quadruple_capacity": 3,
+          "source_correct_string_world_count": 5,
+          "source_target_world_ids": [
+            "ACL27-T-009",
+            "ACL27-T-037",
+            "ACL27-T-106",
+            "ACL27-T-139",
+            "ACL27-T-176"
+          ],
+          "unavoidable_changed_world_ids": [
+            "ACL27-T-009",
+            "ACL27-T-106"
+          ],
+          "upper_bound_achieved": true
+        }
+      ],
+      "source_worlds": 180,
+      "split": "locked_test",
+      "unavoidable_exact_correct_string_changes": 5,
+      "unavoidable_worlds": [
+        {
+          "max_exact_correct_strings_preservable_in_signature": 3,
+          "reason": "distinct globally unique four-candidate groups require four phrases per world, so this signature cell can preserve at most floor(signature_phrase_count/4) source correct strings",
+          "signature": [
+            4,
+            5,
+            5,
+            6,
+            5,
+            6,
+            5,
+            6,
+            5,
+            6,
+            5,
+            6,
+            4,
+            5,
+            5,
+            6
+          ],
+          "signature_phrase_count": 15,
+          "signature_quadruple_capacity": 3,
+          "source_correct_candidate_string": "distant mezzanine",
+          "source_correct_string_world_count_in_signature": 5,
+          "world_id": "ACL27-T-009"
+        },
+        {
+          "max_exact_correct_strings_preservable_in_signature": 0,
+          "reason": "distinct globally unique four-candidate groups require four phrases per world, so this signature cell can preserve at most floor(signature_phrase_count/4) source correct strings",
+          "signature": [
+            2,
+            3,
+            3,
+            4,
+            2,
+            3,
+            2,
+            3,
+            5,
+            6,
+            5,
+            6,
+            2,
+            3,
+            3,
+            4
+          ],
+          "signature_phrase_count": 2,
+          "signature_quadruple_capacity": 0,
+          "source_correct_candidate_string": "carved lobby",
+          "source_correct_string_world_count_in_signature": 1,
+          "world_id": "ACL27-T-086"
+        },
+        {
+          "max_exact_correct_strings_preservable_in_signature": 3,
+          "reason": "distinct globally unique four-candidate groups require four phrases per world, so this signature cell can preserve at most floor(signature_phrase_count/4) source correct strings",
+          "signature": [
+            4,
+            5,
+            5,
+            6,
+            5,
+            6,
+            5,
+            6,
+            5,
+            6,
+            5,
+            6,
+            4,
+            5,
+            5,
+            6
+          ],
+          "signature_phrase_count": 15,
+          "signature_quadruple_capacity": 3,
+          "source_correct_candidate_string": "polished vestiary",
+          "source_correct_string_world_count_in_signature": 5,
+          "world_id": "ACL27-T-106"
+        },
+        {
+          "max_exact_correct_strings_preservable_in_signature": 1,
+          "reason": "distinct globally unique four-candidate groups require four phrases per world, so this signature cell can preserve at most floor(signature_phrase_count/4) source correct strings",
+          "signature": [
+            4,
+            5,
+            5,
+            6,
+            4,
+            5,
+            4,
+            5,
+            5,
+            6,
+            5,
+            6,
+            4,
+            5,
+            5,
+            6
+          ],
+          "signature_phrase_count": 6,
+          "signature_quadruple_capacity": 1,
+          "source_correct_candidate_string": "carved infirmary",
+          "source_correct_string_world_count_in_signature": 2,
+          "world_id": "ACL27-T-111"
+        },
+        {
+          "max_exact_correct_strings_preservable_in_signature": 0,
+          "reason": "distinct globally unique four-candidate groups require four phrases per world, so this signature cell can preserve at most floor(signature_phrase_count/4) source correct strings",
+          "signature": [
+            2,
+            3,
+            2,
+            3,
+            4,
+            5,
+            4,
+            5,
+            6,
+            7,
+            6,
+            7,
+            2,
+            3,
+            2,
+            3
+          ],
+          "signature_phrase_count": 1,
+          "signature_quadruple_capacity": 0,
+          "source_correct_candidate_string": "sealed cafeteria",
+          "source_correct_string_world_count_in_signature": 1,
+          "world_id": "ACL27-T-153"
+        }
+      ],
+      "unused_compatible_quadruples": 199,
+      "upper_bound_achieved": true
+    },
+    "validation": {
+      "available_quadruples": 375,
+      "curated_pool_size": 1600,
+      "exact_correct_string_preserved": 59,
+      "exact_correct_string_upper_bound": 59,
+      "global_upper_bound_formula": "sum over signature cells min(source_correct_string_world_count, floor(signature_phrase_count/4))",
+      "hard_constraints": {
+        "all_four_candidates_equal_in_all_16_dimensions": true,
+        "candidate_phrases_globally_unique_within_split": true,
+        "candidate_pool_split_local_and_curated": true,
+        "four_candidates_distinct_within_world": true
+      },
+      "selected_phrase_sha256": "88d6161fb8ee481b1c7fd0f95f7280bdbe97a0a74b5c62025065a0ce3ccc21bf",
+      "selected_quadruple_sha256": "f2a53a2e5b9247b4c9f64280eb3111be71c51ad479b4c7a1522e619e332aba7e",
+      "selected_quadruples": 60,
+      "selected_unique_phrases": 240,
+      "selection_inputs": [
+        "source correct_candidate_string labels",
+        "curated split-local phrase pools",
+        "static four-tokenizer 16-D signatures"
+      ],
+      "selection_rule": "maximize exact source correct-string preservation independently within each 16-D signature cell; reserve one disjoint quadruple per preserved source target, then fill the provably unavoidable changed worlds from remaining compatible groups using deterministic SHA-256 order",
+      "selection_seed": 20261120,
+      "selection_uses_model_outputs": false,
+      "semantic_correct_role_preserved": 60,
+      "signature_cell_certificates": [
+        {
+          "achieved_exact_correct_strings_preserved": 6,
+          "max_exact_correct_strings_preservable": 6,
+          "preserved_world_ids": [
+            "ACL27-V-008",
+            "ACL27-V-009",
+            "ACL27-V-015",
+            "ACL27-V-016",
+            "ACL27-V-019",
+            "ACL27-V-030"
+          ],
+          "signature": [
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3
+          ],
+          "signature_phrase_count": 108,
+          "signature_quadruple_capacity": 27,
+          "source_correct_string_world_count": 6,
+          "source_target_world_ids": [
+            "ACL27-V-008",
+            "ACL27-V-009",
+            "ACL27-V-015",
+            "ACL27-V-016",
+            "ACL27-V-019",
+            "ACL27-V-030"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 7,
+          "max_exact_correct_strings_preservable": 7,
+          "preserved_world_ids": [
+            "ACL27-V-013",
+            "ACL27-V-017",
+            "ACL27-V-024",
+            "ACL27-V-026",
+            "ACL27-V-035",
+            "ACL27-V-042",
+            "ACL27-V-046"
+          ],
+          "signature": [
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            3,
+            4,
+            3,
+            4,
+            2,
+            3,
+            2,
+            3
+          ],
+          "signature_phrase_count": 75,
+          "signature_quadruple_capacity": 18,
+          "source_correct_string_world_count": 7,
+          "source_target_world_ids": [
+            "ACL27-V-013",
+            "ACL27-V-017",
+            "ACL27-V-024",
+            "ACL27-V-026",
+            "ACL27-V-035",
+            "ACL27-V-042",
+            "ACL27-V-046"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 2,
+          "max_exact_correct_strings_preservable": 2,
+          "preserved_world_ids": [
+            "ACL27-V-050",
+            "ACL27-V-058"
+          ],
+          "signature": [
+            2,
+            3,
+            2,
+            3,
+            3,
+            4,
+            3,
+            4,
+            3,
+            4,
+            3,
+            4,
+            2,
+            3,
+            2,
+            3
+          ],
+          "signature_phrase_count": 63,
+          "signature_quadruple_capacity": 15,
+          "source_correct_string_world_count": 2,
+          "source_target_world_ids": [
+            "ACL27-V-050",
+            "ACL27-V-058"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 2,
+          "max_exact_correct_strings_preservable": 2,
+          "preserved_world_ids": [
+            "ACL27-V-022",
+            "ACL27-V-047"
+          ],
+          "signature": [
+            2,
+            3,
+            2,
+            3,
+            3,
+            4,
+            3,
+            4,
+            4,
+            5,
+            4,
+            5,
+            2,
+            3,
+            2,
+            3
+          ],
+          "signature_phrase_count": 34,
+          "signature_quadruple_capacity": 8,
+          "source_correct_string_world_count": 2,
+          "source_target_world_ids": [
+            "ACL27-V-022",
+            "ACL27-V-047"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 1,
+          "max_exact_correct_strings_preservable": 1,
+          "preserved_world_ids": [
+            "ACL27-V-055"
+          ],
+          "signature": [
+            2,
+            3,
+            2,
+            3,
+            3,
+            4,
+            3,
+            4,
+            5,
+            6,
+            5,
+            6,
+            2,
+            3,
+            2,
+            3
+          ],
+          "signature_phrase_count": 12,
+          "signature_quadruple_capacity": 3,
+          "source_correct_string_world_count": 1,
+          "source_target_world_ids": [
+            "ACL27-V-055"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 1,
+          "max_exact_correct_strings_preservable": 1,
+          "preserved_world_ids": [
+            "ACL27-V-020"
+          ],
+          "signature": [
+            2,
+            3,
+            3,
+            4,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            3,
+            4
+          ],
+          "signature_phrase_count": 12,
+          "signature_quadruple_capacity": 3,
+          "source_correct_string_world_count": 1,
+          "source_target_world_ids": [
+            "ACL27-V-020"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 4,
+          "max_exact_correct_strings_preservable": 4,
+          "preserved_world_ids": [
+            "ACL27-V-010",
+            "ACL27-V-034",
+            "ACL27-V-048",
+            "ACL27-V-052"
+          ],
+          "signature": [
+            2,
+            3,
+            3,
+            4,
+            2,
+            3,
+            2,
+            3,
+            3,
+            4,
+            3,
+            4,
+            2,
+            3,
+            3,
+            4
+          ],
+          "signature_phrase_count": 127,
+          "signature_quadruple_capacity": 31,
+          "source_correct_string_world_count": 4,
+          "source_target_world_ids": [
+            "ACL27-V-010",
+            "ACL27-V-034",
+            "ACL27-V-048",
+            "ACL27-V-052"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 3,
+          "max_exact_correct_strings_preservable": 3,
+          "preserved_world_ids": [
+            "ACL27-V-023",
+            "ACL27-V-040",
+            "ACL27-V-059"
+          ],
+          "signature": [
+            2,
+            3,
+            3,
+            4,
+            2,
+            3,
+            2,
+            3,
+            4,
+            5,
+            4,
+            5,
+            2,
+            3,
+            3,
+            4
+          ],
+          "signature_phrase_count": 70,
+          "signature_quadruple_capacity": 17,
+          "source_correct_string_world_count": 3,
+          "source_target_world_ids": [
+            "ACL27-V-023",
+            "ACL27-V-040",
+            "ACL27-V-059"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 4,
+          "max_exact_correct_strings_preservable": 4,
+          "preserved_world_ids": [
+            "ACL27-V-002",
+            "ACL27-V-049",
+            "ACL27-V-053",
+            "ACL27-V-060"
+          ],
+          "signature": [
+            2,
+            3,
+            3,
+            4,
+            3,
+            4,
+            3,
+            4,
+            3,
+            4,
+            3,
+            4,
+            2,
+            3,
+            3,
+            4
+          ],
+          "signature_phrase_count": 139,
+          "signature_quadruple_capacity": 34,
+          "source_correct_string_world_count": 4,
+          "source_target_world_ids": [
+            "ACL27-V-002",
+            "ACL27-V-049",
+            "ACL27-V-053",
+            "ACL27-V-060"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 9,
+          "max_exact_correct_strings_preservable": 9,
+          "preserved_world_ids": [
+            "ACL27-V-001",
+            "ACL27-V-025",
+            "ACL27-V-027",
+            "ACL27-V-029",
+            "ACL27-V-036",
+            "ACL27-V-037",
+            "ACL27-V-041",
+            "ACL27-V-051",
+            "ACL27-V-054"
+          ],
+          "signature": [
+            2,
+            3,
+            3,
+            4,
+            3,
+            4,
+            3,
+            4,
+            4,
+            5,
+            4,
+            5,
+            2,
+            3,
+            3,
+            4
+          ],
+          "signature_phrase_count": 162,
+          "signature_quadruple_capacity": 40,
+          "source_correct_string_world_count": 9,
+          "source_target_world_ids": [
+            "ACL27-V-001",
+            "ACL27-V-025",
+            "ACL27-V-027",
+            "ACL27-V-029",
+            "ACL27-V-036",
+            "ACL27-V-037",
+            "ACL27-V-041",
+            "ACL27-V-051",
+            "ACL27-V-054"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 2,
+          "max_exact_correct_strings_preservable": 2,
+          "preserved_world_ids": [
+            "ACL27-V-003",
+            "ACL27-V-006"
+          ],
+          "signature": [
+            2,
+            3,
+            3,
+            4,
+            3,
+            4,
+            3,
+            4,
+            5,
+            6,
+            5,
+            6,
+            2,
+            3,
+            3,
+            4
+          ],
+          "signature_phrase_count": 50,
+          "signature_quadruple_capacity": 12,
+          "source_correct_string_world_count": 2,
+          "source_target_world_ids": [
+            "ACL27-V-003",
+            "ACL27-V-006"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 1,
+          "max_exact_correct_strings_preservable": 1,
+          "preserved_world_ids": [
+            "ACL27-V-033"
+          ],
+          "signature": [
+            2,
+            3,
+            3,
+            4,
+            3,
+            4,
+            3,
+            4,
+            6,
+            7,
+            6,
+            7,
+            2,
+            3,
+            3,
+            4
+          ],
+          "signature_phrase_count": 17,
+          "signature_quadruple_capacity": 4,
+          "source_correct_string_world_count": 1,
+          "source_target_world_ids": [
+            "ACL27-V-033"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 2,
+          "max_exact_correct_strings_preservable": 2,
+          "preserved_world_ids": [
+            "ACL27-V-028",
+            "ACL27-V-045"
+          ],
+          "signature": [
+            2,
+            3,
+            3,
+            4,
+            4,
+            5,
+            4,
+            5,
+            4,
+            5,
+            4,
+            5,
+            2,
+            3,
+            3,
+            4
+          ],
+          "signature_phrase_count": 96,
+          "signature_quadruple_capacity": 24,
+          "source_correct_string_world_count": 2,
+          "source_target_world_ids": [
+            "ACL27-V-028",
+            "ACL27-V-045"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 1,
+          "max_exact_correct_strings_preservable": 1,
+          "preserved_world_ids": [
+            "ACL27-V-005"
+          ],
+          "signature": [
+            2,
+            3,
+            3,
+            4,
+            4,
+            5,
+            4,
+            5,
+            5,
+            6,
+            5,
+            6,
+            2,
+            3,
+            3,
+            4
+          ],
+          "signature_phrase_count": 47,
+          "signature_quadruple_capacity": 11,
+          "source_correct_string_world_count": 1,
+          "source_target_world_ids": [
+            "ACL27-V-005"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 1,
+          "max_exact_correct_strings_preservable": 1,
+          "preserved_world_ids": [
+            "ACL27-V-012"
+          ],
+          "signature": [
+            2,
+            3,
+            3,
+            4,
+            4,
+            5,
+            4,
+            5,
+            6,
+            7,
+            6,
+            7,
+            2,
+            3,
+            3,
+            4
+          ],
+          "signature_phrase_count": 21,
+          "signature_quadruple_capacity": 5,
+          "source_correct_string_world_count": 1,
+          "source_target_world_ids": [
+            "ACL27-V-012"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 1,
+          "max_exact_correct_strings_preservable": 1,
+          "preserved_world_ids": [
+            "ACL27-V-038"
+          ],
+          "signature": [
+            3,
+            4,
+            3,
+            4,
+            3,
+            4,
+            3,
+            4,
+            3,
+            4,
+            3,
+            4,
+            3,
+            4,
+            3,
+            4
+          ],
+          "signature_phrase_count": 39,
+          "signature_quadruple_capacity": 9,
+          "source_correct_string_world_count": 1,
+          "source_target_world_ids": [
+            "ACL27-V-038"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 2,
+          "max_exact_correct_strings_preservable": 2,
+          "preserved_world_ids": [
+            "ACL27-V-004",
+            "ACL27-V-032"
+          ],
+          "signature": [
+            3,
+            4,
+            3,
+            4,
+            3,
+            4,
+            3,
+            4,
+            4,
+            5,
+            4,
+            5,
+            3,
+            4,
+            3,
+            4
+          ],
+          "signature_phrase_count": 49,
+          "signature_quadruple_capacity": 12,
+          "source_correct_string_world_count": 2,
+          "source_target_world_ids": [
+            "ACL27-V-004",
+            "ACL27-V-032"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 3,
+          "max_exact_correct_strings_preservable": 3,
+          "preserved_world_ids": [
+            "ACL27-V-007",
+            "ACL27-V-014",
+            "ACL27-V-021"
+          ],
+          "signature": [
+            3,
+            4,
+            3,
+            4,
+            4,
+            5,
+            4,
+            5,
+            4,
+            5,
+            4,
+            5,
+            3,
+            4,
+            3,
+            4
+          ],
+          "signature_phrase_count": 41,
+          "signature_quadruple_capacity": 10,
+          "source_correct_string_world_count": 3,
+          "source_target_world_ids": [
+            "ACL27-V-007",
+            "ACL27-V-014",
+            "ACL27-V-021"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 1,
+          "max_exact_correct_strings_preservable": 1,
+          "preserved_world_ids": [
+            "ACL27-V-018"
+          ],
+          "signature": [
+            3,
+            4,
+            4,
+            5,
+            3,
+            4,
+            3,
+            4,
+            4,
+            5,
+            4,
+            5,
+            3,
+            4,
+            4,
+            5
+          ],
+          "signature_phrase_count": 40,
+          "signature_quadruple_capacity": 10,
+          "source_correct_string_world_count": 1,
+          "source_target_world_ids": [
+            "ACL27-V-018"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 1,
+          "max_exact_correct_strings_preservable": 1,
+          "preserved_world_ids": [
+            "ACL27-V-056"
+          ],
+          "signature": [
+            3,
+            4,
+            4,
+            5,
+            4,
+            5,
+            4,
+            5,
+            4,
+            5,
+            4,
+            5,
+            3,
+            4,
+            4,
+            5
+          ],
+          "signature_phrase_count": 43,
+          "signature_quadruple_capacity": 10,
+          "source_correct_string_world_count": 1,
+          "source_target_world_ids": [
+            "ACL27-V-056"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 2,
+          "max_exact_correct_strings_preservable": 2,
+          "preserved_world_ids": [
+            "ACL27-V-039",
+            "ACL27-V-057"
+          ],
+          "signature": [
+            3,
+            4,
+            4,
+            5,
+            4,
+            5,
+            4,
+            5,
+            5,
+            6,
+            5,
+            6,
+            3,
+            4,
+            4,
+            5
+          ],
+          "signature_phrase_count": 69,
+          "signature_quadruple_capacity": 17,
+          "source_correct_string_world_count": 2,
+          "source_target_world_ids": [
+            "ACL27-V-039",
+            "ACL27-V-057"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 0,
+          "max_exact_correct_strings_preservable": 0,
+          "preserved_world_ids": [],
+          "signature": [
+            3,
+            4,
+            4,
+            5,
+            4,
+            5,
+            4,
+            5,
+            7,
+            8,
+            7,
+            8,
+            3,
+            4,
+            4,
+            5
+          ],
+          "signature_phrase_count": 3,
+          "signature_quadruple_capacity": 0,
+          "source_correct_string_world_count": 1,
+          "source_target_world_ids": [
+            "ACL27-V-044"
+          ],
+          "unavoidable_changed_world_ids": [
+            "ACL27-V-044"
+          ],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 1,
+          "max_exact_correct_strings_preservable": 1,
+          "preserved_world_ids": [
+            "ACL27-V-043"
+          ],
+          "signature": [
+            3,
+            4,
+            4,
+            5,
+            5,
+            6,
+            5,
+            6,
+            6,
+            7,
+            6,
+            7,
+            3,
+            4,
+            4,
+            5
+          ],
+          "signature_phrase_count": 6,
+          "signature_quadruple_capacity": 1,
+          "source_correct_string_world_count": 1,
+          "source_target_world_ids": [
+            "ACL27-V-043"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 1,
+          "max_exact_correct_strings_preservable": 1,
+          "preserved_world_ids": [
+            "ACL27-V-031"
+          ],
+          "signature": [
+            3,
+            4,
+            4,
+            5,
+            6,
+            7,
+            6,
+            7,
+            5,
+            6,
+            5,
+            6,
+            3,
+            4,
+            4,
+            5
+          ],
+          "signature_phrase_count": 14,
+          "signature_quadruple_capacity": 3,
+          "source_correct_string_world_count": 1,
+          "source_target_world_ids": [
+            "ACL27-V-031"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        },
+        {
+          "achieved_exact_correct_strings_preserved": 1,
+          "max_exact_correct_strings_preservable": 1,
+          "preserved_world_ids": [
+            "ACL27-V-011"
+          ],
+          "signature": [
+            4,
+            5,
+            4,
+            5,
+            4,
+            5,
+            4,
+            5,
+            5,
+            6,
+            5,
+            6,
+            4,
+            5,
+            4,
+            5
+          ],
+          "signature_phrase_count": 6,
+          "signature_quadruple_capacity": 1,
+          "source_correct_string_world_count": 1,
+          "source_target_world_ids": [
+            "ACL27-V-011"
+          ],
+          "unavoidable_changed_world_ids": [],
+          "upper_bound_achieved": true
+        }
+      ],
+      "source_worlds": 60,
+      "split": "validation",
+      "unavoidable_exact_correct_string_changes": 1,
+      "unavoidable_worlds": [
+        {
+          "max_exact_correct_strings_preservable_in_signature": 0,
+          "reason": "distinct globally unique four-candidate groups require four phrases per world, so this signature cell can preserve at most floor(signature_phrase_count/4) source correct strings",
+          "signature": [
+            3,
+            4,
+            4,
+            5,
+            4,
+            5,
+            4,
+            5,
+            7,
+            8,
+            7,
+            8,
+            3,
+            4,
+            4,
+            5
+          ],
+          "signature_phrase_count": 3,
+          "signature_quadruple_capacity": 0,
+          "source_correct_candidate_string": "bamboo credenza",
+          "source_correct_string_world_count_in_signature": 1,
+          "world_id": "ACL27-V-044"
+        }
+      ],
+      "unused_compatible_quadruples": 315,
+      "upper_bound_achieved": true
+    }
+  },
+  "claim_eligible": false,
+  "design": {
+    "candidate_identity_fixed_within_world": true,
+    "candidate_roles": [
+      "queried_belief",
+      "reality",
+      "other_agent",
+      "object_distractor"
+    ],
+    "correct_candidate_role": "queried_belief",
+    "fractional_factorial": {
+      "base_columns": [
+        "A",
+        "B",
+        "C"
+      ],
+      "column_assignment": {
+        "assertion_status": "C",
+        "description_order": "D",
+        "evidence_realization": "E",
+        "provenance_realization": "A",
+        "query_relevance": "B",
+        "task_description": "F"
+      },
+      "factor_levels": {
+        "assertion_status": [
+          "direct",
+          "reportative"
+        ],
+        "description_order": [
+          "target_first",
+          "rival_first"
+        ],
+        "evidence_realization": [
+          "explicit_nonaccess",
+          "implicit_event_hiding"
+        ],
+        "provenance_realization": [
+          "source_bearing",
+          "matched_generic"
+        ],
+        "query_relevance": [
+          "query_relevant",
+          "query_irrelevant"
+        ],
+        "task_description": [
+          "source_complete",
+          "minimal"
+        ]
+      },
+      "generators": {
+        "D": "A*B",
+        "E": "A*C",
+        "F": "B*C"
+      },
+      "interaction_claims_authorized": false,
+      "main_effect_balance": "4/4 within every world",
+      "pairwise_orthogonality": "each 2x2 level combination occurs twice within every world",
+      "runs": [
+        {
+          "base_bits": [
+            0,
+            0,
+            0
+          ],
+          "factors": {
+            "assertion_status": "direct",
+            "description_order": "target_first",
+            "evidence_realization": "explicit_nonaccess",
+            "provenance_realization": "source_bearing",
+            "query_relevance": "query_relevant",
+            "task_description": "source_complete"
+          },
+          "run": 1
+        },
+        {
+          "base_bits": [
+            0,
+            0,
+            1
+          ],
+          "factors": {
+            "assertion_status": "reportative",
+            "description_order": "target_first",
+            "evidence_realization": "implicit_event_hiding",
+            "provenance_realization": "source_bearing",
+            "query_relevance": "query_relevant",
+            "task_description": "minimal"
+          },
+          "run": 2
+        },
+        {
+          "base_bits": [
+            0,
+            1,
+            0
+          ],
+          "factors": {
+            "assertion_status": "direct",
+            "description_order": "rival_first",
+            "evidence_realization": "explicit_nonaccess",
+            "provenance_realization": "source_bearing",
+            "query_relevance": "query_irrelevant",
+            "task_description": "minimal"
+          },
+          "run": 3
+        },
+        {
+          "base_bits": [
+            0,
+            1,
+            1
+          ],
+          "factors": {
+            "assertion_status": "reportative",
+            "description_order": "rival_first",
+            "evidence_realization": "implicit_event_hiding",
+            "provenance_realization": "source_bearing",
+            "query_relevance": "query_irrelevant",
+            "task_description": "source_complete"
+          },
+          "run": 4
+        },
+        {
+          "base_bits": [
+            1,
+            0,
+            0
+          ],
+          "factors": {
+            "assertion_status": "direct",
+            "description_order": "rival_first",
+            "evidence_realization": "implicit_event_hiding",
+            "provenance_realization": "matched_generic",
+            "query_relevance": "query_relevant",
+            "task_description": "source_complete"
+          },
+          "run": 5
+        },
+        {
+          "base_bits": [
+            1,
+            0,
+            1
+          ],
+          "factors": {
+            "assertion_status": "reportative",
+            "description_order": "rival_first",
+            "evidence_realization": "explicit_nonaccess",
+            "provenance_realization": "matched_generic",
+            "query_relevance": "query_relevant",
+            "task_description": "minimal"
+          },
+          "run": 6
+        },
+        {
+          "base_bits": [
+            1,
+            1,
+            0
+          ],
+          "factors": {
+            "assertion_status": "direct",
+            "description_order": "target_first",
+            "evidence_realization": "implicit_event_hiding",
+            "provenance_realization": "matched_generic",
+            "query_relevance": "query_irrelevant",
+            "task_description": "minimal"
+          },
+          "run": 7
+        },
+        {
+          "base_bits": [
+            1,
+            1,
+            1
+          ],
+          "factors": {
+            "assertion_status": "reportative",
+            "description_order": "target_first",
+            "evidence_realization": "explicit_nonaccess",
+            "provenance_realization": "matched_generic",
+            "query_relevance": "query_irrelevant",
+            "task_description": "source_complete"
+          },
+          "run": 8
+        }
+      ],
+      "runs_per_world": 8
+    },
+    "topologies": [
+      "reality_only",
+      "other_agent",
+      "object",
+      "other_agent_plus_object"
+    ]
+  },
+  "external_preregistration": false,
+  "inference_only_future_use": true,
+  "model_execution_performed": false,
+  "model_weights_loaded": false,
+  "outputs": {
+    "candidate_phrase_banks.json": {
+      "sha256": "2c58732a514405eac54b71452828966dac45463b0ca6eb316b128206f2c0a5c4"
+    },
+    "dual_interface_balanced_corpus.jsonl": {
+      "rows": 2880,
+      "sha256": "b8c5863eeb0c663a99b298064905504cf0ec4b1e2ef97c49b20578d2369890e2"
+    },
+    "notes.txt": {
+      "sha256": "34cbd851b06e8f667084bd63110efae86ee83f98af636f5c733ece3a4d18f77f"
+    },
+    "world_split_manifest.jsonl": {
+      "rows": 360,
+      "sha256": "b197747dc0e3588efd888972872d564f25bf9e7a9a2a82ae4c830a2cb29c4be8"
+    }
+  },
+  "parameter_updates_performed": false,
+  "schema_version": "acl2027_dual_interface_balanced_corpus_v1",
+  "scoring_authorized": false,
+  "seed": 20261120,
+  "selection_uses_model_outputs": false,
+  "source_contracts": {
+    "base_corpus_builder_script": {
+      "path": "scripts/build_acl2027_fresh_controlled_corpus.py",
+      "sha256": "0f05606304951684562a7e82f017e1b0b47353155a66654d5cb17aa9123a7f7c"
+    },
+    "builder_script": {
+      "path": "scripts/build_acl2027_dual_interface_balanced_corpus.py",
+      "sha256": "aaa610e2ec89c42a6cffb1698f658db6e1c12026b25b75feaccb88f72e1ec79e"
+    },
+    "dual_interface_feasibility_audit": {
+      "path": "results/acl2027/dual_interface_candidate_bank_feasibility_20261120/feasibility_audit.json",
+      "sha256": "a5bb47bcff0666b8c3374d978c3b1122fe48a09321d4e3548fc53977c6209426"
+    },
+    "feasibility_auditor_script": {
+      "path": "scripts/audit_acl2027_dual_interface_candidate_banks.py",
+      "sha256": "72f6d6a5caa5391e16848490e0e086bb6021fa381c437a8e16063686774284ae"
+    },
+    "frozen_model_panel": {
+      "path": "results/coling2027/candidate_set_program_20261008/frozen_model_panel.json",
+      "sha256": "72ab3437c237254c30617bcc6037ec6aceffc15c13afd5e2436e8c1ea69513c5"
+    },
+    "gate_c_power_plan": {
+      "path": "results/acl2027/gate_c_power_draft_20261120/power_plan.json",
+      "sha256": "b5e23b7a397d91c7fa3c6b500c11e497c0843dc81e5d5e2bce2f720d30872f1f"
+    },
+    "source_candidate_phrase_banks": {
+      "path": "runs/acl2027_fresh_controlled_corpus_draft_20261120/candidate_phrase_banks.json",
+      "sha256": "ecc45f2b0966d16c575b00d58fcee87b13dc1a66b0562ff50db1b42bb8d13b80"
+    },
+    "source_fresh_controlled_corpus": {
+      "path": "runs/acl2027_fresh_controlled_corpus_draft_20261120/fresh_controlled_corpus.jsonl",
+      "rows": 2880,
+      "sha256": "8a0af2e6c154184b3ffe5b9e352c07535f9ae296aaf08304bddaa1139156e80b"
+    },
+    "source_manifest_decision": {
+      "path": "runs/acl2027_fresh_controlled_corpus_draft_20261120/manifest_decision.json",
+      "sha256": "b3866d1ea0e1e4d0eb4aab1d2b310d640bc955dc909809bdc21f3e17dbb48b48"
+    },
+    "source_notes": {
+      "path": "runs/acl2027_fresh_controlled_corpus_draft_20261120/notes.txt",
+      "sha256": "63ac607955de8e26f0de6b1d22d74bf6aba04b2157c20ea4f80b6f88c5afad54"
+    },
+    "source_world_split_manifest": {
+      "path": "runs/acl2027_fresh_controlled_corpus_draft_20261120/world_split_manifest.jsonl",
+      "rows": 360,
+      "sha256": "f8a78d2d64e55ec03011d1b84715f8d636113114983e58b77fa6cd48a78ccf9d"
+    }
+  },
+  "source_design_preservation": {
+    "actor_and_object_identities_preserved": true,
+    "candidate_lexical_strings_regrouped": true,
+    "correct_candidate_role": "queried_belief",
+    "correct_candidate_role_preserved": true,
+    "exact_correct_string_preservation_upper_bound": 354,
+    "exact_correct_string_preservation_upper_bound_achieved": true,
+    "exact_correct_string_preserved_rate": 0.9833333333333333,
+    "exact_correct_string_preserved_worlds": 354,
+    "final_queries_preserved": true,
+    "fractional_factorial_and_factors_preserved": true,
+    "semantic_answer_preserved_rate": 1.0,
+    "semantic_answer_preserved_worlds": 360,
+    "split_membership_preserved": true,
+    "split_sizes_preserved": {
+      "discovery": 120,
+      "locked_test": 180,
+      "validation": 60
+    },
+    "template_families_preserved": true,
+    "topologies_preserved": true,
+    "unavoidable_exact_correct_string_changes": {
+      "discovery": 0,
+      "locked_test": 5,
+      "validation": 1
+    },
+    "world_ids_preserved": true,
+    "worlds_with_changed_correct_candidate_string": {
+      "discovery": 0,
+      "locked_test": 5,
+      "validation": 1
+    }
+  },
+  "split_contract": {
+    "candidate_component_vocabulary_disjoint": true,
+    "candidate_phrase_disjoint": true,
+    "independent_unit": "world",
+    "lexicon_bank_disjoint": true,
+    "locked_test_used_for_selection": false,
+    "sizes": {
+      "discovery": 120,
+      "locked_test": 180,
+      "validation": 60
+    },
+    "split_sets": {
+      "discovery": {
+        "lexicon_bank_ids": [
+          "discovery_dual_interface_candidate_phrase_bank_v1"
+        ],
+        "template_families": [
+          "discovery_case_file_sections",
+          "discovery_chronological_paragraph",
+          "discovery_numbered_event_list",
+          "discovery_observer_log"
+        ],
+        "world_ids": [
+          "ACL27-D-001",
+          "ACL27-D-002",
+          "ACL27-D-003",
+          "ACL27-D-004",
+          "ACL27-D-005",
+          "ACL27-D-006",
+          "ACL27-D-007",
+          "ACL27-D-008",
+          "ACL27-D-009",
+          "ACL27-D-010",
+          "ACL27-D-011",
+          "ACL27-D-012",
+          "ACL27-D-013",
+          "ACL27-D-014",
+          "ACL27-D-015",
+          "ACL27-D-016",
+          "ACL27-D-017",
+          "ACL27-D-018",
+          "ACL27-D-019",
+          "ACL27-D-020",
+          "ACL27-D-021",
+          "ACL27-D-022",
+          "ACL27-D-023",
+          "ACL27-D-024",
+          "ACL27-D-025",
+          "ACL27-D-026",
+          "ACL27-D-027",
+          "ACL27-D-028",
+          "ACL27-D-029",
+          "ACL27-D-030",
+          "ACL27-D-031",
+          "ACL27-D-032",
+          "ACL27-D-033",
+          "ACL27-D-034",
+          "ACL27-D-035",
+          "ACL27-D-036",
+          "ACL27-D-037",
+          "ACL27-D-038",
+          "ACL27-D-039",
+          "ACL27-D-040",
+          "ACL27-D-041",
+          "ACL27-D-042",
+          "ACL27-D-043",
+          "ACL27-D-044",
+          "ACL27-D-045",
+          "ACL27-D-046",
+          "ACL27-D-047",
+          "ACL27-D-048",
+          "ACL27-D-049",
+          "ACL27-D-050",
+          "ACL27-D-051",
+          "ACL27-D-052",
+          "ACL27-D-053",
+          "ACL27-D-054",
+          "ACL27-D-055",
+          "ACL27-D-056",
+          "ACL27-D-057",
+          "ACL27-D-058",
+          "ACL27-D-059",
+          "ACL27-D-060",
+          "ACL27-D-061",
+          "ACL27-D-062",
+          "ACL27-D-063",
+          "ACL27-D-064",
+          "ACL27-D-065",
+          "ACL27-D-066",
+          "ACL27-D-067",
+          "ACL27-D-068",
+          "ACL27-D-069",
+          "ACL27-D-070",
+          "ACL27-D-071",
+          "ACL27-D-072",
+          "ACL27-D-073",
+          "ACL27-D-074",
+          "ACL27-D-075",
+          "ACL27-D-076",
+          "ACL27-D-077",
+          "ACL27-D-078",
+          "ACL27-D-079",
+          "ACL27-D-080",
+          "ACL27-D-081",
+          "ACL27-D-082",
+          "ACL27-D-083",
+          "ACL27-D-084",
+          "ACL27-D-085",
+          "ACL27-D-086",
+          "ACL27-D-087",
+          "ACL27-D-088",
+          "ACL27-D-089",
+          "ACL27-D-090",
+          "ACL27-D-091",
+          "ACL27-D-092",
+          "ACL27-D-093",
+          "ACL27-D-094",
+          "ACL27-D-095",
+          "ACL27-D-096",
+          "ACL27-D-097",
+          "ACL27-D-098",
+          "ACL27-D-099",
+          "ACL27-D-100",
+          "ACL27-D-101",
+          "ACL27-D-102",
+          "ACL27-D-103",
+          "ACL27-D-104",
+          "ACL27-D-105",
+          "ACL27-D-106",
+          "ACL27-D-107",
+          "ACL27-D-108",
+          "ACL27-D-109",
+          "ACL27-D-110",
+          "ACL27-D-111",
+          "ACL27-D-112",
+          "ACL27-D-113",
+          "ACL27-D-114",
+          "ACL27-D-115",
+          "ACL27-D-116",
+          "ACL27-D-117",
+          "ACL27-D-118",
+          "ACL27-D-119",
+          "ACL27-D-120"
+        ]
+      },
+      "locked_test": {
+        "lexicon_bank_ids": [
+          "locked_test_dual_interface_candidate_phrase_bank_v1"
+        ],
+        "template_families": [
+          "locked_cue_sheet",
+          "locked_field_notebook",
+          "locked_relocation_card",
+          "locked_shift_note"
+        ],
+        "world_ids": [
+          "ACL27-T-001",
+          "ACL27-T-002",
+          "ACL27-T-003",
+          "ACL27-T-004",
+          "ACL27-T-005",
+          "ACL27-T-006",
+          "ACL27-T-007",
+          "ACL27-T-008",
+          "ACL27-T-009",
+          "ACL27-T-010",
+          "ACL27-T-011",
+          "ACL27-T-012",
+          "ACL27-T-013",
+          "ACL27-T-014",
+          "ACL27-T-015",
+          "ACL27-T-016",
+          "ACL27-T-017",
+          "ACL27-T-018",
+          "ACL27-T-019",
+          "ACL27-T-020",
+          "ACL27-T-021",
+          "ACL27-T-022",
+          "ACL27-T-023",
+          "ACL27-T-024",
+          "ACL27-T-025",
+          "ACL27-T-026",
+          "ACL27-T-027",
+          "ACL27-T-028",
+          "ACL27-T-029",
+          "ACL27-T-030",
+          "ACL27-T-031",
+          "ACL27-T-032",
+          "ACL27-T-033",
+          "ACL27-T-034",
+          "ACL27-T-035",
+          "ACL27-T-036",
+          "ACL27-T-037",
+          "ACL27-T-038",
+          "ACL27-T-039",
+          "ACL27-T-040",
+          "ACL27-T-041",
+          "ACL27-T-042",
+          "ACL27-T-043",
+          "ACL27-T-044",
+          "ACL27-T-045",
+          "ACL27-T-046",
+          "ACL27-T-047",
+          "ACL27-T-048",
+          "ACL27-T-049",
+          "ACL27-T-050",
+          "ACL27-T-051",
+          "ACL27-T-052",
+          "ACL27-T-053",
+          "ACL27-T-054",
+          "ACL27-T-055",
+          "ACL27-T-056",
+          "ACL27-T-057",
+          "ACL27-T-058",
+          "ACL27-T-059",
+          "ACL27-T-060",
+          "ACL27-T-061",
+          "ACL27-T-062",
+          "ACL27-T-063",
+          "ACL27-T-064",
+          "ACL27-T-065",
+          "ACL27-T-066",
+          "ACL27-T-067",
+          "ACL27-T-068",
+          "ACL27-T-069",
+          "ACL27-T-070",
+          "ACL27-T-071",
+          "ACL27-T-072",
+          "ACL27-T-073",
+          "ACL27-T-074",
+          "ACL27-T-075",
+          "ACL27-T-076",
+          "ACL27-T-077",
+          "ACL27-T-078",
+          "ACL27-T-079",
+          "ACL27-T-080",
+          "ACL27-T-081",
+          "ACL27-T-082",
+          "ACL27-T-083",
+          "ACL27-T-084",
+          "ACL27-T-085",
+          "ACL27-T-086",
+          "ACL27-T-087",
+          "ACL27-T-088",
+          "ACL27-T-089",
+          "ACL27-T-090",
+          "ACL27-T-091",
+          "ACL27-T-092",
+          "ACL27-T-093",
+          "ACL27-T-094",
+          "ACL27-T-095",
+          "ACL27-T-096",
+          "ACL27-T-097",
+          "ACL27-T-098",
+          "ACL27-T-099",
+          "ACL27-T-100",
+          "ACL27-T-101",
+          "ACL27-T-102",
+          "ACL27-T-103",
+          "ACL27-T-104",
+          "ACL27-T-105",
+          "ACL27-T-106",
+          "ACL27-T-107",
+          "ACL27-T-108",
+          "ACL27-T-109",
+          "ACL27-T-110",
+          "ACL27-T-111",
+          "ACL27-T-112",
+          "ACL27-T-113",
+          "ACL27-T-114",
+          "ACL27-T-115",
+          "ACL27-T-116",
+          "ACL27-T-117",
+          "ACL27-T-118",
+          "ACL27-T-119",
+          "ACL27-T-120",
+          "ACL27-T-121",
+          "ACL27-T-122",
+          "ACL27-T-123",
+          "ACL27-T-124",
+          "ACL27-T-125",
+          "ACL27-T-126",
+          "ACL27-T-127",
+          "ACL27-T-128",
+          "ACL27-T-129",
+          "ACL27-T-130",
+          "ACL27-T-131",
+          "ACL27-T-132",
+          "ACL27-T-133",
+          "ACL27-T-134",
+          "ACL27-T-135",
+          "ACL27-T-136",
+          "ACL27-T-137",
+          "ACL27-T-138",
+          "ACL27-T-139",
+          "ACL27-T-140",
+          "ACL27-T-141",
+          "ACL27-T-142",
+          "ACL27-T-143",
+          "ACL27-T-144",
+          "ACL27-T-145",
+          "ACL27-T-146",
+          "ACL27-T-147",
+          "ACL27-T-148",
+          "ACL27-T-149",
+          "ACL27-T-150",
+          "ACL27-T-151",
+          "ACL27-T-152",
+          "ACL27-T-153",
+          "ACL27-T-154",
+          "ACL27-T-155",
+          "ACL27-T-156",
+          "ACL27-T-157",
+          "ACL27-T-158",
+          "ACL27-T-159",
+          "ACL27-T-160",
+          "ACL27-T-161",
+          "ACL27-T-162",
+          "ACL27-T-163",
+          "ACL27-T-164",
+          "ACL27-T-165",
+          "ACL27-T-166",
+          "ACL27-T-167",
+          "ACL27-T-168",
+          "ACL27-T-169",
+          "ACL27-T-170",
+          "ACL27-T-171",
+          "ACL27-T-172",
+          "ACL27-T-173",
+          "ACL27-T-174",
+          "ACL27-T-175",
+          "ACL27-T-176",
+          "ACL27-T-177",
+          "ACL27-T-178",
+          "ACL27-T-179",
+          "ACL27-T-180"
+        ]
+      },
+      "validation": {
+        "lexicon_bank_ids": [
+          "validation_dual_interface_candidate_phrase_bank_v1"
+        ],
+        "template_families": [
+          "validation_catalogue_record",
+          "validation_diary_entries",
+          "validation_dispatch_summary",
+          "validation_incident_report"
+        ],
+        "world_ids": [
+          "ACL27-V-001",
+          "ACL27-V-002",
+          "ACL27-V-003",
+          "ACL27-V-004",
+          "ACL27-V-005",
+          "ACL27-V-006",
+          "ACL27-V-007",
+          "ACL27-V-008",
+          "ACL27-V-009",
+          "ACL27-V-010",
+          "ACL27-V-011",
+          "ACL27-V-012",
+          "ACL27-V-013",
+          "ACL27-V-014",
+          "ACL27-V-015",
+          "ACL27-V-016",
+          "ACL27-V-017",
+          "ACL27-V-018",
+          "ACL27-V-019",
+          "ACL27-V-020",
+          "ACL27-V-021",
+          "ACL27-V-022",
+          "ACL27-V-023",
+          "ACL27-V-024",
+          "ACL27-V-025",
+          "ACL27-V-026",
+          "ACL27-V-027",
+          "ACL27-V-028",
+          "ACL27-V-029",
+          "ACL27-V-030",
+          "ACL27-V-031",
+          "ACL27-V-032",
+          "ACL27-V-033",
+          "ACL27-V-034",
+          "ACL27-V-035",
+          "ACL27-V-036",
+          "ACL27-V-037",
+          "ACL27-V-038",
+          "ACL27-V-039",
+          "ACL27-V-040",
+          "ACL27-V-041",
+          "ACL27-V-042",
+          "ACL27-V-043",
+          "ACL27-V-044",
+          "ACL27-V-045",
+          "ACL27-V-046",
+          "ACL27-V-047",
+          "ACL27-V-048",
+          "ACL27-V-049",
+          "ACL27-V-050",
+          "ACL27-V-051",
+          "ACL27-V-052",
+          "ACL27-V-053",
+          "ACL27-V-054",
+          "ACL27-V-055",
+          "ACL27-V-056",
+          "ACL27-V-057",
+          "ACL27-V-058",
+          "ACL27-V-059",
+          "ACL27-V-060"
+        ]
+      }
+    },
+    "template_family_disjoint": true,
+    "total_worlds": 360,
+    "world_disjoint": true
+  },
+  "tokenization_contract": {
+    "all_four_candidates_equal_in_every_signature_dimension": true,
+    "candidate_suffix_must_be_nonempty": true,
+    "every_actual_row_recomputed": true,
+    "interfaces": [
+      "raw_causal",
+      "official_chat_template"
+    ],
+    "model_weights_loaded": false,
+    "official_chat_template_required": true,
+    "prompt_must_be_exact_joint_prefix": true,
+    "signature_dimension_count": 16,
+    "signature_dimensions": [
+      "llama32_3b_instruct__raw_causal__no_terminator",
+      "llama32_3b_instruct__raw_causal__newline_terminator",
+      "llama32_3b_instruct__official_chat_template__no_terminator",
+      "llama32_3b_instruct__official_chat_template__newline_terminator",
+      "mistral7b_instruct_v03__raw_causal__no_terminator",
+      "mistral7b_instruct_v03__raw_causal__newline_terminator",
+      "mistral7b_instruct_v03__official_chat_template__no_terminator",
+      "mistral7b_instruct_v03__official_chat_template__newline_terminator",
+      "phi35_mini_instruct__raw_causal__no_terminator",
+      "phi35_mini_instruct__raw_causal__newline_terminator",
+      "phi35_mini_instruct__official_chat_template__no_terminator",
+      "phi35_mini_instruct__official_chat_template__newline_terminator",
+      "qwen25_7b_instruct__raw_causal__no_terminator",
+      "qwen25_7b_instruct__raw_causal__newline_terminator",
+      "qwen25_7b_instruct__official_chat_template__no_terminator",
+      "qwen25_7b_instruct__official_chat_template__newline_terminator"
+    ],
+    "terminations": [
+      "no_terminator",
+      "newline_terminator"
+    ],
+    "tokenizer_analysis_ids": [
+      "llama32_3b_instruct",
+      "mistral7b_instruct_v03",
+      "phi35_mini_instruct",
+      "qwen25_7b_instruct"
+    ]
+  },
+  "training_performed": false
+}

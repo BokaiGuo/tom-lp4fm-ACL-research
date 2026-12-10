@@ -1,0 +1,115 @@
+{
+  "analysis_boundary": "This simulation plans sample size only. The final analysis must use the frozen world-cluster bootstrap/randomization contract and may not replace genuine fresh-world scoring, Gate-B component freeze, or external timestamping.",
+  "artifact_status": "locally_frozen_design_draft_not_preregistered",
+  "artifact_type": "acl2027_gate_c_prospective_power_draft",
+  "claim_eligible": false,
+  "evidence_class": "design_draft_no_execution",
+  "independent_unit": "world",
+  "inference_only": true,
+  "planning_assumptions": {
+    "correct_design_alternative_mean": 0.0,
+    "correct_noninferiority_margin": 0.05,
+    "correct_world_difference_probabilities": [
+      0.1,
+      0.8,
+      0.1
+    ],
+    "correct_world_difference_support": [
+      -0.5,
+      0.0,
+      0.5
+    ],
+    "exact_transfer_design_alternative_mean": 0.15,
+    "exact_transfer_design_alternative_sd": 0.42130748865881795,
+    "exact_transfer_minimally_important_effect": 0.05,
+    "exact_transfer_world_difference_probabilities": [
+      0.025,
+      0.1,
+      0.5,
+      0.3,
+      0.075
+    ],
+    "exact_transfer_world_difference_support": [
+      -1.0,
+      -0.5,
+      0.0,
+      0.5,
+      1.0
+    ],
+    "rationale": "The 0.05 minimum and 0.15 design alternative are distinct. The alternative is slightly below the nine-world descriptive lift (0.1667), while its high-variance discrete distribution prevents treating that small smoke estimate as known truth."
+  },
+  "primary_success_rule": {
+    "correct_decision_noninferiority": "one-sided 95% lower confidence bound for matched-minus-control correct-decision agreement exceeds -0.05",
+    "exact_error_lift": "one-sided 95% lower confidence bound for matched-minus-mismatched exact-transfer lift exceeds 0.05",
+    "joint_requirement": true
+  },
+  "scoring_authorized": false,
+  "selected_split_sizes": {
+    "discovery_worlds": 120,
+    "locked_test_worlds": 180,
+    "required_disjointness": [
+      "world",
+      "template_family",
+      "lexicon_bank"
+    ],
+    "total_worlds": 360,
+    "validation_worlds": 60
+  },
+  "simulation": {
+    "candidate_results": [
+      {
+        "correct_noninferiority_power": 0.6488,
+        "exact_transfer_power": 0.68835,
+        "joint_power": 0.4496,
+        "locked_test_worlds": 80
+      },
+      {
+        "correct_noninferiority_power": 0.7251,
+        "exact_transfer_power": 0.7625,
+        "joint_power": 0.5537,
+        "locked_test_worlds": 100
+      },
+      {
+        "correct_noninferiority_power": 0.7839,
+        "exact_transfer_power": 0.82835,
+        "joint_power": 0.64975,
+        "locked_test_worlds": 120
+      },
+      {
+        "correct_noninferiority_power": 0.84065,
+        "exact_transfer_power": 0.873,
+        "joint_power": 0.7336,
+        "locked_test_worlds": 140
+      },
+      {
+        "correct_noninferiority_power": 0.8788,
+        "exact_transfer_power": 0.911,
+        "joint_power": 0.7994,
+        "locked_test_worlds": 160
+      },
+      {
+        "correct_noninferiority_power": 0.9107,
+        "exact_transfer_power": 0.9386,
+        "joint_power": 0.85495,
+        "locked_test_worlds": 180
+      },
+      {
+        "correct_noninferiority_power": 0.92895,
+        "exact_transfer_power": 0.9519,
+        "joint_power": 0.88395,
+        "locked_test_worlds": 200
+      }
+    ],
+    "one_sided_confidence": 0.95,
+    "seed": 20261120,
+    "simulations_per_candidate": 20000,
+    "target_joint_power": 0.8
+  },
+  "target_model_parameter_updates": {
+    "continued_pretraining": false,
+    "fine_tuning": false,
+    "lora": false,
+    "pretraining": false,
+    "weight_editing": false
+  }
+}

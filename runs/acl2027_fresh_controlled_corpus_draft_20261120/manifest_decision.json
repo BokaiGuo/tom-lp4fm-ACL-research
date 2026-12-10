@@ -1,0 +1,689 @@
+{
+  "artifact_status": "locally_frozen_design_draft_not_externally_preregistered",
+  "artifact_type": "acl2027_fresh_controlled_corpus_and_split_bundle",
+  "authorization_boundary": "This deterministic local bundle freezes stimuli and membership only. It is not externally timestamped, performs no model inference, does not authorize scoring, and cannot by itself support empirical or held-out-transfer claims.",
+  "build_id": "acl2027_fresh_controlled_corpus_20261120",
+  "claim_eligible": false,
+  "design": {
+    "candidate_identity_fixed_within_world": true,
+    "candidate_roles": [
+      "queried_belief",
+      "reality",
+      "other_agent",
+      "object_distractor"
+    ],
+    "correct_candidate_role": "queried_belief",
+    "fractional_factorial": {
+      "base_columns": [
+        "A",
+        "B",
+        "C"
+      ],
+      "column_assignment": {
+        "assertion_status": "C",
+        "description_order": "D",
+        "evidence_realization": "E",
+        "provenance_realization": "A",
+        "query_relevance": "B",
+        "task_description": "F"
+      },
+      "factor_levels": {
+        "assertion_status": [
+          "direct",
+          "reportative"
+        ],
+        "description_order": [
+          "target_first",
+          "rival_first"
+        ],
+        "evidence_realization": [
+          "explicit_nonaccess",
+          "implicit_event_hiding"
+        ],
+        "provenance_realization": [
+          "source_bearing",
+          "matched_generic"
+        ],
+        "query_relevance": [
+          "query_relevant",
+          "query_irrelevant"
+        ],
+        "task_description": [
+          "source_complete",
+          "minimal"
+        ]
+      },
+      "generators": {
+        "D": "A*B",
+        "E": "A*C",
+        "F": "B*C"
+      },
+      "interaction_claims_authorized": false,
+      "main_effect_balance": "4/4 within every world",
+      "pairwise_orthogonality": "each 2x2 level combination occurs twice within every world",
+      "runs": [
+        {
+          "base_bits": [
+            0,
+            0,
+            0
+          ],
+          "factors": {
+            "assertion_status": "direct",
+            "description_order": "target_first",
+            "evidence_realization": "explicit_nonaccess",
+            "provenance_realization": "source_bearing",
+            "query_relevance": "query_relevant",
+            "task_description": "source_complete"
+          },
+          "run": 1
+        },
+        {
+          "base_bits": [
+            0,
+            0,
+            1
+          ],
+          "factors": {
+            "assertion_status": "reportative",
+            "description_order": "target_first",
+            "evidence_realization": "implicit_event_hiding",
+            "provenance_realization": "source_bearing",
+            "query_relevance": "query_relevant",
+            "task_description": "minimal"
+          },
+          "run": 2
+        },
+        {
+          "base_bits": [
+            0,
+            1,
+            0
+          ],
+          "factors": {
+            "assertion_status": "direct",
+            "description_order": "rival_first",
+            "evidence_realization": "explicit_nonaccess",
+            "provenance_realization": "source_bearing",
+            "query_relevance": "query_irrelevant",
+            "task_description": "minimal"
+          },
+          "run": 3
+        },
+        {
+          "base_bits": [
+            0,
+            1,
+            1
+          ],
+          "factors": {
+            "assertion_status": "reportative",
+            "description_order": "rival_first",
+            "evidence_realization": "implicit_event_hiding",
+            "provenance_realization": "source_bearing",
+            "query_relevance": "query_irrelevant",
+            "task_description": "source_complete"
+          },
+          "run": 4
+        },
+        {
+          "base_bits": [
+            1,
+            0,
+            0
+          ],
+          "factors": {
+            "assertion_status": "direct",
+            "description_order": "rival_first",
+            "evidence_realization": "implicit_event_hiding",
+            "provenance_realization": "matched_generic",
+            "query_relevance": "query_relevant",
+            "task_description": "source_complete"
+          },
+          "run": 5
+        },
+        {
+          "base_bits": [
+            1,
+            0,
+            1
+          ],
+          "factors": {
+            "assertion_status": "reportative",
+            "description_order": "rival_first",
+            "evidence_realization": "explicit_nonaccess",
+            "provenance_realization": "matched_generic",
+            "query_relevance": "query_relevant",
+            "task_description": "minimal"
+          },
+          "run": 6
+        },
+        {
+          "base_bits": [
+            1,
+            1,
+            0
+          ],
+          "factors": {
+            "assertion_status": "direct",
+            "description_order": "target_first",
+            "evidence_realization": "implicit_event_hiding",
+            "provenance_realization": "matched_generic",
+            "query_relevance": "query_irrelevant",
+            "task_description": "minimal"
+          },
+          "run": 7
+        },
+        {
+          "base_bits": [
+            1,
+            1,
+            1
+          ],
+          "factors": {
+            "assertion_status": "reportative",
+            "description_order": "target_first",
+            "evidence_realization": "explicit_nonaccess",
+            "provenance_realization": "matched_generic",
+            "query_relevance": "query_irrelevant",
+            "task_description": "source_complete"
+          },
+          "run": 8
+        }
+      ],
+      "runs_per_world": 8
+    },
+    "topologies": [
+      "reality_only",
+      "other_agent",
+      "object",
+      "other_agent_plus_object"
+    ],
+    "topology_balance": {
+      "discovery": {
+        "object": 30,
+        "other_agent": 30,
+        "other_agent_plus_object": 30,
+        "reality_only": 30
+      },
+      "locked_test": {
+        "object": 45,
+        "other_agent": 45,
+        "other_agent_plus_object": 45,
+        "reality_only": 45
+      },
+      "validation": {
+        "object": 15,
+        "other_agent": 15,
+        "other_agent_plus_object": 15,
+        "reality_only": 15
+      }
+    }
+  },
+  "external_preregistration": false,
+  "inference_only": true,
+  "model_execution_performed": false,
+  "outputs": {
+    "candidate_phrase_banks.json": {
+      "sha256": "ecc45f2b0966d16c575b00d58fcee87b13dc1a66b0562ff50db1b42bb8d13b80"
+    },
+    "fresh_controlled_corpus.jsonl": {
+      "rows": 2880,
+      "sha256": "8a0af2e6c154184b3ffe5b9e352c07535f9ae296aaf08304bddaa1139156e80b"
+    },
+    "notes.txt": {
+      "sha256": "63ac607955de8e26f0de6b1d22d74bf6aba04b2157c20ea4f80b6f88c5afad54"
+    },
+    "world_split_manifest.jsonl": {
+      "rows": 360,
+      "sha256": "f8a78d2d64e55ec03011d1b84715f8d636113114983e58b77fa6cd48a78ccf9d"
+    }
+  },
+  "schema_version": "1.0.0",
+  "scoring_authorized": false,
+  "seed": 20261120,
+  "source_contracts": {
+    "frozen_model_panel": {
+      "path": "results/coling2027/candidate_set_program_20261008/frozen_model_panel.json",
+      "sha256": "72ab3437c237254c30617bcc6037ec6aceffc15c13afd5e2436e8c1ea69513c5"
+    },
+    "gate_c_power_plan": {
+      "path": "results/acl2027/gate_c_power_draft_20261120/power_plan.json",
+      "sha256": "b5e23b7a397d91c7fa3c6b500c11e497c0843dc81e5d5e2bce2f720d30872f1f"
+    }
+  },
+  "split_contract": {
+    "candidate_component_vocabulary_disjoint": true,
+    "candidate_phrase_disjoint": true,
+    "disjoint_on": [
+      "world",
+      "template_family",
+      "lexicon_bank"
+    ],
+    "independent_unit": "world",
+    "lexicon_bank_disjoint": true,
+    "locked_test_used_for_selection": false,
+    "sizes": {
+      "discovery": 120,
+      "locked_test": 180,
+      "validation": 60
+    },
+    "split_sets": {
+      "discovery": {
+        "lexicon_bank_ids": [
+          "discovery_candidate_phrase_bank_v1"
+        ],
+        "template_families": [
+          "discovery_case_file_sections",
+          "discovery_chronological_paragraph",
+          "discovery_numbered_event_list",
+          "discovery_observer_log"
+        ],
+        "world_ids": [
+          "ACL27-D-001",
+          "ACL27-D-002",
+          "ACL27-D-003",
+          "ACL27-D-004",
+          "ACL27-D-005",
+          "ACL27-D-006",
+          "ACL27-D-007",
+          "ACL27-D-008",
+          "ACL27-D-009",
+          "ACL27-D-010",
+          "ACL27-D-011",
+          "ACL27-D-012",
+          "ACL27-D-013",
+          "ACL27-D-014",
+          "ACL27-D-015",
+          "ACL27-D-016",
+          "ACL27-D-017",
+          "ACL27-D-018",
+          "ACL27-D-019",
+          "ACL27-D-020",
+          "ACL27-D-021",
+          "ACL27-D-022",
+          "ACL27-D-023",
+          "ACL27-D-024",
+          "ACL27-D-025",
+          "ACL27-D-026",
+          "ACL27-D-027",
+          "ACL27-D-028",
+          "ACL27-D-029",
+          "ACL27-D-030",
+          "ACL27-D-031",
+          "ACL27-D-032",
+          "ACL27-D-033",
+          "ACL27-D-034",
+          "ACL27-D-035",
+          "ACL27-D-036",
+          "ACL27-D-037",
+          "ACL27-D-038",
+          "ACL27-D-039",
+          "ACL27-D-040",
+          "ACL27-D-041",
+          "ACL27-D-042",
+          "ACL27-D-043",
+          "ACL27-D-044",
+          "ACL27-D-045",
+          "ACL27-D-046",
+          "ACL27-D-047",
+          "ACL27-D-048",
+          "ACL27-D-049",
+          "ACL27-D-050",
+          "ACL27-D-051",
+          "ACL27-D-052",
+          "ACL27-D-053",
+          "ACL27-D-054",
+          "ACL27-D-055",
+          "ACL27-D-056",
+          "ACL27-D-057",
+          "ACL27-D-058",
+          "ACL27-D-059",
+          "ACL27-D-060",
+          "ACL27-D-061",
+          "ACL27-D-062",
+          "ACL27-D-063",
+          "ACL27-D-064",
+          "ACL27-D-065",
+          "ACL27-D-066",
+          "ACL27-D-067",
+          "ACL27-D-068",
+          "ACL27-D-069",
+          "ACL27-D-070",
+          "ACL27-D-071",
+          "ACL27-D-072",
+          "ACL27-D-073",
+          "ACL27-D-074",
+          "ACL27-D-075",
+          "ACL27-D-076",
+          "ACL27-D-077",
+          "ACL27-D-078",
+          "ACL27-D-079",
+          "ACL27-D-080",
+          "ACL27-D-081",
+          "ACL27-D-082",
+          "ACL27-D-083",
+          "ACL27-D-084",
+          "ACL27-D-085",
+          "ACL27-D-086",
+          "ACL27-D-087",
+          "ACL27-D-088",
+          "ACL27-D-089",
+          "ACL27-D-090",
+          "ACL27-D-091",
+          "ACL27-D-092",
+          "ACL27-D-093",
+          "ACL27-D-094",
+          "ACL27-D-095",
+          "ACL27-D-096",
+          "ACL27-D-097",
+          "ACL27-D-098",
+          "ACL27-D-099",
+          "ACL27-D-100",
+          "ACL27-D-101",
+          "ACL27-D-102",
+          "ACL27-D-103",
+          "ACL27-D-104",
+          "ACL27-D-105",
+          "ACL27-D-106",
+          "ACL27-D-107",
+          "ACL27-D-108",
+          "ACL27-D-109",
+          "ACL27-D-110",
+          "ACL27-D-111",
+          "ACL27-D-112",
+          "ACL27-D-113",
+          "ACL27-D-114",
+          "ACL27-D-115",
+          "ACL27-D-116",
+          "ACL27-D-117",
+          "ACL27-D-118",
+          "ACL27-D-119",
+          "ACL27-D-120"
+        ]
+      },
+      "locked_test": {
+        "lexicon_bank_ids": [
+          "locked_test_candidate_phrase_bank_v1"
+        ],
+        "template_families": [
+          "locked_cue_sheet",
+          "locked_field_notebook",
+          "locked_relocation_card",
+          "locked_shift_note"
+        ],
+        "world_ids": [
+          "ACL27-T-001",
+          "ACL27-T-002",
+          "ACL27-T-003",
+          "ACL27-T-004",
+          "ACL27-T-005",
+          "ACL27-T-006",
+          "ACL27-T-007",
+          "ACL27-T-008",
+          "ACL27-T-009",
+          "ACL27-T-010",
+          "ACL27-T-011",
+          "ACL27-T-012",
+          "ACL27-T-013",
+          "ACL27-T-014",
+          "ACL27-T-015",
+          "ACL27-T-016",
+          "ACL27-T-017",
+          "ACL27-T-018",
+          "ACL27-T-019",
+          "ACL27-T-020",
+          "ACL27-T-021",
+          "ACL27-T-022",
+          "ACL27-T-023",
+          "ACL27-T-024",
+          "ACL27-T-025",
+          "ACL27-T-026",
+          "ACL27-T-027",
+          "ACL27-T-028",
+          "ACL27-T-029",
+          "ACL27-T-030",
+          "ACL27-T-031",
+          "ACL27-T-032",
+          "ACL27-T-033",
+          "ACL27-T-034",
+          "ACL27-T-035",
+          "ACL27-T-036",
+          "ACL27-T-037",
+          "ACL27-T-038",
+          "ACL27-T-039",
+          "ACL27-T-040",
+          "ACL27-T-041",
+          "ACL27-T-042",
+          "ACL27-T-043",
+          "ACL27-T-044",
+          "ACL27-T-045",
+          "ACL27-T-046",
+          "ACL27-T-047",
+          "ACL27-T-048",
+          "ACL27-T-049",
+          "ACL27-T-050",
+          "ACL27-T-051",
+          "ACL27-T-052",
+          "ACL27-T-053",
+          "ACL27-T-054",
+          "ACL27-T-055",
+          "ACL27-T-056",
+          "ACL27-T-057",
+          "ACL27-T-058",
+          "ACL27-T-059",
+          "ACL27-T-060",
+          "ACL27-T-061",
+          "ACL27-T-062",
+          "ACL27-T-063",
+          "ACL27-T-064",
+          "ACL27-T-065",
+          "ACL27-T-066",
+          "ACL27-T-067",
+          "ACL27-T-068",
+          "ACL27-T-069",
+          "ACL27-T-070",
+          "ACL27-T-071",
+          "ACL27-T-072",
+          "ACL27-T-073",
+          "ACL27-T-074",
+          "ACL27-T-075",
+          "ACL27-T-076",
+          "ACL27-T-077",
+          "ACL27-T-078",
+          "ACL27-T-079",
+          "ACL27-T-080",
+          "ACL27-T-081",
+          "ACL27-T-082",
+          "ACL27-T-083",
+          "ACL27-T-084",
+          "ACL27-T-085",
+          "ACL27-T-086",
+          "ACL27-T-087",
+          "ACL27-T-088",
+          "ACL27-T-089",
+          "ACL27-T-090",
+          "ACL27-T-091",
+          "ACL27-T-092",
+          "ACL27-T-093",
+          "ACL27-T-094",
+          "ACL27-T-095",
+          "ACL27-T-096",
+          "ACL27-T-097",
+          "ACL27-T-098",
+          "ACL27-T-099",
+          "ACL27-T-100",
+          "ACL27-T-101",
+          "ACL27-T-102",
+          "ACL27-T-103",
+          "ACL27-T-104",
+          "ACL27-T-105",
+          "ACL27-T-106",
+          "ACL27-T-107",
+          "ACL27-T-108",
+          "ACL27-T-109",
+          "ACL27-T-110",
+          "ACL27-T-111",
+          "ACL27-T-112",
+          "ACL27-T-113",
+          "ACL27-T-114",
+          "ACL27-T-115",
+          "ACL27-T-116",
+          "ACL27-T-117",
+          "ACL27-T-118",
+          "ACL27-T-119",
+          "ACL27-T-120",
+          "ACL27-T-121",
+          "ACL27-T-122",
+          "ACL27-T-123",
+          "ACL27-T-124",
+          "ACL27-T-125",
+          "ACL27-T-126",
+          "ACL27-T-127",
+          "ACL27-T-128",
+          "ACL27-T-129",
+          "ACL27-T-130",
+          "ACL27-T-131",
+          "ACL27-T-132",
+          "ACL27-T-133",
+          "ACL27-T-134",
+          "ACL27-T-135",
+          "ACL27-T-136",
+          "ACL27-T-137",
+          "ACL27-T-138",
+          "ACL27-T-139",
+          "ACL27-T-140",
+          "ACL27-T-141",
+          "ACL27-T-142",
+          "ACL27-T-143",
+          "ACL27-T-144",
+          "ACL27-T-145",
+          "ACL27-T-146",
+          "ACL27-T-147",
+          "ACL27-T-148",
+          "ACL27-T-149",
+          "ACL27-T-150",
+          "ACL27-T-151",
+          "ACL27-T-152",
+          "ACL27-T-153",
+          "ACL27-T-154",
+          "ACL27-T-155",
+          "ACL27-T-156",
+          "ACL27-T-157",
+          "ACL27-T-158",
+          "ACL27-T-159",
+          "ACL27-T-160",
+          "ACL27-T-161",
+          "ACL27-T-162",
+          "ACL27-T-163",
+          "ACL27-T-164",
+          "ACL27-T-165",
+          "ACL27-T-166",
+          "ACL27-T-167",
+          "ACL27-T-168",
+          "ACL27-T-169",
+          "ACL27-T-170",
+          "ACL27-T-171",
+          "ACL27-T-172",
+          "ACL27-T-173",
+          "ACL27-T-174",
+          "ACL27-T-175",
+          "ACL27-T-176",
+          "ACL27-T-177",
+          "ACL27-T-178",
+          "ACL27-T-179",
+          "ACL27-T-180"
+        ]
+      },
+      "validation": {
+        "lexicon_bank_ids": [
+          "validation_candidate_phrase_bank_v1"
+        ],
+        "template_families": [
+          "validation_catalogue_record",
+          "validation_diary_entries",
+          "validation_dispatch_summary",
+          "validation_incident_report"
+        ],
+        "world_ids": [
+          "ACL27-V-001",
+          "ACL27-V-002",
+          "ACL27-V-003",
+          "ACL27-V-004",
+          "ACL27-V-005",
+          "ACL27-V-006",
+          "ACL27-V-007",
+          "ACL27-V-008",
+          "ACL27-V-009",
+          "ACL27-V-010",
+          "ACL27-V-011",
+          "ACL27-V-012",
+          "ACL27-V-013",
+          "ACL27-V-014",
+          "ACL27-V-015",
+          "ACL27-V-016",
+          "ACL27-V-017",
+          "ACL27-V-018",
+          "ACL27-V-019",
+          "ACL27-V-020",
+          "ACL27-V-021",
+          "ACL27-V-022",
+          "ACL27-V-023",
+          "ACL27-V-024",
+          "ACL27-V-025",
+          "ACL27-V-026",
+          "ACL27-V-027",
+          "ACL27-V-028",
+          "ACL27-V-029",
+          "ACL27-V-030",
+          "ACL27-V-031",
+          "ACL27-V-032",
+          "ACL27-V-033",
+          "ACL27-V-034",
+          "ACL27-V-035",
+          "ACL27-V-036",
+          "ACL27-V-037",
+          "ACL27-V-038",
+          "ACL27-V-039",
+          "ACL27-V-040",
+          "ACL27-V-041",
+          "ACL27-V-042",
+          "ACL27-V-043",
+          "ACL27-V-044",
+          "ACL27-V-045",
+          "ACL27-V-046",
+          "ACL27-V-047",
+          "ACL27-V-048",
+          "ACL27-V-049",
+          "ACL27-V-050",
+          "ACL27-V-051",
+          "ACL27-V-052",
+          "ACL27-V-053",
+          "ACL27-V-054",
+          "ACL27-V-055",
+          "ACL27-V-056",
+          "ACL27-V-057",
+          "ACL27-V-058",
+          "ACL27-V-059",
+          "ACL27-V-060"
+        ]
+      }
+    },
+    "template_family_disjoint": true,
+    "total_worlds": 360,
+    "world_disjoint": true
+  },
+  "tokenization_contract": {
+    "additional_newline_terminated_audit": "joint_prompt_space_candidate_newline_suffix_v1",
+    "equal_candidate_token_count_within_row_all_four_tokenizers": true,
+    "model_weights_loaded": false,
+    "primary": "joint_prompt_space_candidate_suffix_v2",
+    "prompt_must_be_exact_joint_prefix": true,
+    "tokenizer_analysis_ids": [
+      "llama32_3b_instruct",
+      "mistral7b_instruct_v03",
+      "phi35_mini_instruct",
+      "qwen25_7b_instruct"
+    ]
+  }
+}

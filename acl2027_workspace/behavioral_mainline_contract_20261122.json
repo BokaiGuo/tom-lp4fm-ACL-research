@@ -1,0 +1,397 @@
+{
+  "schema_version": "acl2027_behavioral_mainline_v1",
+  "artifact_id": "behavioral_mainline_contract_20261122",
+  "as_of": "2026-11-22",
+  "active_protocol": "docs/research/acl2027_behavioral_mainline_protocol_20261122.md",
+  "status": "pre_freeze_specification_not_externally_timestamped",
+  "claim_eligible": false,
+  "freeze_rule": "The C_sep definition and the Experiment B scale convention below are written before any scoring. They become binding at the protocol freeze; any change before the freeze must be appended to change_log with a reason. No change is allowed after any discovery-split score is opened.",
+  "merges": {
+    "docs/research/acl2027_fu_zheng_continuation_program_20261122.md": "superseded; positioning and Experiments A-D absorbed",
+    "docs/research/acl2027_latent_taxonomy_inference_transfer_20261122.md": "superseded; demonstration banks, positions, and falsifiers absorbed into Experiment A",
+    "acl2027_workspace/latent_taxonomy_inference_transfer_contract_20261122.json": "superseded by this contract",
+    "acl2027_workspace/fu_zheng_inference_only_design_20261120.json": "retained as the component contract for estimands P/F/H/W/V, invariants, and Blocks 6A/6B; this contract maps those blocks to Experiments A-C"
+  },
+  "paper_structure": {
+    "main_body": [
+      "A_policy_identification",
+      "B_source_relation_composition",
+      "C_representation_x_task_description"
+    ],
+    "external_validity": "D_natural_external_validity_conditional_on_genuine_human_validation",
+    "conditional_supplementary": {
+      "protocol": "docs/research/acl2027_error_complete_mechanistic_plan_20261119.md",
+      "content": [
+        "Gate A representation value",
+        "Gate B basis tournament",
+        "Gate C exact-error causal evaluation"
+      ],
+      "entry_conditions": [
+        "at least one main-body behavioral gate (A2 or B1) passes on the locked test",
+        "the fresh N0 probability/rank confirmation passes before any neuron-gate analysis",
+        "upstream execution authorization is recorded"
+      ],
+      "if_entry_conditions_fail": "mechanism content is reported only as an exploratory appendix or omitted; it cannot carry a paper-level claim"
+    }
+  },
+  "scope": {
+    "fixed_checkpoint_only": true,
+    "inference_only": true,
+    "pretraining_allowed": false,
+    "continued_pretraining_allowed": false,
+    "fine_tuning_allowed": false,
+    "weight_editing_allowed": false,
+    "optimizer_steps_allowed": false,
+    "model_labels_as_human_annotation_allowed": false
+  },
+  "scoring": {
+    "contract": "joint_prompt_space_candidate_suffix_v2",
+    "score_s": "sum of autoregressive log probabilities over every candidate continuation token including the newline terminator",
+    "length_normalization": false,
+    "microbatch_size": 1,
+    "tie_tolerance": 0.0,
+    "tie_winner_label": "TIE",
+    "ties_count_as_success": false
+  },
+  "policy_space": {
+    "description": "Finite set of source-selection policies Pi. Each policy maps a source topology t (the licensed source types present plus the query) to one authorized source type. Policies are evaluated only on researcher annotations, never on model outputs.",
+    "policies": {
+      "queried_belief": "the source carrying the queried agent's last-accessible belief",
+      "reality": "the current world state",
+      "other_agent_belief": "the belief of the most recent non-queried observer",
+      "first_mentioned": "the source whose candidate is mentioned first in the rendered context",
+      "last_mentioned": "the source whose candidate is mentioned last before the query",
+      "majority_mention": "the source whose candidate string is mentioned most often; ties resolved by last_mentioned"
+    },
+    "frozen_before_bank_construction": true,
+    "change_requires_full_recomputation_of_C_sep": true
+  },
+  "C_sep": {
+    "name": "policy_separation_coverage",
+    "unit": "demonstration_bank_x_test_item",
+    "inputs": {
+      "D": "frozen demonstration bank {(t_d, y_d)}: annotated topology and displayed answer source type",
+      "i": "test item with annotated topology t_i",
+      "pi_ref": "reference policy; pi_D for a bank consistent with one policy"
+    },
+    "definitions": {
+      "consistency": "kappa(D, pi) = 1[for all d in D: pi(t_d) = y_d]",
+      "bank_policy": "pi_D = the unique pi in Pi with kappa(D, pi) = 1, else undefined",
+      "relevant_rivals": "R_i(pi_ref) = {pi in Pi minus {pi_ref} : pi(t_i) != pi_ref(t_i)}",
+      "eliminated": "pi is eliminated by D iff there exists d in D with pi(t_d) != y_d",
+      "C_sep": "C_sep(D, i; pi_ref) = |{pi in R_i(pi_ref) : pi eliminated by D}| / |R_i(pi_ref)|",
+      "bank_level_summary": "mean of C_sep(D, i; pi_ref) over the frozen test topologies, reported for description only"
+    },
+    "undefined_cases": {
+      "R_i_empty": "item does not discriminate pi_ref from any rival; excluded from the C_sep analysis and counted",
+      "kappa_zero_for_every_policy": "relation-shuffled banks; C_sep not computed; they enter only as controls",
+      "irrelevant_bank": "no displayed source answer; C_sep = 0 by definition",
+      "zero_shot": "C_sep = 0 by definition"
+    },
+    "weighting": "uniform over relevant rivals; no prior weighting",
+    "decorrelation_requirement": "Bank construction must include equal-k banks at C_sep levels {0, 0.5, 1} where combinatorially possible; across the frozen design, |Pearson r(C_sep, k)| <= 0.30 and |r(C_sep, surface_similarity)| <= 0.30, checked before scoring",
+    "competing_predictors": {
+      "k": "number of demonstrations",
+      "surface_similarity": "max over demonstrations of token-set Jaccard similarity between demonstration and test context, computed with the scored checkpoint's tokenizer",
+      "diversity": "number of distinct annotated topologies in D",
+      "token_count": "rendered demonstration tokens"
+    },
+    "primary_outcome": "E_i = 1[W_i = candidate of source type pi_ref(t_i)]; TIE counts as 0 and is reported",
+    "prediction_test": {
+      "fit_split": "discovery",
+      "selection_split": "validation",
+      "evaluation_split": "locked_test",
+      "M0": "logistic regression of E_i on k, surface_similarity, diversity, token_count, representation, position, with world-clustered standard errors",
+      "M1": "M0 plus C_sep",
+      "pass_condition": "on locked test, mean per-item log-loss of M1 is lower than M0 with a world-cluster bootstrap 95% CI (2000 resamples) for the difference excluding 0, and the C_sep coefficient fitted on discovery is positive",
+      "per_checkpoint": true,
+      "pooling_across_checkpoints_allowed": false
+    }
+  },
+  "experiment_B_scale_convention": {
+    "design": "Binary source-relation demonstrations for pair A and pair B; ternary test topology containing all three sources. Cells: 0 (no demonstrations), A only, B only, AB, plus explicit-rule and held-out-binary controls. Token budgets matched by token-matched irrelevant filler.",
+    "demonstration_layout": "Four binary demonstrations, two per pair, in fixed slot order B, A, A, B. The first and last demonstrations always show y (the middle source), so first/last-demonstration heuristics never predict g. This is a deliberate rival, not a counterbalanced factor.",
+    "ternary_g_position": "Position of g among the four test-record lines = (split_index + order_index + 2 * representation_index) mod 4; for each (world, order) exactly one representation places g at an interior position.",
+    "target_g": "g_i = candidate implied by the transitive closure of the demonstrated binary relations on the ternary topology; items with an intransitive or underdetermined closure are excluded before scoring",
+    "primary_estimand": "E^B_i = 1[W_i = g_i]; discrete and therefore free of score-scale choice",
+    "rival_predictions": [
+      "transitive_composition",
+      "majority_mention",
+      "last_mentioned",
+      "first_mentioned",
+      "queried_belief_prior",
+      "first_demo_source",
+      "last_demo_source"
+    ],
+    "rival_definitions": "first/last/majority mention are computed on the rendered current record (majority ties go to last mention, as in Experiment A); first/last_demo_source are the displayed source of the first/last present demonstration; queried_belief_prior always predicts queried_belief.",
+    "discriminating_subset": "Ternary items where no rival prediction equals g_i. By construction this requires g != queried_belief and g at an interior record position. The renderer audit must show a non-empty discriminating subset in every split x representation before scoring.",
+    "rival_comparison": "agreement rate of W_i with each rival prediction, with world-cluster bootstrap CIs; Gate B1 is evaluated on the discriminating subset; items where any rival coincides with g_i are reported separately and do not enter B1",
+    "secondary_residual_scales": {
+      "sign_convention": "Every scale is a support value U for g_i; higher means more support for g_i.",
+      "score": "U = s(g) - max_{c != g} s(c)",
+      "probability": "U = p(g) - max_{c != g} p(c), p = softmax of s over the licensed set C_i, temperature 1, no length normalization",
+      "rank": "U = -(rank(g) - 1), rank 1 = top of C_i; ties share the lower rank",
+      "top1": "U = 1[W_i = g_i], TIE counts as 0"
+    },
+    "residual": "rho^sigma_i = [U(AB) - U(0)] - [U(A) - U(0)] - [U(B) - U(0)]; rho < 0 is subadditive, rho > 0 is superadditive",
+    "interpretation_rule": {
+      "directional_claim": "allowed only if the world-cluster 95% CI excludes 0 with the same sign on all four scales",
+      "continuous_only": "score and probability agree but rank/top1 CIs include 0: report a continuous-scale residual, no composition-law claim",
+      "scale_sensitive": "any sign disagreement across scales: report scale-sensitive residual, no direction claim",
+      "relation_to_N0": "matches the scale set and AB - A - B sign convention of results/acl2027/stage52_n0_probability_rank_audit_20261122.json"
+    },
+    "failure_attribution": {
+      "identification_failure": "held-out binary items of the demonstrated pairs are not executed above relation-shuffled control",
+      "composition_failure": "held-out binary execution passes but E^B on ternary does not exceed the best non-compositional rival",
+      "demonstration_specific_failure": "explicit-rule control passes on ternary while demonstration-induced AB does not"
+    }
+  },
+  "gates": {
+    "A0_renderer_audit": "candidate bytes, prompt hashes, token budgets, semantic equivalence, split disjointness, C_sep decorrelation; required before scoring",
+    "A1_structure_beyond_controls": "consistent bank exceeds relation-shuffled and irrelevant banks on locked-test E_i at matched k",
+    "A2_C_sep_prediction": "C_sep.prediction_test.pass_condition",
+    "B1_composition": "E^B on the locked-test discriminating subset of ternary AB items exceeds agreement with every non-compositional rival, with world-cluster CI excluding 0",
+    "C1_representation_transfer": "for each of A1 and B1 that passes on fluent_prose and typed_table, the same contrast on compact_symbolic rows has the same sign with world-cluster 95% CI above 0; same sign with CI including 0 is 'not shown to transfer'; opposite-sign CI is an unregistered sign reversal; not evaluated if neither A1 nor B1 passes",
+    "D1_external": "only on released benchmarks whose annotations support a valid candidate mapping and after genuine two-annotator plus adjudicator validation",
+    "R_robustness_reporting": "R1-R5 are reported for every main gate; R1 and R3 can downgrade a gate's claim wording as specified, R2/R4/R5 label but do not change gate outcomes"
+  },
+  "external_authorization": "required_before_real_scoring",
+  "locked_test_selection": "forbidden",
+  "change_log": [
+    {
+      "date": "2026-11-22",
+      "section": "experiment_B_scale_convention, gates.B1_composition",
+      "change": "Fixed demonstration layout B,A,A,B and rotated g position so a rival-free discriminating subset exists; added first/last_demo_source rivals and rival definitions; B1 restricted to the discriminating subset.",
+      "reason": "The first B renderer audit found 0 of 1440 ternary AB rows where no rival coincided with g (first/last demo source always matched x; g was often first/last in the record). No model had been scored.",
+      "pre_freeze": true
+    },
+    {
+      "date": "2026-11-22",
+      "section": "measurement_robustness_inference_only, gates.R_robustness_reporting",
+      "change": "Added R1 wording-as-random-effect, R2 pseudoword arm, R3 double-cancellation grid, R4 generation sentinel, R5 OLMo 2 release-stage panel; scope flags unchanged (inference only).",
+      "reason": "External reviews identified wording-as-fixed-effect, lexical priors, monotone-rescaling removability, logit-only readout, and correlational checkpoint comparison as threats. Training-based remedies (continued-pretraining injection, SFT ablation) were declined to keep the project inference-only.",
+      "pre_freeze": true
+    },
+    {
+      "date": "2026-11-22",
+      "section": "measurement_robustness_inference_only.*.implementation_status",
+      "change": "Recorded R1-R5 implementation status: R2 corpus and banks, R3 grid and analysis, R4 sample, R5 panel/tokenizer audit/runner; R1 blocked on human validation.",
+      "reason": "Implementation of the pre-freeze robustness items; no design rule changed.",
+      "pre_freeze": true
+    },
+    {
+      "date": "2026-11-22",
+      "section": "measurement_robustness_inference_only.R2/R5 implementation_status",
+      "change": "Recorded R5 engineering smoke and the R2 OLMo-boundary constraint.",
+      "reason": "Status update only; no design rule changed.",
+      "pre_freeze": true
+    },
+    {
+      "date": "2026-11-23",
+      "section": "measurement_robustness_inference_only.R5_training_stage_panel.implementation_status",
+      "change": "Recorded smoke results for all seven OLMo 2 checkpoints and the R5 freeze bundle.",
+      "reason": "Status update only; no design rule changed.",
+      "pre_freeze": true
+    },
+    {
+      "date": "2026-11-23",
+      "section": "measurement_robustness_inference_only.R1_wording_random_effect",
+      "change": "R1 assignment unit changed from (world, cell) to world; constructions and fixed strings enumerated; bootstrap resamples variants within each construction.",
+      "reason": "Per-cell wording would break Experiment B's shared ternary record and Experiment A's token-matched contrasts.",
+      "pre_freeze": true
+    },
+    {
+      "date": "2026-11-23",
+      "section": "measurement_robustness_inference_only.R1_wording_random_effect.implementation_status",
+      "change": "Recorded R1 inventory, validator, and annotation packet.",
+      "reason": "Status update only.",
+      "pre_freeze": true
+    },
+    {
+      "date": "2026-11-23",
+      "section": "analysis_implementation",
+      "change": "Added the A1/A2/B1 analysis script with its pre-freeze conventions.",
+      "reason": "Fix analysis choices the protocol leaves open before any authorized scoring.",
+      "pre_freeze": true
+    },
+    {
+      "date": "2026-11-23",
+      "section": "gates.C1_representation_transfer; experiment_c",
+      "change": "Compact symbolic renderings of the A and B banks added as the held-out family; C1 defined as same sign with CI above 0; Block 6A kept as a separate descriptive study.",
+      "reason": "Block 6A has no A/B demonstration banks, so C1 could not test transfer of an A or B effect.",
+      "pre_freeze": true
+    },
+    {
+      "date": "2026-11-24",
+      "section": "analysis_implementation.primary_panel_runner",
+      "change": "Added the primary-panel scoring runner for the mainline banks and smoke-tested it on all four models.",
+      "reason": "No runner existed for the A/B/C banks on the primary panel.",
+      "pre_freeze": true
+    },
+    {
+      "date": "2026-11-24",
+      "section": "measurement_robustness_inference_only.R1_wording_random_effect.implementation_status",
+      "change": "Added R1 wording support to the A and B builders.",
+      "reason": "Lets R1 banks be built as soon as approvals are scored; production banks unchanged.",
+      "pre_freeze": true
+    },
+    {
+      "date": "2026-11-24",
+      "section": "measurement_robustness_inference_only.R1/R2/R4.implementation_status",
+      "change": "Added R1/R2/R4 analyses and the R4 generation runner; R1 decision rule fixed to the two-way bootstrap.",
+      "reason": "The contract named both a mixed model and a bootstrap for R1; the bootstrap is the decision rule.",
+      "pre_freeze": true
+    },
+    {
+      "date": "2026-11-24",
+      "section": "measurement_robustness_inference_only.R3_double_cancellation.implementation_status",
+      "change": "R3 analyzer now reads a B bank plus scoring-runner output and computes U(g) on the discriminating subset.",
+      "reason": "No code converted scored rows into R3 input.",
+      "pre_freeze": true
+    },
+    {
+      "date": "2026-11-24",
+      "section": "analysis_implementation.resumable_scoring",
+      "change": "Scoring runners write resumable hashed chunks instead of one file at the end.",
+      "reason": "A full bank takes hours per model; a crash would have lost the whole run.",
+      "pre_freeze": true
+    },
+    {
+      "date": "2026-11-25",
+      "section": "analysis_implementation.gpu_memory; gpu_exclusive",
+      "change": "Per-model GPU fraction for Qwen, longest-row preflight, and a GPU-exclusivity check for authorized runs.",
+      "reason": "Qwen ran out of memory on its longest rows at 0.97; other jobs were using the GPU during checks.",
+      "pre_freeze": true
+    },
+    {
+      "date": "2026-11-25",
+      "section": "analysis_implementation.gpu_memory",
+      "change": "Replaced provisional GPU notes with idle-GPU measurements for Qwen and OLMo.",
+      "reason": "Earlier checks overlapped with another job on the GPU.",
+      "pre_freeze": true
+    },
+    {
+      "date": "2026-11-25",
+      "section": "analysis_implementation.run_plan; conventions",
+      "change": "Run planner with rehearsal mode; OLMo A2 surface similarity convention.",
+      "reason": "Make authorized execution mechanical and testable before authorization.",
+      "pre_freeze": true
+    }
+  ],
+  "measurement_robustness_inference_only": {
+    "scope_note": "Every item below is inference on frozen public checkpoints. None authorizes pretraining, continued pretraining, fine-tuning, weight editing, or optimizer steps; scope flags are unchanged.",
+    "R1_wording_random_effect": {
+      "construction": "For each rendered natural-language construction (task line, question body, each prose source line, each natural-language typed-table status phrase, the explicit-rule template) 12 paraphrase variants, partitioned 4/4/4 across discovery/validation/locked-test by a seeded permutation. Structural markers (DEMONSTRATION n, CURRENT RECORD, Question:, Answer:), typed-table field labels, and typed-table code tokens stay fixed. Candidate strings stay byte-identical and keep their order within a line; every variant passes the renderer audit.",
+      "assignment": "Wording is assigned per world, not per cell: all cells, controls, and demonstrations rendered for a world use the same variant of each construction, so Experiment B's shared ternary record and Experiment A's token-matched contrasts are preserved. Within a split, construction c gives world j variant (j + k_c) mod n_c, where k_c is a seeded offset and n_c the number of approved variants of c in that split.",
+      "validation": "Semantic equivalence of each variant is checked by two human annotators plus an adjudicator before freeze; model judgments do not count. Unchecked variants are not scoring-authorized.",
+      "analysis": "Crossed random-effects logistic model for E_i / E^B_i with world and each construction's variant as crossed random intercepts; CIs from a two-way cluster bootstrap that resamples worlds and, independently, variants within each construction, 2000 resamples. The wording variance component is reported for every gate.",
+      "consequence": "A gate passes only if its CI excludes 0 under the two-way bootstrap; a pass under world-only resampling alone is reported as wording-conditional.",
+      "implementation_status": {
+        "inventory": "acl2027_workspace/r1_wording_inventory_20261123.json: 19 constructions x 12 variants, model-drafted; scripts/validate_acl2027_r1_wording_inventory.py checks placeholders, order, and that variant 0 is production text",
+        "annotation_packet": "acl2027_workspace/r1_annotation_packet_20261123/ (209 items, two independently ordered annotator files, instructions, seeded 4/4/4 split fixed before annotation); scored by scripts/build_acl2027_r1_annotation_packet.py score",
+        "status": "renderer ready; awaiting human approvals; R1 banks not built; no R1 bank is scoring-authorized",
+        "renderer": "scripts/acl2027_r1_wording.py; A and B builders take --r1-approval <approval.json> and a separate --output-dir. Default (no approval) renders byte-identical production banks: 13,326 renderings compared to the prior builders, and a rebuilt natural B bank has the same sha256. Wording is set once per world before any of its rows or demonstrations; the pseudoword corpus refuses R1. A mock all-approved B bank passed the renderer audit with one wording per world and no variant outside its split's partition.",
+        "analysis": "scripts/analyze_acl2027_robustness_r1_r2_r4.py r1: two-way cluster bootstrap (worlds x variants within each construction) decides; per-construction between-variant variance of world means reported descriptively; no mixed-model fit"
+      }
+    },
+    "R2_pseudoword_arm": {
+      "construction": "A parallel bank in which agent names, object nouns, and location candidate strings are replaced by deterministic pseudowords (phonotactically legal, absent from the English word list, not a single token in any panel tokenizer, joint-boundary equal length). In the typed-table representation the field labels are also replaced by pseudowords, so source identity is carried only by the status column and the demonstrations.",
+      "use": "Rules out source-name and entity-name semantic priors. For Experiment A the 0-shot pseudo-label condition is expected to be near the uniform-policy baseline; the consistent-vs-relation-shuffled contrast is re-estimated on this arm.",
+      "consequence": "An A1/B1 effect present in natural wording but absent in the pseudoword arm is reported as lexically mediated.",
+      "implementation_status": {
+        "corpus_builder": "scripts/build_acl2027_r2_pseudoword_corpus.py",
+        "corpus": "runs/acl2027_r2_pseudoword_corpus_draft_20261122 (lexicon_audit.json PASS, 360 worlds)",
+        "banks": "built by the A and B builders with --corpus-dir pointing at the pseudoword corpus; typed-table field labels replaced via field_label_map.json",
+        "construction_detail": "six-letter CVCCVC pseudowords, not in /usr/share/dict/american-english, globally unique (hence split-disjoint), never one token in any panel tokenizer, equal Qwen/Llama token count; candidate quadruples also equal-length under the R5 OLMo tokenizer",
+        "analysis": "scripts/analyze_acl2027_robustness_r1_r2_r4.py r2"
+      }
+    },
+    "R3_double_cancellation": {
+      "design": "Extension cell grid for Experiment B: pair-A demonstrations at 0/1/2 crossed with pair-B demonstrations at 0/1/2 (3x3), same ternary record, token budget matched by filler. At level 1 the later slot of that pair is replaced by filler; the B,A,A,B slot layout is kept.",
+      "test": "Ordinal tests of additive conjoint structure on the world-aggregated support U(g) (score scale; ordinal tests are invariant to monotone transforms, so one scale suffices): single-factor independence (monotone ordering of rows and columns) and every double-cancellation antecedent pattern in the 3x3 grid.",
+      "inference": "Violation magnitude per triple with world-cluster bootstrap CI, 2000 resamples; family-wise control across triples by Holm.",
+      "interpretation": "Only a violation of independence or double cancellation licenses 'non-additivity not removable by any monotone rescaling'. If no violation is detected, the composition residual is reported as removable (scale-relative) regardless of its sign on any single scale.",
+      "relation": "Implements the conjoint gate of docs/research/acl2027_reviewer_identification_repair_plan_20261122.md for the behavioral mainline.",
+      "implementation_status": {
+        "grid_cells": "grid_a1_b0, grid_a0_b1, grid_a1_b1, grid_a1_b2, grid_a2_b1 added to the Experiment B builder; zero/A/B/AB are the corners",
+        "analysis": "scripts/analyze_acl2027_r3_double_cancellation.py (independence, all 36 double-cancellation assignments, world-cluster bootstrap, Holm)",
+        "status": "banks built and audited; analysis awaits authorized scoring",
+        "input": "analyze_acl2027_r3_double_cancellation.py --bank <B bank> --model-scores <scores.jsonl>: U(g) = s(g) - max_{c!=g} s(c) over licensed candidates (score scale); one split; fitting representations by default, compact_symbolic reported separately; only (world, order, representation) groups whose ternary AB row is discriminating"
+      }
+    },
+    "R4_generation_sentinel": {
+      "readout": "Greedy decoding, temperature 0, max_new_tokens 16, same prompt rendering as scoring; the answer is the unique licensed candidate string that occurs first in the output; none or an unlicensed location is UNPARSEABLE.",
+      "sample": "A stratified 10% sample of rows per (split, cell, representation) on discovery and validation, drawn by fixed seed before scoring; the same rule is applied once to the locked test when it is opened.",
+      "report": "Agreement of the generated answer with W_i, UNPARSEABLE rate, and E_i under generation, per checkpoint.",
+      "consequence": "If agreement with W_i is below 0.80 for a checkpoint, its gate results are labeled logit-readout-specific. Generation is never the primary estimand.",
+      "implementation_status": {
+        "sampler_and_parser": "scripts/build_acl2027_r4_generation_sentinel.py",
+        "sample": "runs/acl2027_r4_generation_sentinel_draft_20261122 (locked_test rows flagged decode_now=false)",
+        "status": "sample drawn, runner and analysis ready; no authorized decoding run",
+        "runner": "scripts/run_acl2027_r4_generation_sentinel.py (primary panel and OLMo; authorization reused from the matching scoring runner; engineering smoke on llama32_3b_instruct and olmo2_7b_base: results/acl2027/r4_generation_engineering_smoke_20261124, exploratory)",
+        "analysis": "scripts/analyze_acl2027_robustness_r1_r2_r4.py r4"
+      }
+    },
+    "R5_training_stage_panel": {
+      "checkpoints": "OLMo 2 7B public release stages: base, SFT, DPO, and the final RLVR instruct model, plus up to three intermediate pretraining revisions. Exact repository IDs and revisions are pinned by commit hash at freeze.",
+      "procedure": "Inference only with the identical scoring contract. Because the token-budget filler is matched to the four-tokenizer primary panel, banks are re-audited with the OLMo tokenizer (joint-boundary and budget checks) as a separate panel with its own renderer audit.",
+      "analysis": "Per-checkpoint estimates only; stage differences reported descriptively with world-cluster CIs; no cross-checkpoint pooling.",
+      "claim_limit": "Association between public release stage and behavior (claim level L0). No claim that a training stage causes an effect; the stages differ in data, objective, and compute and were not manipulated by this project.",
+      "implementation_status": {
+        "panel_manifest": "runs/acl2027_r5_olmo2_panel_draft_20261122/panel_manifest.json (seven checkpoints pinned by commit)",
+        "selection": "OLMo-2-1124-7B base/SFT/DPO/Instruct plus stage-1 branches nearest 25/50/75% of the final stage-1 step",
+        "tokenizer_audit": "scripts/audit_acl2027_r5_olmo_tokenizer.py; tokenizer.json is byte-identical across all seven checkpoints",
+        "runner": "scripts/run_acl2027_r5_olmo_panel_scoring.py (dry-run, discovery-only engineering smoke, or authorized full scoring)",
+        "interface": "raw_causal, no chat template, identical token sequences for all seven checkpoints",
+        "status": "all seven checkpoints downloaded, hash-verified, and smoke-tested; freeze bundle ready for external registration; no claim-eligible scoring until authorization",
+        "engineering_smoke": "docs/research/acl2027_r5_olmo_engineering_smoke_verdict_20261122.md: all seven checkpoints load and score on a 16 GiB GPU at gpu_memory_fraction 0.97 with no offload (13.84 GiB peak); SFT/DPO .bin shards loaded weights_only; exploratory, claim_eligible=false",
+        "freeze_bundle": "acl2027_workspace/r5_olmo_panel_freeze_bundle_20261122.json, built by scripts/build_acl2027_r5_olmo_panel_freeze_bundle.py; status prepared_not_registered"
+      }
+    },
+    "forbidden_claims": [
+      "training_stage_causation",
+      "pretraining_origin",
+      "scale_free_law_without_R3_violation",
+      "human_validation_by_model_labels"
+    ]
+  },
+  "analysis_implementation": {
+    "script": "scripts/analyze_acl2027_behavioral_mainline_gates.py",
+    "tests": "tests/test_acl2027_behavioral_mainline_gates.py (synthetic winners: policy-following/composing models pass, bank-blind, k-only, and surface-copying models fail)",
+    "gates": [
+      "A1",
+      "A2",
+      "B1",
+      "B secondary residual on four scales",
+      "B held-out binary and explicit-rule diagnostics",
+      "C1"
+    ],
+    "not_implemented": null,
+    "conventions_fixed_pre_freeze": [
+      "A1 scores relation-shuffled and irrelevant rows against queried_belief (the consistent reference), matched on world, representation, and k; both world-cluster CIs (averaged over k) must exclude 0 above",
+      "A2 fits on consistent and conflicting rows (C_sep defined); k and position as categories; surface similarity from the scored checkpoint's tokenizer key",
+      "B1 rivals are the six named in protocol 5.2; a rival with no prediction for a row does not agree with the winner",
+      "the residual uses (world, order, representation) groups whose ternary AB row is discriminating",
+      "locked_test evaluation requires --open-locked-test",
+      "A1, A2, B1 use fluent_prose and typed_table rows only; C1 recomputes the A1 and B1 contrasts on compact_symbolic rows",
+      "R1 decision uses the two-way cluster bootstrap; the crossed random-effects model is reported only as descriptive variance components",
+      "R3 uses the discriminating subset (groups whose ternary AB row has no rival coinciding with g), as B1 and the residual do",
+      "A2 surface similarity for OLMo checkpoints is recomputed with the OLMo tokenizer by the builder's own rule (max token-set Jaccard of each demonstration or filler block with the test record); this reproduces the recorded value exactly for all four primary tokenizers on 1,317 sampled rows"
+    ],
+    "primary_panel_runner": "scripts/run_acl2027_behavioral_mainline_scoring.py: scores A/B/C banks on the four primary models with the primary runner's score_candidate_batch; checks every panel file hash and each row's recorded tokenization; discovery-only smoke on all four models: results/acl2027/behavioral_mainline_engineering_smoke_20261124 (exploratory, claim_eligible=false)",
+    "resumable_scoring": "scripts/acl2027_resumable_scoring.py, used by both scoring runners: rows written in hashed chunks (default 200) with an atomically updated progress.json; --resume continues only when bank sha256, model identity, evidence class, and the ordered target list all match, and every listed chunk hash verifies. A Llama smoke run killed with SIGKILL after 2 chunks and resumed produced records identical to an uninterrupted run (48 rows, 20 carried over).",
+    "gpu_memory": "Longest discovery prompt per bank on a 16 GiB GPU. Primary panel at gpu_memory_fraction 0.97: llama32_3b 6.27 GiB, mistral7b 14.05 GiB, phi35 9.21 GiB. qwen25_7b runs out of memory at 0.97; re-checked on an idle GPU (2026-11-25) at 0.88: 12.93 GiB peak, last 3 layers and lm_head offloaded, smoke scores identical to full-GPU. OLMo (longest prompt 1,005 tokens) on an idle GPU, one checkpoint per process, 0.97: olmo2_7b_base and olmo2_7b_instruct_rlvr 14.0 GiB, no offload. Runners score the longest remaining prompt once before the main loop.",
+    "gpu_exclusive": "scripts/acl2027_gpu_exclusive.py: authorized scoring and R4 generation refuse to start while another process holds more than 512 MiB of GPU memory; smoke runs record other GPU users in run_manifest.json",
+    "run_plan": "scripts/plan_acl2027_authorized_runs.py: templates (authorization drafts), plan (153 steps on discovery and validation: scoring, R4 generation, gates, R2, R3, R4; about 113 h), rehearse (the same steps as discovery-only smokes), check (what is missing)"
+  },
+  "experiment_c": {
+    "held_out_representation": "compact_symbolic",
+    "fitting_representations": [
+      "fluent_prose",
+      "typed_table"
+    ],
+    "construction": "A and B builders render compact_symbolic with the same worlds, demonstrations, controls, cells, and audits; candidates inline; no belief_target line",
+    "b_g_position": "compact_symbolic uses the fluent_prose g-position rule",
+    "task_description_study": "Block 6A bundle runs/acl2027_fu_zheng_fresh_block6a_draft_20261120, unchanged, descriptive, not part of C1"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "claim_eligible": false,
+  "evidence_class": "real_data_exploratory_scale_shrinkage_audit",
+  "predicates": {
+    "factive": {
+      "heldout_mae_winner": "lambda_additive",
+      "heldout_metrics": {
+        "additive": {
+          "mae": 2.7688719511032103,
+          "mean_signed_error": 1.4362550020217895,
+          "rank_corr_proxy": 0.7794664657517769,
+          "rmse": 3.248872350100645
+        },
+        "average": {
+          "mae": 3.3028321504592895,
+          "mean_signed_error": 3.3028321504592895,
+          "rank_corr_proxy": 0.9046354560626694,
+          "rmse": 3.4797825627238854
+        },
+        "lambda_additive": {
+          "mae": 1.2171586599125848,
+          "mean_signed_error": 0.6687974032954174,
+          "rank_corr_proxy": 0.7794664657517768,
+          "rmse": 1.3529801325979751
+        },
+        "weakest": {
+          "mae": 2.601001191139221,
+          "mean_signed_error": 2.601001191139221,
+          "rank_corr_proxy": 0.894225564098033,
+          "rmse": 2.8439955598712037
+        }
+      },
+      "interpretation": "MAE superiority is not structural evidence; inspect signed error and calibration after a preregistered cross-fitted test.",
+      "lambda_fit_on_discovery": 0.20810507547794382,
+      "n_discovery": 10,
+      "n_heldout": 10
+    },
+    "reportative": {
+      "heldout_mae_winner": "lambda_additive",
+      "heldout_metrics": {
+        "additive": {
+          "mae": 4.034814238548279,
+          "mean_signed_error": 3.4211424589157104,
+          "rank_corr_proxy": 0.5444638676513115,
+          "rmse": 4.486378415629927
+        },
+        "average": {
+          "mae": 5.152319240570068,
+          "mean_signed_error": 5.152319240570068,
+          "rank_corr_proxy": 0.7050971971846938,
+          "rmse": 5.3967068473891855
+        },
+        "lambda_additive": {
+          "mae": 2.631081498791751,
+          "mean_signed_error": 2.631081498791751,
+          "rank_corr_proxy": 0.5444638676513115,
+          "rmse": 3.126640578653564
+        },
+        "weakest": {
+          "mae": 4.263183450698852,
+          "mean_signed_error": 4.263183450698852,
+          "rank_corr_proxy": 0.6605946605783628,
+          "rmse": 4.614727073634713
+        }
+      },
+      "interpretation": "MAE superiority is not structural evidence; inspect signed error and calibration after a preregistered cross-fitted test.",
+      "lambda_fit_on_discovery": 0.3628239681728921,
+      "n_discovery": 10,
+      "n_heldout": 10
+    }
+  },
+  "scores": "runs/stage52_independent_saturation_20260804/stage52_independent_saturation_scores.csv",
+  "split_rule": "sorted crossed items; even indices discovery, odd indices heldout"
+}

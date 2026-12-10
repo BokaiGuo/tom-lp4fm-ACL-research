@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-11-19T20:04:16.344857",
+  "status": {
+    "pilot_success": false,
+    "pipeline_success": false,
+    "decision_gate": null,
+    "files_created": [],
+    "errors": [
+      "Activation extraction failed",
+      "Skipping pipeline: pilot failed"
+    ]
+  },
+  "next_steps": [
+    "Debug activation extraction",
+    "Check model loading"
+  ]
+}

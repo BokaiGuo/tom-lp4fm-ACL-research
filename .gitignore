@@ -30,3 +30,36 @@ model_slot/
 offload/
 runs/
 results/
+
+# Public research artifacts: large ACL experiment assets are tracked with LFS.
+!runs/
+!runs/acl2027*/
+!runs/acl2027*/**
+!results/
+!results/acl2027/
+!results/acl2027/**
+!results/coling2027/
+!results/coling2027/natural_candidate_audit_20261010/
+!results/coling2027/natural_candidate_audit_20261010/human_annotations/
+!results/coling2027/natural_candidate_audit_20261010/human_annotations/**
+!results/oral_readiness_pack/
+!results/oral_readiness_pack/linguistic_validity_annotation_20260804/
+!results/oral_readiness_pack/linguistic_validity_annotation_20260804/**
+!acl2027_workspace/
+!acl2027_workspace/**
+
+# Restore selected research data files ignored by generic artifact rules above.
+!runs/acl2027*/**/*.npz
+!runs/acl2027*/**/*.npy
+!runs/acl2027*/**/*.pt
+!runs/acl2027*/*.jsonl
+!runs/acl2027*/**/*.jsonl
+!runs/acl2027*/*.json
+!runs/acl2027*/**/*.json
+!results/acl2027/**/*.npz
+!results/acl2027/**/*.npy
+!results/acl2027/**/*.pt
+!results/coling2027/natural_candidate_audit_20261010/human_annotations/**/*.csv
+!results/coling2027/natural_candidate_audit_20261010/human_annotations/**/*.json
+!results/oral_readiness_pack/linguistic_validity_annotation_20260804/**/*.csv
+!results/oral_readiness_pack/linguistic_validity_annotation_20260804/**/*.json

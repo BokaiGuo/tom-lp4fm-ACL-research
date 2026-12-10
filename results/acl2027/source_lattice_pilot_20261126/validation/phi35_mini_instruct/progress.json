@@ -1,0 +1,67 @@
+{
+  "identity": {
+    "lattice_sha256": "3b04d3210e682afd50f58db5d02809d0c52c5f3b8087dd81ebc43c9d7bda66c8",
+    "model": "phi35_mini_instruct",
+    "revision": "2fe192450127e6a83f7441aef6e3ca586c338b77",
+    "evidence_class": "real_data_exploratory_pilot",
+    "targets_sha256": "f79ffaf9fc020de1966a17aa167c1687c28e16f4a4aa96abad8d3c9f44d8a85c",
+    "target_count": 1740,
+    "chunk_size": 200
+  },
+  "chunks": [
+    {
+      "file": "chunk_00000.jsonl",
+      "rows": 200,
+      "first_row": 0,
+      "sha256": "2a50860e96bdaf4f3641aad2a0f1e09ef4b8a35b201d4e89bd6fc1b1471d87e5"
+    },
+    {
+      "file": "chunk_00001.jsonl",
+      "rows": 200,
+      "first_row": 200,
+      "sha256": "f386e1ad99bb9060fb7d7d521b302dcfcf0aea10a1537885b32f61ea400b18ca"
+    },
+    {
+      "file": "chunk_00002.jsonl",
+      "rows": 200,
+      "first_row": 400,
+      "sha256": "f5b09bd4b9c78ccd0d743c1c60a797d29fa10d7c2862b1d3db89edfff4d026e4"
+    },
+    {
+      "file": "chunk_00003.jsonl",
+      "rows": 200,
+      "first_row": 600,
+      "sha256": "1c84fa23f2c099fae6b8dc44efef326bd2ba884aca9d51c573432e2d631cf54f"
+    },
+    {
+      "file": "chunk_00004.jsonl",
+      "rows": 200,
+      "first_row": 800,
+      "sha256": "fd21a32db9217a52759e4cc76436df65b56112502ebca79c3fd8de5502405b54"
+    },
+    {
+      "file": "chunk_00005.jsonl",
+      "rows": 200,
+      "first_row": 1000,
+      "sha256": "e638fcec7fb668cb84d03ce6b192a4593a66a086ae2aa33033fcc2a0412a6bce"
+    },
+    {
+      "file": "chunk_00006.jsonl",
+      "rows": 200,
+      "first_row": 1200,
+      "sha256": "749f0b32c783fe70383b421a0b18868c593afff476c93923a5866eaee62530d8"
+    },
+    {
+      "file": "chunk_00007.jsonl",
+      "rows": 200,
+      "first_row": 1400,
+      "sha256": "5e4172ef2dd2aa60469272087b41a02266dbb3a1bb3f4d3425082515fda41344"
+    },
+    {
+      "file": "chunk_00008.jsonl",
+      "rows": 140,
+      "first_row": 1600,
+      "sha256": "5e854119da6295a340b017fa4729b4f17d72d453ec3940d36f3e8b7e2291e298"
+    }
+  ]
+}

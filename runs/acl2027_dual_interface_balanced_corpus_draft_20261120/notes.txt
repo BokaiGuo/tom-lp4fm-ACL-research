@@ -1,0 +1,6 @@
+ACL 2027 dual-interface-balanced fresh controlled corpus
+Purpose: preserve the existing 360-world semantic/L8 design while deterministically regrouping only curated candidate phrases by exact tokenizer signature.
+Exact contract: four frozen local tokenizers x raw causal/official chat template x no terminator/newline = 16 dimensions; all four candidates are equal length and have an exact, nonempty joint boundary in every dimension for every one of 2,880 rows.
+Selection inputs: curated phrase pools and tokenizer signatures only; no model weights, logits, generations, labels from model behavior, training, or parameter updates.
+Correctness: queried-belief remains the correct semantic role. Candidate strings must be regrouped to achieve the interface contract and are therefore not promised to retain the source world's old lexical answer string.
+Status: local design draft, claim_eligible=false, scoring_authorized=false.

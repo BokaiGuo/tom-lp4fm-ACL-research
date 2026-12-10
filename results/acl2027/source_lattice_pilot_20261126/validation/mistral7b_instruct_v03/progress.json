@@ -1,0 +1,67 @@
+{
+  "identity": {
+    "lattice_sha256": "3b04d3210e682afd50f58db5d02809d0c52c5f3b8087dd81ebc43c9d7bda66c8",
+    "model": "mistral7b_instruct_v03",
+    "revision": "weights:1636781052754611a9d5d96c5b8684dbcef260a2;config:f2dab2b66b262f0fdf9f5001fe4072ac3960ba69",
+    "evidence_class": "real_data_exploratory_pilot",
+    "targets_sha256": "f79ffaf9fc020de1966a17aa167c1687c28e16f4a4aa96abad8d3c9f44d8a85c",
+    "target_count": 1740,
+    "chunk_size": 200
+  },
+  "chunks": [
+    {
+      "file": "chunk_00000.jsonl",
+      "rows": 200,
+      "first_row": 0,
+      "sha256": "581b28b286a6da5f7733e503cd7df898cc7c6d7c20cdd673e70667416e626c0f"
+    },
+    {
+      "file": "chunk_00001.jsonl",
+      "rows": 200,
+      "first_row": 200,
+      "sha256": "cdbd2d24bd4239613155de9d04d5a074ec35af7cdb5084aae637c5eb8137ed6f"
+    },
+    {
+      "file": "chunk_00002.jsonl",
+      "rows": 200,
+      "first_row": 400,
+      "sha256": "dfa88345de4b461b208feeba1aadc4e5e0a8144478b5f3c6c0887031ee21dec0"
+    },
+    {
+      "file": "chunk_00003.jsonl",
+      "rows": 200,
+      "first_row": 600,
+      "sha256": "f15e11db1ffbb8f640188c3eee390d3b6d30fc1f5a041a6f62bbd04a4a65ed27"
+    },
+    {
+      "file": "chunk_00004.jsonl",
+      "rows": 200,
+      "first_row": 800,
+      "sha256": "7f8cd5c4dfea45cecfee1bd1f5fbee53e6cb338b93d7505561680bb684f4a817"
+    },
+    {
+      "file": "chunk_00005.jsonl",
+      "rows": 200,
+      "first_row": 1000,
+      "sha256": "4acad7c45259ca0e462ec8f2bb06fdfacd85a744562693b8e739a46e89c11175"
+    },
+    {
+      "file": "chunk_00006.jsonl",
+      "rows": 200,
+      "first_row": 1200,
+      "sha256": "cb11d3cd83dee30479fb6b0ba9b02c42e683548553e0267a7dd775331dbd2d1b"
+    },
+    {
+      "file": "chunk_00007.jsonl",
+      "rows": 200,
+      "first_row": 1400,
+      "sha256": "1492b4327745b3f85e1f1dd2579832f929f503839625272772abb0bde058884d"
+    },
+    {
+      "file": "chunk_00008.jsonl",
+      "rows": 140,
+      "first_row": 1600,
+      "sha256": "3a7a0a38b05ce00b898a57ab5ae2331d8fe516e2507b40f2229f3c34dbfd23c6"
+    }
+  ]
+}

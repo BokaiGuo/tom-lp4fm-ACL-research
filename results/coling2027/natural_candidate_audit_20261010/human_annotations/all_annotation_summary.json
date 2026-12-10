@@ -1,0 +1,32 @@
+{
+  "artifact_role": "complete AI-agent constructor-draft registry for human review",
+  "genuine_human_annotation": false,
+  "gate_eligible": false,
+  "model_scoring_authorized": false,
+  "source_constructor_rows": 580,
+  "unique_items_covered": 580,
+  "uncovered_items": 0,
+  "long_form_draft_rows": 601,
+  "single_draft_items": 559,
+  "double_draft_items": 21,
+  "double_draft_agreements": 10,
+  "double_draft_disagreements": 11,
+  "third_agent_adjudications": 11,
+  "third_agent_adjudication_label_counts": {
+    "uncertain": 2,
+    "yes": 8,
+    "no": 1
+  },
+  "priority_item_resolutions": 4,
+  "priority_resolution_label_counts": {
+    "no": 3,
+    "yes": 1
+  },
+  "draft_label_counts": {
+    "no": 226,
+    "yes": 287,
+    "uncertain": 88
+  },
+  "human_review_status": "pending_for_all_580_items",
+  "next_valid_step": "Human-review and freeze constructor decisions; only then create randomized blinded validation sheets."
+}

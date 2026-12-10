@@ -1,0 +1,16 @@
+{
+  "rows": 960,
+  "worlds": 120,
+  "prompts_per_world": 8,
+  "conditions": [
+    "move_first_A",
+    "report_first_A",
+    "move_first_B",
+    "report_first_B"
+  ],
+  "evidence_class": "real_data_exploratory_pilot",
+  "claim_eligible": false,
+  "prereg": "docs/research/acl2027_position_role_prereg_20261211.md",
+  "checks": "each condition names its two intended candidates once each; access sentence names neither",
+  "probe_sha256": "9e99006a974c8654083454bfb9f6e770e98a11b1a5efa7f60ac055147cd2f89a"
+}

@@ -1,0 +1,69 @@
+{
+  "artifacts": {
+    "activations": {
+      "path": "chunks/discovery/discovery__00416_00448.activations.npz",
+      "sha256": "f4496924534ea143ccd52ded001c7a917a8fe9499840dec8ebddb24d54aaf3ee"
+    },
+    "behavioral": {
+      "path": "chunks/discovery/discovery__00416_00448.behavior.jsonl",
+      "sha256": "fb6fadb3e8899dedaf6b412eff0e0bf21a3ab3b3589c64ee4647ce74f47bf0e0"
+    }
+  },
+  "cell_ids": [
+    "ACL27-D-053__FF01",
+    "ACL27-D-053__FF02",
+    "ACL27-D-053__FF03",
+    "ACL27-D-053__FF04",
+    "ACL27-D-053__FF05",
+    "ACL27-D-053__FF06",
+    "ACL27-D-053__FF07",
+    "ACL27-D-053__FF08",
+    "ACL27-D-054__FF01",
+    "ACL27-D-054__FF02",
+    "ACL27-D-054__FF03",
+    "ACL27-D-054__FF04",
+    "ACL27-D-054__FF05",
+    "ACL27-D-054__FF06",
+    "ACL27-D-054__FF07",
+    "ACL27-D-054__FF08",
+    "ACL27-D-055__FF01",
+    "ACL27-D-055__FF02",
+    "ACL27-D-055__FF03",
+    "ACL27-D-055__FF04",
+    "ACL27-D-055__FF05",
+    "ACL27-D-055__FF06",
+    "ACL27-D-055__FF07",
+    "ACL27-D-055__FF08",
+    "ACL27-D-056__FF01",
+    "ACL27-D-056__FF02",
+    "ACL27-D-056__FF03",
+    "ACL27-D-056__FF04",
+    "ACL27-D-056__FF05",
+    "ACL27-D-056__FF06",
+    "ACL27-D-056__FF07",
+    "ACL27-D-056__FF08"
+  ],
+  "chunk_id": "discovery__00416_00448",
+  "claim_eligible": false,
+  "end": 448,
+  "evidence_class": "real_data_exploratory_smoke",
+  "fixture": false,
+  "microbatch_size_requested": 1,
+  "microbatch_size_used": 1,
+  "numerical_policy_id": "exploratory_variable_microbatch_bf16_diagnostic_v1",
+  "oom_attempts": [
+    {
+      "microbatch_size": 1,
+      "status": "success"
+    }
+  ],
+  "parameter_update_count": 0,
+  "row_count": 32,
+  "run_signature_sha256": "53d7f040f01a7a5e320f471b87567c769a84f89de3d7e4a56e116446dba91a62",
+  "schema_version": "acl2027_joint_scoring_chunk_manifest_v1",
+  "scientific_gate_pass": false,
+  "scientific_gate_status": "not_evaluated_chunk_artifact",
+  "scientific_gate_verdict": null,
+  "split": "discovery",
+  "start": 416
+}

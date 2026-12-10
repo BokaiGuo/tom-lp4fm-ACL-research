@@ -1,0 +1,20 @@
+{
+  "chunks": [
+    {
+      "chunk_id": "discovery__00000_00008",
+      "path": "chunks/discovery/discovery__00000_00008.activations.npz",
+      "row_count": 8,
+      "sha256": "40e17ec0557b3953e5221a50dff1cd5261d6682073ef3e28ae67ac2d81e8e882",
+      "split": "discovery"
+    }
+  ],
+  "claim_eligible": false,
+  "evidence_class": "real_data_exploratory_smoke",
+  "fixture": false,
+  "locked_test_used_for_selection_or_tuning": false,
+  "run_signature_sha256": "94056cc1d2785df416396eaef450d24b343bfde9330417beb4d01993ec1601bb",
+  "schema_version": "acl2027_activation_index_v1",
+  "scientific_gate_pass": false,
+  "scientific_gate_status": "not_evaluated_exploratory_smoke",
+  "scientific_gate_verdict": null
+}

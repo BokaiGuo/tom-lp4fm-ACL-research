@@ -1,0 +1,52 @@
+{
+  "schema_version": "acl2027_dual_interface_balanced_fullscale_summary_v1",
+  "artifact_status": "exploratory_interface_diagnostics_not_gate_evidence",
+  "worlds_per_model": 120,
+  "rows_per_model": 960,
+  "candidate_length_mismatch_rows": 0,
+  "invariant_audit": {
+    "artifact": "results/acl2027/dual_interface_balanced_invariant_audit_20261121_v2.json",
+    "all_rows_960": true,
+    "all_worlds_120": true,
+    "all_rows_per_world_8": true,
+    "all_lengths_equal": true,
+    "all_recompute_exact": true,
+    "all_zero_updates": true,
+    "all_fingerprints_match": true
+  },
+  "models": {
+    "qwen25_7b_instruct": {
+      "official_chat_template__newline_terminator": {"P": 940, "F": 892, "H": 48},
+      "official_chat_template__no_terminator": {"P": 935, "F": 896, "H": 39},
+      "raw_causal__newline_terminator": {"P": 677, "F": 632, "H": 45},
+      "raw_causal__no_terminator": {"P": 679, "F": 637, "H": 42}
+    },
+    "llama32_3b_instruct": {
+      "official_chat_template__newline_terminator": {"P": 920, "F": 807, "H": 113},
+      "official_chat_template__no_terminator": {"P": 937, "F": 850, "H": 87},
+      "raw_causal__newline_terminator": {"P": 761, "F": 642, "H": 119},
+      "raw_causal__no_terminator": {"P": 769, "F": 649, "H": 120}
+    },
+    "mistral7b_instruct_v03": {
+      "official_chat_template__newline_terminator": {"P": 752, "F": 618, "H": 134},
+      "official_chat_template__no_terminator": {"P": 753, "F": 619, "H": 134},
+      "raw_causal__newline_terminator": {"P": 777, "F": 689, "H": 88},
+      "raw_causal__no_terminator": {"P": 769, "F": 683, "H": 86}
+    },
+    "phi35_mini_instruct": {
+      "official_chat_template__newline_terminator": {"P": 917, "F": 783, "H": 134},
+      "official_chat_template__no_terminator": {"P": 938, "F": 817, "H": 121},
+      "raw_causal__newline_terminator": {"P": 938, "F": 843, "H": 95},
+      "raw_causal__no_terminator": {"P": 940, "F": 844, "H": 96}
+    }
+  },
+  "interpretation": {
+    "length_tokenization_bug_supported": false,
+    "model_interface_effects_replicated_at_full_discovery_scale": true,
+    "all_four_models_full_discovery_completed": true,
+    "generation_mapping_note": "Mistral unique-candidate mapping is lower than the other models in this exploratory generation diagnostic; this is an output-format limitation and does not alter the complete-sequence candidate-score P/F/H/W computation.",
+    "scoring_invariant_note": "All four models have zero within-row candidate-length mismatches and zero parameter updates in all 960-row runs.",
+    "claim_eligible": false,
+    "scientific_gate_verdict": null
+  }
+}

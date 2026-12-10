@@ -1,0 +1,69 @@
+{
+  "artifacts": {
+    "activations": {
+      "path": "chunks/discovery/discovery__00224_00256.activations.npz",
+      "sha256": "f66571fcc26e4ace6a85014a0cd08f8966ec8f1ea47436f26110b92e45b9fc80"
+    },
+    "behavioral": {
+      "path": "chunks/discovery/discovery__00224_00256.behavior.jsonl",
+      "sha256": "5c61745d4d90eab991b80695658ea73bd3850e61af2347ab1836b49c16492486"
+    }
+  },
+  "cell_ids": [
+    "ACL27-D-029__FF01",
+    "ACL27-D-029__FF02",
+    "ACL27-D-029__FF03",
+    "ACL27-D-029__FF04",
+    "ACL27-D-029__FF05",
+    "ACL27-D-029__FF06",
+    "ACL27-D-029__FF07",
+    "ACL27-D-029__FF08",
+    "ACL27-D-030__FF01",
+    "ACL27-D-030__FF02",
+    "ACL27-D-030__FF03",
+    "ACL27-D-030__FF04",
+    "ACL27-D-030__FF05",
+    "ACL27-D-030__FF06",
+    "ACL27-D-030__FF07",
+    "ACL27-D-030__FF08",
+    "ACL27-D-031__FF01",
+    "ACL27-D-031__FF02",
+    "ACL27-D-031__FF03",
+    "ACL27-D-031__FF04",
+    "ACL27-D-031__FF05",
+    "ACL27-D-031__FF06",
+    "ACL27-D-031__FF07",
+    "ACL27-D-031__FF08",
+    "ACL27-D-032__FF01",
+    "ACL27-D-032__FF02",
+    "ACL27-D-032__FF03",
+    "ACL27-D-032__FF04",
+    "ACL27-D-032__FF05",
+    "ACL27-D-032__FF06",
+    "ACL27-D-032__FF07",
+    "ACL27-D-032__FF08"
+  ],
+  "chunk_id": "discovery__00224_00256",
+  "claim_eligible": false,
+  "end": 256,
+  "evidence_class": "real_data_exploratory_smoke",
+  "fixture": false,
+  "microbatch_size_requested": 1,
+  "microbatch_size_used": 1,
+  "numerical_policy_id": "exploratory_variable_microbatch_bf16_diagnostic_v1",
+  "oom_attempts": [
+    {
+      "microbatch_size": 1,
+      "status": "success"
+    }
+  ],
+  "parameter_update_count": 0,
+  "row_count": 32,
+  "run_signature_sha256": "7a3951e60f710c304cd3e9813dd70d235d92ab099e209f71df60ecedeb5f3441",
+  "schema_version": "acl2027_joint_scoring_chunk_manifest_v1",
+  "scientific_gate_pass": false,
+  "scientific_gate_status": "not_evaluated_chunk_artifact",
+  "scientific_gate_verdict": null,
+  "split": "discovery",
+  "start": 224
+}

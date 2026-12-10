@@ -1,0 +1,69 @@
+{
+  "artifacts": {
+    "activations": {
+      "path": "chunks/discovery/discovery__00160_00192.activations.npz",
+      "sha256": "8902d436afa33588fa1bc65a33bb8ffd261df139dd518a0e0eea603babcf049d"
+    },
+    "behavioral": {
+      "path": "chunks/discovery/discovery__00160_00192.behavior.jsonl",
+      "sha256": "1142641b622bbe9875dc821803e67be0df03b2205f541f0e44dfea377934bbb5"
+    }
+  },
+  "cell_ids": [
+    "ACL27-D-021__FF01",
+    "ACL27-D-021__FF02",
+    "ACL27-D-021__FF03",
+    "ACL27-D-021__FF04",
+    "ACL27-D-021__FF05",
+    "ACL27-D-021__FF06",
+    "ACL27-D-021__FF07",
+    "ACL27-D-021__FF08",
+    "ACL27-D-022__FF01",
+    "ACL27-D-022__FF02",
+    "ACL27-D-022__FF03",
+    "ACL27-D-022__FF04",
+    "ACL27-D-022__FF05",
+    "ACL27-D-022__FF06",
+    "ACL27-D-022__FF07",
+    "ACL27-D-022__FF08",
+    "ACL27-D-023__FF01",
+    "ACL27-D-023__FF02",
+    "ACL27-D-023__FF03",
+    "ACL27-D-023__FF04",
+    "ACL27-D-023__FF05",
+    "ACL27-D-023__FF06",
+    "ACL27-D-023__FF07",
+    "ACL27-D-023__FF08",
+    "ACL27-D-024__FF01",
+    "ACL27-D-024__FF02",
+    "ACL27-D-024__FF03",
+    "ACL27-D-024__FF04",
+    "ACL27-D-024__FF05",
+    "ACL27-D-024__FF06",
+    "ACL27-D-024__FF07",
+    "ACL27-D-024__FF08"
+  ],
+  "chunk_id": "discovery__00160_00192",
+  "claim_eligible": false,
+  "end": 192,
+  "evidence_class": "real_data_exploratory_smoke",
+  "fixture": false,
+  "microbatch_size_requested": 1,
+  "microbatch_size_used": 1,
+  "numerical_policy_id": "exploratory_variable_microbatch_bf16_diagnostic_v1",
+  "oom_attempts": [
+    {
+      "microbatch_size": 1,
+      "status": "success"
+    }
+  ],
+  "parameter_update_count": 0,
+  "row_count": 32,
+  "run_signature_sha256": "7721c77091c1af48ccd6625a668b0411c899f00b6af5cfd6a7c5c3af107d3b2a",
+  "schema_version": "acl2027_joint_scoring_chunk_manifest_v1",
+  "scientific_gate_pass": false,
+  "scientific_gate_status": "not_evaluated_chunk_artifact",
+  "scientific_gate_verdict": null,
+  "split": "discovery",
+  "start": 160
+}

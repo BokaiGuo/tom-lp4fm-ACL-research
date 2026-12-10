@@ -1,0 +1,69 @@
+{
+  "artifacts": {
+    "activations": {
+      "path": "chunks/discovery/discovery__00704_00736.activations.npz",
+      "sha256": "adddbc4802bb99c8d9423e83f2307fd8edfdab4e8953155073a3322d7ba6cfca"
+    },
+    "behavioral": {
+      "path": "chunks/discovery/discovery__00704_00736.behavior.jsonl",
+      "sha256": "4730e6392f460a5590c90f3488bd9f334be0c4b9c85738113d9eefea14303400"
+    }
+  },
+  "cell_ids": [
+    "ACL27-D-089__FF01",
+    "ACL27-D-089__FF02",
+    "ACL27-D-089__FF03",
+    "ACL27-D-089__FF04",
+    "ACL27-D-089__FF05",
+    "ACL27-D-089__FF06",
+    "ACL27-D-089__FF07",
+    "ACL27-D-089__FF08",
+    "ACL27-D-090__FF01",
+    "ACL27-D-090__FF02",
+    "ACL27-D-090__FF03",
+    "ACL27-D-090__FF04",
+    "ACL27-D-090__FF05",
+    "ACL27-D-090__FF06",
+    "ACL27-D-090__FF07",
+    "ACL27-D-090__FF08",
+    "ACL27-D-091__FF01",
+    "ACL27-D-091__FF02",
+    "ACL27-D-091__FF03",
+    "ACL27-D-091__FF04",
+    "ACL27-D-091__FF05",
+    "ACL27-D-091__FF06",
+    "ACL27-D-091__FF07",
+    "ACL27-D-091__FF08",
+    "ACL27-D-092__FF01",
+    "ACL27-D-092__FF02",
+    "ACL27-D-092__FF03",
+    "ACL27-D-092__FF04",
+    "ACL27-D-092__FF05",
+    "ACL27-D-092__FF06",
+    "ACL27-D-092__FF07",
+    "ACL27-D-092__FF08"
+  ],
+  "chunk_id": "discovery__00704_00736",
+  "claim_eligible": false,
+  "end": 736,
+  "evidence_class": "real_data_exploratory_smoke",
+  "fixture": false,
+  "microbatch_size_requested": 1,
+  "microbatch_size_used": 1,
+  "numerical_policy_id": "exploratory_variable_microbatch_bf16_diagnostic_v1",
+  "oom_attempts": [
+    {
+      "microbatch_size": 1,
+      "status": "success"
+    }
+  ],
+  "parameter_update_count": 0,
+  "row_count": 32,
+  "run_signature_sha256": "53d7f040f01a7a5e320f471b87567c769a84f89de3d7e4a56e116446dba91a62",
+  "schema_version": "acl2027_joint_scoring_chunk_manifest_v1",
+  "scientific_gate_pass": false,
+  "scientific_gate_status": "not_evaluated_chunk_artifact",
+  "scientific_gate_verdict": null,
+  "split": "discovery",
+  "start": 704
+}

@@ -1,0 +1,147 @@
+{
+  "schema_version": "acl2027_gate_c_exact_error_contract_v1",
+  "contract_id": "acl2027_gate_c_exact_error_contract_20261120",
+  "status": "locally_frozen_design_draft_not_preregistered",
+  "created_at": "2026-11-20T02:45:00+08:00",
+  "external_timestamp": null,
+  "claim_eligible": false,
+  "scientific_role": "Fail-closed world-level decision contract for future Gate-C exact correct-winner and exact hidden-wrong-winner causal replay under matched controls.",
+  "scope": {
+    "inference_only": true,
+    "fixed_target_checkpoint": true,
+    "pretraining_allowed": false,
+    "continued_pretraining_allowed": false,
+    "fine_tuning_allowed": false,
+    "lora_or_adapter_training_allowed": false,
+    "weight_editing_allowed": false,
+    "target_model_parameter_updates_allowed": false,
+    "target_model_optimizer_steps_allowed": false,
+    "analyzer_runs_model": false,
+    "analyzer_fits_components": false,
+    "pretraining_origin_claim_allowed": false
+  },
+  "dependencies": {
+    "gate_a_scientific_pass_required": true,
+    "gate_b_scientific_pass_required": true,
+    "component_selection_frozen_before_locked_test": true,
+    "locked_test_may_select_or_tune_components": false,
+    "external_timestamp_required": true,
+    "scoring_authorized": false,
+    "intervention_authorized": false,
+    "design_contract": {
+      "path": "acl2027_workspace/acl2027_inference_only_design_contract_20261120.json",
+      "sha256": "1927131bbeddc342cc8f3726a00990d9537e584b6a8abed996b1ca2bf6a0bdad"
+    },
+    "locked_split_manifest": {
+      "path": "runs/acl2027_fresh_controlled_corpus_draft_20261120/world_split_manifest.jsonl",
+      "sha256": "f8a78d2d64e55ec03011d1b84715f8d636113114983e58b77fa6cd48a78ccf9d"
+    }
+  },
+  "input_contract": {
+    "split": "locked_test",
+    "independent_unit": "world_id",
+    "minimum_worlds_per_outcome_class": 180,
+    "minimum_worlds_per_heldout_rewrite_family": 30,
+    "outcome_classes": [
+      "correct",
+      "hidden_error"
+    ],
+    "matched_controls": [
+      "random_same_layer",
+      "high_activation",
+      "magnitude_matched"
+    ],
+    "required_row_fields": [
+      "model_id",
+      "model_revision",
+      "world_id",
+      "split",
+      "template_family",
+      "lexicon_family",
+      "rewrite_family",
+      "heldout_rewrite_family",
+      "outcome_class",
+      "comparison_control",
+      "target_winner",
+      "target_winner_type",
+      "matched_post_winner",
+      "control_post_winner",
+      "matched_exact_agreement",
+      "control_exact_agreement",
+      "prompt_sha256",
+      "world_semantics_sha256",
+      "component_set_sha256",
+      "selection_freeze_sha256",
+      "intervention_position"
+    ],
+    "intervention_position": "final_query_token_before_candidate_continuation",
+    "exact_winner_required": true,
+    "ties_are_never_success": true,
+    "correct_and_hidden_error_must_remain_separate": true,
+    "models_may_not_be_pooled": true,
+    "checkpoints_may_not_be_pooled": true
+  },
+  "analysis": {
+    "confidence_level_one_sided": 0.95,
+    "world_cluster_bootstrap_seed": 20261120,
+    "world_cluster_bootstrap_resamples": 20000,
+    "error_agreement_lift_lcb_min": 0.05,
+    "correct_agreement_noninferiority_margin": 0.05,
+    "heldout_rewrite_families_min": 1,
+    "all_three_control_families_must_pass": true,
+    "baseline_replay_max_abs_logprob_tolerance": 0.00001,
+    "self_patch_max_abs_logprob_tolerance": 0.00001,
+    "strict_inequality_at_threshold": true,
+    "multiple_testing_rule": "Gate C is an intersection-union all-of decision: no multiplicity credit is taken, and every required endpoint/control must cross its frozen one-sided bound.",
+    "power_plan": {
+      "path": "results/acl2027/gate_c_power_draft_20261120/power_plan.json",
+      "sha256": "b5e23b7a397d91c7fa3c6b500c11e497c0843dc81e5d5e2bce2f720d30872f1f"
+    }
+  },
+  "run_manifest_required_fields": [
+    "schema_version",
+    "status",
+    "evidence_class",
+    "claim_eligible",
+    "fixture",
+    "mock_fallback_used",
+    "external_timestamp",
+    "scoring_authorized",
+    "intervention_authorized",
+    "gate_c_contract_sha256",
+    "design_contract_sha256",
+    "gate_a_decision",
+    "gate_b_decision",
+    "component_selection",
+    "split_manifest",
+    "rows_artifact",
+    "model_id",
+    "model_revision",
+    "tokenizer_sha256",
+    "precision",
+    "no_grad_or_inference_mode",
+    "pre_run_weight_fingerprint",
+    "post_run_weight_fingerprint",
+    "parameter_update_count",
+    "baseline_replay",
+    "self_patch_identity"
+  ],
+  "gate_rule": {
+    "diagnostic_success_if_all": [
+      "the one-sided world-bootstrap lower bound for matched-minus-control exact hidden-error agreement is strictly above 0.05 for all three controls",
+      "the one-sided world-bootstrap lower bound for matched-minus-control exact correct agreement is strictly above -0.05 for all three controls",
+      "at least one held-out rewrite family independently satisfies both requirements",
+      "baseline replay and self-patch identity pass at the frozen numerical tolerance"
+    ],
+    "scientific_gate_c_pass_additionally_requires": [
+      "externally timestamped authorization and exact contract hash",
+      "claim-eligible Gate-A and Gate-B decisions with matching hashes",
+      "a frozen component-selection artifact created before locked-test access",
+      "real fixed-checkpoint intervention rows with fixture=false and mock_fallback_used=false",
+      "unchanged pre/post target-model weight fingerprints and parameter_update_count=0",
+      "at least 180 locked-test worlds per outcome class"
+    ],
+    "on_failure": "Do not call the selected components an error-complete mechanism. Report the named endpoint/control failure without changing the threshold or pooling correct with hidden-error fidelity.",
+    "claim_boundary": "A passing software diagnostic is not a scientific pass without external authorization and real fixed-checkpoint evidence. Gate C says nothing about how the representation arose during pretraining."
+  }
+}

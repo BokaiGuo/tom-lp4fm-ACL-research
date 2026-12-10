@@ -1,0 +1,48 @@
+{
+  "evidence_class": "real_data_exploratory_pilot",
+  "claim_eligible": false,
+  "mode": "exploratory_discovery_validation_only",
+  "model": {
+    "analysis_id": "mistral7b_instruct_v03",
+    "model_id": "LLM-Research/Mistral-7B-Instruct-v0.3",
+    "revision": "weights:1636781052754611a9d5d96c5b8684dbcef260a2;config:f2dab2b66b262f0fdf9f5001fe4072ac3960ba69"
+  },
+  "bank": "runs/acl2027_behavioral_mainline_experiment_b_draft_20261122/experiment_b_banks.jsonl",
+  "bank_sha256": "192fed3a9c2d778ba0e0ba26d4ea29257351b4aacf2466ee6cf5bd89e249109d",
+  "splits": [
+    "discovery",
+    "validation"
+  ],
+  "rows_scored_this_run": 12960,
+  "locked_test_rows_present_in_bank": 12960,
+  "locked_test_rows_scored": 0,
+  "scoring_contract": "joint_prompt_space_candidate_suffix_v2; raw prompt; microbatch 1; no chat template",
+  "seconds": 11429.8,
+  "other_gpu_users_at_load": [
+    {
+      "pid": null,
+      "used_mib": null,
+      "cmd": "nvidia-smi unavailable: Command '['nvidia-smi', '--query-compute-apps=pid,used_memory', '--format=csv,noheader,nounits']' returned non-zero exit status 18."
+    }
+  ],
+  "gpu_memory_fraction": 0.97,
+  "preflight_longest_row": {
+    "row_id": "ACL27-V-006__o2__compact_symbolic__explicit_rule",
+    "prompt_tokens": 756
+  },
+  "cells_scored": {
+    "A": 1080,
+    "AB": 1080,
+    "B": 1080,
+    "explicit_rule": 1080,
+    "grid_a0_b1": 1080,
+    "grid_a1_b0": 1080,
+    "grid_a1_b1": 1080,
+    "grid_a1_b2": 1080,
+    "grid_a2_b1": 1080,
+    "heldout_binary_A": 1080,
+    "heldout_binary_B": 1080,
+    "zero": 1080
+  },
+  "scores_sha256": "6f565ebdcfe7af6febd2ea27c8876b119a6d174d8627e0fbe308eeca7bb02abd"
+}

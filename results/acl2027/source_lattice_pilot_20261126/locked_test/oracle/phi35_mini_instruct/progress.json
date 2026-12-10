@@ -1,0 +1,61 @@
+{
+  "identity": {
+    "oracle_sha256": "1460f4a50645141f3bba142f7382524ed8c9a9f5e705052936ac34477bccb496",
+    "model": "phi35_mini_instruct",
+    "revision": "2fe192450127e6a83f7441aef6e3ca586c338b77",
+    "evidence_class": "real_data_exploratory_pilot",
+    "targets_sha256": "b842d872c601dfb312daa9e1bb9ab78be24efb9f90ce876810bf68f43bab8f32",
+    "target_count": 1440,
+    "chunk_size": 200
+  },
+  "chunks": [
+    {
+      "file": "chunk_00000.jsonl",
+      "rows": 200,
+      "first_row": 0,
+      "sha256": "9d8587eb779e50eb156731928b73fab90e71f97bbe7fdc6c00bc878d14c2b511"
+    },
+    {
+      "file": "chunk_00001.jsonl",
+      "rows": 200,
+      "first_row": 200,
+      "sha256": "8772cd8b41e99c426c2b58cf4171a6e1e618a22785d1d392797495466ec34c8a"
+    },
+    {
+      "file": "chunk_00002.jsonl",
+      "rows": 200,
+      "first_row": 400,
+      "sha256": "cdaf20aec75e8a39e2d563d313c5bb24d16f1ed546d56e3dc2723e420795d21c"
+    },
+    {
+      "file": "chunk_00003.jsonl",
+      "rows": 200,
+      "first_row": 600,
+      "sha256": "107f7587de4991295b8e4f6612637310f097f8402f8072164e11ab89e163585d"
+    },
+    {
+      "file": "chunk_00004.jsonl",
+      "rows": 200,
+      "first_row": 800,
+      "sha256": "3bc70c8dd04d1c442048f7ee0ec51f54fd1cd9aee8ea1e98d4485d9ec0dae13b"
+    },
+    {
+      "file": "chunk_00005.jsonl",
+      "rows": 200,
+      "first_row": 1000,
+      "sha256": "1c0d116586bb4ed92edb2679da6bb0b3ff6f47f076d36706320c552da62f7e96"
+    },
+    {
+      "file": "chunk_00006.jsonl",
+      "rows": 200,
+      "first_row": 1200,
+      "sha256": "d39f54ec70807a6e8c73ac3c2911d6ec07c42d475ea870009af0dddc5d80ba60"
+    },
+    {
+      "file": "chunk_00007.jsonl",
+      "rows": 40,
+      "first_row": 1400,
+      "sha256": "3ed241f048b18e0ab84a0407a760a2db953213fa03a9165d33ea55a17a175280"
+    }
+  ]
+}

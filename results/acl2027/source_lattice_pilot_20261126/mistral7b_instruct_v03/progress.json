@@ -1,0 +1,121 @@
+{
+  "identity": {
+    "lattice_sha256": "337a2d03df55ceb93ec7f241d57f24435095df9cfe589f3339f9b4616dfaa13d",
+    "model": "mistral7b_instruct_v03",
+    "revision": "weights:1636781052754611a9d5d96c5b8684dbcef260a2;config:f2dab2b66b262f0fdf9f5001fe4072ac3960ba69",
+    "evidence_class": "real_data_exploratory_pilot",
+    "targets_sha256": "d5085affe6324d8bb3a4c5a23d740fda2dd5f421c9953315c8c88724668b645c",
+    "target_count": 3480,
+    "chunk_size": 200
+  },
+  "chunks": [
+    {
+      "file": "chunk_00000.jsonl",
+      "rows": 200,
+      "first_row": 0,
+      "sha256": "fffdcefe17ce4307cb41bfe471b177b9ffbf0a4b2c194c3907fb6dd7678f6d03"
+    },
+    {
+      "file": "chunk_00001.jsonl",
+      "rows": 200,
+      "first_row": 200,
+      "sha256": "aea2f0ec75e8f954406233e75d50ba8be1b6ed47e351e4bb8cf7107505b7fecd"
+    },
+    {
+      "file": "chunk_00002.jsonl",
+      "rows": 200,
+      "first_row": 400,
+      "sha256": "2f06795ef2917965dc8af4920ba0b61bb5a955fe46f04f2b5afd328868b7d71a"
+    },
+    {
+      "file": "chunk_00003.jsonl",
+      "rows": 200,
+      "first_row": 600,
+      "sha256": "d8b592bba213c3d0da43f77ce40d280b83f35b4adfa72290cea1c272c3af1780"
+    },
+    {
+      "file": "chunk_00004.jsonl",
+      "rows": 200,
+      "first_row": 800,
+      "sha256": "7b7fd7ee9241e362541c7b20ec39e4c2af205a74d671ae8ae695190c5e665e31"
+    },
+    {
+      "file": "chunk_00005.jsonl",
+      "rows": 200,
+      "first_row": 1000,
+      "sha256": "24a5787e72668e445cfad1d92e3e960aa621631529482d176899ff838e88f738"
+    },
+    {
+      "file": "chunk_00006.jsonl",
+      "rows": 200,
+      "first_row": 1200,
+      "sha256": "11c5430b5ce5168aaa94ab7dc0870db9daedcec8a83b40d25847d57f080820d0"
+    },
+    {
+      "file": "chunk_00007.jsonl",
+      "rows": 200,
+      "first_row": 1400,
+      "sha256": "56aee605975bdd75b795f6beeb0e3e64fd933f52cf49d20fd50dd9a7db165f7b"
+    },
+    {
+      "file": "chunk_00008.jsonl",
+      "rows": 200,
+      "first_row": 1600,
+      "sha256": "46768fef23bceaf992048dbe7e8f89447eda88c3c7f89e71875e129f53f3cdb5"
+    },
+    {
+      "file": "chunk_00009.jsonl",
+      "rows": 200,
+      "first_row": 1800,
+      "sha256": "f8e39623b4ef2182d633a7ab18f47b7fc810aacc77d707a522732c0b8fdfae39"
+    },
+    {
+      "file": "chunk_00010.jsonl",
+      "rows": 200,
+      "first_row": 2000,
+      "sha256": "ca883f3bd787f3731382b30a0201381e89635165cfec6237babf147d40d8aa96"
+    },
+    {
+      "file": "chunk_00011.jsonl",
+      "rows": 200,
+      "first_row": 2200,
+      "sha256": "3c84bb585650f7de36822a995851990cc0ce1753def7c2df802715b2451c231c"
+    },
+    {
+      "file": "chunk_00012.jsonl",
+      "rows": 200,
+      "first_row": 2400,
+      "sha256": "71a56022dcfef61e5a95510a9eabb8ed6b031be90e5760d27bf6661dc04225cc"
+    },
+    {
+      "file": "chunk_00013.jsonl",
+      "rows": 200,
+      "first_row": 2600,
+      "sha256": "537479117850c13a5c594db6ba69a987a66cbae3422e683f7f2636a69b1d1615"
+    },
+    {
+      "file": "chunk_00014.jsonl",
+      "rows": 200,
+      "first_row": 2800,
+      "sha256": "bf535be066147eea8128302b2ed479dae258337473d74bfb6bf6bcaa665520fd"
+    },
+    {
+      "file": "chunk_00015.jsonl",
+      "rows": 200,
+      "first_row": 3000,
+      "sha256": "fadd78b64b6ec96576528393f1a185ec80f1e21375c74f89f30053deb3b26437"
+    },
+    {
+      "file": "chunk_00016.jsonl",
+      "rows": 200,
+      "first_row": 3200,
+      "sha256": "745cf8296d019edc7ece810e2d67edba0f65a3a9e5d85e347d9cabdfe98bb516"
+    },
+    {
+      "file": "chunk_00017.jsonl",
+      "rows": 80,
+      "first_row": 3400,
+      "sha256": "3e52f5fd99ab273732e5c5f2fd2a7e76e6f33ff75546f874de72d5e4a22a9c34"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "dataset": "OpenToM",
+  "snapshot_date": "2026-10-08",
+  "official_repository": "https://github.com/seacowx/OpenToM",
+  "audited_root_tree_sha": "3f22b66276b2d7ca5fe573c28c79cc0d077aafc5",
+  "license": "CC BY-NC 4.0",
+  "files": {
+    "data/opentom_data/meta_data.json": {
+      "official_url": "https://raw.githubusercontent.com/seacowx/OpenToM/main/data/opentom_data/meta_data.json",
+      "sha256": "db3a568059c665fcf924f67af00d77bcce8a6a587b034fa0476b954a66e259c8"
+    },
+    "data/opentom_data/location_fg_fo_new.json": {
+      "official_url": "https://raw.githubusercontent.com/seacowx/OpenToM/main/data/opentom_data/location_fg_fo_new.json",
+      "sha256": "957b153a8dd55aa1495a82bda59397004bbf83c87c1039bd917ee6d02f7f29c2"
+    },
+    "LICENSE": {
+      "official_url": "https://raw.githubusercontent.com/seacowx/OpenToM/main/LICENSE",
+      "sha256": "c1ff5b40378d5dc3126d708bc9291a4c0c4101002f7bab9e344ec01e18b6e957"
+    }
+  }
+}

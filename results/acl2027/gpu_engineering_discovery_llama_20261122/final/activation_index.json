@@ -1,0 +1,223 @@
+{
+  "chunks": [
+    {
+      "chunk_id": "discovery__00000_00032",
+      "path": "chunks/discovery/discovery__00000_00032.activations.npz",
+      "row_count": 32,
+      "sha256": "3e9e35c61bb217810d201cc65bafd307f70418e5e4a5f86ff96b4251fd86d06a",
+      "split": "discovery"
+    },
+    {
+      "chunk_id": "discovery__00032_00064",
+      "path": "chunks/discovery/discovery__00032_00064.activations.npz",
+      "row_count": 32,
+      "sha256": "523401ce0ab80bc8ab44cdc691a86871b01cd67a2b74e6d5f8ba107a285827ba",
+      "split": "discovery"
+    },
+    {
+      "chunk_id": "discovery__00064_00096",
+      "path": "chunks/discovery/discovery__00064_00096.activations.npz",
+      "row_count": 32,
+      "sha256": "7896fc05197f22b6c136d46ac53d3e10476086ca6cac0f6022af988333bef899",
+      "split": "discovery"
+    },
+    {
+      "chunk_id": "discovery__00096_00128",
+      "path": "chunks/discovery/discovery__00096_00128.activations.npz",
+      "row_count": 32,
+      "sha256": "cc10d1544c05d780d1fa0f60c53c4aecb4caeba60d56f57759a15bd3f94b570d",
+      "split": "discovery"
+    },
+    {
+      "chunk_id": "discovery__00128_00160",
+      "path": "chunks/discovery/discovery__00128_00160.activations.npz",
+      "row_count": 32,
+      "sha256": "438e8d6c745b016f4078022a5bd269a06758688016ca8d7f15bb31375a27b6ea",
+      "split": "discovery"
+    },
+    {
+      "chunk_id": "discovery__00160_00192",
+      "path": "chunks/discovery/discovery__00160_00192.activations.npz",
+      "row_count": 32,
+      "sha256": "cc809114c815770b89d0464c6d44537e8e32602e3d6d39588a6d3df506ed2696",
+      "split": "discovery"
+    },
+    {
+      "chunk_id": "discovery__00192_00224",
+      "path": "chunks/discovery/discovery__00192_00224.activations.npz",
+      "row_count": 32,
+      "sha256": "129b38c465aae1456b59522ed09804e48e855fd9f15534d306cac9e63f38a331",
+      "split": "discovery"
+    },
+    {
+      "chunk_id": "discovery__00224_00256",
+      "path": "chunks/discovery/discovery__00224_00256.activations.npz",
+      "row_count": 32,
+      "sha256": "e8523ece1b27cc1fbc2cddcfbf7456d2fffcd5f0509e7c2375d887f103ecb7fe",
+      "split": "discovery"
+    },
+    {
+      "chunk_id": "discovery__00256_00288",
+      "path": "chunks/discovery/discovery__00256_00288.activations.npz",
+      "row_count": 32,
+      "sha256": "ec1df73e72ff310271a4867fcd3a471830ce1ee6f2e9e55f93fe81300be87c08",
+      "split": "discovery"
+    },
+    {
+      "chunk_id": "discovery__00288_00320",
+      "path": "chunks/discovery/discovery__00288_00320.activations.npz",
+      "row_count": 32,
+      "sha256": "73419599bbba5076f4af300355b73cf1087374da90e77b72fd8d52b05ef39035",
+      "split": "discovery"
+    },
+    {
+      "chunk_id": "discovery__00320_00352",
+      "path": "chunks/discovery/discovery__00320_00352.activations.npz",
+      "row_count": 32,
+      "sha256": "7d3d2f990a0229876b386d1ab53287b790b8be24ed1142eeb993181970013071",
+      "split": "discovery"
+    },
+    {
+      "chunk_id": "discovery__00352_00384",
+      "path": "chunks/discovery/discovery__00352_00384.activations.npz",
+      "row_count": 32,
+      "sha256": "822336818a2297dccb2533a87d1232e612dafb640915bc78300c85755cb173e4",
+      "split": "discovery"
+    },
+    {
+      "chunk_id": "discovery__00384_00416",
+      "path": "chunks/discovery/discovery__00384_00416.activations.npz",
+      "row_count": 32,
+      "sha256": "56e1c170262c866530a339a4559def06902814fc75a44a41b9f263a0c3fa1069",
+      "split": "discovery"
+    },
+    {
+      "chunk_id": "discovery__00416_00448",
+      "path": "chunks/discovery/discovery__00416_00448.activations.npz",
+      "row_count": 32,
+      "sha256": "77588789404920c358d920bc041ff5a6814641ed17089cdb874474f28a861a05",
+      "split": "discovery"
+    },
+    {
+      "chunk_id": "discovery__00448_00480",
+      "path": "chunks/discovery/discovery__00448_00480.activations.npz",
+      "row_count": 32,
+      "sha256": "5220215cd798f0bab18de55d8a44a88d174938e731467a80a036e68c11e82ec6",
+      "split": "discovery"
+    },
+    {
+      "chunk_id": "discovery__00480_00512",
+      "path": "chunks/discovery/discovery__00480_00512.activations.npz",
+      "row_count": 32,
+      "sha256": "a1491cb95318200320b6141aa19353996757825f85987a883507a3013447cabb",
+      "split": "discovery"
+    },
+    {
+      "chunk_id": "discovery__00512_00544",
+      "path": "chunks/discovery/discovery__00512_00544.activations.npz",
+      "row_count": 32,
+      "sha256": "3efb826c74504bb9a027a16837762d92e8473d57f58a767c2f18fef62154e6aa",
+      "split": "discovery"
+    },
+    {
+      "chunk_id": "discovery__00544_00576",
+      "path": "chunks/discovery/discovery__00544_00576.activations.npz",
+      "row_count": 32,
+      "sha256": "a901204ceffe91cba5f9c09c3a33b475455dd04634a44b2730d9cb739574201b",
+      "split": "discovery"
+    },
+    {
+      "chunk_id": "discovery__00576_00608",
+      "path": "chunks/discovery/discovery__00576_00608.activations.npz",
+      "row_count": 32,
+      "sha256": "63098fe945a67b7f6e89854799f59f13b70d542966972790cc80753610e438a5",
+      "split": "discovery"
+    },
+    {
+      "chunk_id": "discovery__00608_00640",
+      "path": "chunks/discovery/discovery__00608_00640.activations.npz",
+      "row_count": 32,
+      "sha256": "bc7cb590c02fd2fd40a0b88c8534fa2313b031683e8135482e4c248ff827a371",
+      "split": "discovery"
+    },
+    {
+      "chunk_id": "discovery__00640_00672",
+      "path": "chunks/discovery/discovery__00640_00672.activations.npz",
+      "row_count": 32,
+      "sha256": "66329f0369741e33f2afaa9e256a9ab34f6090a96107fd40d1bebd573c453cb5",
+      "split": "discovery"
+    },
+    {
+      "chunk_id": "discovery__00672_00704",
+      "path": "chunks/discovery/discovery__00672_00704.activations.npz",
+      "row_count": 32,
+      "sha256": "e2466a87beb5fcfd5afd4b1cd655df5499f37ecbe4034b6960704368f91a5ffd",
+      "split": "discovery"
+    },
+    {
+      "chunk_id": "discovery__00704_00736",
+      "path": "chunks/discovery/discovery__00704_00736.activations.npz",
+      "row_count": 32,
+      "sha256": "9de846c6606db37b7898770b9a79f6e7d652245e160674e74a188c7c7b7b3acc",
+      "split": "discovery"
+    },
+    {
+      "chunk_id": "discovery__00736_00768",
+      "path": "chunks/discovery/discovery__00736_00768.activations.npz",
+      "row_count": 32,
+      "sha256": "9df01cfad5ff4e328abc0f80718db780eb2717500d611e7e8571535c888c5007",
+      "split": "discovery"
+    },
+    {
+      "chunk_id": "discovery__00768_00800",
+      "path": "chunks/discovery/discovery__00768_00800.activations.npz",
+      "row_count": 32,
+      "sha256": "ac71d6a1ea99e96f80dd01a535f8589b1b03995d01b9fa76110b28f315d153c4",
+      "split": "discovery"
+    },
+    {
+      "chunk_id": "discovery__00800_00832",
+      "path": "chunks/discovery/discovery__00800_00832.activations.npz",
+      "row_count": 32,
+      "sha256": "630e467e341dc6f17ed40fc1455cb4cfc7b00709e074d56c6ba4dde33e97230c",
+      "split": "discovery"
+    },
+    {
+      "chunk_id": "discovery__00832_00864",
+      "path": "chunks/discovery/discovery__00832_00864.activations.npz",
+      "row_count": 32,
+      "sha256": "7eaa262851bf2f552cd913bbf74b13bdd0d756d867f0c15bf90f98dcd0d0dbc0",
+      "split": "discovery"
+    },
+    {
+      "chunk_id": "discovery__00864_00896",
+      "path": "chunks/discovery/discovery__00864_00896.activations.npz",
+      "row_count": 32,
+      "sha256": "d9f43942ea1864a7e44a1deb690242777ef7291952c8ddf4e9701f7876bc5f3f",
+      "split": "discovery"
+    },
+    {
+      "chunk_id": "discovery__00896_00928",
+      "path": "chunks/discovery/discovery__00896_00928.activations.npz",
+      "row_count": 32,
+      "sha256": "9aad01c2fa2bb43efa39911fc3f10b82e561fc4ae9b0669b26ec27bb53ce8560",
+      "split": "discovery"
+    },
+    {
+      "chunk_id": "discovery__00928_00960",
+      "path": "chunks/discovery/discovery__00928_00960.activations.npz",
+      "row_count": 32,
+      "sha256": "7cbf4d96a5da9da8d0a1758526982eef2c5934dd85cff50d5189c31ad7557e5d",
+      "split": "discovery"
+    }
+  ],
+  "claim_eligible": false,
+  "evidence_class": "real_data_exploratory_smoke",
+  "fixture": false,
+  "locked_test_used_for_selection_or_tuning": false,
+  "run_signature_sha256": "4f859703038a028f93759eb412b35e4a427ea27d2475a5c62cba60acd3e43c1e",
+  "schema_version": "acl2027_activation_index_v1",
+  "scientific_gate_pass": false,
+  "scientific_gate_status": "not_evaluated_exploratory_smoke",
+  "scientific_gate_verdict": null
+}

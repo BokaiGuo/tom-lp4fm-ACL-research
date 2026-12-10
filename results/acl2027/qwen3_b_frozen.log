@@ -1,0 +1,55 @@
+/home/gbk/.local/lib/python3.12/site-packages/torch/cuda/__init__.py:829: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+/home/gbk/.local/lib/python3.12/site-packages/torch/cuda/__init__.py:829: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:01<00:05,  1.27s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:02<00:04,  1.38s/it]Loading checkpoint shards:  60%|██████    | 3/5 [00:03<00:02,  1.33s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:04<00:00,  1.23it/s]
+WARNING:accelerate.big_modeling:Some parameters are on the meta device because they were offloaded to the cpu.
+{
+  "evidence_class": "real_data_exploratory_pilot",
+  "claim_eligible": false,
+  "mode": "exploratory_discovery_validation_only",
+  "model": {
+    "analysis_id": "qwen3_8b_instruct",
+    "model_id": "Qwen/Qwen3-8B",
+    "revision": "modelscope-snapshot-20261209"
+  },
+  "bank": "runs/acl2027_behavioral_mainline_experiment_b_draft_20261122/experiment_b_banks.jsonl",
+  "bank_sha256": "192fed3a9c2d778ba0e0ba26d4ea29257351b4aacf2466ee6cf5bd89e249109d",
+  "splits": [
+    "discovery",
+    "validation"
+  ],
+  "rows_scored_this_run": 12960,
+  "locked_test_rows_present_in_bank": 12960,
+  "locked_test_rows_scored": 0,
+  "tokenization_rows_checked_leniently": 12960,
+  "scoring_contract": "joint_prompt_space_candidate_suffix_v2; raw prompt; microbatch 1; no chat template",
+  "seconds": 15147.7,
+  "other_gpu_users_at_load": [
+    {
+      "pid": null,
+      "used_mib": null,
+      "cmd": "nvidia-smi unavailable: Command '['nvidia-smi', '--query-compute-apps=pid,used_memory', '--format=csv,noheader,nounits']' returned non-zero exit status 18."
+    }
+  ],
+  "gpu_memory_fraction": 0.85,
+  "preflight_longest_row": {
+    "row_id": "ACL27-D-106__o3__typed_table__explicit_rule",
+    "prompt_tokens": 609
+  },
+  "cells_scored": {
+    "A": 1080,
+    "AB": 1080,
+    "B": 1080,
+    "explicit_rule": 1080,
+    "grid_a0_b1": 1080,
+    "grid_a1_b0": 1080,
+    "grid_a1_b1": 1080,
+    "grid_a1_b2": 1080,
+    "grid_a2_b1": 1080,
+    "heldout_binary_A": 1080,
+    "heldout_binary_B": 1080,
+    "zero": 1080
+  },
+  "scores_sha256": "ee3c98dbf4570f05ab6de1cea67605bb30074ccb1cf70809b5b56695a2644cc3"
+}

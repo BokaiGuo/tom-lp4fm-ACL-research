@@ -1,0 +1,44 @@
+Traceback (most recent call last):
+  File "/home/gbk/code/ToM/acl2027_workspace/week1_pilot_real_data.py", line 20, in <module>
+    from acl2027_workspace.shared_code.activation_extractor import (
+ModuleNotFoundError: No module named 'acl2027_workspace'
+
+
+╔====================================================================╗
+║           ACL 2027 WEEK 1 ORCHESTRATOR - FULL AUTOMATION           ║
+║                    Started: 2026-11-19 20:03:34                    ║
+╚====================================================================╝
+
+▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
+PHASE 1: REAL DATA EXTRACTION (Activation Extraction)
+▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
+
+======================================================================
+▶ Extract real activations from Qwen + Llama
+======================================================================
+✗ Extract real activations from Qwen + Llama - FAILED (exit code 1)
+
+▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
+PHASE 2: PIPELINE PROCESSING (Spectral → L-Theory → Predictions)
+▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
+
+▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
+PHASE 3: WEEK 1 REPORT & DECISION GATE
+▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
+
+[SUMMARY]
+  Pilot extraction: ✗ FAILED
+  Pipeline processing: ✗ FAILED
+
+[FILES CREATED] (0)
+
+[ERRORS] (2)
+  ✗ Activation extraction failed
+  ✗ Skipping pipeline: pilot failed
+
+[REPORT] Saved to week1_orchestration_report.json
+
+╔====================================================================╗
+║                   WEEK 1 ORCHESTRATION COMPLETE                    ║
+║                     Ended: 2026-11-19 20:03:34                     ║
+╚====================================================================╝

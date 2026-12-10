@@ -1,0 +1,144 @@
+{
+  "artifact_id": "acl2027_fu_zheng_prompt_manifest_draft_20261120",
+  "artifact_status": "internal_design_draft_not_frozen_not_preregistered",
+  "block6b_source_coverage": {
+    "full_6B_ready": false,
+    "missing_recursive_compound_examples": true,
+    "missing_relation_mismatch_examples": true,
+    "source_candidate_vocabulary": [
+      "bin",
+      "case",
+      "closet",
+      "crate",
+      "locker",
+      "pouch",
+      "tray",
+      "vase"
+    ],
+    "source_lexical_rotation_inventory": [
+      0
+    ],
+    "source_relation_inventory": [
+      "false_belief_with_other_agent_misinformation"
+    ]
+  },
+  "builder": {
+    "path": "/home/gbk/code/ToM/scripts/build_acl2027_fu_zheng_prompt_manifest.py",
+    "sha256": "3e54880c8a308bf1ecfd9c7362e61d94b025479551ad0e83a6f96ee9bf9408f5"
+  },
+  "claim_eligible": false,
+  "counts": {
+    "block6a_offline_rows": 468,
+    "block6a_visible_choice_rows": 72,
+    "block6b_fail_closed_rows_without_prompt": 72,
+    "block6b_rows": 180,
+    "block6b_rows_with_rendered_prompt": 108
+  },
+  "decision": "draft_manifests_rendered_fail_closed_not_scoring_authorized",
+  "design": {
+    "path": "acl2027_workspace/fu_zheng_inference_only_design_20261120.json",
+    "sha256": "bce6323b5693340a3348c82ea58badec7360ddd3dc644ccee90c6a53cb3d04c5"
+  },
+  "forbidden_interpretations": [
+    "preregistration",
+    "scoring authorization",
+    "heldout compositional transfer",
+    "offline evaluator expansion as visible-choice causality",
+    "pretraining-origin claim"
+  ],
+  "invariant_audit": {
+    "candidate_strings_and_correct_identity_preserved": true,
+    "exact_prompt_hashes_present_for_rendered_cells": true,
+    "joint_prompt_candidate_suffix_required": true,
+    "offline_and_visible_choice_arms_separate_files": true,
+    "offline_candidate_list_visible": false,
+    "visible_choice_candidate_list_visible": true
+  },
+  "is_external_preregistration": false,
+  "model_execution_performed": false,
+  "outputs": {
+    "block6a_offline_audit.jsonl": {
+      "rows": 468,
+      "sha256": "ea75b3a858b74c54e527fe6ab9d01dc3ab630461584c5545cefeb323a2d821a2"
+    },
+    "block6a_visible_choice_arm.jsonl": {
+      "rows": 72,
+      "sha256": "b1dfba22551bb28bb11a9af5f6239182437ec5d6247b482b112765fe0cf404b9"
+    },
+    "block6b_demo_position.jsonl": {
+      "rows": 180,
+      "sha256": "a4b7ffb448ca9af55fd20762a41fce667c1e802a2d44f85488fdde06c436debe"
+    }
+  },
+  "required_before_any_scoring": [
+    "freeze exact checkpoint and tokenizer identities",
+    "compute and match exact model-token budgets",
+    "construct and independently validate relation-mismatched 6B examples",
+    "construct and independently validate recursive-compound 6B examples",
+    "create genuinely template- and lexicon-disjoint locked splits",
+    "freeze exclusion rules, renderer hash, and candidate scoring contract"
+  ],
+  "schema_version": "1.0",
+  "scoring_authorized": false,
+  "selection_contract": {
+    "canonical_source_filter": {
+      "context_target_tokens": 1024,
+      "linguistic_arm": "role_first",
+      "linguistic_axis": "description_order",
+      "pressure_type": "role_decoy",
+      "shots": 0
+    },
+    "canonical_world_count": 20,
+    "demo_pool_selection": "remaining_sorted_crossed_item_ids",
+    "demo_pool_world_ids": [
+      "stage58-crossed-00032",
+      "stage58-crossed-00033",
+      "stage58-crossed-00034",
+      "stage58-crossed-00035",
+      "stage58-crossed-00036",
+      "stage58-crossed-00037",
+      "stage58-crossed-00038",
+      "stage58-crossed-00039"
+    ],
+    "target_and_demo_worlds_disjoint": true,
+    "target_world_ids": [
+      "stage58-crossed-00020",
+      "stage58-crossed-00021",
+      "stage58-crossed-00022",
+      "stage58-crossed-00023",
+      "stage58-crossed-00024",
+      "stage58-crossed-00025",
+      "stage58-crossed-00026",
+      "stage58-crossed-00027",
+      "stage58-crossed-00028",
+      "stage58-crossed-00029",
+      "stage58-crossed-00030",
+      "stage58-crossed-00031"
+    ],
+    "target_world_selection": "first_12_sorted_crossed_item_ids"
+  },
+  "source": {
+    "path": "runs/coling2027_fresh_bridge_replication_20261009/source.jsonl",
+    "sha256": "4c8e8feab908da64b09c38c85eec75cf4c573e6f0e7e677ebe1a25cae4c366b0"
+  },
+  "split_audit": {
+    "cross_partition_shared_candidate_strings": [
+      "case",
+      "closet",
+      "crate",
+      "locker",
+      "pouch",
+      "vase"
+    ],
+    "heldout_transfer_claim_allowed": false,
+    "lexicon_disjoint": false,
+    "template_disjoint": false,
+    "world_disjoint_diagnostic_partitions": true
+  },
+  "token_budget_audit": {
+    "exact_model_token_counts": "pending_checkpoint_tokenizer_freeze",
+    "exact_token_budget_gate_passed": false,
+    "source_complete_irrelevant_whitespace_match": true,
+    "whitespace_proxy_recorded": true
+  }
+}

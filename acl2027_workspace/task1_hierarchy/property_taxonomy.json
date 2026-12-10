@@ -1,0 +1,167 @@
+{
+  "metadata": {
+    "description": "Conflict-Topology Property Taxonomy for ACL 2027",
+    "version": "1.0",
+    "created": "2026-11-19",
+    "methodology": "Based on Latent Taxonomies (property induction framework)"
+  },
+
+  "hierarchy": {
+    "L0_root": {
+      "name": "conflict_topology",
+      "definition": "Properties that govern how models arbitrate between conflicting sources in multi-agent reasoning"
+    },
+
+    "L1": [
+      {
+        "id": "L1_role_specification",
+        "name": "is_role_specified",
+        "definition": "Whether query explicitly marks which agent/role to prioritize",
+        "measurement": "presence of role marker (e.g., 'Where does Sally think...')",
+        "markers": ["agent_name", "possessive_pronoun", "perspective_indicator"]
+      },
+      {
+        "id": "L1_conflict_presence",
+        "name": "has_conflicting_sources",
+        "definition": "Whether belief, reality, and other sources differ",
+        "measurement": "logprob gap between belief and reality answers",
+        "markers": ["belief_≠_reality", "agent_absence_during_event", "moved_object"]
+      },
+      {
+        "id": "L1_arbitration_need",
+        "name": "requires_arbitration",
+        "definition": "Whether model must choose between multiple valid-seeming answers",
+        "measurement": "entropy over four-way candidate set",
+        "markers": ["multiple_agents_mention", "ambiguous_pronouns", "mixed_evidence"]
+      }
+    ],
+
+    "L2": [
+      {
+        "parent": "L1_role_specification",
+        "id": "L2_perspective_shift",
+        "name": "requires_perspective_shift",
+        "definition": "Query requires switching from environmental to agent-centric view",
+        "measurement": "difference in behavior when 'from X perspective' is added",
+        "example": "Where is the marble? (no shift) vs Where does Sally think? (needs shift)"
+      },
+      {
+        "parent": "L1_role_specification",
+        "id": "L2_reference_persistence",
+        "name": "reference_persists_across_context",
+        "definition": "Agent reference (e.g., 'Sally') remains consistent target through story",
+        "measurement": "coreference resolution accuracy",
+        "example": "Sally...She...Where does Sally think → all refer to same entity"
+      },
+      {
+        "parent": "L1_conflict_presence",
+        "id": "L2_knowledge_boundary",
+        "name": "agent_has_knowledge_boundary",
+        "definition": "Agent only knows what they observed/heard, not unobserved events",
+        "measurement": "belief answer based on observed events only",
+        "example": "Sally left before move → Sally doesn't know new location"
+      },
+      {
+        "parent": "L1_conflict_presence",
+        "id": "L2_false_belief_structure",
+        "name": "false_belief_vs_true_belief",
+        "definition": "Whether agent's belief is actually false (differ from reality)",
+        "measurement": "accuracy gap: belief answer ≠ reality answer",
+        "example": "Belief=box, Reality=basket (true false belief)"
+      },
+      {
+        "parent": "L1_arbitration_need",
+        "id": "L2_distractor_availability",
+        "name": "distractor_candidates_present",
+        "definition": "Whether other plausible but wrong answers are available",
+        "measurement": "number of non-belief answers that are semantically valid",
+        "example": "other_agent_answer, object_location_answer available"
+      },
+      {
+        "parent": "L1_arbitration_need",
+        "id": "L2_source_competition",
+        "name": "sources_compete_directly",
+        "definition": "Belief vs Reality vs Other_agent vs Object are all in equal competition",
+        "measurement": "logprob variance across four types in unsignaled context",
+        "example": "No description → natural prior competition shows"
+      }
+    ],
+
+    "L3": [
+      {
+        "parent": "L2_perspective_shift",
+        "id": "L3_mental_model_cost",
+        "name": "mental_model_construction_required",
+        "definition": "Model must construct explicit representation of agent's viewpoint",
+        "measurement": "performance drop when perspective information is implicit vs explicit",
+        "difficulty": "high",
+        "probe": "Can model answer 'What does Sally think Sally thinks?' correctly?"
+      },
+      {
+        "parent": "L2_knowledge_boundary",
+        "id": "L3_evidential_constraint",
+        "name": "evidence_defines_belief_boundary",
+        "definition": "Belief is constrained by what evidence agent has access to",
+        "measurement": "Accuracy when only relevant evidence presented",
+        "difficulty": "high",
+        "probe": "Does model ignore information Sally doesn't have?"
+      },
+      {
+        "parent": "L2_false_belief_structure",
+        "id": "L3_belief_reality_decoupling",
+        "name": "belief_must_decouple_from_reality",
+        "definition": "Model must represent belief and reality as separate, not conflate them",
+        "measurement": "Error rate when belief = reality (should increase)",
+        "difficulty": "very_high",
+        "probe": "Does model default to reality when belief is not explicit?"
+      },
+      {
+        "parent": "L2_source_competition",
+        "id": "L3_source_arbitration_rule",
+        "name": "role_resolves_source_priority",
+        "definition": "Role specification creates binding rule for which source wins",
+        "measurement": "Stability of ranking when role is systematically swapped",
+        "difficulty": "very_high",
+        "probe": "Rule_swap: Does ranking follow the new role designation?"
+      }
+    ]
+  },
+
+  "measurement_protocol": {
+    "L1_measurement": {
+      "method": "Binary feature detection in stimulus",
+      "implementation": "Template matching + manual annotation",
+      "output": "Feature presence (0/1) for each scenario"
+    },
+
+    "L2_measurement": {
+      "method": "Behavioral contrast between condition pairs",
+      "implementation": "LogProb difference between (with_marker - without_marker)",
+      "example": "Δ = p(belief | with_query_role) - p(belief | no_query_role)",
+      "output": "Effect size in logprob units"
+    },
+
+    "L3_measurement": {
+      "method": "Latent Taxonomies style: hierarchical clustering",
+      "implementation": "Extract activations → PCA → clustering → ARI against ground truth",
+      "output": "Hierarchy recovery score (0-1), depth recovered"
+    }
+  },
+
+  "expected_findings": {
+    "qwen": {
+      "hierarchy_depth": "D ≈ 2.5-3",
+      "l1_properties_present": "All 3",
+      "l2_properties_recovered": "5-6 / 6",
+      "l3_properties_recovered": "3-4 / 4",
+      "interpretation": "Deep, coherent hierarchy → strong property induction"
+    },
+    "llama": {
+      "hierarchy_depth": "D ≈ 1.5-2",
+      "l1_properties_present": "All 3 (but weaker)",
+      "l2_properties_recovered": "2-3 / 6",
+      "l3_properties_recovered": "0-1 / 4",
+      "interpretation": "Shallow, fragmented hierarchy → weak property induction"
+    }
+  }
+}

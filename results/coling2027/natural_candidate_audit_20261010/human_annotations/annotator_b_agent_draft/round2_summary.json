@@ -1,0 +1,35 @@
+{
+  "artifact_role": "annotator B round-2 independent AI-agent preannotation draft",
+  "genuine_human_annotation": false,
+  "gate_eligible": false,
+  "model_scoring_authorized": false,
+  "read_other_annotator_output": false,
+  "source_files": {
+    "runs/coling2027_natural_candidate_audit_20261008/fantom_constructor/candidate_constructor.csv": "cd2d0a5b5ef79a4d8cd13633b4a9ad7fc8ae44289e2899d9a1e20450e798fcfc",
+    "runs/coling2027_natural_candidate_audit_20261008/opentom_constructor/candidate_constructor.csv": "96a0f7945d80cbde80900953c63a723dd345f743d84cd33f25f53b85a335ad6c"
+  },
+  "fixed_scope": {
+    "FANToM": "FAN-CAND-003 through FAN-CAND-012",
+    "OpenToM": "OTM-CAND-005 through OTM-CAND-014"
+  },
+  "counts": {
+    "reviewed": 20,
+    "eligible_drafts": 4,
+    "ineligible_drafts": 13,
+    "uncertain_drafts": 3,
+    "unreviewed_within_fixed_scope": 0
+  },
+  "difficult_items": {
+    "OTM-CAND-005": "target later observes that the original container is empty",
+    "OTM-CAND-006": "generic and imprecise official reality string",
+    "OTM-CAND-007": "narrative and trace disagree on who exited",
+    "OTM-CAND-008": "shared-observation prose conflicts with trace",
+    "OTM-CAND-012": "narrative leaves move outcome incomplete",
+    "OTM-CAND-014": "target re-enters after the move"
+  },
+  "limitations": [
+    "This is not either of the two genuine human annotations required by E1.",
+    "Eligible rows contain unblinded constructor self-checks, not blinded independent validation.",
+    "These labels cannot be used for E1 agreement, gate opening, or model-scoring authorization."
+  ]
+}

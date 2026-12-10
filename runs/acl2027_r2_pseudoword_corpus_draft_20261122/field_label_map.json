@@ -1,0 +1,13 @@
+{
+  "field": "rulton_noltit",
+  "queried_agent": "munsum_kilvok",
+  "target_object": "roltut_renked",
+  "initial_location": "karkok_neskut",
+  "current_reality": "vonser_tortol",
+  "other_source_location": "rimbor_tolkid",
+  "object_source_location": "bortor_firnat",
+  "queried_agent_observed_relocation": "vastem_kelmer",
+  "queried_agent_received_later_statement": "tolver_rombal",
+  "report_to_other_agent": "surnil_gimpad",
+  "nearby_storage": "gelmek_taltok"
+}

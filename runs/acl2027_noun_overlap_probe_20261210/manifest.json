@@ -1,0 +1,17 @@
+{
+  "rows": 960,
+  "worlds": 120,
+  "prompts_per_world": 8,
+  "std_matches_lattice": 120,
+  "shared_shares_reality_head": "120/120",
+  "conditions": [
+    "std",
+    "norec",
+    "other",
+    "shared"
+  ],
+  "evidence_class": "real_data_exploratory_pilot",
+  "claim_eligible": false,
+  "prereg": "docs/research/acl2027_noun_overlap_prereg_20261210.md",
+  "probe_sha256": "4acf2f2e2cfc6ba495347d4dc98723654602488a657733ae236c05c1e5b9ab80"
+}

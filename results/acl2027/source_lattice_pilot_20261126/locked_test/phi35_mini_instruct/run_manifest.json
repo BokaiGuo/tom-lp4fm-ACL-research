@@ -1,0 +1,11 @@
+{
+  "model": "phi35_mini_instruct",
+  "revision": "2fe192450127e6a83f7441aef6e3ca586c338b77",
+  "rows_scored": 5220,
+  "evidence_class": "real_data_exploratory_pilot",
+  "claim_eligible": false,
+  "other_gpu_users_at_load": [],
+  "gpu_memory_fraction": 0.97,
+  "seconds_this_run": 561.0,
+  "scoring_contract": "joint_prompt_space_candidate_suffix_v2; raw prompt; microbatch 1; no chat template"
+}

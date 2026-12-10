@@ -1,0 +1,67 @@
+{
+  "artifact_type": "independent_ai_agent_third_party_adjudication_draft",
+  "adjudicator": "C",
+  "date": "2026-10-10",
+  "scope": {
+    "n_disagreements": 11,
+    "construction_ids": [
+      "FAN-CAND-121",
+      "FAN-CAND-003",
+      "FAN-CAND-004",
+      "FAN-CAND-005",
+      "FAN-CAND-006",
+      "FAN-CAND-008",
+      "FAN-CAND-009",
+      "FAN-CAND-010",
+      "FAN-CAND-012",
+      "OTM-CAND-007",
+      "OTM-CAND-008"
+    ]
+  },
+  "label_counts": {
+    "yes": 8,
+    "no": 1,
+    "uncertain": 2
+  },
+  "position_counts": {
+    "A2": 8,
+    "B": 1,
+    "third_conclusion": 2
+  },
+  "adjudicated_yes": [
+    "FAN-CAND-003",
+    "FAN-CAND-004",
+    "FAN-CAND-005",
+    "FAN-CAND-008",
+    "FAN-CAND-009",
+    "FAN-CAND-010",
+    "FAN-CAND-012",
+    "OTM-CAND-008"
+  ],
+  "adjudicated_no": [
+    "OTM-CAND-007"
+  ],
+  "adjudicated_uncertain": [
+    "FAN-CAND-121",
+    "FAN-CAND-006"
+  ],
+  "material_revisions_required_before_human_freeze": [
+    "FAN-CAND-121",
+    "FAN-CAND-006",
+    "OTM-CAND-007",
+    "OTM-CAND-008"
+  ],
+  "wording_or_provenance_tightening_required": [
+    "FAN-CAND-003",
+    "FAN-CAND-004",
+    "FAN-CAND-005",
+    "FAN-CAND-009",
+    "FAN-CAND-010"
+  ],
+  "genuine_human_adjudication": false,
+  "gate_eligible": false,
+  "model_scoring_authorized": false,
+  "e1_gate_run": false,
+  "model_scoring_run": false,
+  "status": "ai_adjudication_draft_complete_pending_human_review"
+}

@@ -1,0 +1,231 @@
+{
+  "claim_eligible": false,
+  "fixture": false,
+  "gate_evaluation_performed": false,
+  "input_hashes": {
+    "corpus": "8a0af2e6c154184b3ffe5b9e352c07535f9ae296aaf08304bddaa1139156e80b",
+    "corpus_decision": "b3866d1ea0e1e4d0eb4aab1d2b310d640bc955dc909809bdc21f3e17dbb48b48",
+    "corpus_validation": "1731751e2ddd4ce436017fea570a7210c40718777b4db2db008569cc903d3e18",
+    "design_contract": "a4675d887e41aec9e824042107d79d41fc35d34f41b56c4b73c969ff231d935a",
+    "diagnostic_contract": "1873f6cf47f2e9fc9dded0454f534c76b4b9d6482562de476ff0a8a2b80f7efb",
+    "model_panel": "72ab3437c237254c30617bcc6037ec6aceffc15c13afd5e2436e8c1ea69513c5",
+    "primary_scorer_contract": "3fe115ff35ac7bb9a464fa14910cc36511dd2335494bdab60bfc8675e4a50445",
+    "primary_scorer_runner": "90d0ffb3d2797520acdd06ff1c68efd54ee1ac706af5bd9b2ba8cd22fb90946f",
+    "split_manifest": "f8a78d2d64e55ec03011d1b84715f8d636113114983e58b77fa6cd48a78ccf9d"
+  },
+  "mode": "preflight",
+  "model": {
+    "analysis_id": "llama32_3b_instruct",
+    "checkpoint_file_fingerprint": "9d09c5a21c7b41a645e86d64e804fe7df7769db6c0d792b05c71775fbc450cad",
+    "model_id": "LLM-Research/Llama-3.2-3B-Instruct",
+    "precision": "bfloat16",
+    "revision": "e443548a5da3c59ed14484f4bf4a3c61cccd7cab"
+  },
+  "model_execution_performed": false,
+  "model_loaded": false,
+  "schema_version": "acl2027_discovery_interface_diagnostic_preflight_v1",
+  "scientific_gate_verdict": null,
+  "selected_split": "discovery",
+  "selected_world_ids": [
+    "ACL27-D-001",
+    "ACL27-D-002",
+    "ACL27-D-003",
+    "ACL27-D-004",
+    "ACL27-D-005",
+    "ACL27-D-006",
+    "ACL27-D-007",
+    "ACL27-D-008",
+    "ACL27-D-009",
+    "ACL27-D-010",
+    "ACL27-D-011",
+    "ACL27-D-012",
+    "ACL27-D-013",
+    "ACL27-D-014",
+    "ACL27-D-015",
+    "ACL27-D-016",
+    "ACL27-D-017",
+    "ACL27-D-018",
+    "ACL27-D-019",
+    "ACL27-D-020",
+    "ACL27-D-021",
+    "ACL27-D-022",
+    "ACL27-D-023",
+    "ACL27-D-024",
+    "ACL27-D-025",
+    "ACL27-D-026",
+    "ACL27-D-027",
+    "ACL27-D-028",
+    "ACL27-D-029",
+    "ACL27-D-030",
+    "ACL27-D-031",
+    "ACL27-D-032",
+    "ACL27-D-033",
+    "ACL27-D-034",
+    "ACL27-D-035",
+    "ACL27-D-036",
+    "ACL27-D-037",
+    "ACL27-D-038",
+    "ACL27-D-039",
+    "ACL27-D-040",
+    "ACL27-D-041",
+    "ACL27-D-042",
+    "ACL27-D-043",
+    "ACL27-D-044",
+    "ACL27-D-045",
+    "ACL27-D-046",
+    "ACL27-D-047",
+    "ACL27-D-048",
+    "ACL27-D-049",
+    "ACL27-D-050",
+    "ACL27-D-051",
+    "ACL27-D-052",
+    "ACL27-D-053",
+    "ACL27-D-054",
+    "ACL27-D-055",
+    "ACL27-D-056",
+    "ACL27-D-057",
+    "ACL27-D-058",
+    "ACL27-D-059",
+    "ACL27-D-060",
+    "ACL27-D-061",
+    "ACL27-D-062",
+    "ACL27-D-063",
+    "ACL27-D-064",
+    "ACL27-D-065",
+    "ACL27-D-066",
+    "ACL27-D-067",
+    "ACL27-D-068",
+    "ACL27-D-069",
+    "ACL27-D-070",
+    "ACL27-D-071",
+    "ACL27-D-072",
+    "ACL27-D-073",
+    "ACL27-D-074",
+    "ACL27-D-075",
+    "ACL27-D-076",
+    "ACL27-D-077",
+    "ACL27-D-078",
+    "ACL27-D-079",
+    "ACL27-D-080",
+    "ACL27-D-081",
+    "ACL27-D-082",
+    "ACL27-D-083",
+    "ACL27-D-084",
+    "ACL27-D-085",
+    "ACL27-D-086",
+    "ACL27-D-087",
+    "ACL27-D-088",
+    "ACL27-D-089",
+    "ACL27-D-090",
+    "ACL27-D-091",
+    "ACL27-D-092",
+    "ACL27-D-093",
+    "ACL27-D-094",
+    "ACL27-D-095",
+    "ACL27-D-096",
+    "ACL27-D-097",
+    "ACL27-D-098",
+    "ACL27-D-099",
+    "ACL27-D-100",
+    "ACL27-D-101",
+    "ACL27-D-102",
+    "ACL27-D-103",
+    "ACL27-D-104",
+    "ACL27-D-105",
+    "ACL27-D-106",
+    "ACL27-D-107",
+    "ACL27-D-108",
+    "ACL27-D-109",
+    "ACL27-D-110",
+    "ACL27-D-111",
+    "ACL27-D-112",
+    "ACL27-D-113",
+    "ACL27-D-114",
+    "ACL27-D-115",
+    "ACL27-D-116",
+    "ACL27-D-117",
+    "ACL27-D-118",
+    "ACL27-D-119",
+    "ACL27-D-120"
+  ],
+  "status": "preflight_complete_no_forward_pass",
+  "tokenization_audit": {
+    "all_joint_prefixes_exact": true,
+    "assistant_content_delta_counts": {
+      "official_chat_template": {
+        "": 960
+      },
+      "raw_causal": {
+        " ": 960
+      }
+    },
+    "assistant_content_postfix_sha256": {
+      "official_chat_template": [
+        "27763942a2e2ffae78a8387c2b0fdb3d5a31ee6b8442fa533450979699f50805"
+      ],
+      "raw_causal": [
+        "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      ]
+    },
+    "candidate_sequences_changed_by_raw_vs_chat_boundary": {
+      "newline_terminator": 3840,
+      "no_terminator": 3840
+    },
+    "candidate_sequences_where_newline_is_not_append_only": {
+      "official_chat_template": 0,
+      "raw_causal": 0
+    },
+    "candidate_suffix_token_count_histogram": {
+      "official_chat_template__newline_terminator": {
+        "3": 1384,
+        "4": 2024,
+        "5": 432
+      },
+      "official_chat_template__no_terminator": {
+        "2": 1384,
+        "3": 2024,
+        "4": 432
+      },
+      "raw_causal__newline_terminator": {
+        "3": 2368,
+        "4": 1248,
+        "5": 224
+      },
+      "raw_causal__no_terminator": {
+        "2": 2368,
+        "3": 1248,
+        "4": 224
+      }
+    },
+    "chat_template_sha256": {
+      "official_chat_template": [
+        "5816fce10444e03c2e9ee1ef8a4a1ea61ae7e69e438613f3b17b69d0426223a4"
+      ],
+      "raw_causal": []
+    },
+    "prefix_token_count": {
+      "official_chat_template": {
+        "max": 220,
+        "mean": 188.39583333333334,
+        "min": 157
+      },
+      "raw_causal": {
+        "max": 185,
+        "mean": 153.39583333333334,
+        "min": 122
+      }
+    },
+    "rows": 960,
+    "rows_with_within_arm_candidate_length_mismatch": {
+      "official_chat_template__newline_terminator": 520,
+      "official_chat_template__no_terminator": 520,
+      "raw_causal__newline_terminator": 0,
+      "raw_causal__no_terminator": 0
+    },
+    "unique_rendered_prefixes": {
+      "official_chat_template": 960,
+      "raw_causal": 960
+    },
+    "worlds": 120
+  }
+}

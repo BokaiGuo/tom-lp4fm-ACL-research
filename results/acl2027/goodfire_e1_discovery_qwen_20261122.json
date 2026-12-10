@@ -1,0 +1,341 @@
+{
+  "activation_arrays": 56,
+  "activation_shapes": {
+    "post_gating_mlp_intermediate__layer_000": [
+      960,
+      18944
+    ],
+    "post_gating_mlp_intermediate__layer_001": [
+      960,
+      18944
+    ],
+    "post_gating_mlp_intermediate__layer_002": [
+      960,
+      18944
+    ],
+    "post_gating_mlp_intermediate__layer_003": [
+      960,
+      18944
+    ],
+    "post_gating_mlp_intermediate__layer_004": [
+      960,
+      18944
+    ],
+    "post_gating_mlp_intermediate__layer_005": [
+      960,
+      18944
+    ],
+    "post_gating_mlp_intermediate__layer_006": [
+      960,
+      18944
+    ],
+    "post_gating_mlp_intermediate__layer_007": [
+      960,
+      18944
+    ],
+    "post_gating_mlp_intermediate__layer_008": [
+      960,
+      18944
+    ],
+    "post_gating_mlp_intermediate__layer_009": [
+      960,
+      18944
+    ],
+    "post_gating_mlp_intermediate__layer_010": [
+      960,
+      18944
+    ],
+    "post_gating_mlp_intermediate__layer_011": [
+      960,
+      18944
+    ],
+    "post_gating_mlp_intermediate__layer_012": [
+      960,
+      18944
+    ],
+    "post_gating_mlp_intermediate__layer_013": [
+      960,
+      18944
+    ],
+    "post_gating_mlp_intermediate__layer_014": [
+      960,
+      18944
+    ],
+    "post_gating_mlp_intermediate__layer_015": [
+      960,
+      18944
+    ],
+    "post_gating_mlp_intermediate__layer_016": [
+      960,
+      18944
+    ],
+    "post_gating_mlp_intermediate__layer_017": [
+      960,
+      18944
+    ],
+    "post_gating_mlp_intermediate__layer_018": [
+      960,
+      18944
+    ],
+    "post_gating_mlp_intermediate__layer_019": [
+      960,
+      18944
+    ],
+    "post_gating_mlp_intermediate__layer_020": [
+      960,
+      18944
+    ],
+    "post_gating_mlp_intermediate__layer_021": [
+      960,
+      18944
+    ],
+    "post_gating_mlp_intermediate__layer_022": [
+      960,
+      18944
+    ],
+    "post_gating_mlp_intermediate__layer_023": [
+      960,
+      18944
+    ],
+    "post_gating_mlp_intermediate__layer_024": [
+      960,
+      18944
+    ],
+    "post_gating_mlp_intermediate__layer_025": [
+      960,
+      18944
+    ],
+    "post_gating_mlp_intermediate__layer_026": [
+      960,
+      18944
+    ],
+    "post_gating_mlp_intermediate__layer_027": [
+      960,
+      18944
+    ],
+    "residual_stream__layer_000": [
+      960,
+      3584
+    ],
+    "residual_stream__layer_001": [
+      960,
+      3584
+    ],
+    "residual_stream__layer_002": [
+      960,
+      3584
+    ],
+    "residual_stream__layer_003": [
+      960,
+      3584
+    ],
+    "residual_stream__layer_004": [
+      960,
+      3584
+    ],
+    "residual_stream__layer_005": [
+      960,
+      3584
+    ],
+    "residual_stream__layer_006": [
+      960,
+      3584
+    ],
+    "residual_stream__layer_007": [
+      960,
+      3584
+    ],
+    "residual_stream__layer_008": [
+      960,
+      3584
+    ],
+    "residual_stream__layer_009": [
+      960,
+      3584
+    ],
+    "residual_stream__layer_010": [
+      960,
+      3584
+    ],
+    "residual_stream__layer_011": [
+      960,
+      3584
+    ],
+    "residual_stream__layer_012": [
+      960,
+      3584
+    ],
+    "residual_stream__layer_013": [
+      960,
+      3584
+    ],
+    "residual_stream__layer_014": [
+      960,
+      3584
+    ],
+    "residual_stream__layer_015": [
+      960,
+      3584
+    ],
+    "residual_stream__layer_016": [
+      960,
+      3584
+    ],
+    "residual_stream__layer_017": [
+      960,
+      3584
+    ],
+    "residual_stream__layer_018": [
+      960,
+      3584
+    ],
+    "residual_stream__layer_019": [
+      960,
+      3584
+    ],
+    "residual_stream__layer_020": [
+      960,
+      3584
+    ],
+    "residual_stream__layer_021": [
+      960,
+      3584
+    ],
+    "residual_stream__layer_022": [
+      960,
+      3584
+    ],
+    "residual_stream__layer_023": [
+      960,
+      3584
+    ],
+    "residual_stream__layer_024": [
+      960,
+      3584
+    ],
+    "residual_stream__layer_025": [
+      960,
+      3584
+    ],
+    "residual_stream__layer_026": [
+      960,
+      3584
+    ],
+    "residual_stream__layer_027": [
+      960,
+      3584
+    ]
+  },
+  "claim_eligible": false,
+  "evidence_class": "real_data_exploratory_smoke",
+  "interpretation": "Engineering alignment only; one world is insufficient for unit discovery, promotion, or mechanism claims.",
+  "margin_max": 16.58789414141279,
+  "margin_min": -17.64063546756097,
+  "rows": 960,
+  "run_manifest_sha256": null,
+  "schema_version": "acl2027_goodfire_e1_smoke_summary_v1",
+  "scientific_gate_verdict": null,
+  "top_exploratory_associations": [
+    {
+      "activation": "post_gating_mlp_intermediate__layer_019",
+      "pearson_r": 0.6290073256166522,
+      "unit": 717
+    },
+    {
+      "activation": "post_gating_mlp_intermediate__layer_021",
+      "pearson_r": -0.6282582842075239,
+      "unit": 4732
+    },
+    {
+      "activation": "post_gating_mlp_intermediate__layer_019",
+      "pearson_r": 0.6275402259982105,
+      "unit": 494
+    },
+    {
+      "activation": "post_gating_mlp_intermediate__layer_019",
+      "pearson_r": 0.6263168511831005,
+      "unit": 3384
+    },
+    {
+      "activation": "post_gating_mlp_intermediate__layer_021",
+      "pearson_r": 0.625094535664146,
+      "unit": 10681
+    },
+    {
+      "activation": "residual_stream__layer_020",
+      "pearson_r": -0.6242333431358195,
+      "unit": 2487
+    },
+    {
+      "activation": "post_gating_mlp_intermediate__layer_020",
+      "pearson_r": 0.6213511331228787,
+      "unit": 7981
+    },
+    {
+      "activation": "post_gating_mlp_intermediate__layer_021",
+      "pearson_r": 0.6181932287022575,
+      "unit": 7847
+    },
+    {
+      "activation": "residual_stream__layer_021",
+      "pearson_r": 0.6180941891967641,
+      "unit": 323
+    },
+    {
+      "activation": "residual_stream__layer_021",
+      "pearson_r": 0.6173977966519142,
+      "unit": 1480
+    },
+    {
+      "activation": "residual_stream__layer_020",
+      "pearson_r": -0.6162640899884451,
+      "unit": 78
+    },
+    {
+      "activation": "post_gating_mlp_intermediate__layer_015",
+      "pearson_r": -0.6141565364800916,
+      "unit": 5419
+    },
+    {
+      "activation": "residual_stream__layer_019",
+      "pearson_r": -0.6131835499121999,
+      "unit": 575
+    },
+    {
+      "activation": "post_gating_mlp_intermediate__layer_018",
+      "pearson_r": -0.6127774016104912,
+      "unit": 13424
+    },
+    {
+      "activation": "post_gating_mlp_intermediate__layer_020",
+      "pearson_r": -0.6120049183111359,
+      "unit": 1134
+    },
+    {
+      "activation": "post_gating_mlp_intermediate__layer_017",
+      "pearson_r": -0.6109061441963082,
+      "unit": 14763
+    },
+    {
+      "activation": "residual_stream__layer_018",
+      "pearson_r": 0.6108549651464061,
+      "unit": 3075
+    },
+    {
+      "activation": "post_gating_mlp_intermediate__layer_013",
+      "pearson_r": -0.6106049527467267,
+      "unit": 18844
+    },
+    {
+      "activation": "residual_stream__layer_020",
+      "pearson_r": 0.61013593963454,
+      "unit": 2805
+    },
+    {
+      "activation": "post_gating_mlp_intermediate__layer_020",
+      "pearson_r": -0.6098374863366555,
+      "unit": 336
+    }
+  ],
+  "unique_stimulus_ids": 960
+}

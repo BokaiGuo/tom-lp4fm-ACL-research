@@ -1,0 +1,69 @@
+{
+  "artifacts": {
+    "activations": {
+      "path": "chunks/discovery/discovery__00320_00352.activations.npz",
+      "sha256": "5bfb098c51bbbd9daa6556c875368f3401108ef52d2d3f0e700bb3cee9137634"
+    },
+    "behavioral": {
+      "path": "chunks/discovery/discovery__00320_00352.behavior.jsonl",
+      "sha256": "5129dbe76c8b49f5b4fc4fee18b63d9ee5497ff5378a12fae4e81cd8e8ab0110"
+    }
+  },
+  "cell_ids": [
+    "ACL27-D-041__FF01",
+    "ACL27-D-041__FF02",
+    "ACL27-D-041__FF03",
+    "ACL27-D-041__FF04",
+    "ACL27-D-041__FF05",
+    "ACL27-D-041__FF06",
+    "ACL27-D-041__FF07",
+    "ACL27-D-041__FF08",
+    "ACL27-D-042__FF01",
+    "ACL27-D-042__FF02",
+    "ACL27-D-042__FF03",
+    "ACL27-D-042__FF04",
+    "ACL27-D-042__FF05",
+    "ACL27-D-042__FF06",
+    "ACL27-D-042__FF07",
+    "ACL27-D-042__FF08",
+    "ACL27-D-043__FF01",
+    "ACL27-D-043__FF02",
+    "ACL27-D-043__FF03",
+    "ACL27-D-043__FF04",
+    "ACL27-D-043__FF05",
+    "ACL27-D-043__FF06",
+    "ACL27-D-043__FF07",
+    "ACL27-D-043__FF08",
+    "ACL27-D-044__FF01",
+    "ACL27-D-044__FF02",
+    "ACL27-D-044__FF03",
+    "ACL27-D-044__FF04",
+    "ACL27-D-044__FF05",
+    "ACL27-D-044__FF06",
+    "ACL27-D-044__FF07",
+    "ACL27-D-044__FF08"
+  ],
+  "chunk_id": "discovery__00320_00352",
+  "claim_eligible": false,
+  "end": 352,
+  "evidence_class": "real_data_exploratory_smoke",
+  "fixture": false,
+  "microbatch_size_requested": 1,
+  "microbatch_size_used": 1,
+  "numerical_policy_id": "exploratory_variable_microbatch_bf16_diagnostic_v1",
+  "oom_attempts": [
+    {
+      "microbatch_size": 1,
+      "status": "success"
+    }
+  ],
+  "parameter_update_count": 0,
+  "row_count": 32,
+  "run_signature_sha256": "9561870068d1ec7dd21ccb1862a8b8734840b98fe28d256ab42a4cdd14b1f551",
+  "schema_version": "acl2027_joint_scoring_chunk_manifest_v1",
+  "scientific_gate_pass": false,
+  "scientific_gate_status": "not_evaluated_chunk_artifact",
+  "scientific_gate_verdict": null,
+  "split": "discovery",
+  "start": 320
+}

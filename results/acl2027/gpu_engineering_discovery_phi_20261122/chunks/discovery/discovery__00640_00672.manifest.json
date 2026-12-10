@@ -1,0 +1,69 @@
+{
+  "artifacts": {
+    "activations": {
+      "path": "chunks/discovery/discovery__00640_00672.activations.npz",
+      "sha256": "ef121a4c10a23ce1befb1c55357f61a8825fcab02c9caf5d69e3299937a812f8"
+    },
+    "behavioral": {
+      "path": "chunks/discovery/discovery__00640_00672.behavior.jsonl",
+      "sha256": "0ce94e86afa3469b2359be7f09f583b86f689ffe17c6b47179c15cde8efe6e14"
+    }
+  },
+  "cell_ids": [
+    "ACL27-D-081__FF01",
+    "ACL27-D-081__FF02",
+    "ACL27-D-081__FF03",
+    "ACL27-D-081__FF04",
+    "ACL27-D-081__FF05",
+    "ACL27-D-081__FF06",
+    "ACL27-D-081__FF07",
+    "ACL27-D-081__FF08",
+    "ACL27-D-082__FF01",
+    "ACL27-D-082__FF02",
+    "ACL27-D-082__FF03",
+    "ACL27-D-082__FF04",
+    "ACL27-D-082__FF05",
+    "ACL27-D-082__FF06",
+    "ACL27-D-082__FF07",
+    "ACL27-D-082__FF08",
+    "ACL27-D-083__FF01",
+    "ACL27-D-083__FF02",
+    "ACL27-D-083__FF03",
+    "ACL27-D-083__FF04",
+    "ACL27-D-083__FF05",
+    "ACL27-D-083__FF06",
+    "ACL27-D-083__FF07",
+    "ACL27-D-083__FF08",
+    "ACL27-D-084__FF01",
+    "ACL27-D-084__FF02",
+    "ACL27-D-084__FF03",
+    "ACL27-D-084__FF04",
+    "ACL27-D-084__FF05",
+    "ACL27-D-084__FF06",
+    "ACL27-D-084__FF07",
+    "ACL27-D-084__FF08"
+  ],
+  "chunk_id": "discovery__00640_00672",
+  "claim_eligible": false,
+  "end": 672,
+  "evidence_class": "real_data_exploratory_smoke",
+  "fixture": false,
+  "microbatch_size_requested": 1,
+  "microbatch_size_used": 1,
+  "numerical_policy_id": "exploratory_variable_microbatch_bf16_diagnostic_v1",
+  "oom_attempts": [
+    {
+      "microbatch_size": 1,
+      "status": "success"
+    }
+  ],
+  "parameter_update_count": 0,
+  "row_count": 32,
+  "run_signature_sha256": "7a3951e60f710c304cd3e9813dd70d235d92ab099e209f71df60ecedeb5f3441",
+  "schema_version": "acl2027_joint_scoring_chunk_manifest_v1",
+  "scientific_gate_pass": false,
+  "scientific_gate_status": "not_evaluated_chunk_artifact",
+  "scientific_gate_verdict": null,
+  "split": "discovery",
+  "start": 640
+}

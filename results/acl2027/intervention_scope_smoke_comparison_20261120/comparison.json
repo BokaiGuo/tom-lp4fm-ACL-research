@@ -1,0 +1,67 @@
+{
+  "artifact_type": "acl2027_exploratory_intervention_scope_comparison",
+  "claim_boundary": "A small world-disjoint smoke comparison can validate intervention semantics, but cannot pass Gate B or Gate C, establish a stable component basis, or license a mechanistic paper claim.",
+  "claim_eligible": false,
+  "correct_margin": {
+    "continuation_only_delta_mean": -0.004973620176315308,
+    "query_minus_continuation": 0.048319811622301735,
+    "query_only_delta_mean": 0.04334619144598643
+  },
+  "evidence_class": "real_data_exploratory_smoke_comparison",
+  "fixed_checkpoint_training": {
+    "continued_pretraining": false,
+    "fine_tuning": false,
+    "lora": false,
+    "pretraining": false,
+    "weight_editing": false
+  },
+  "hidden_margin": {
+    "continuation_only_delta_mean": 0.01099130262931188,
+    "query_minus_continuation": 0.13687689850727716,
+    "query_only_delta_mean": 0.14786820113658905,
+    "query_to_continuation_ratio": 13.453200782794429
+  },
+  "inputs": {
+    "continuation_only": {
+      "path": "acl2027_workspace/error_complete_smoke/run_continuation_only_v2/final_info.json",
+      "sha256": "8fef715e82be892160d0cb12507536f190e7353550d24d158dba811dbb84b122"
+    },
+    "query_only": {
+      "path": "acl2027_workspace/error_complete_smoke/run_query_only_v2/final_info.json",
+      "sha256": "c96a86f3db772d6e4b48905d1e7ebd5d37802cb0c2678162ef4a79a97408a238"
+    }
+  },
+  "paired_input_validation": {
+    "both_baseline_replay_gates_pass": true,
+    "same_model": true,
+    "same_scores": true,
+    "same_selected_components": true,
+    "same_world_split": true
+  },
+  "small_control_warning": {
+    "continuation_empirical_p": 0.2,
+    "interpretation": "Only four random controls and six held-out rows per outcome were used; effect ratios and empirical p-values are descriptive.",
+    "query_empirical_p": 0.2
+  },
+  "verdict": {
+    "gate_b_pass": false,
+    "gate_c_pass": false,
+    "query_effect_exceeds_continuation_control": true,
+    "status": "exploratory_semantics_check_only",
+    "winner_rescue_observed": false
+  },
+  "winner_endpoints": {
+    "correct_winner_preservation": {
+      "continuation_only": 1.0,
+      "query_only": 1.0
+    },
+    "hidden_original_error_preservation": {
+      "continuation_only": 1.0,
+      "query_only": 1.0
+    },
+    "hidden_rescue_rate": {
+      "continuation_only": 0.0,
+      "query_only": 0.0
+    }
+  }
+}

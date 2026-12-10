@@ -1,0 +1,216 @@
+{
+  "schema_version": "acl2027_external_benchmark_snapshot_audit_v1",
+  "artifact_status": "read_only_snapshot_audit_not_scientific_evidence",
+  "registry": "acl2027_workspace/external_benchmark_registry_20261121.json",
+  "benchmarks": [
+    {
+      "id": "FANToM-v1",
+      "tier": "A/B",
+      "role": "primary_natural_interaction_discovery",
+      "parent_dataset": null,
+      "official_source": "https://arxiv.org/abs/2310.15421",
+      "mirror_used": null,
+      "local_file_count": 16,
+      "local_files_preview": [
+        "external/fantom-main/.gitignore",
+        "external/fantom-main/LICENSE",
+        "external/fantom-main/README.md",
+        "external/fantom-main/agents/base.py",
+        "external/fantom-main/agents/claude.py",
+        "external/fantom-main/agents/gemini.py",
+        "external/fantom-main/agents/gpt.py",
+        "external/fantom-main/agents/huggingface.py"
+      ],
+      "license_file_present": true,
+      "declared_hash_checks": {},
+      "all_declared_hashes_match": null,
+      "snapshot_ready": false,
+      "primary_gate_eligible_now": false,
+      "reason": "Human provenance/insertion validation remains required before any natural primary claim."
+    },
+    {
+      "id": "OpenToM-normal",
+      "tier": "A/B",
+      "role": "primary_narrative_transfer_and_locked_test",
+      "parent_dataset": null,
+      "official_source": "https://aclanthology.org/2024.acl-long.466/",
+      "mirror_used": null,
+      "local_file_count": 4,
+      "local_files_preview": [
+        "external/opentom-official/LICENSE",
+        "external/opentom-official/SOURCE_SNAPSHOT.json",
+        "external/opentom-official/data/opentom_data/location_fg_fo_new.json",
+        "external/opentom-official/data/opentom_data/meta_data.json"
+      ],
+      "license_file_present": true,
+      "declared_hash_checks": {
+        "meta_data.json": true,
+        "location_fg_fo_new.json": true
+      },
+      "all_declared_hashes_match": true,
+      "snapshot_ready": true,
+      "primary_gate_eligible_now": false,
+      "reason": "Human provenance/insertion validation remains required before any natural primary claim."
+    },
+    {
+      "id": "ToMi",
+      "tier": "B/C",
+      "role": "templated_protocol_replication_and_format_control",
+      "parent_dataset": null,
+      "official_source": "https://aclanthology.org/D19-1598/",
+      "mirror_used": null,
+      "local_file_count": 48,
+      "local_files_preview": [
+        "external/tomi-official/.git/HEAD",
+        "external/tomi-official/.git/config",
+        "external/tomi-official/.git/description",
+        "external/tomi-official/.git/hooks/applypatch-msg.sample",
+        "external/tomi-official/.git/hooks/commit-msg.sample",
+        "external/tomi-official/.git/hooks/fsmonitor-watchman.sample",
+        "external/tomi-official/.git/hooks/post-update.sample",
+        "external/tomi-official/.git/hooks/pre-applypatch.sample"
+      ],
+      "license_file_present": true,
+      "declared_hash_checks": {
+        "tomi_balanced_story_types.zip": true
+      },
+      "all_declared_hashes_match": true,
+      "snapshot_ready": true,
+      "primary_gate_eligible_now": false,
+      "reason": "Human provenance/insertion validation remains required before any natural primary claim."
+    },
+    {
+      "id": "ToMBench",
+      "tier": "B/C",
+      "role": "external_ranking_and_decision_utility",
+      "parent_dataset": null,
+      "official_source": "https://aclanthology.org/2024.acl-long.847/",
+      "mirror_used": null,
+      "local_file_count": 75,
+      "local_files_preview": [
+        "external/tombench-official/.DS_Store",
+        "external/tombench-official/.git/HEAD",
+        "external/tombench-official/.git/config",
+        "external/tombench-official/.git/description",
+        "external/tombench-official/.git/hooks/applypatch-msg.sample",
+        "external/tombench-official/.git/hooks/commit-msg.sample",
+        "external/tombench-official/.git/hooks/fsmonitor-watchman.sample",
+        "external/tombench-official/.git/hooks/post-update.sample"
+      ],
+      "license_file_present": true,
+      "declared_hash_checks": {
+        "ToMBench_release_v1_0618.xlsx": true
+      },
+      "all_declared_hashes_match": true,
+      "snapshot_ready": true,
+      "primary_gate_eligible_now": false,
+      "reason": "Human provenance/insertion validation remains required before any natural primary claim."
+    },
+    {
+      "id": "Hi-ToM",
+      "tier": "C",
+      "role": "higher_order_belief_stress_control",
+      "parent_dataset": null,
+      "official_source": "https://lit.eecs.umich.edu/Hi-ToM/",
+      "mirror_used": "https://hf-mirror.com/Hi-ToM/Hi-ToM_Dataset",
+      "local_file_count": 13,
+      "local_files_preview": [
+        "external/hi-tom-official/.cache/huggingface/.gitignore",
+        "external/hi-tom-official/.cache/huggingface/download/.gitattributes.lock",
+        "external/hi-tom-official/.cache/huggingface/download/.gitattributes.metadata",
+        "external/hi-tom-official/.cache/huggingface/download/Hi-ToM.py.lock",
+        "external/hi-tom-official/.cache/huggingface/download/Hi-ToM.py.metadata",
+        "external/hi-tom-official/.cache/huggingface/download/Hi-ToM_data.json.lock",
+        "external/hi-tom-official/.cache/huggingface/download/Hi-ToM_data.json.metadata",
+        "external/hi-tom-official/.cache/huggingface/download/README.md.lock"
+      ],
+      "license_file_present": false,
+      "declared_hash_checks": {
+        "Hi-ToM_data.json": true,
+        "Hi-ToM.py": true,
+        "README.md": true
+      },
+      "all_declared_hashes_match": true,
+      "snapshot_ready": false,
+      "primary_gate_eligible_now": false,
+      "reason": "Human provenance/insertion validation remains required before any natural primary claim."
+    },
+    {
+      "id": "BigToM",
+      "tier": "C",
+      "role": "social_reasoning_and_difficulty_control",
+      "parent_dataset": null,
+      "official_source": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/2b9efb085d3829a2aadffab63ba206de-Abstract-Datasets_and_Benchmarks.html",
+      "mirror_used": null,
+      "local_file_count": 0,
+      "local_files_preview": [],
+      "license_file_present": false,
+      "declared_hash_checks": {},
+      "all_declared_hashes_match": null,
+      "snapshot_ready": false,
+      "primary_gate_eligible_now": false,
+      "reason": "Human provenance/insertion validation remains required before any natural primary claim."
+    },
+    {
+      "id": "COMMON-ToM",
+      "tier": "B",
+      "role": "natural_dialogue_option_free_external_check",
+      "parent_dataset": null,
+      "official_source": "https://aclanthology.org/2024.findings-acl.880/",
+      "mirror_used": null,
+      "local_file_count": 0,
+      "local_files_preview": [],
+      "license_file_present": false,
+      "declared_hash_checks": {},
+      "all_declared_hashes_match": null,
+      "snapshot_ready": false,
+      "primary_gate_eligible_now": false,
+      "reason": "Human provenance/insertion validation remains required before any natural primary claim."
+    },
+    {
+      "id": "MuSeToM",
+      "tier": "C",
+      "role": "human_validated_evidence_sufficiency_control",
+      "parent_dataset": [
+        "BigToM",
+        "OpenToM"
+      ],
+      "official_source": "https://arxiv.org/abs/2611.16662",
+      "mirror_used": null,
+      "local_file_count": 0,
+      "local_files_preview": [],
+      "license_file_present": false,
+      "declared_hash_checks": {},
+      "all_declared_hashes_match": null,
+      "snapshot_ready": false,
+      "primary_gate_eligible_now": false,
+      "reason": "Human provenance/insertion validation remains required before any natural primary claim."
+    },
+    {
+      "id": "Percept-ToM-extensions",
+      "tier": "C",
+      "role": "access_annotation_codebook_precedent",
+      "parent_dataset": [
+        "ToMi",
+        "FANToM-v1"
+      ],
+      "official_source": "https://arxiv.org/abs/2407.06004",
+      "mirror_used": null,
+      "local_file_count": 0,
+      "local_files_preview": [],
+      "license_file_present": false,
+      "declared_hash_checks": {},
+      "all_declared_hashes_match": null,
+      "snapshot_ready": false,
+      "primary_gate_eligible_now": false,
+      "reason": "Human provenance/insertion validation remains required before any natural primary claim."
+    }
+  ],
+  "summary": {
+    "n_registered": 9,
+    "n_snapshot_ready": 3,
+    "n_primary_gate_eligible": 0,
+    "n_missing_local_snapshot": 4,
+    "human_gate_required": true
+  }
+}

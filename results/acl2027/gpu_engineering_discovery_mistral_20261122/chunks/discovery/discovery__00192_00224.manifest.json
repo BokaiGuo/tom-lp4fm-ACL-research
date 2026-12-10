@@ -1,0 +1,69 @@
+{
+  "artifacts": {
+    "activations": {
+      "path": "chunks/discovery/discovery__00192_00224.activations.npz",
+      "sha256": "94eb45d6e194eca9c03aec20d2ddb2616c92b2b7fcbbdf8a4f6023c1101eeade"
+    },
+    "behavioral": {
+      "path": "chunks/discovery/discovery__00192_00224.behavior.jsonl",
+      "sha256": "49017ba92209e249ca4681eec5401fefc98f42e1500ae86aae1b3053e6849258"
+    }
+  },
+  "cell_ids": [
+    "ACL27-D-025__FF01",
+    "ACL27-D-025__FF02",
+    "ACL27-D-025__FF03",
+    "ACL27-D-025__FF04",
+    "ACL27-D-025__FF05",
+    "ACL27-D-025__FF06",
+    "ACL27-D-025__FF07",
+    "ACL27-D-025__FF08",
+    "ACL27-D-026__FF01",
+    "ACL27-D-026__FF02",
+    "ACL27-D-026__FF03",
+    "ACL27-D-026__FF04",
+    "ACL27-D-026__FF05",
+    "ACL27-D-026__FF06",
+    "ACL27-D-026__FF07",
+    "ACL27-D-026__FF08",
+    "ACL27-D-027__FF01",
+    "ACL27-D-027__FF02",
+    "ACL27-D-027__FF03",
+    "ACL27-D-027__FF04",
+    "ACL27-D-027__FF05",
+    "ACL27-D-027__FF06",
+    "ACL27-D-027__FF07",
+    "ACL27-D-027__FF08",
+    "ACL27-D-028__FF01",
+    "ACL27-D-028__FF02",
+    "ACL27-D-028__FF03",
+    "ACL27-D-028__FF04",
+    "ACL27-D-028__FF05",
+    "ACL27-D-028__FF06",
+    "ACL27-D-028__FF07",
+    "ACL27-D-028__FF08"
+  ],
+  "chunk_id": "discovery__00192_00224",
+  "claim_eligible": false,
+  "end": 224,
+  "evidence_class": "real_data_exploratory_smoke",
+  "fixture": false,
+  "microbatch_size_requested": 1,
+  "microbatch_size_used": 1,
+  "numerical_policy_id": "exploratory_variable_microbatch_bf16_diagnostic_v1",
+  "oom_attempts": [
+    {
+      "microbatch_size": 1,
+      "status": "success"
+    }
+  ],
+  "parameter_update_count": 0,
+  "row_count": 32,
+  "run_signature_sha256": "9561870068d1ec7dd21ccb1862a8b8734840b98fe28d256ab42a4cdd14b1f551",
+  "schema_version": "acl2027_joint_scoring_chunk_manifest_v1",
+  "scientific_gate_pass": false,
+  "scientific_gate_status": "not_evaluated_chunk_artifact",
+  "scientific_gate_verdict": null,
+  "split": "discovery",
+  "start": 192
+}

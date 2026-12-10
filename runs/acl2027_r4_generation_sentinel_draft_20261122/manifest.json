@@ -1,0 +1,50 @@
+{
+  "build_id": "acl2027_r4_generation_sentinel_sample_20261122",
+  "scope": "sample_definition_only_no_model_no_decoding",
+  "seed": 20261122,
+  "fraction": 0.1,
+  "decoding": {
+    "strategy": "greedy",
+    "temperature": 0.0,
+    "max_new_tokens": 16,
+    "prompt": "identical to scoring prompt"
+  },
+  "parser": "scripts/build_acl2027_r4_generation_sentinel.py:parse_generation",
+  "agreement_threshold_with_W": 0.8,
+  "inputs": {
+    "A": {
+      "path": "runs/acl2027_behavioral_mainline_banks_draft_20261122/experiment_a_banks.jsonl",
+      "sha256": "b39960c0a2b3f44d01c43401f6ef1101a9bc87ebcaabe63b04e7f190ecdaab43"
+    },
+    "B": {
+      "path": "runs/acl2027_behavioral_mainline_experiment_b_draft_20261122/experiment_b_banks.jsonl",
+      "sha256": "192fed3a9c2d778ba0e0ba26d4ea29257351b4aacf2466ee6cf5bd89e249109d"
+    },
+    "A_pseudoword": {
+      "path": "runs/acl2027_r2_pseudoword_banks_draft_20261122/experiment_a_banks.jsonl",
+      "sha256": "8c2f055f6bfe35ca4a469a4aaa29de873adddb791a0a5585b7b20fc665da8c7c"
+    },
+    "B_pseudoword": {
+      "path": "runs/acl2027_r2_pseudoword_experiment_b_draft_20261122/experiment_b_banks.jsonl",
+      "sha256": "b9cc15c940a462016792af1e2064162ea5a85e336b6363b4ca079cf3317cec91"
+    }
+  },
+  "sample_sha256": "0254c97953eb11744fe09db22d269f2cda2d3f8ac9f47f3570b3f7bcd8e68d35",
+  "rows_by_experiment_and_split": {
+    "A/discovery": 573,
+    "A/locked_test": 856,
+    "A/validation": 287,
+    "A_pseudoword/discovery": 573,
+    "A_pseudoword/locked_test": 856,
+    "A_pseudoword/validation": 287,
+    "B/discovery": 864,
+    "B/locked_test": 1296,
+    "B/validation": 432,
+    "B_pseudoword/discovery": 864,
+    "B_pseudoword/locked_test": 1296,
+    "B_pseudoword/validation": 432
+  },
+  "locked_test_rows_not_to_decode_before_opening": 4304,
+  "scoring_authorized": false,
+  "claim_eligible": false
+}

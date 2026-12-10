@@ -1,0 +1,4 @@
+This is a real-data exploratory smoke test, not confirmatory evidence.
+It uses discovery/test world separation but only three rows per outcome.
+The selected-neuron result must not be used in a paper claim until a fresh,
+powered, preregistered replication passes stability and exact-error gates.

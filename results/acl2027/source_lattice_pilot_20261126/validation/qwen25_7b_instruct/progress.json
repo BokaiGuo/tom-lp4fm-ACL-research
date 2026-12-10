@@ -1,0 +1,67 @@
+{
+  "identity": {
+    "lattice_sha256": "3b04d3210e682afd50f58db5d02809d0c52c5f3b8087dd81ebc43c9d7bda66c8",
+    "model": "qwen25_7b_instruct",
+    "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "evidence_class": "real_data_exploratory_pilot",
+    "targets_sha256": "f79ffaf9fc020de1966a17aa167c1687c28e16f4a4aa96abad8d3c9f44d8a85c",
+    "target_count": 1740,
+    "chunk_size": 200
+  },
+  "chunks": [
+    {
+      "file": "chunk_00000.jsonl",
+      "rows": 200,
+      "first_row": 0,
+      "sha256": "c71324ca880fdcc3c163e0819baefe33eff57cf87759a499e8872f51801291fd"
+    },
+    {
+      "file": "chunk_00001.jsonl",
+      "rows": 200,
+      "first_row": 200,
+      "sha256": "79e7e6cc5c22a4a22658c4c2de228df0770f8787255a6734ab1ca975add27607"
+    },
+    {
+      "file": "chunk_00002.jsonl",
+      "rows": 200,
+      "first_row": 400,
+      "sha256": "60547152d42fcacd61115a66ab2e3710e4c559c0e05ef07eb2d7475cf8e8f712"
+    },
+    {
+      "file": "chunk_00003.jsonl",
+      "rows": 200,
+      "first_row": 600,
+      "sha256": "8afed1aa692da8165dfc336b84f7ff183ab920d17bb9dbb117a01d4a3747c678"
+    },
+    {
+      "file": "chunk_00004.jsonl",
+      "rows": 200,
+      "first_row": 800,
+      "sha256": "bcdfe65254caf0754675b0a66dd9d659f9d229f4f86c85989e57bd0c7d410c77"
+    },
+    {
+      "file": "chunk_00005.jsonl",
+      "rows": 200,
+      "first_row": 1000,
+      "sha256": "569017517731863b72ae814e9eb15ad87585dae46c758aa4e831649e9b62d5bd"
+    },
+    {
+      "file": "chunk_00006.jsonl",
+      "rows": 200,
+      "first_row": 1200,
+      "sha256": "de296c1d844cbcfec1ac3c74a4aac4a4ace2625b70d32bd06e3bf8ccb4e4221b"
+    },
+    {
+      "file": "chunk_00007.jsonl",
+      "rows": 200,
+      "first_row": 1400,
+      "sha256": "51f9c7e3e46df11c6c6e1e29ced7c1fbafcf7b16207c9194f46091cf10db7079"
+    },
+    {
+      "file": "chunk_00008.jsonl",
+      "rows": 140,
+      "first_row": 1600,
+      "sha256": "25ec02e060fd5d7219e6d49f69c7c8092668c2c53470b8aa93da122cdd505ea5"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "build_id": "acl2027_r5_olmo_panel_scoring_20261122",
+  "evidence_class": "real_data_exploratory_smoke",
+  "claim_eligible": false,
+  "checkpoint": {
+    "checkpoint_id": "olmo2_7b_instruct_rlvr",
+    "repo_id": "allenai/OLMo-2-1124-7B-Instruct",
+    "revision_branch": "main",
+    "commit": "470b1fba1ae01581f270116362ee4aa1b97f4c84",
+    "stage": "rlvr_final_instruct",
+    "files": {
+      "tokenizer.json": "73fd5254624f39a88e3faac6a8e11300fc3c735ed37880d4f4f08db898eaecca",
+      "tokenizer_config.json": "50c412c57d832057a3d5db42064c741f751e570f7c8788f037bfb0d2dd6e5f49",
+      "special_tokens_map.json": "78afb564e81264029b25f9caf24bda2521d5bdaeff5cd3fdbc01d3da2e8ce2f2",
+      "config.json": "ff8cc8709a229515676797ab6f343a09391041c9a8fbbc78bfec5be4c2e3664e"
+    },
+    "local_tokenizer_path": "runs/acl2027_r5_olmo2_panel_draft_20261122/tokenizers/olmo2_7b_instruct_rlvr"
+  },
+  "weights": {
+    "path": "/home/gbk/code/ToM/runs/acl2027_r5_olmo2_panel_draft_20261122/weights/olmo2_7b_instruct_rlvr",
+    "file_count": 11,
+    "total_bytes": 14606976871,
+    "record_sha256": "1ea0a04691db445a4ddad6ab3ea63ed5452c717a90174085a1a16fe2a61a7675",
+    "full_hash_verified": true
+  },
+  "bank": {
+    "label": "B_natural",
+    "sha256": "1f70323e52a453f3c672e90fcfbc76d6a3094f76efd72652efd583064739f758",
+    "excluded_by_audit": 0
+  },
+  "hashes": {
+    "bank": "1f70323e52a453f3c672e90fcfbc76d6a3094f76efd72652efd583064739f758",
+    "panel_manifest": "80ea5ff9bbe547de9aa7ed9c4a8750a3d9fe0ccb2cb302ce348b727b9044251b",
+    "contract": "01f03655d37dc44e60d4b4a31074c8ff9a093febc2223926a82fcd8cb9a21404",
+    "tokenizer_audit": "b77960ffaf092ecc545ccceb3215f13bcc244e0aee14cd90eeb07aadf29b6203"
+  },
+  "scoring_contract": "joint_prompt_space_candidate_suffix_v2; raw_causal; microbatch 1; no chat template",
+  "rows_scored": 48,
+  "seconds": 35.5,
+  "load_report": {
+    "is_quantized": false,
+    "floating_parameter_dtype_counts": {
+      "torch.bfloat16": 355
+    },
+    "parameter_device_type_counts": {
+      "cuda": 355
+    },
+    "meta_parameter_count": 0,
+    "accelerate_dispatch_or_offload_active": false,
+    "meta_parameter_content_identity_source": "runtime_samples_plus_pre_and_post_complete_checkpoint_file_hashes",
+    "all_requires_grad_false": true,
+    "non_gpu_modules": []
+  },
+  "peak_gpu_memory_gib": 13.84,
+  "cells_scored": {
+    "A": 4,
+    "AB": 4,
+    "B": 4,
+    "explicit_rule": 4,
+    "grid_a0_b1": 4,
+    "grid_a1_b0": 4,
+    "grid_a1_b1": 4,
+    "grid_a1_b2": 4,
+    "grid_a2_b1": 4,
+    "heldout_binary_A": 4,
+    "heldout_binary_B": 4,
+    "zero": 4
+  },
+  "scores_sha256": "befbaf43f936f2d75591f4d8e91eb53805648053186a8d5a0df6e0f09abb3d44",
+  "winner_counts": {
+    "object_distractor": 31,
+    "other_agent": 4,
+    "queried_belief": 10,
+    "reality": 3
+  }
+}

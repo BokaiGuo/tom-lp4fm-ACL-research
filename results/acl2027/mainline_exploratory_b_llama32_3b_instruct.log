@@ -1,0 +1,53 @@
+/home/gbk/.local/lib/python3.12/site-packages/torch/cuda/__init__.py:829: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+/home/gbk/.local/lib/python3.12/site-packages/torch/cuda/__init__.py:829: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.50s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.17it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.05it/s]
+{
+  "evidence_class": "real_data_exploratory_pilot",
+  "claim_eligible": false,
+  "mode": "exploratory_discovery_validation_only",
+  "model": {
+    "analysis_id": "llama32_3b_instruct",
+    "model_id": "LLM-Research/Llama-3.2-3B-Instruct",
+    "revision": "e443548a5da3c59ed14484f4bf4a3c61cccd7cab"
+  },
+  "bank": "runs/acl2027_behavioral_mainline_experiment_b_draft_20261122/experiment_b_banks.jsonl",
+  "bank_sha256": "192fed3a9c2d778ba0e0ba26d4ea29257351b4aacf2466ee6cf5bd89e249109d",
+  "splits": [
+    "discovery",
+    "validation"
+  ],
+  "rows_scored_this_run": 12960,
+  "locked_test_rows_present_in_bank": 12960,
+  "locked_test_rows_scored": 0,
+  "scoring_contract": "joint_prompt_space_candidate_suffix_v2; raw prompt; microbatch 1; no chat template",
+  "seconds": 4071.8,
+  "other_gpu_users_at_load": [
+    {
+      "pid": null,
+      "used_mib": null,
+      "cmd": "nvidia-smi unavailable: Command '['nvidia-smi', '--query-compute-apps=pid,used_memory', '--format=csv,noheader,nounits']' returned non-zero exit status 18."
+    }
+  ],
+  "gpu_memory_fraction": 0.97,
+  "preflight_longest_row": {
+    "row_id": "ACL27-D-106__o3__typed_table__explicit_rule",
+    "prompt_tokens": 609
+  },
+  "cells_scored": {
+    "A": 1080,
+    "AB": 1080,
+    "B": 1080,
+    "explicit_rule": 1080,
+    "grid_a0_b1": 1080,
+    "grid_a1_b0": 1080,
+    "grid_a1_b1": 1080,
+    "grid_a1_b2": 1080,
+    "grid_a2_b1": 1080,
+    "heldout_binary_A": 1080,
+    "heldout_binary_B": 1080,
+    "zero": 1080
+  },
+  "scores_sha256": "880e46671dd0f608b7dd419a356955f45796c7f497e607d785c06e4af1393a1e"
+}

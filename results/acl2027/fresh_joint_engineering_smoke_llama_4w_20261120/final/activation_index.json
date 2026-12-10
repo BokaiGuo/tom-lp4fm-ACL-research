@@ -1,0 +1,27 @@
+{
+  "chunks": [
+    {
+      "chunk_id": "discovery__00000_00016",
+      "path": "chunks/discovery/discovery__00000_00016.activations.npz",
+      "row_count": 16,
+      "sha256": "4a376c6f3ed2c413dc534c418ce70687b3e73d52622ff05024b9097c3f895ade",
+      "split": "discovery"
+    },
+    {
+      "chunk_id": "discovery__00016_00032",
+      "path": "chunks/discovery/discovery__00016_00032.activations.npz",
+      "row_count": 16,
+      "sha256": "de68556d5c2978a4fce8b608511899971d853253ce46ea4ae0cac50406a6181c",
+      "split": "discovery"
+    }
+  ],
+  "claim_eligible": false,
+  "evidence_class": "real_data_exploratory_smoke",
+  "fixture": false,
+  "locked_test_used_for_selection_or_tuning": false,
+  "run_signature_sha256": "840d99bd1d300915e3fb7da1479dd378168d144789ac0acc62cb3a0bb58f07cc",
+  "schema_version": "acl2027_activation_index_v1",
+  "scientific_gate_pass": false,
+  "scientific_gate_status": "not_evaluated_exploratory_smoke",
+  "scientific_gate_verdict": null
+}

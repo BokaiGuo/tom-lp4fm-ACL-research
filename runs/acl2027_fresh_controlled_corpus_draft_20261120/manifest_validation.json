@@ -1,0 +1,25 @@
+{
+  "bundle_dir": "/home/gbk/code/ToM/runs/acl2027_fresh_controlled_corpus_draft_20261120",
+  "checks": {
+    "candidate_identity_fixed": true,
+    "external_preregistration": false,
+    "fractional_factorial_balanced": true,
+    "joint_boundary_equal_all_four_tokenizers": true,
+    "model_execution_performed": false,
+    "scoring_authorized": false,
+    "topology_balanced": true,
+    "world_template_lexicon_disjoint": true
+  },
+  "counts": {
+    "rows": 2880,
+    "splits": {
+      "discovery": 120,
+      "locked_test": 180,
+      "validation": 60
+    },
+    "tokenizers_recomputed": 4,
+    "worlds": 360
+  },
+  "decision": "PASS",
+  "errors": []
+}

@@ -1,0 +1,20 @@
+{
+  "evidence_class": "real_data_exploratory_smoke",
+  "claim_eligible": false,
+  "model": {
+    "analysis_id": "llama32_3b_instruct",
+    "revision": "e443548a5da3c59ed14484f4bf4a3c61cccd7cab"
+  },
+  "bank_sha256": "192fed3a9c2d778ba0e0ba26d4ea29257351b4aacf2466ee6cf5bd89e249109d",
+  "sample_sha256": "0254c97953eb11744fe09db22d269f2cda2d3f8ac9f47f3570b3f7bcd8e68d35",
+  "experiment_label": "B",
+  "decoding": {
+    "strategy": "greedy",
+    "temperature": 0.0,
+    "max_new_tokens": 16,
+    "prompt": "identical to scoring prompt"
+  },
+  "rows_decoded": 8,
+  "seconds": 3.2,
+  "generations_sha256": "47d5c5c712072f86c69ad64f6f101b0048a4d3e78dc0ce2a64591c9c58a9bf8d"
+}

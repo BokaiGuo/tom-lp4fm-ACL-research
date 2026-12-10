@@ -1,0 +1,56 @@
+{
+  "build_id": "acl2027_behavioral_mainline_scoring_20261124",
+  "evidence_class": "real_data_exploratory_smoke",
+  "claim_eligible": false,
+  "model": {
+    "analysis_id": "qwen25_7b_instruct",
+    "model_id": "Qwen/Qwen2.5-7B-Instruct",
+    "revision": "a09a35458c702b33eeacc393d103063234e8bc28"
+  },
+  "files": {
+    "path": "/home/gbk/code/ToM/runs/stage44_linguistic_smoke_20260801/model_slot/hf/hub/models--Qwen--Qwen2.5-7B-Instruct/snapshots/a09a35458c702b33eeacc393d103063234e8bc28",
+    "files_checked": 12,
+    "full_hash_verified": true
+  },
+  "hashes": {
+    "bank": "192fed3a9c2d778ba0e0ba26d4ea29257351b4aacf2466ee6cf5bd89e249109d",
+    "contract": "d5da419d451b773700677fbd5e3c5a6d342f599551887f8a3bd19a506bbce32c",
+    "panel": "72ab3437c237254c30617bcc6037ec6aceffc15c13afd5e2436e8c1ea69513c5"
+  },
+  "splits": [
+    "discovery"
+  ],
+  "scoring_contract": "joint_prompt_space_candidate_suffix_v2; raw prompt; microbatch 1; no chat template",
+  "rows_scored": 48,
+  "seconds": 31.6,
+  "load_report": {
+    "is_quantized": false,
+    "floating_parameter_dtype_counts": {
+      "torch.bfloat16": 339
+    },
+    "parameter_device_type_counts": {
+      "cuda": 339
+    },
+    "meta_parameter_count": 0,
+    "accelerate_dispatch_or_offload_active": false,
+    "meta_parameter_content_identity_source": "runtime_samples_plus_pre_and_post_complete_checkpoint_file_hashes",
+    "all_requires_grad_false": true,
+    "non_gpu_modules": []
+  },
+  "peak_gpu_memory_gib": 14.51,
+  "cells_scored": {
+    "A": 6,
+    "AB": 6,
+    "B": 6,
+    "explicit_rule": 6,
+    "grid_a0_b1": 3,
+    "grid_a1_b0": 3,
+    "grid_a1_b1": 3,
+    "grid_a1_b2": 3,
+    "grid_a2_b1": 3,
+    "heldout_binary_A": 3,
+    "heldout_binary_B": 3,
+    "zero": 3
+  },
+  "scores_sha256": "c4a054e972a84a3dbdc0c56ddfdec0d0d8f7dbb75bddc92f8cf4c527e2e23889"
+}

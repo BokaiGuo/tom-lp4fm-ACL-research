@@ -1,0 +1,85 @@
+{
+  "artifact": {
+    "path": "interface_diagnostic.jsonl",
+    "rows": 96,
+    "sha256": "3aacadb2bb5b0b417d4c5837f284f601d1b69b1a302d75c938e008531675b301"
+  },
+  "claim_eligible": false,
+  "evidence_class": "real_data_exploratory_interface_smoke",
+  "fixture": false,
+  "gate_evaluation_performed": false,
+  "generation": {
+    "do_sample": false,
+    "max_new_tokens": 16,
+    "num_beams": 1
+  },
+  "input_hashes": {
+    "corpus": "b8c5863eeb0c663a99b298064905504cf0ec4b1e2ef97c49b20578d2369890e2",
+    "corpus_decision": "76329df248b3e060d167915c8b1cc762618d4a24456deddbf4420553373ec830",
+    "corpus_validation": "7e4c02f4eb689ff685c6610f6d5e30dc5ca8db0455aa35628c6414923775c59a",
+    "design_contract": "a4675d887e41aec9e824042107d79d41fc35d34f41b56c4b73c969ff231d935a",
+    "diagnostic_contract": "e1e6c12014280f0876b0ca6cd13a9b45fa70387c3129ed6e58ef083afde85cde",
+    "model_panel": "72ab3437c237254c30617bcc6037ec6aceffc15c13afd5e2436e8c1ea69513c5",
+    "primary_scorer_contract": "7130ba73c844850154f7d4fa21a32678e0f07989fc185db1658984a07de05f47",
+    "primary_scorer_runner": "fbaed17726bd8f5d2a31911a02d61bcc37c148bc1bd95c9661a31006c3947a53",
+    "split_manifest": "b197747dc0e3588efd888972872d564f25bf9e7a9a2a82ae4c830a2cb29c4be8"
+  },
+  "microbatch_size_used": 1,
+  "mode": "engineering_smoke",
+  "model": {
+    "analysis_id": "phi35_mini_instruct",
+    "model_id": "microsoft/Phi-3.5-mini-instruct",
+    "precision": "bfloat16",
+    "revision": "2fe192450127e6a83f7441aef6e3ca586c338b77",
+    "runtime_precision_audit": {
+      "accelerate_dispatch_or_offload_active": false,
+      "all_requires_grad_false": true,
+      "floating_parameter_dtype_counts": {
+        "torch.bfloat16": 195
+      },
+      "is_quantized": false,
+      "meta_parameter_content_identity_source": "runtime_samples_plus_pre_and_post_complete_checkpoint_file_hashes",
+      "meta_parameter_count": 0,
+      "parameter_device_type_counts": {
+        "cuda": 195
+      }
+    }
+  },
+  "numerical_policy_id": "interface_isolation_canonical_microbatch1_v1",
+  "oom_attempts": [
+    {
+      "microbatch_size": 1,
+      "status": "success"
+    }
+  ],
+  "optimizer_steps": 0,
+  "parameter_update_count": 0,
+  "post_run_weight_fingerprint": {
+    "checkpoint_files": "cce4cf9017e2169e37a4ff708c88ccb657c69210c2a30f960d6df5938259ca47",
+    "runtime_parameters": "2174623b53e5c7c5607dee3511a2287c43afd7ff399e097b4f9360d690ed9c48"
+  },
+  "pre_run_weight_fingerprint": {
+    "checkpoint_files": "cce4cf9017e2169e37a4ff708c88ccb657c69210c2a30f960d6df5938259ca47",
+    "runtime_parameters": "2174623b53e5c7c5607dee3511a2287c43afd7ff399e097b4f9360d690ed9c48"
+  },
+  "row_count": 96,
+  "schema_version": "acl2027_discovery_interface_diagnostic_run_v1",
+  "scientific_gate_verdict": null,
+  "selected_split": "discovery",
+  "selected_world_ids": [
+    "ACL27-D-001",
+    "ACL27-D-002",
+    "ACL27-D-003",
+    "ACL27-D-004",
+    "ACL27-D-005",
+    "ACL27-D-006",
+    "ACL27-D-007",
+    "ACL27-D-008",
+    "ACL27-D-009",
+    "ACL27-D-010",
+    "ACL27-D-011",
+    "ACL27-D-012"
+  ],
+  "status": "complete_exploratory_smoke",
+  "target_model_training_performed": false
+}

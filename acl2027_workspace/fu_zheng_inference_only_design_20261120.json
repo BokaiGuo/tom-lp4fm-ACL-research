@@ -1,0 +1,863 @@
+{
+  "schema_version": "1.0",
+  "artifact_id": "fu_zheng_inference_only_design_20261120",
+  "title": "Draft fixed-checkpoint inference-only Fu-Zheng transfer design",
+  "as_of": "2026-11-20",
+  "active_protocol": "docs/research/acl2027_error_complete_mechanistic_plan_20261119.md",
+  "artifact_status": {
+    "status": "draft",
+    "registration_status": "internal_design_draft_not_externally_timestamped",
+    "is_external_preregistration": false,
+    "externally_timestamped": false,
+    "claim_eligible": false,
+    "freeze_status": "not_frozen",
+    "notice": "This file is a machine-readable internal design draft. It is not an externally timestamped preregistration and does not replace a future frozen protocol."
+  },
+  "scope": {
+    "checkpoint_policy": "fixed_immutable_checkpoint_and_tokenizer",
+    "inference_only": true,
+    "authorizes_model_execution": false,
+    "execution_state": "design_only_no_model_run_performed",
+    "parameter_mutation": {
+      "pretraining": false,
+      "continued_pretraining": false,
+      "fine_tuning": false,
+      "lora_or_adapter_training": false,
+      "weight_editing": false,
+      "gradient_updates": false,
+      "optimizer_steps": false
+    },
+    "prohibited_operations": [
+      "pretraining",
+      "continued_pretraining",
+      "fine_tuning",
+      "lora_or_adapter_training",
+      "weight_editing",
+      "gradient_updates",
+      "optimizer_steps"
+    ],
+    "allowed_inference_operations": [
+      "frozen_prompt_rendering",
+      "selection_from_frozen_demonstration_banks",
+      "joint_prompt_candidate_sequence_scoring",
+      "pre_output_activation_extraction_after_upstream_authorization",
+      "inference_time_activation_intervention_after_upstream_gates",
+      "offline_statistical_analysis"
+    ],
+    "claim_boundary": "The design can test how named immutable checkpoints use context, representations, source relations, and visible option sets at inference time. It cannot identify how those behaviors arose during pretraining."
+  },
+  "scientific_object": {
+    "candidate_set_identifiability": "Whether pairwise preference identifies the exact full licensed-set winner.",
+    "typed_source_arbitration": "Observable score competition among researcher-annotated source types; not a named internal module.",
+    "fu_zheng_transfer_target": "Translate language-representation, task-description, in-context composition, and context-utilization findings into fixed-checkpoint tests without importing their training interventions.",
+    "primary_question": "Do task information, representation, and demonstration structure predictably reorganize exact typed-source winner competition on held-out worlds and unseen source-relation compositions?"
+  },
+  "units_and_splits": {
+    "analysis_unit": "world_item_checkpoint",
+    "split_names": [
+      "discovery",
+      "validation",
+      "locked_test"
+    ],
+    "joint_disjointness_axes": [
+      "world",
+      "template",
+      "lexicon"
+    ],
+    "cluster_inference_by": "world",
+    "effect_estimation": "named_checkpoint_with_checkpoint_by_factor_interactions",
+    "universal_model_pooling_allowed": false,
+    "power_and_size_status": "pending_simulation_before_any_scoring",
+    "checkpoint_manifest_status": "pending_future_freeze",
+    "required_before_execution": [
+      "exact_checkpoint_revision",
+      "tokenizer_identity_and_hash",
+      "precision_and_runtime_contract",
+      "prompt_renderer_hash",
+      "candidate_scoring_contract",
+      "world_cluster_power_simulation",
+      "frozen_exclusion_rules"
+    ]
+  },
+  "symbols": {
+    "i": "item/world index",
+    "b_i": "queried-belief candidate",
+    "r_i": "reality candidate",
+    "C_i": "semantically licensed candidate set",
+    "s_i(c)": "joint prompt-candidate sequence score for candidate c",
+    "z": "language realization"
+  },
+  "estimands": [
+    {
+      "id": "P",
+      "name": "pairwise_preference",
+      "formula": "I[s_i(b_i) > s_i(r_i)]",
+      "role": "Whether belief beats reality in the legacy pairwise comparison."
+    },
+    {
+      "id": "F",
+      "name": "full_set_success",
+      "formula": "I[s_i(b_i) > max_{c in (C_i - {b_i})} s_i(c)]",
+      "role": "Whether belief beats every licensed competitor."
+    },
+    {
+      "id": "H",
+      "name": "hidden_failure",
+      "formula": "P_i * (1 - F_i)",
+      "role": "Pairwise pass that fails under the full licensed candidate audit."
+    },
+    {
+      "id": "W",
+      "name": "exact_full_set_winner",
+      "formula": "argmax_{c in C_i} s_i(c)",
+      "role": "Exact correct or typed wrong winner; must not be collapsed to binary correctness.",
+      "tie_policy": {
+        "status": "tolerance_pending_future_protocol_freeze",
+        "multiple_candidates_within_frozen_tolerance": "emit_TIE_not_arbitrary_winner",
+        "report_ties_separately": true,
+        "ties_count_as_success": false
+      }
+    },
+    {
+      "id": "V",
+      "name": "signed_vulnerability",
+      "formula": "max_{c in (C_i - {b_i})} s_i(c | z) - s_i(b_i | z)",
+      "role": "Positive values indicate that the strongest licensed competitor outranks belief."
+    }
+  ],
+  "derived_estimands": [
+    {
+      "id": "delta_context_V",
+      "formula": "V_i(with_context) - V_i(no_context)",
+      "interpretation": "A negative value is a context-associated reduction in vulnerability; this is a behavioral proxy, not recovery of a weights/context component."
+    },
+    {
+      "id": "rho_AB",
+      "formula": "[V_i(AB) - V_i(0)] - ([V_i(A) - V_i(0)] + [V_i(B) - V_i(0)])",
+      "interpretation": "Secondary interaction residual relative to a frozen additive null, reported by checkpoint and construction."
+    },
+    {
+      "id": "exact_W_migration",
+      "formula": "ordered_pair(W_i(control), W_i(intervention))",
+      "interpretation": "Migration among belief, reality, other-agent, object/location, and other licensed source types."
+    },
+    {
+      "id": "A_correct",
+      "formula": "P(W_tilde_i^E = W_i | W_i = b_i)",
+      "interpretation": "Exact-winner fidelity for baseline-correct items, reported separately from error fidelity."
+    },
+    {
+      "id": "A_error",
+      "formula": "P(W_tilde_i^E = W_i | H_i = 1)",
+      "interpretation": "Exact hidden-wrong-winner fidelity, reported separately from correct fidelity."
+    }
+  ],
+  "invariants": [
+    {
+      "id": "fixed_checkpoint_and_tokenizer",
+      "applies_to": [
+        "6A",
+        "6B",
+        "offline_evaluator_audit",
+        "visible_choice_arm"
+      ],
+      "requirement": "Checkpoint revision, tokenizer, precision, and scoring code remain immutable after the future freeze.",
+      "failure_action": "Invalidate affected rows and do not interpret them as confirmatory."
+    },
+    {
+      "id": "unchanged_model_parameters",
+      "applies_to": [
+        "6A",
+        "6B",
+        "offline_evaluator_audit",
+        "visible_choice_arm"
+      ],
+      "requirement": "No parameter update, optimizer step, adapter training, or weight edit is permitted.",
+      "failure_action": "Stop; the run is outside this design."
+    },
+    {
+      "id": "same_world",
+      "applies_to": [
+        "6A"
+      ],
+      "requirement": "Underlying events, agents, information access, and source relations are identical across representation and description cells.",
+      "failure_action": "Reject the paired contrast."
+    },
+    {
+      "id": "same_query",
+      "applies_to": [
+        "6A"
+      ],
+      "requirement": "The queried agent, time, target fact, and task endpoint are identical across paired cells.",
+      "failure_action": "Reject the paired contrast."
+    },
+    {
+      "id": "same_licensed_candidate_identities",
+      "applies_to": [
+        "6A"
+      ],
+      "requirement": "The same semantically licensed candidate identities are used across paired representations.",
+      "failure_action": "Reject the paired contrast."
+    },
+    {
+      "id": "same_correct_answer",
+      "applies_to": [
+        "6A"
+      ],
+      "requirement": "The correct candidate identity is invariant across representation and task-description conditions.",
+      "failure_action": "Reject the item family."
+    },
+    {
+      "id": "verbatim_candidate_strings",
+      "applies_to": [
+        "6A"
+      ],
+      "requirement": "Answer candidate strings are byte-identical across prose, table, and symbolic input representations.",
+      "failure_action": "Reject the paired contrast or classify it as an output-representation experiment."
+    },
+    {
+      "id": "semantic_equivalence",
+      "applies_to": [
+        "6A"
+      ],
+      "requirement": "Synthetic renderings pass mechanical equivalence checks; natural renderings require later genuine human review.",
+      "failure_action": "Exclude non-equivalent cells before scoring or treat them as construction failures."
+    },
+    {
+      "id": "joint_prompt_candidate_scoring_contract",
+      "applies_to": [
+        "6A",
+        "6B",
+        "offline_evaluator_audit",
+        "visible_choice_arm"
+      ],
+      "requirement": "Score full candidate continuations with joint prompt-candidate tokenization rather than isolated suffix tokenization.",
+      "failure_action": "Invalidate the score artifact."
+    },
+    {
+      "id": "candidate_order_independently_balanced",
+      "applies_to": [
+        "6A",
+        "6B",
+        "visible_choice_arm"
+      ],
+      "requirement": "Candidate order and labels are balanced independently of language and context factors.",
+      "failure_action": "Do not attribute an order-confounded effect to source arbitration."
+    },
+    {
+      "id": "answer_query_last",
+      "applies_to": [
+        "6B"
+      ],
+      "requirement": "The answer query remains last while decisive evidence and demonstrations move among early, middle, and late positions.",
+      "failure_action": "Reject the position contrast."
+    },
+    {
+      "id": "token_budget_controls",
+      "applies_to": [
+        "6A",
+        "6B"
+      ],
+      "requirement": "Irrelevant controls match token budget within the frozen tolerance and the tolerance is recorded before scoring.",
+      "failure_action": "Classify the contrast as an interface confound."
+    },
+    {
+      "id": "split_disjointness",
+      "applies_to": [
+        "6A",
+        "6B"
+      ],
+      "requirement": "Discovery, validation, and locked test are jointly world-, template-, and lexicon-disjoint.",
+      "failure_action": "Do not make a held-out transfer claim."
+    },
+    {
+      "id": "exact_prompt_hashes",
+      "applies_to": [
+        "6A",
+        "6B",
+        "offline_evaluator_audit",
+        "visible_choice_arm"
+      ],
+      "requirement": "Rendered prompt bytes and scoring-interface metadata are hashed and registered before result analysis.",
+      "failure_action": "Treat unmatched rows as non-comparable."
+    },
+    {
+      "id": "separate_correct_error_fidelity",
+      "applies_to": [
+        "6A",
+        "6B"
+      ],
+      "requirement": "A_correct and A_error remain separate endpoints; a pooled fidelity score is prohibited.",
+      "failure_action": "Reject the pooled mechanism summary and restore class-conditional reporting."
+    },
+    {
+      "id": "real_data_no_mock_fallback",
+      "applies_to": [
+        "6A",
+        "6B",
+        "offline_evaluator_audit",
+        "visible_choice_arm"
+      ],
+      "requirement": "A failed real-data load must stop execution; mock, smoke, exploratory, or superseded artifacts may not be substituted.",
+      "failure_action": "Fail closed and mark the run claim-ineligible."
+    }
+  ],
+  "candidate_set_estimand_separation": {
+    "offline_evaluator_audit": {
+      "candidate_list_visible_in_prompt": false,
+      "prompt_unchanged_across_audit_set_expansion": true,
+      "score_all_licensed_continuations_against_same_prompt": true,
+      "estimand": "candidate_set_identifiability",
+      "causal_choice_set_claim_allowed": false,
+      "interpretation": "Changing the evaluator-side maximum reveals omitted competitors but does not show that the model reacted to seeing a larger set."
+    },
+    "visible_choice_arm": {
+      "candidate_list_visible_in_prompt": true,
+      "prompt_changes_with_visible_set": true,
+      "rescore_under_each_visible_set": true,
+      "candidate_order_balance": "cyclic",
+      "candidate_label_balance": "cyclic",
+      "estimand": "contextual_choice_set_dependence",
+      "causal_choice_set_claim_allowed_only_after_gate": "G5_visible_choice_dependence",
+      "interpretation": "Only this separately randomized arm can test whether choices depend on the option set shown to the model."
+    },
+    "pooling_prohibited": true,
+    "separate_reporting_required": true,
+    "warning": "Offline maxima and visible-choice interventions must never be pooled or described as the same intervention."
+  },
+  "blocks": [
+    {
+      "id": "6A",
+      "name": "representation_x_task_description",
+      "status": "draft_not_frozen",
+      "design_type": "bounded_factorial",
+      "objective": "Test whether typed-source competition is stable across semantically equivalent representations and whether task information changes context utilization.",
+      "factors": {
+        "representation": {
+          "levels": [
+            "fluent_prose",
+            "typed_source_table",
+            "compact_symbolic_source_relation_notation"
+          ]
+        },
+        "task_description": {
+          "levels": [
+            "minimal_query_only",
+            "source_complete_operational",
+            "token_matched_irrelevant"
+          ]
+        },
+        "context_support": {
+          "levels": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "analysis": "categorical_not_linear",
+          "crossing": "fully_cross_with_task_description_on_future_frozen_subset_only"
+        },
+        "no_description_sentinel": {
+          "enabled": true,
+          "scope": "small_identification_subset_not_full_cartesian",
+          "purpose": "Identify whether an insufficient description is worse than supplying no description."
+        }
+      },
+      "crossing_policy": {
+        "representation_x_task_description": "full_3_by_3_on_future_frozen_subset",
+        "all_other_nuisance_factors": "balanced_fractional_factorial",
+        "unpowered_full_cartesian_prohibited": true
+      },
+      "required_invariant_ids": [
+        "fixed_checkpoint_and_tokenizer",
+        "unchanged_model_parameters",
+        "same_world",
+        "same_query",
+        "same_licensed_candidate_identities",
+        "same_correct_answer",
+        "verbatim_candidate_strings",
+        "semantic_equivalence",
+        "joint_prompt_candidate_scoring_contract",
+        "candidate_order_independently_balanced",
+        "token_budget_controls",
+        "split_disjointness",
+        "exact_prompt_hashes"
+      ],
+      "primary_estimand_ids": [
+        "H",
+        "W",
+        "V"
+      ],
+      "primary_contrasts": [
+        "source_complete_operational_vs_minimal_query_only",
+        "source_complete_operational_vs_token_matched_irrelevant",
+        "minimal_query_only_vs_no_description_sentinel",
+        "task_description_x_context_support",
+        "representation_x_task_description",
+        "cross_representation_exact_W_agreement"
+      ],
+      "citation_ids": [
+        "fu2024_plateaus",
+        "fu2025_distributional_cg",
+        "xuanyuan2025_task_description",
+        "yang2026_schema_representation"
+      ],
+      "claim_boundary": "Because candidate strings remain fixed while only the input realization changes, the primary claim is a representation or serialization contrast, not full language design."
+    },
+    {
+      "id": "6B",
+      "name": "demonstration_structure_x_position",
+      "status": "draft_not_frozen",
+      "design_type": "frozen_demo_bank_factorial",
+      "objective": "Separate structural source-relation support from lexical similarity, repetition, compound complexity, irrelevant length, and evidence position.",
+      "factors": {
+        "demonstration_bank": {
+          "levels": [
+            "source_relation_matched_lexically_dissimilar_diverse_atomic",
+            "surface_similar_source_relation_mismatched",
+            "source_relation_matched_structurally_repeated",
+            "source_relation_matched_compound_same_primitive_coverage",
+            "irrelevant_token_matched"
+          ],
+          "selection_status": "banks_frozen_before_scoring"
+        },
+        "position": {
+          "levels": [
+            "early",
+            "middle",
+            "late"
+          ],
+          "assignment": "balanced_latin_square",
+          "answer_query_last": true
+        },
+        "heldout_recursive_split": {
+          "enabled": true,
+          "support_condition": "familiar_source_primitives",
+          "test_condition": "unseen_nesting_and_order_structures",
+          "is_training_curriculum": false
+        }
+      },
+      "crossing_policy": {
+        "demonstration_bank_x_position": "balanced_on_future_frozen_subset",
+        "unpowered_full_cartesian_prohibited": true
+      },
+      "required_invariant_ids": [
+        "fixed_checkpoint_and_tokenizer",
+        "unchanged_model_parameters",
+        "joint_prompt_candidate_scoring_contract",
+        "candidate_order_independently_balanced",
+        "answer_query_last",
+        "token_budget_controls",
+        "split_disjointness",
+        "exact_prompt_hashes"
+      ],
+      "primary_estimand_ids": [
+        "H",
+        "W",
+        "V"
+      ],
+      "primary_contrasts": [
+        "structural_match_vs_surface_match",
+        "diversity_vs_repetition",
+        "atomic_vs_compound_at_equal_primitive_coverage",
+        "relevant_vs_token_matched_irrelevant",
+        "middle_vs_edge_evidence_position",
+        "familiar_primitives_unseen_recursive_composition_transfer"
+      ],
+      "citation_ids": [
+        "fu2024_general_cg",
+        "an2023_context_examples_cg",
+        "an2023_skill_selection",
+        "an2024_context_utilization",
+        "liu2021_algebraic_recombination"
+      ],
+      "claim_boundary": "A benefit in these frozen banks is construction- and checkpoint-conditional, not a universal demonstration-selection theorem."
+    }
+  ],
+  "analysis_plan": {
+    "primary_outcomes": [
+      "H",
+      "exact_W",
+      "V"
+    ],
+    "secondary_outcomes": [
+      "P",
+      "F",
+      "delta_context_V",
+      "exact_W_migration",
+      "rho_AB",
+      "winner_provenance_migration"
+    ],
+    "support_dose_model": "categorical",
+    "checkpoint_effects": "report_each_named_checkpoint_and_checkpoint_by_factor_interactions",
+    "uncertainty": "world_cluster_bootstrap_and_hierarchical_model",
+    "negative_controls": [
+      "token_matched_irrelevant_description",
+      "token_matched_irrelevant_demonstrations",
+      "surface_similar_source_relation_mismatched_demonstrations",
+      "relation_shuffled_demonstrations",
+      "candidate_order_and_label_rotations"
+    ],
+    "prohibited_shortcuts": [
+      "pool_checkpoints_into_a_universal_prompt_rule",
+      "collapse_exact_W_to_binary_accuracy",
+      "treat_offline_maximum_expansion_as_visible_choice_intervention",
+      "select_favorable_cells_after_locked_test_scoring",
+      "infer_pretraining_origin_from_fixed_checkpoint_behavior",
+      "treat_attention_or_geometry_alone_as_a_schema_mechanism"
+    ]
+  },
+  "decision_gates": [
+    {
+      "id": "G0_design_integrity",
+      "status": "not_run",
+      "pass_condition": "All required invariants, prompt hashes, split checks, token budgets, and scoring-contract checks pass before analysis.",
+      "falsifiers": [
+        "semantic inequivalence across paired representations",
+        "candidate strings or correct answer change across Block 6A",
+        "world/template/lexicon leakage",
+        "isolated-suffix rather than joint prompt-candidate scoring"
+      ],
+      "citation_ids": [],
+      "on_fail": "Exclude the affected contrast; if systematic, stop the transfer experiment and repair the renderer before any model run."
+    },
+    {
+      "id": "G1_task_description_context_utilization",
+      "status": "not_run",
+      "pass_condition": "Task-description information predicts a locked within-world change in delta_context_V or exact W beyond token-matched irrelevant detail, with the no-description sentinel identifying direction.",
+      "falsifiers": [
+        "effect vanishes after token-budget matching",
+        "description effect is explained by changed world or candidate license",
+        "no locked-test description-by-support signal beyond irrelevant controls"
+      ],
+      "citation_ids": [
+        "fu2024_plateaus",
+        "xuanyuan2025_task_description"
+      ],
+      "on_fail": "Report a null or interface-confounded task-description transfer; do not claim impaired or improved context utilization."
+    },
+    {
+      "id": "G2_demo_structure_beyond_surface",
+      "status": "not_run",
+      "pass_condition": "Source-relation-matched diverse atomic demonstrations predict exact W and V beyond surface-similar mismatched, repeated, compound, and irrelevant controls on held-out lexicons.",
+      "falsifiers": [
+        "surface similarity performs equivalently after uncertainty is considered",
+        "effect disappears on lexicon-disjoint locked worlds",
+        "position or token budget fully accounts for the contrast"
+      ],
+      "citation_ids": [
+        "an2023_context_examples_cg",
+        "an2023_skill_selection"
+      ],
+      "on_fail": "Reject the structural-context account for the tested banks and retain the lexical/interface explanation."
+    },
+    {
+      "id": "G3_heldout_compositional_transfer",
+      "status": "not_run",
+      "pass_condition": "Familiar source primitives support above-control prediction of exact W and V on unseen nesting/order combinations without parameter updates.",
+      "falsifiers": [
+        "held-out combinations perform no better than relation-shuffled controls",
+        "transfer vanishes on template-disjoint locked worlds",
+        "only marginal primitive effects survive while the future-frozen interaction fails"
+      ],
+      "citation_ids": [
+        "fu2024_general_cg",
+        "fu2025_distributional_cg",
+        "liu2021_algebraic_recombination"
+      ],
+      "on_fail": "Report a failure of compositional transfer for the named checkpoint and construction."
+    },
+    {
+      "id": "G4_representation_stability",
+      "status": "not_run",
+      "pass_condition": "The nominated source-relation effect predicts exact winner migration in a held-out representation and survives its semantic-equivalence control.",
+      "falsifiers": [
+        "effect reverses without a registered checkpoint-by-format interaction",
+        "effect disappears after length and position matching",
+        "behavior changes without transfer of the nominated internal signature when an internal claim is attempted"
+      ],
+      "citation_ids": [
+        "yang2026_schema_representation"
+      ],
+      "on_fail": "Report representation-conditional arbitration or an interface confound, not an invariant schema."
+    },
+    {
+      "id": "G5_visible_choice_dependence",
+      "status": "not_run",
+      "pass_condition": "The separately randomized visible-choice arm changes re-scored W or candidate margins beyond cyclic order/label controls and the effect replicates on locked worlds.",
+      "falsifiers": [
+        "only the evaluator-side maximum changes",
+        "effect vanishes under order and label rotation",
+        "visible-set prompts are not semantically or token-budget controlled"
+      ],
+      "citation_ids": [
+        "fu2026_hero"
+      ],
+      "on_fail": "Retain only the offline candidate-set-identifiability claim; make no contextual choice-set claim."
+    },
+    {
+      "id": "G6_fixed_checkpoint_structural_context_linkage",
+      "status": "not_run",
+      "pass_condition": "The future-frozen relation predicts held-out behavior above surface baselines and context-implied regrouping coherently changes behavior, representation, and any upstream-authorized causal component effect.",
+      "falsifiers": [
+        "geometry changes without behavior",
+        "behavior changes without the claimed internal signature",
+        "within-relation transfer is no stronger than matched cross-relation transfer"
+      ],
+      "citation_ids": [
+        "fu2025_distributional_cg",
+        "yang2026_schema_representation"
+      ],
+      "on_fail": "Reject the source-structure mechanism account; retain only the supported behavioral result. No result licenses a pretraining-origin claim."
+    }
+  ],
+  "global_falsifiers": [
+    "Effects are driven by changed candidate identities, answers, or worlds rather than the named factor.",
+    "Locked-test transfer vanishes under world-, template-, or lexicon-disjoint evaluation.",
+    "Exact wrong-winner migration is not predicted even when binary accuracy changes.",
+    "Apparent candidate-set dependence occurs only in the offline max operator and not in the visible-choice arm.",
+    "A claimed invariant source relation reverses across checkpoints or representations without an explicitly modeled interaction."
+  ],
+  "claim_policy": {
+    "current_max_claim_level": "none_draft_design_only",
+    "potential_fixed_checkpoint_claim": "Under passed gates, a named immutable checkpoint uses a transferable source relation under the evaluated prompts.",
+    "forbidden_claims": [
+      "pretraining_created_the_source_relation",
+      "universal_source_routing_law",
+      "universal_best_prompt_or_representation",
+      "task_specific_information_threshold_transfers_numerically",
+      "attention_or_geometry_alone_proves_schema",
+      "offline_candidate_expansion_is_a_causal_visible_choice_effect",
+      "arxiv_preprint_is_peer_reviewed"
+    ],
+    "external_transition_requirement": "A later protocol must be frozen and externally timestamped before this asset may be described as a preregistration."
+  },
+  "citations": [
+    {
+      "id": "fu2024_plateaus",
+      "title": "Breaking through the learning plateaus of in-context learning in Transformer",
+      "authors": [
+        "Jingwen Fu",
+        "Tao Yang",
+        "Yuwang Wang",
+        "Yan Lu",
+        "Nanning Zheng"
+      ],
+      "year": 2024,
+      "venue": "ICML 2024; PMLR 235:14207-14227",
+      "record_type": "peer_reviewed_conference",
+      "relation": "fu_zheng_coauthored",
+      "url": "https://proceedings.mlr.press/v235/fu24h.html",
+      "supports": [
+        "delta_context_V",
+        "fixed_checkpoint_prior_vs_context_behavioral_proxy"
+      ],
+      "transfer_boundary": "The paper studies training plateaus; this design does not reproduce training dynamics or identify its weights/context components."
+    },
+    {
+      "id": "fu2024_general_cg",
+      "title": "A General Theory for Compositional Generalization",
+      "authors": [
+        "Jingwen Fu",
+        "Zhizheng Zhang",
+        "Yan Lu",
+        "Nanning Zheng"
+      ],
+      "year": 2024,
+      "venue": "arXiv:2405.11743",
+      "record_type": "preprint",
+      "relation": "fu_zheng_coauthored",
+      "url": "https://arxiv.org/abs/2405.11743",
+      "supports": [
+        "heldout_composition_lattice",
+        "rho_AB",
+        "task_specific_claims"
+      ],
+      "transfer_boundary": "No-free-lunch and generative-effect ideas motivate held-out combinations; they do not predict a universal direction for ToM prompts."
+    },
+    {
+      "id": "fu2025_distributional_cg",
+      "title": "On the Statistical Mechanisms of Distributional Compositional Generalization",
+      "authors": [
+        "Jingwen Fu",
+        "Nanning Zheng"
+      ],
+      "year": 2025,
+      "venue": "ICML 2025; PMLR 267:17909-17927",
+      "record_type": "peer_reviewed_conference",
+      "relation": "fu_zheng_coauthored",
+      "url": "https://proceedings.mlr.press/v267/fu25j.html",
+      "supports": [
+        "separate_context_support_from_composition_gap",
+        "checkpoint_specific_adaptivity_and_compatibility_proxies"
+      ],
+      "transfer_boundary": "Behavioral heterogeneity and context shifts are proxies; this design does not claim to estimate the paper's formal mutual information or compatibility quantity."
+    },
+    {
+      "id": "xuanyuan2025_task_description",
+      "title": "Insufficient task description can impair in-context learning: A study from information perspective",
+      "authors": [
+        "Meidai Xuanyuan",
+        "Tao Yang",
+        "Jingwen Fu",
+        "Sicheng Zhao",
+        "Yuwang Wang"
+      ],
+      "year": 2025,
+      "venue": "Information Fusion 120, 103116",
+      "record_type": "peer_reviewed_journal",
+      "relation": "fu_related_no_zheng",
+      "url": "https://doi.org/10.1016/j.inffus.2025.103116",
+      "supports": [
+        "Block_6A_task_description_x_context_support",
+        "no_description_sentinel"
+      ],
+      "transfer_boundary": "The direction and numerical transition threshold from its tasks are not imported; this design tests a new within-world interaction."
+    },
+    {
+      "id": "yang2026_schema_representation",
+      "title": "Shaping Schema via Language Representation as the Next Frontier for LLM Intelligence Expanding",
+      "authors": [
+        "Zhiqin Yang",
+        "Yuhan Liu",
+        "Jingwen Fu",
+        "Pei Fu",
+        "Bo Han",
+        "Masashi Sugiyama",
+        "Nanning Zheng"
+      ],
+      "year": 2026,
+      "venue": "arXiv:2605.09271",
+      "record_type": "preprint",
+      "relation": "fu_zheng_coauthored",
+      "url": "https://arxiv.org/abs/2605.09271",
+      "supports": [
+        "Block_6A_representation_contrast",
+        "representation_conditional_claim_boundary"
+      ],
+      "transfer_boundary": "Input-only serialization with fixed answer strings is not full language design, and activation variation alone is not a causal schema result."
+    },
+    {
+      "id": "an2023_context_examples_cg",
+      "title": "How Do In-Context Examples Affect Compositional Generalization?",
+      "authors": [
+        "Shengnan An",
+        "Zeqi Lin",
+        "Qiang Fu",
+        "Bei Chen",
+        "Nanning Zheng",
+        "Jian-Guang Lou",
+        "Dongmei Zhang"
+      ],
+      "year": 2023,
+      "venue": "ACL 2023 Long Papers, 11027-11052",
+      "record_type": "peer_reviewed_conference",
+      "relation": "zheng_related_no_jingwen_fu",
+      "url": "https://aclanthology.org/2023.acl-long.618/",
+      "supports": [
+        "Block_6B_structural_similarity",
+        "Block_6B_diversity",
+        "Block_6B_atomic_vs_compound"
+      ],
+      "transfer_boundary": "Its findings motivate controlled banks but do not establish a universal optimal demonstration set across tasks or checkpoints."
+    },
+    {
+      "id": "an2023_skill_selection",
+      "title": "Skill-Based Few-Shot Selection for In-Context Learning",
+      "authors": [
+        "Shengnan An",
+        "Bo Zhou",
+        "Zeqi Lin",
+        "Qiang Fu",
+        "Bei Chen",
+        "Nanning Zheng",
+        "Weizhu Chen",
+        "Jian-Guang Lou"
+      ],
+      "year": 2023,
+      "venue": "EMNLP 2023, 13472-13492",
+      "record_type": "peer_reviewed_conference",
+      "relation": "zheng_related_no_jingwen_fu",
+      "url": "https://aclanthology.org/2023.emnlp-main.831/",
+      "supports": [
+        "source_relation_signature_demo_selection",
+        "surface_similarity_negative_control"
+      ],
+      "transfer_boundary": "Demonstration selection is distinct from answer-candidate selection and is evaluated only with frozen banks."
+    },
+    {
+      "id": "an2024_context_utilization",
+      "title": "Make Your LLM Fully Utilize the Context",
+      "authors": [
+        "Shengnan An",
+        "Zexiong Ma",
+        "Zeqi Lin",
+        "Nanning Zheng",
+        "Jian-Guang Lou",
+        "Weizhu Chen"
+      ],
+      "year": 2024,
+      "venue": "NeurIPS 2024",
+      "record_type": "peer_reviewed_conference",
+      "relation": "zheng_related_no_jingwen_fu",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/71c3451f6cd6a4f82bb822db25cea4fd-Abstract.html",
+      "supports": [
+        "Block_6B_early_middle_late_position_control",
+        "retrieval_failure_vs_source_arbitration_separation",
+        "multi_segment_evidence_integration_probe"
+      ],
+      "transfer_boundary": "The original paper proposes additional training. This project excludes that remedy and transfers only its position and integration diagnostics to immutable checkpoints."
+    },
+    {
+      "id": "liu2021_algebraic_recombination",
+      "title": "Learning Algebraic Recombination for Compositional Generalization",
+      "authors": [
+        "Chenyao Liu",
+        "Shengnan An",
+        "Zeqi Lin",
+        "Qian Liu",
+        "Bei Chen",
+        "Jian-Guang Lou",
+        "Lijie Wen",
+        "Nanning Zheng",
+        "Dongmei Zhang"
+      ],
+      "year": 2021,
+      "venue": "Findings of ACL-IJCNLP 2021, 1129-1144",
+      "record_type": "peer_reviewed_conference",
+      "relation": "zheng_related_no_jingwen_fu",
+      "url": "https://aclanthology.org/2021.findings-acl.97/",
+      "supports": [
+        "heldout_recursive_nesting_and_order"
+      ],
+      "transfer_boundary": "The original trained architecture is not imported; only its recursive recombination evaluation principle is transferred."
+    },
+    {
+      "id": "fu2026_hero",
+      "title": "Overcoming the Weakest-Link Effect in LLM-Driven Program Optimization via Heterogeneous Edit Recombination",
+      "authors": [
+        "Jingwen Fu",
+        "Zhen Liu",
+        "Yuhan Liu",
+        "He Zhang",
+        "Nanning Zheng"
+      ],
+      "year": 2026,
+      "venue": "arXiv:2607.28947",
+      "record_type": "preprint",
+      "relation": "fu_zheng_coauthored_methodological_neighbor",
+      "url": "https://arxiv.org/abs/2607.28947",
+      "supports": [
+        "atomic_competitor_subset_audit",
+        "visible_choice_subset_arm"
+      ],
+      "transfer_boundary": "Program-edit recombination is only a design analogy; it is not evidence about ToM, demonstrations, or language candidate choice."
+    }
+  ],
+  "validation_contract": {
+    "validator": "scripts/validate_fu_zheng_inference_only_design.py",
+    "tests": "tests/test_fu_zheng_inference_only_design.py",
+    "required_result_before_handoff": "PASS",
+    "model_execution_required_for_validation": false
+  }
+}

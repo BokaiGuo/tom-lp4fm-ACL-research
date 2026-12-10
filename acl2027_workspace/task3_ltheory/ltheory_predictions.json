@@ -1,0 +1,22 @@
+{
+  "qwen_pattern": {
+    "sigma": "high (>0.7)",
+    "kappa": "low (<3)",
+    "accessibility": "high (>0.7)",
+    "lambda": "low (<0.3)",
+    "harmony": "high (>0.7)",
+    "conservativity": "high (>0.7)"
+  },
+  "llama_pattern": {
+    "sigma": "low (<0.5)",
+    "kappa": "low",
+    "accessibility": "high",
+    "lambda": "low",
+    "harmony": "high",
+    "conservativity": "high"
+  },
+  "expected_behavioral_consequence": {
+    "qwen": "Stable, rule-following source selection",
+    "llama": "Variable, prior-influenced source selection"
+  }
+}

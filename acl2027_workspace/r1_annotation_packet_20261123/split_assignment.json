@@ -1,0 +1,386 @@
+{
+  "seed": 20261123,
+  "inventory_sha256": "fe6cf73092aca62f13a8fb52bbb03c3adf1df2cc3182b9a8970fa7d76880f37c",
+  "assignment": {
+    "a_directory": {
+      "discovery": [
+        0,
+        2,
+        4,
+        7
+      ],
+      "validation": [
+        3,
+        5,
+        6,
+        8
+      ],
+      "locked_test": [
+        1,
+        9,
+        10,
+        11
+      ]
+    },
+    "a_label": {
+      "discovery": [
+        1,
+        3,
+        5,
+        10
+      ],
+      "validation": [
+        4,
+        6,
+        7,
+        9
+      ],
+      "locked_test": [
+        0,
+        2,
+        8,
+        11
+      ]
+    },
+    "a_move": {
+      "discovery": [
+        3,
+        4,
+        8,
+        10
+      ],
+      "validation": [
+        1,
+        2,
+        7,
+        9
+      ],
+      "locked_test": [
+        0,
+        5,
+        6,
+        11
+      ]
+    },
+    "a_nearby": {
+      "discovery": [
+        2,
+        4,
+        9,
+        10
+      ],
+      "validation": [
+        1,
+        3,
+        8,
+        11
+      ],
+      "locked_test": [
+        0,
+        5,
+        6,
+        7
+      ]
+    },
+    "a_place": {
+      "discovery": [
+        3,
+        8,
+        10,
+        11
+      ],
+      "validation": [
+        1,
+        2,
+        6,
+        9
+      ],
+      "locked_test": [
+        0,
+        4,
+        5,
+        7
+      ]
+    },
+    "a_report": {
+      "discovery": [
+        3,
+        5,
+        6,
+        7
+      ],
+      "validation": [
+        0,
+        4,
+        8,
+        9
+      ],
+      "locked_test": [
+        1,
+        2,
+        10,
+        11
+      ]
+    },
+    "a_t_unseen": {
+      "discovery": [
+        1,
+        3,
+        7,
+        9
+      ],
+      "validation": [
+        0,
+        2,
+        5,
+        8
+      ],
+      "locked_test": [
+        4,
+        6,
+        10,
+        11
+      ]
+    },
+    "a_tail": {
+      "discovery": [
+        0,
+        3,
+        7,
+        11
+      ],
+      "validation": [
+        1,
+        5,
+        6,
+        8
+      ],
+      "locked_test": [
+        2,
+        4,
+        9,
+        10
+      ]
+    },
+    "b_belief": {
+      "discovery": [
+        4,
+        8,
+        9,
+        10
+      ],
+      "validation": [
+        2,
+        3,
+        6,
+        11
+      ],
+      "locked_test": [
+        0,
+        1,
+        5,
+        7
+      ]
+    },
+    "b_distractor": {
+      "discovery": [
+        1,
+        7,
+        8,
+        10
+      ],
+      "validation": [
+        2,
+        3,
+        6,
+        9
+      ],
+      "locked_test": [
+        0,
+        4,
+        5,
+        11
+      ]
+    },
+    "b_reality": {
+      "discovery": [
+        2,
+        6,
+        7,
+        10
+      ],
+      "validation": [
+        1,
+        5,
+        9,
+        11
+      ],
+      "locked_test": [
+        0,
+        3,
+        4,
+        8
+      ]
+    },
+    "b_report": {
+      "discovery": [
+        1,
+        6,
+        7,
+        10
+      ],
+      "validation": [
+        3,
+        5,
+        8,
+        9
+      ],
+      "locked_test": [
+        0,
+        2,
+        4,
+        11
+      ]
+    },
+    "b_t_directory": {
+      "discovery": [
+        3,
+        6,
+        8,
+        10
+      ],
+      "validation": [
+        0,
+        2,
+        4,
+        5
+      ],
+      "locked_test": [
+        1,
+        7,
+        9,
+        11
+      ]
+    },
+    "b_t_moved": {
+      "discovery": [
+        1,
+        3,
+        6,
+        10
+      ],
+      "validation": [
+        2,
+        7,
+        8,
+        11
+      ],
+      "locked_test": [
+        0,
+        4,
+        5,
+        9
+      ]
+    },
+    "b_t_told": {
+      "discovery": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "validation": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "locked_test": [
+        2,
+        5,
+        10,
+        11
+      ]
+    },
+    "question_body": {
+      "discovery": [
+        1,
+        4,
+        7,
+        8
+      ],
+      "validation": [
+        3,
+        5,
+        9,
+        11
+      ],
+      "locked_test": [
+        0,
+        2,
+        6,
+        10
+      ]
+    },
+    "rule_template": {
+      "discovery": [
+        0,
+        2,
+        4,
+        5
+      ],
+      "validation": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "locked_test": [
+        1,
+        3,
+        6,
+        11
+      ]
+    },
+    "t_observed": {
+      "discovery": [
+        3,
+        4,
+        6,
+        8
+      ],
+      "validation": [
+        2,
+        5,
+        9,
+        10
+      ],
+      "locked_test": [
+        0,
+        1,
+        7,
+        11
+      ]
+    },
+    "task_line": {
+      "discovery": [
+        4,
+        6,
+        7,
+        11
+      ],
+      "validation": [
+        1,
+        2,
+        8,
+        10
+      ],
+      "locked_test": [
+        0,
+        3,
+        5,
+        9
+      ]
+    }
+  }
+}

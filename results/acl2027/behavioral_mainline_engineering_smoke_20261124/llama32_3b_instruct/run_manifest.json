@@ -1,0 +1,56 @@
+{
+  "build_id": "acl2027_behavioral_mainline_scoring_20261124",
+  "evidence_class": "real_data_exploratory_smoke",
+  "claim_eligible": false,
+  "model": {
+    "analysis_id": "llama32_3b_instruct",
+    "model_id": "LLM-Research/Llama-3.2-3B-Instruct",
+    "revision": "e443548a5da3c59ed14484f4bf4a3c61cccd7cab"
+  },
+  "files": {
+    "path": "/home/gbk/code/ToM/runs/stage65_llama32_3b_cross_family_20260930/model",
+    "files_checked": 10,
+    "full_hash_verified": true
+  },
+  "hashes": {
+    "bank": "192fed3a9c2d778ba0e0ba26d4ea29257351b4aacf2466ee6cf5bd89e249109d",
+    "contract": "d5da419d451b773700677fbd5e3c5a6d342f599551887f8a3bd19a506bbce32c",
+    "panel": "72ab3437c237254c30617bcc6037ec6aceffc15c13afd5e2436e8c1ea69513c5"
+  },
+  "splits": [
+    "discovery"
+  ],
+  "scoring_contract": "joint_prompt_space_candidate_suffix_v2; raw prompt; microbatch 1; no chat template",
+  "rows_scored": 48,
+  "seconds": 15.2,
+  "load_report": {
+    "is_quantized": false,
+    "floating_parameter_dtype_counts": {
+      "torch.bfloat16": 254
+    },
+    "parameter_device_type_counts": {
+      "cuda": 254
+    },
+    "meta_parameter_count": 0,
+    "accelerate_dispatch_or_offload_active": false,
+    "meta_parameter_content_identity_source": "runtime_samples_plus_pre_and_post_complete_checkpoint_file_hashes",
+    "all_requires_grad_false": true,
+    "non_gpu_modules": []
+  },
+  "peak_gpu_memory_gib": 6.15,
+  "cells_scored": {
+    "A": 6,
+    "AB": 6,
+    "B": 6,
+    "explicit_rule": 6,
+    "grid_a0_b1": 3,
+    "grid_a1_b0": 3,
+    "grid_a1_b1": 3,
+    "grid_a1_b2": 3,
+    "grid_a2_b1": 3,
+    "heldout_binary_A": 3,
+    "heldout_binary_B": 3,
+    "zero": 3
+  },
+  "scores_sha256": "a5549fef6502122fbcf3aadbc011b32faa8436d4595cecf985de64e26b498927"
+}

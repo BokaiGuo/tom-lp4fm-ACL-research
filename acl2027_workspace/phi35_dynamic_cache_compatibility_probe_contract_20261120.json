@@ -1,0 +1,182 @@
+{
+  "schema_version": "acl2027_phi35_dynamic_cache_compatibility_probe_contract_v1",
+  "contract_id": "acl2027_phi35_dynamic_cache_compatibility_probe_20261120",
+  "status": "locally_frozen_discovery_only_engineering_contract",
+  "created_at": "2026-11-20T00:00:00+08:00",
+  "scientific_role": "Read-only engineering diagnosis of the frozen Phi-3.5 custom modeling code against the installed Transformers DynamicCache API.",
+  "artifact_status": "exploratory_nonclaim_engineering_compatibility_probe",
+  "claim_eligible": false,
+  "scientific_gate_verdict": null,
+  "scientific_gate_pass_possible": false,
+  "scoring_authorized": false,
+  "training_authorized": false,
+  "primary_v1_diagnostic_contract_modified": false,
+  "inputs": {
+    "model_panel": {
+      "path": "results/coling2027/candidate_set_program_20261008/frozen_model_panel.json",
+      "sha256": "72ab3437c237254c30617bcc6037ec6aceffc15c13afd5e2436e8c1ea69513c5"
+    },
+    "fixed_checkpoint_identity_audit": {
+      "path": "acl2027_workspace/acl2027_fixed_checkpoint_model_identity_audit_20261120.json",
+      "sha256": "5153cff4b08fa8802874b9b43ad02f987fff7ee1f0ee4da598f34c1f19437472"
+    },
+    "corpus": {
+      "path": "runs/acl2027_fresh_controlled_corpus_draft_20261120/fresh_controlled_corpus.jsonl",
+      "sha256": "8a0af2e6c154184b3ffe5b9e352c07535f9ae296aaf08304bddaa1139156e80b"
+    }
+  },
+  "model_scope": {
+    "analysis_id": "phi35_mini_instruct",
+    "model_id": "microsoft/Phi-3.5-mini-instruct",
+    "revision": "2fe192450127e6a83f7441aef6e3ca586c338b77",
+    "local_path": "runs/coling2027_frozen_model_panel_20261008/phi35_model",
+    "architecture": "Phi3ForCausalLM",
+    "model_type": "phi3",
+    "config_sha256": "224de4f6a15b9d2a89695ec04b7f7ab2dd93a008a506979925e5a88cb5804974",
+    "modeling_phi3_sha256": "e737b46584be3ee907165eab54d8b18a18214acca4392a3ac9cbf37dbf9d3302",
+    "tokenizer_json_sha256": "9e2ae3d66819f163cdcfedba5078f3a3af8118c2712491ed60912f77886bda6f",
+    "generation_config_sha256": "71ff75d883319b53e16cbb8c7b61363a5138e3d342fc79dd96c2b1cb208d8ff8",
+    "precision": "bfloat16",
+    "quantization_allowed": false,
+    "substitution_allowed": false,
+    "snapshot_or_weight_mutation_allowed": false
+  },
+  "discovery_prompt": {
+    "split": "discovery",
+    "world_id": "ACL27-D-001",
+    "cell_id": "ACL27-D-001__FF01",
+    "prompt_sha256": "52d5c8c94f19c4d7d39eab6d0cb98ffcbd02d8f77881192205853b7bc0704f05",
+    "interface": "official_chat_template",
+    "messages": [
+      {
+        "role": "user",
+        "content": "exact frozen prompt selected by cell_id"
+      }
+    ],
+    "add_generation_prompt": true,
+    "custom_or_handwritten_template_allowed": false,
+    "validation_or_locked_test_allowed": false
+  },
+  "runtime_scope": {
+    "required_transformers_version": "4.57.0",
+    "frozen_generation_config_transformers_version": "4.43.3",
+    "cuda_required_for_real_probe": true,
+    "cpu_model_fallback_allowed": false,
+    "model_inference_allowed_in_preflight": false,
+    "trust_remote_code": true,
+    "local_files_only": true
+  },
+  "legacy_api_diagnosis": {
+    "frozen_custom_code_calls": {
+      "seen_tokens": [
+        1291,
+        1298
+      ],
+      "get_max_length": [
+        1299
+      ],
+      "get_usable_length": [
+        333,
+        451,
+        741,
+        1063
+      ]
+    },
+    "required_absent_on_transformers_dynamic_cache": [
+      "seen_tokens",
+      "get_max_length",
+      "get_usable_length"
+    ],
+    "current_api_targets": [
+      "get_seq_length",
+      "get_max_cache_shape"
+    ]
+  },
+  "adapter": {
+    "class": "Phi35FrozenDynamicCacheAdapter",
+    "base_class": "transformers.DynamicCache",
+    "snapshot_scope_required": true,
+    "allowed_legacy_surface_only": [
+      "seen_tokens",
+      "get_max_length",
+      "get_usable_length"
+    ],
+    "seen_tokens_semantics": "get_seq_length(layer_idx=0)",
+    "get_max_length_semantics": "get_max_cache_shape(layer_idx=0), mapping None or any negative unbounded sentinel to None",
+    "get_usable_length_semantics": "old Cache API: return previous sequence length unless previous+new exceeds a bounded maximum, then return max_length-new_sequence_length",
+    "global_monkeypatch_allowed": false,
+    "model_method_monkeypatch_allowed": false,
+    "broad_exception_fallback_allowed": false,
+    "explicit_empty_adapter_cache_required": true,
+    "other_model_use_allowed": false
+  },
+  "generation": {
+    "strategies": [
+      "uncached_greedy",
+      "native_dynamic_cache_greedy",
+      "snapshot_scoped_adapter_cached_greedy"
+    ],
+    "do_sample": false,
+    "num_beams": 1,
+    "num_return_sequences": 1,
+    "min_new_tokens": 0,
+    "max_new_tokens": 12,
+    "use_model_generation_config_eos_token_ids": true,
+    "expected_eos_token_ids": [
+      32007,
+      32001,
+      32000
+    ],
+    "expected_pad_token_id": 32000,
+    "record_full_sequence_token_ids": true,
+    "record_new_token_ids": true,
+    "record_decoded_text": true,
+    "record_stop_reason": true
+  },
+  "execution": {
+    "allowed_modes": [
+      "preflight",
+      "real_probe"
+    ],
+    "real_probe_requires_explicit_acknowledgement": true,
+    "one_model_per_process": true,
+    "torch_inference_mode_required": true,
+    "gradient_enabled": false,
+    "optimizer_allowed": false,
+    "parameter_updates_allowed": false,
+    "training_or_finetuning_allowed": false,
+    "checkpoint_files_hashed_before_and_after": true,
+    "runtime_parameter_fingerprint_before_and_after": true,
+    "parameter_update_count_required": 0,
+    "output_must_be_new_or_empty": true,
+    "outputs_always_claim_eligible_false": true,
+    "outputs_never_write_gate_verdict": true
+  },
+  "native_failure_policy": {
+    "only_expected_exception_type": "AttributeError",
+    "only_expected_object_class": "DynamicCache",
+    "only_expected_missing_attributes": [
+      "seen_tokens",
+      "get_max_length",
+      "get_usable_length"
+    ],
+    "all_other_exceptions_must_propagate": true
+  },
+  "adapter_equivalence_decision": {
+    "required_uncached_completion": true,
+    "required_adapter_cached_completion": true,
+    "required_exact_full_sequence_token_ids": true,
+    "required_exact_new_token_ids": true,
+    "required_exact_decoded_full_text": true,
+    "required_exact_decoded_new_text": true,
+    "required_exact_stop_reason": true,
+    "mismatch_policy": "record both outputs and mark adapter_non_equivalent; never coerce, relabel, retry with changed decoding, or claim repair",
+    "engineering_equivalence_is_scientific_evidence": false
+  },
+  "nonclaims": [
+    "The probe cannot support any ACL 2027 scientific claim or gate decision.",
+    "Engineering equality on one discovery prompt is not evidence of model-behavior validity or universal cache compatibility.",
+    "The adapter does not modify, repair, or reinterpret the frozen checkpoint weights.",
+    "No result from this probe may replace the frozen primary scorer or the v1 discovery interface diagnostic."
+  ]
+}

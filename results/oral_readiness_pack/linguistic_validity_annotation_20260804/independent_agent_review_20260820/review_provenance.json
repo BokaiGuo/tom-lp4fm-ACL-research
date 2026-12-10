@@ -1,0 +1,21 @@
+{
+  "audit_date": "2026-08-19",
+  "reviewers": [
+    {
+      "role": "NLP reviewer agent",
+      "frozen_file": "nlp_lva_review.csv",
+      "sha256": "cc66b9c7e3d0c3718f09fdbffc5e0c0d5774486f450c05838d2689dcfec79334",
+      "rows": 120,
+      "columns": 19
+    },
+    {
+      "role": "linguistics reviewer agent",
+      "frozen_file": "linguist_lva_review.csv",
+      "sha256": "c977dffcd4af4df6d473f756722371ff2481755bc621be231390c7507f0b1c61",
+      "rows": 120,
+      "columns": 19
+    }
+  ],
+  "blinding": "Both review sheets were completed before access to hidden_pair_key.csv.",
+  "claim_boundary": "Reviewer-agent audit; not human linguistic annotation."
+}

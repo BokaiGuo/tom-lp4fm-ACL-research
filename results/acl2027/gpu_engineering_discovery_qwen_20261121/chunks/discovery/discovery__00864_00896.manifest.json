@@ -1,0 +1,69 @@
+{
+  "artifacts": {
+    "activations": {
+      "path": "chunks/discovery/discovery__00864_00896.activations.npz",
+      "sha256": "aab92b1dbc5b3b31f17f2c6d77c31a43ea41b1040cafb38acc36cceccea7e9c2"
+    },
+    "behavioral": {
+      "path": "chunks/discovery/discovery__00864_00896.behavior.jsonl",
+      "sha256": "bd06602c7197fe85ccae2b1e9de9848b8ae065f5f14d84221b48ac41c4f078de"
+    }
+  },
+  "cell_ids": [
+    "ACL27-D-109__FF01",
+    "ACL27-D-109__FF02",
+    "ACL27-D-109__FF03",
+    "ACL27-D-109__FF04",
+    "ACL27-D-109__FF05",
+    "ACL27-D-109__FF06",
+    "ACL27-D-109__FF07",
+    "ACL27-D-109__FF08",
+    "ACL27-D-110__FF01",
+    "ACL27-D-110__FF02",
+    "ACL27-D-110__FF03",
+    "ACL27-D-110__FF04",
+    "ACL27-D-110__FF05",
+    "ACL27-D-110__FF06",
+    "ACL27-D-110__FF07",
+    "ACL27-D-110__FF08",
+    "ACL27-D-111__FF01",
+    "ACL27-D-111__FF02",
+    "ACL27-D-111__FF03",
+    "ACL27-D-111__FF04",
+    "ACL27-D-111__FF05",
+    "ACL27-D-111__FF06",
+    "ACL27-D-111__FF07",
+    "ACL27-D-111__FF08",
+    "ACL27-D-112__FF01",
+    "ACL27-D-112__FF02",
+    "ACL27-D-112__FF03",
+    "ACL27-D-112__FF04",
+    "ACL27-D-112__FF05",
+    "ACL27-D-112__FF06",
+    "ACL27-D-112__FF07",
+    "ACL27-D-112__FF08"
+  ],
+  "chunk_id": "discovery__00864_00896",
+  "claim_eligible": false,
+  "end": 896,
+  "evidence_class": "real_data_exploratory_smoke",
+  "fixture": false,
+  "microbatch_size_requested": 1,
+  "microbatch_size_used": 1,
+  "numerical_policy_id": "exploratory_variable_microbatch_bf16_diagnostic_v1",
+  "oom_attempts": [
+    {
+      "microbatch_size": 1,
+      "status": "success"
+    }
+  ],
+  "parameter_update_count": 0,
+  "row_count": 32,
+  "run_signature_sha256": "7721c77091c1af48ccd6625a668b0411c899f00b6af5cfd6a7c5c3af107d3b2a",
+  "schema_version": "acl2027_joint_scoring_chunk_manifest_v1",
+  "scientific_gate_pass": false,
+  "scientific_gate_status": "not_evaluated_chunk_artifact",
+  "scientific_gate_verdict": null,
+  "split": "discovery",
+  "start": 864
+}

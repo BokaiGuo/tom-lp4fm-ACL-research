@@ -1,0 +1,142 @@
+{
+  "8": {
+    "qwen": {
+      "dominant_frequencies": [
+        74,
+        73,
+        75
+      ],
+      "energy_at_peaks": [
+        0.33334306586109086,
+        0.33333144861363917,
+        0.3333254855252701
+      ],
+      "phase_coherence": 0.7210688214266163,
+      "power_spectrum_std": 0.5135366421661577
+    },
+    "llama": {
+      "dominant_frequencies": [
+        63,
+        64,
+        62
+      ],
+      "energy_at_peaks": [
+        0.3333388760987561,
+        0.3333381318012024,
+        0.33332299210004135
+      ],
+      "phase_coherence": 0.7206035323967704,
+      "power_spectrum_std": 0.5116694266342574
+    },
+    "divergence": {
+      "frequency_mismatch": 11.0,
+      "coherence_gap": 0.0004652890298458834,
+      "energy_concentration_ratio": 1.0
+    }
+  },
+  "16": {
+    "qwen": {
+      "dominant_frequencies": [
+        21,
+        20,
+        22
+      ],
+      "energy_at_peaks": [
+        0.3333539543393556,
+        0.33333171917476434,
+        0.33331432648588005
+      ],
+      "phase_coherence": 0.7200251679074477,
+      "power_spectrum_std": 0.5121946615864954
+    },
+    "llama": {
+      "dominant_frequencies": [
+        107,
+        108,
+        106
+      ],
+      "energy_at_peaks": [
+        0.3333488523586984,
+        0.33333009302489536,
+        0.3333210546164062
+      ],
+      "phase_coherence": 0.7211712148985732,
+      "power_spectrum_std": 0.5096177060172747
+    },
+    "divergence": {
+      "frequency_mismatch": 86.0,
+      "coherence_gap": -0.0011460469911254156,
+      "energy_concentration_ratio": 1.0
+    }
+  },
+  "24": {
+    "qwen": {
+      "dominant_frequencies": [
+        45,
+        44,
+        46
+      ],
+      "energy_at_peaks": [
+        0.3333410194458903,
+        0.3333368023982984,
+        0.33332217815581133
+      ],
+      "phase_coherence": 0.7212042766427832,
+      "power_spectrum_std": 0.5120464034649518
+    },
+    "llama": {
+      "dominant_frequencies": [
+        21,
+        22,
+        23
+      ],
+      "energy_at_peaks": [
+        0.3333440463122924,
+        0.33333573696762603,
+        0.33332021672008166
+      ],
+      "phase_coherence": 0.7222317615181879,
+      "power_spectrum_std": 0.510507468325464
+    },
+    "divergence": {
+      "frequency_mismatch": 23.0,
+      "coherence_gap": -0.0010274848754047161,
+      "energy_concentration_ratio": 0.9999999999999997
+    }
+  },
+  "31": {
+    "qwen": {
+      "dominant_frequencies": [
+        103,
+        102,
+        104
+      ],
+      "energy_at_peaks": [
+        0.3333401713284758,
+        0.3333348117550424,
+        0.3333250169164817
+      ],
+      "phase_coherence": 0.7201339794197836,
+      "power_spectrum_std": 0.5083181758137613
+    },
+    "llama": {
+      "dominant_frequencies": [
+        108,
+        107,
+        106
+      ],
+      "energy_at_peaks": [
+        0.33333588720271917,
+        0.333335625573902,
+        0.33332848722337877
+      ],
+      "phase_coherence": 0.7219421499138007,
+      "power_spectrum_std": 0.5081152017530473
+    },
+    "divergence": {
+      "frequency_mismatch": 4.0,
+      "coherence_gap": -0.0018081704940170473,
+      "energy_concentration_ratio": 1.0
+    }
+  }
+}

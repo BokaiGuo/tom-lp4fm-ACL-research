@@ -1,0 +1,8 @@
+{
+  "decision": "linguistic_validity_waiting_for_annotations",
+  "n_submitted_sheets": 2,
+  "n_complete_annotators": 0,
+  "required_complete_annotators": 2,
+  "allowed_now": "Report the annotation pack as prepared, not validated.",
+  "forbidden_now": "Do not claim linguistic manipulation validity before two independent sheets are frozen."
+}

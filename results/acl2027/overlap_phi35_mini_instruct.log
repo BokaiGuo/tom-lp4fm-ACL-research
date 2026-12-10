@@ -1,0 +1,23 @@
+/home/gbk/.local/lib/python3.12/site-packages/torch/cuda/__init__.py:829: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+/home/gbk/.local/lib/python3.12/site-packages/torch/cuda/__init__.py:829: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+WARNING:transformers_modules.phi35_model.modeling_phi3:`flash-attention` package not found, consider installing for better performance: cannot import name 'flash_attn_func' from 'flash_attn' (unknown location).
+WARNING:transformers_modules.phi35_model.modeling_phi3:Current `flash-attention` does not support `window_size`. Either upgrade or use `attn_implementation='eager'`.
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.32s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.05it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.01s/it]
+WARNING:transformers_modules.phi35_model.modeling_phi3:You are not running the flash-attention implementation, expect numerical differences.
+{
+  "model": "phi35_mini_instruct",
+  "rows_scored": 960,
+  "evidence_class": "real_data_exploratory_pilot",
+  "claim_eligible": false,
+  "other_gpu_users_at_load": [
+    {
+      "pid": null,
+      "used_mib": null,
+      "cmd": "nvidia-smi unavailable: Command '['nvidia-smi', '--query-compute-apps=pid,used_memory', '--format=csv,noheader,nounits']' returned non-zero exit status 18."
+    }
+  ],
+  "gpu_memory_fraction": 0.97,
+  "scoring_contract": "joint_prompt_space_candidate_suffix_v2; raw prompt; microbatch 1"
+}

@@ -1,0 +1,14 @@
+{
+  "model": "qwen25_7b_instruct",
+  "rows": 10,
+  "layers": 28,
+  "spans": [
+    "O"
+  ],
+  "records": 308,
+  "direction_test": false,
+  "evidence_class": "real_data_exploratory_mechanistic_pilot",
+  "claim_eligible": false,
+  "other_gpu_users_at_load": [],
+  "seconds": 468.6
+}

@@ -1,0 +1,69 @@
+{
+  "artifacts": {
+    "activations": {
+      "path": "chunks/discovery/discovery__00576_00608.activations.npz",
+      "sha256": "c75a97dc955b7e907c2587da124e2d6f8181b1624a1b8ff0bb504bda6cba7d26"
+    },
+    "behavioral": {
+      "path": "chunks/discovery/discovery__00576_00608.behavior.jsonl",
+      "sha256": "d3e182b873362a1f4c29c758c34f2a9e7b3aea42e74cf061a6623a08b59d671a"
+    }
+  },
+  "cell_ids": [
+    "ACL27-D-073__FF01",
+    "ACL27-D-073__FF02",
+    "ACL27-D-073__FF03",
+    "ACL27-D-073__FF04",
+    "ACL27-D-073__FF05",
+    "ACL27-D-073__FF06",
+    "ACL27-D-073__FF07",
+    "ACL27-D-073__FF08",
+    "ACL27-D-074__FF01",
+    "ACL27-D-074__FF02",
+    "ACL27-D-074__FF03",
+    "ACL27-D-074__FF04",
+    "ACL27-D-074__FF05",
+    "ACL27-D-074__FF06",
+    "ACL27-D-074__FF07",
+    "ACL27-D-074__FF08",
+    "ACL27-D-075__FF01",
+    "ACL27-D-075__FF02",
+    "ACL27-D-075__FF03",
+    "ACL27-D-075__FF04",
+    "ACL27-D-075__FF05",
+    "ACL27-D-075__FF06",
+    "ACL27-D-075__FF07",
+    "ACL27-D-075__FF08",
+    "ACL27-D-076__FF01",
+    "ACL27-D-076__FF02",
+    "ACL27-D-076__FF03",
+    "ACL27-D-076__FF04",
+    "ACL27-D-076__FF05",
+    "ACL27-D-076__FF06",
+    "ACL27-D-076__FF07",
+    "ACL27-D-076__FF08"
+  ],
+  "chunk_id": "discovery__00576_00608",
+  "claim_eligible": false,
+  "end": 608,
+  "evidence_class": "real_data_exploratory_smoke",
+  "fixture": false,
+  "microbatch_size_requested": 1,
+  "microbatch_size_used": 1,
+  "numerical_policy_id": "exploratory_variable_microbatch_bf16_diagnostic_v1",
+  "oom_attempts": [
+    {
+      "microbatch_size": 1,
+      "status": "success"
+    }
+  ],
+  "parameter_update_count": 0,
+  "row_count": 32,
+  "run_signature_sha256": "7721c77091c1af48ccd6625a668b0411c899f00b6af5cfd6a7c5c3af107d3b2a",
+  "schema_version": "acl2027_joint_scoring_chunk_manifest_v1",
+  "scientific_gate_pass": false,
+  "scientific_gate_status": "not_evaluated_chunk_artifact",
+  "scientific_gate_verdict": null,
+  "split": "discovery",
+  "start": 576
+}

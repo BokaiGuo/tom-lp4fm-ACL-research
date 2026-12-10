@@ -1,0 +1,8 @@
+{
+  "validator": "validate_acl2027_inference_only_design_contract",
+  "contract": "/home/gbk/code/ToM/acl2027_workspace/acl2027_inference_only_design_contract_20261120.json",
+  "contract_sha256": "f8981c018240830e94f90ed48513aa02ad372417d2d0d737a466316685fe90c5",
+  "status": "PASS",
+  "error_count": 0,
+  "errors": []
+}

@@ -1,0 +1,7 @@
+Purpose: real-data implementation smoke test for the ACL 2027 error-complete mechanism protocol.
+
+Run 1 reproduces archived Llama-3.2-3B bf16 candidate scores before any
+activation analysis, extracts post-gating MLP units at the final query token,
+selects units on discovery worlds, and compares held-out ablation effects with
+same-layer random controls. The run is exploratory and cannot license a paper
+mechanism claim.

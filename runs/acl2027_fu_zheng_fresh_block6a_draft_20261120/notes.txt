@@ -1,0 +1,8 @@
+ACL 2027 Fu--Zheng Block 6A fresh-corpus design bundle
+Purpose: inference-only representation x task-description tests on the existing 360-world fresh corpus.
+Main: all worlds, 3 representations x 3 descriptions, zero demonstrations.
+Sentinel: bounded topology-balanced no-description subset only.
+Context: separate topology-balanced subset at support 0/1/2/4, with same-split non-target demonstrations.
+Tokenization: exact prompt budgets and joint candidate boundaries audited for four frozen tokenizers.
+Boundary: tokenizer loading only; no model weights, inference, training, or parameter updates.
+Status: internal local design draft; claim-ineligible; scoring-unauthorized; not externally timestamped.

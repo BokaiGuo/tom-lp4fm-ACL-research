@@ -1,0 +1,172 @@
+{
+  "evidence_class": "real_data_exploratory_pilot",
+  "claim_eligible": false,
+  "qwen25_7b_instruct": {
+    "success": {
+      "estimate": 0.15555555555555556,
+      "ci95": [
+        0.11666666666666667,
+        0.19722222222222222
+      ],
+      "excludes_0": true,
+      "worlds": 180
+    },
+    "arbitration_failure": {
+      "estimate": 0.5833333333333334,
+      "ci95": [
+        0.525,
+        0.6361111111111111
+      ],
+      "excludes_0": true,
+      "worlds": 180
+    },
+    "extraction_failure": {
+      "estimate": 0.2611111111111111,
+      "ci95": [
+        0.225,
+        0.30277777777777776
+      ],
+      "excludes_0": true,
+      "worlds": 180
+    },
+    "extraction_accuracy_by_source": {
+      "queried_belief": 0.9833333333333333,
+      "reality": 0.85,
+      "other_agent": 0.9166666666666666,
+      "object_distractor": 0.975
+    },
+    "arbitration_failure_winner": {
+      "queried_belief": 0,
+      "reality": 177,
+      "other_agent": 30,
+      "object_distractor": 3
+    },
+    "units": 360
+  },
+  "llama32_3b_instruct": {
+    "success": {
+      "estimate": 0.3416666666666667,
+      "ci95": [
+        0.2916666666666667,
+        0.39444444444444443
+      ],
+      "excludes_0": true,
+      "worlds": 180
+    },
+    "arbitration_failure": {
+      "estimate": 0.30277777777777776,
+      "ci95": [
+        0.25,
+        0.35555555555555557
+      ],
+      "excludes_0": true,
+      "worlds": 180
+    },
+    "extraction_failure": {
+      "estimate": 0.35555555555555557,
+      "ci95": [
+        0.3055555555555556,
+        0.4083333333333333
+      ],
+      "excludes_0": true,
+      "worlds": 180
+    },
+    "extraction_accuracy_by_source": {
+      "queried_belief": 0.9944444444444445,
+      "reality": 0.8138888888888889,
+      "other_agent": 0.9055555555555556,
+      "object_distractor": 0.8944444444444445
+    },
+    "arbitration_failure_winner": {
+      "queried_belief": 0,
+      "reality": 61,
+      "other_agent": 35,
+      "object_distractor": 13
+    },
+    "units": 360
+  },
+  "mistral7b_instruct_v03": {
+    "success": {
+      "estimate": 0.5388888888888889,
+      "ci95": [
+        0.4888888888888889,
+        0.5861111111111111
+      ],
+      "excludes_0": true,
+      "worlds": 180
+    },
+    "arbitration_failure": {
+      "estimate": 0.08055555555555556,
+      "ci95": [
+        0.05277777777777778,
+        0.1111111111111111
+      ],
+      "excludes_0": true,
+      "worlds": 180
+    },
+    "extraction_failure": {
+      "estimate": 0.38055555555555554,
+      "ci95": [
+        0.3333333333333333,
+        0.42777777777777776
+      ],
+      "excludes_0": true,
+      "worlds": 180
+    },
+    "extraction_accuracy_by_source": {
+      "queried_belief": 1.0,
+      "reality": 0.8666666666666667,
+      "other_agent": 0.8555555555555555,
+      "object_distractor": 0.8583333333333333
+    },
+    "arbitration_failure_winner": {
+      "queried_belief": 0,
+      "reality": 20,
+      "other_agent": 7,
+      "object_distractor": 2
+    },
+    "units": 360
+  },
+  "phi35_mini_instruct": {
+    "success": {
+      "estimate": 0.6722222222222223,
+      "ci95": [
+        0.6194444444444445,
+        0.7194444444444444
+      ],
+      "excludes_0": true,
+      "worlds": 180
+    },
+    "arbitration_failure": {
+      "estimate": 0.04722222222222222,
+      "ci95": [
+        0.027777777777777776,
+        0.06944444444444445
+      ],
+      "excludes_0": true,
+      "worlds": 180
+    },
+    "extraction_failure": {
+      "estimate": 0.28055555555555556,
+      "ci95": [
+        0.23055555555555557,
+        0.3333333333333333
+      ],
+      "excludes_0": true,
+      "worlds": 180
+    },
+    "extraction_accuracy_by_source": {
+      "queried_belief": 0.9833333333333333,
+      "reality": 0.9083333333333333,
+      "other_agent": 0.875,
+      "object_distractor": 0.9305555555555556
+    },
+    "arbitration_failure_winner": {
+      "queried_belief": 0,
+      "reality": 12,
+      "other_agent": 3,
+      "object_distractor": 2
+    },
+    "units": 360
+  }
+}

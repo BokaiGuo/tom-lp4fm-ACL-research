@@ -1,0 +1,5 @@
+ACL 2027 fresh controlled corpus build
+Purpose: freeze a deterministic, unscored corpus for future inference-only evaluation.
+Expected result: 360 world-disjoint worlds and 2,880 L8 cells with balanced topology.
+Checks: split-disjoint world/template/lexicon banks; fixed candidate identities; equal joint-boundary candidate lengths for all four frozen tokenizers.
+Execution boundary: tokenizer loading only; no model weights loaded; no model inference; scoring_authorized=false; external_preregistration=false.

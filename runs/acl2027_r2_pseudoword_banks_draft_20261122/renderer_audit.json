@@ -1,0 +1,282 @@
+{
+  "build_id": "acl2027_behavioral_mainline_banks_20261122",
+  "scope": "tokenizer_only_no_model_weights_no_inference",
+  "row_count": 17112,
+  "rows_by_split_and_bank": {
+    "discovery/conflicting": 1080,
+    "discovery/consistent": 2108,
+    "discovery/irrelevant": 1080,
+    "discovery/relation_shuffled": 1080,
+    "discovery/zero_shot": 360,
+    "locked_test/conflicting": 1620,
+    "locked_test/consistent": 3150,
+    "locked_test/irrelevant": 1620,
+    "locked_test/relation_shuffled": 1620,
+    "locked_test/zero_shot": 540,
+    "validation/conflicting": 540,
+    "validation/consistent": 1054,
+    "validation/irrelevant": 540,
+    "validation/relation_shuffled": 540,
+    "validation/zero_shot": 180
+  },
+  "excluded_empty_rival_set": 0,
+  "c_sep_levels_by_bank_k_topology": {
+    "conflicting/k1/object": {
+      "1.0": 270
+    },
+    "conflicting/k1/other_agent": {
+      "1.0": 270
+    },
+    "conflicting/k1/other_agent_plus_object": {
+      "1.0": 270
+    },
+    "conflicting/k1/reality_only": {
+      "1.0": 270
+    },
+    "conflicting/k2/object": {
+      "0.6": 90,
+      "0.8": 180
+    },
+    "conflicting/k2/other_agent": {
+      "1.0": 270
+    },
+    "conflicting/k2/other_agent_plus_object": {
+      "1.0": 270
+    },
+    "conflicting/k2/reality_only": {
+      "0.6": 90,
+      "0.8": 180
+    },
+    "conflicting/k4/object": {
+      "0.6": 90,
+      "0.8": 180
+    },
+    "conflicting/k4/other_agent": {
+      "1.0": 270
+    },
+    "conflicting/k4/other_agent_plus_object": {
+      "1.0": 270
+    },
+    "conflicting/k4/reality_only": {
+      "0.6": 90,
+      "0.8": 180
+    },
+    "consistent/k1/object": {
+      "1.0": 270
+    },
+    "consistent/k1/other_agent": {
+      "0.5": 180,
+      "0.6": 90,
+      "0.75": 180,
+      "0.8": 90,
+      "1.0": 270
+    },
+    "consistent/k1/other_agent_plus_object": {
+      "0.5": 180,
+      "0.6": 90,
+      "0.75": 180,
+      "0.8": 90,
+      "1.0": 270
+    },
+    "consistent/k1/reality_only": {
+      "1.0": 270
+    },
+    "consistent/k2/object": {
+      "1.0": 270
+    },
+    "consistent/k2/other_agent": {
+      "0.5": 180,
+      "0.6": 90,
+      "0.75": 180,
+      "0.8": 90,
+      "1.0": 270
+    },
+    "consistent/k2/other_agent_plus_object": {
+      "0.5": 180,
+      "0.6": 90,
+      "0.75": 180,
+      "0.8": 90,
+      "1.0": 270
+    },
+    "consistent/k2/reality_only": {
+      "1.0": 270
+    },
+    "consistent/k4/object": {
+      "1.0": 270
+    },
+    "consistent/k4/other_agent": {
+      "0.5": 124,
+      "0.6": 64,
+      "0.75": 180,
+      "0.8": 90,
+      "1.0": 270
+    },
+    "consistent/k4/other_agent_plus_object": {
+      "0.5": 126,
+      "0.6": 58,
+      "0.75": 180,
+      "0.8": 90,
+      "1.0": 270
+    },
+    "consistent/k4/reality_only": {
+      "1.0": 270
+    }
+  },
+  "checks": {
+    "candidate_bytes_identical_and_present": {
+      "pass": true,
+      "failure_count": 0,
+      "examples": []
+    },
+    "split_and_world_disjoint_demonstrations": {
+      "pass": true,
+      "failure_count": 0,
+      "examples": []
+    },
+    "candidate_strings_not_substrings": {
+      "pass": true,
+      "failure_count": 0,
+      "examples": []
+    },
+    "query_last": {
+      "pass": true,
+      "failure_count": 0,
+      "examples": []
+    },
+    "prompt_hashes_unique": {
+      "pass": true,
+      "failure_count": 0,
+      "examples": []
+    },
+    "joint_boundary_equal_candidate_lengths": {
+      "pass": true,
+      "failure_count": 0,
+      "examples": []
+    },
+    "kappa_bank_definitions": {
+      "pass": true,
+      "failure_count": 0,
+      "examples": []
+    },
+    "irrelevant_filler_token_match": {
+      "pass": true,
+      "failure_count": 0,
+      "examples": [],
+      "tolerance": 0.03,
+      "match_modes": {
+        "exact": 5233,
+        "exact_extended": 2169,
+        "nearest": 158
+      }
+    },
+    "control_token_budget_within_tolerance": {
+      "pass": true,
+      "failure_count": 0,
+      "examples": [],
+      "tolerance": 0.03,
+      "irrelevant_max_relative_deviation": 0.010204
+    },
+    "c_sep_decorrelation": {
+      "pass": true,
+      "failure_count": 0,
+      "examples": [],
+      "limit": 0.3,
+      "correlations": {
+        "consistent_and_conflicting/discovery": {
+          "n": 3188,
+          "r_k": -0.05069462258488836,
+          "r_surface_llama32_3b_instruct": 0.05880463530982765,
+          "r_surface_mistral7b_instruct_v03": 0.09853133059016364,
+          "r_surface_phi35_mini_instruct": 0.1155362518778472,
+          "r_surface_qwen25_7b_instruct": 0.059060032659002955
+        },
+        "consistent_and_conflicting/validation": {
+          "n": 1594,
+          "r_k": -0.05069462258488836,
+          "r_surface_llama32_3b_instruct": 0.060174390938440875,
+          "r_surface_mistral7b_instruct_v03": 0.09596031864066505,
+          "r_surface_phi35_mini_instruct": 0.10770909362802995,
+          "r_surface_qwen25_7b_instruct": 0.059850126210061125
+        },
+        "consistent_and_conflicting/locked_test": {
+          "n": 4770,
+          "r_k": -0.044742859164242726,
+          "r_surface_llama32_3b_instruct": 0.052359905982759025,
+          "r_surface_mistral7b_instruct_v03": 0.09260037194352916,
+          "r_surface_phi35_mini_instruct": 0.1070378418896726,
+          "r_surface_qwen25_7b_instruct": 0.05249919771485635
+        },
+        "consistent_and_conflicting/all": {
+          "n": 9552,
+          "r_k": -0.04773229628436563,
+          "r_surface_llama32_3b_instruct": 0.05582938636101949,
+          "r_surface_mistral7b_instruct_v03": 0.09513865405263898,
+          "r_surface_phi35_mini_instruct": 0.10999428539116676,
+          "r_surface_qwen25_7b_instruct": 0.055927844807671476
+        },
+        "descriptive_all_defined_rows/discovery": {
+          "n": 4628,
+          "r_k": 0.16592962879562387,
+          "r_surface_llama32_3b_instruct": 0.904109125935615,
+          "r_surface_mistral7b_instruct_v03": 0.9115300387056986,
+          "r_surface_phi35_mini_instruct": 0.912786800906901,
+          "r_surface_qwen25_7b_instruct": 0.9042126504701654
+        },
+        "descriptive_all_defined_rows/validation": {
+          "n": 2314,
+          "r_k": 0.16592962879562387,
+          "r_surface_llama32_3b_instruct": 0.9038806950138824,
+          "r_surface_mistral7b_instruct_v03": 0.9100304079764328,
+          "r_surface_phi35_mini_instruct": 0.9111123947178404,
+          "r_surface_qwen25_7b_instruct": 0.9038565015687307
+        },
+        "descriptive_all_defined_rows/locked_test": {
+          "n": 6930,
+          "r_k": 0.1665435195294527,
+          "r_surface_llama32_3b_instruct": 0.904008625371222,
+          "r_surface_mistral7b_instruct_v03": 0.9118221406325793,
+          "r_surface_phi35_mini_instruct": 0.9133012859194779,
+          "r_surface_qwen25_7b_instruct": 0.904023836339143
+        },
+        "descriptive_all_defined_rows/all": {
+          "n": 13872,
+          "r_k": 0.1662359916937559,
+          "r_surface_llama32_3b_instruct": 0.9039918835405784,
+          "r_surface_mistral7b_instruct_v03": 0.9113859737540775,
+          "r_surface_phi35_mini_instruct": 0.912733978472437,
+          "r_surface_qwen25_7b_instruct": 0.9040291869746087
+        }
+      },
+      "gated_subset": "consistent_and_conflicting",
+      "note": "Rows without source-answer demonstrations (0-shot, irrelevant) have C_sep=0 by definition and near-zero overlap by construction; their correlations are descriptive only."
+    }
+  },
+  "all_checks_pass": true,
+  "scoring_authorized": false,
+  "claim_eligible": false,
+  "construction_errors": [],
+  "inputs": {
+    "world_split_manifest": {
+      "path": "runs/acl2027_r2_pseudoword_corpus_draft_20261122/world_split_manifest.jsonl",
+      "sha256": "aab36bf6a675f345452da83fa9a00d08755ae32032b234a31302c742f63d1002"
+    },
+    "field_label_map": {
+      "path": "runs/acl2027_r2_pseudoword_corpus_draft_20261122/field_label_map.json",
+      "sha256": "481a3718e7df0d0c6ae9bf7e16e96aab566eddc266d5864299d8bad1e2516f48"
+    },
+    "contract": "acl2027_workspace/behavioral_mainline_contract_20261122.json",
+    "tokenizers": [
+      "llama32_3b_instruct",
+      "mistral7b_instruct_v03",
+      "phi35_mini_instruct",
+      "qwen25_7b_instruct"
+    ],
+    "builder": "scripts/build_acl2027_behavioral_mainline_banks.py",
+    "builder_sha256": "ab146f8d0daff399db418b584c9a469f97cd855ed3840c29a9766e3598627a38"
+  },
+  "outputs": {
+    "experiment_a_banks.jsonl": "8c2f055f6bfe35ca4a469a4aaa29de873adddb791a0a5585b7b20fc665da8c7c",
+    "row_count": 17112
+  },
+  "status": "PASS"
+}

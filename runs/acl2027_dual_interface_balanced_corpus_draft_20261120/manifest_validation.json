@@ -1,0 +1,55 @@
+{
+  "bundle_dir": "/home/gbk/code/ToM/runs/acl2027_dual_interface_balanced_corpus_draft_20261120",
+  "capacity": {
+    "discovery": {
+      "available_quadruples": 384,
+      "exact_correct_string_preserved": 120,
+      "exact_correct_string_upper_bound": 120,
+      "selected_quadruples": 120,
+      "unavoidable_exact_correct_string_changes": 0,
+      "unused_compatible_quadruples": 264
+    },
+    "locked_test": {
+      "available_quadruples": 379,
+      "exact_correct_string_preserved": 175,
+      "exact_correct_string_upper_bound": 175,
+      "selected_quadruples": 180,
+      "unavoidable_exact_correct_string_changes": 5,
+      "unused_compatible_quadruples": 199
+    },
+    "validation": {
+      "available_quadruples": 375,
+      "exact_correct_string_preserved": 59,
+      "exact_correct_string_upper_bound": 59,
+      "selected_quadruples": 60,
+      "unavoidable_exact_correct_string_changes": 1,
+      "unused_compatible_quadruples": 315
+    }
+  },
+  "checks": {
+    "all_2880_rows_have_16_equal_valid_dimensions": true,
+    "candidate_phrase_pools_curated_and_disjoint": true,
+    "final_queries_preserved": true,
+    "model_execution_performed": false,
+    "model_weights_loaded": false,
+    "parameter_updates_performed": false,
+    "scoring_authorized": false,
+    "selection_uses_model_outputs": false,
+    "source_world_semantics_preserved": true,
+    "training_performed": false
+  },
+  "counts": {
+    "interface_arms_per_tokenizer": 4,
+    "rows": 2880,
+    "signature_dimensions": 16,
+    "splits": {
+      "discovery": 120,
+      "locked_test": 180,
+      "validation": 60
+    },
+    "tokenizers_recomputed": 4,
+    "worlds": 360
+  },
+  "decision": "PASS",
+  "errors": []
+}

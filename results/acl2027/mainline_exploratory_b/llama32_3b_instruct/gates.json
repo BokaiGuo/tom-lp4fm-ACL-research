@@ -1,0 +1,178 @@
+{
+  "B1": {
+    "discriminating_rows": 80,
+    "E_B": {
+      "estimate": 0.1,
+      "ci95": [
+        0.02564102564102564,
+        0.18421052631578946
+      ],
+      "worlds": 60,
+      "excludes_zero_above": true
+    },
+    "E_B_minus_rival_agreement": {
+      "majority_mention": {
+        "estimate": -0.17500000000000002,
+        "ci95": [
+          -0.3170731707317073,
+          -0.025974025974025983
+        ],
+        "worlds": 60,
+        "excludes_zero_above": false
+      },
+      "last_mentioned": {
+        "estimate": -0.17500000000000002,
+        "ci95": [
+          -0.3170731707317073,
+          -0.025974025974025983
+        ],
+        "worlds": 60,
+        "excludes_zero_above": false
+      },
+      "first_mentioned": {
+        "estimate": -0.23750000000000002,
+        "ci95": [
+          -0.3974358974358974,
+          -0.07999999999999999
+        ],
+        "worlds": 60,
+        "excludes_zero_above": false
+      },
+      "first_demo_source": {
+        "estimate": -0.30000000000000004,
+        "ci95": [
+          -0.4473684210526316,
+          -0.14285714285714285
+        ],
+        "worlds": 60,
+        "excludes_zero_above": false
+      },
+      "last_demo_source": {
+        "estimate": -0.30000000000000004,
+        "ci95": [
+          -0.4473684210526316,
+          -0.14285714285714285
+        ],
+        "worlds": 60,
+        "excludes_zero_above": false
+      },
+      "queried_belief_prior": {
+        "estimate": -0.5625,
+        "ci95": [
+          -0.717948717948718,
+          -0.3924050632911392
+        ],
+        "worlds": 60,
+        "excludes_zero_above": false
+      }
+    },
+    "pass": false
+  },
+  "residual": {
+    "scales": {
+      "score": {
+        "estimate": 1.0492271076377393,
+        "ci95": [
+          0.32827245136606753,
+          1.7989653113881208
+        ],
+        "worlds": 60,
+        "excludes_zero_above": true,
+        "excludes_zero_below": false
+      },
+      "probability": {
+        "estimate": 0.15626604589649915,
+        "ci95": [
+          0.04335581396096786,
+          0.268089869064545
+        ],
+        "worlds": 60,
+        "excludes_zero_above": true,
+        "excludes_zero_below": false
+      },
+      "rank": {
+        "estimate": 0.1875,
+        "ci95": [
+          -0.0963855421686747,
+          0.46987951807228917
+        ],
+        "worlds": 60,
+        "excludes_zero_above": false,
+        "excludes_zero_below": false
+      },
+      "top1": {
+        "estimate": 0.075,
+        "ci95": [
+          -0.013157894736842105,
+          0.1728395061728395
+        ],
+        "worlds": 60,
+        "excludes_zero_above": false,
+        "excludes_zero_below": false
+      }
+    },
+    "groups": 80,
+    "reading": "continuous_scale_residual"
+  },
+  "diagnostics": {
+    "heldout_binary_A": {
+      "estimate": 0.36666666666666664,
+      "ci95": [
+        0.29583333333333334,
+        0.44583333333333336
+      ],
+      "worlds": 60,
+      "excludes_zero_above": true
+    },
+    "heldout_binary_B": {
+      "estimate": 0.5,
+      "ci95": [
+        0.43333333333333335,
+        0.5625
+      ],
+      "worlds": 60,
+      "excludes_zero_above": true
+    },
+    "explicit_rule": {
+      "estimate": 0.0875,
+      "ci95": [
+        0.02666666666666667,
+        0.15384615384615385
+      ],
+      "worlds": 60,
+      "excludes_zero_above": true
+    },
+    "AB": {
+      "estimate": 0.1,
+      "ci95": [
+        0.02564102564102564,
+        0.18421052631578946
+      ],
+      "worlds": 60,
+      "excludes_zero_above": true
+    },
+    "zero": {
+      "estimate": 0.0625,
+      "ci95": [
+        0.012658227848101266,
+        0.11688311688311688
+      ],
+      "worlds": 60,
+      "excludes_zero_above": true
+    }
+  },
+  "C1": {
+    "evaluated": false,
+    "reason": "B1 did not pass on the fitting families"
+  },
+  "experiment": "B",
+  "evaluation_split": "validation",
+  "rows_joined": 12960,
+  "bootstrap": {
+    "resamples": 2000,
+    "unit": "world",
+    "seed": 20261123
+  },
+  "claim_eligible": false,
+  "note": "claim eligibility comes from the scoring run, not this script"
+}

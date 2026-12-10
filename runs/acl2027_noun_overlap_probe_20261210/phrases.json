@@ -1,0 +1,722 @@
+[
+ {
+  "world_id": "ACL27-D-001",
+  "shared": "amber warehouse",
+  "other": "amber cabinet",
+  "reality_head": "warehouse"
+ },
+ {
+  "world_id": "ACL27-D-002",
+  "shared": "amber cabinet",
+  "other": "amber cupboard",
+  "reality_head": "cabinet"
+ },
+ {
+  "world_id": "ACL27-D-003",
+  "shared": "amber shed",
+  "other": "amber cabinet",
+  "reality_head": "shed"
+ },
+ {
+  "world_id": "ACL27-D-004",
+  "shared": "amber cellar",
+  "other": "amber cabinet",
+  "reality_head": "cellar"
+ },
+ {
+  "world_id": "ACL27-D-005",
+  "shared": "amber cabinet",
+  "other": "amber cupboard",
+  "reality_head": "cabinet"
+ },
+ {
+  "world_id": "ACL27-D-006",
+  "shared": "aqua foyer",
+  "other": "amber cabinet",
+  "reality_head": "foyer"
+ },
+ {
+  "world_id": "ACL27-D-007",
+  "shared": "amber drawer",
+  "other": "amber cabinet",
+  "reality_head": "drawer"
+ },
+ {
+  "world_id": "ACL27-D-008",
+  "shared": "amber workroom",
+  "other": "amber cabinet",
+  "reality_head": "workroom"
+ },
+ {
+  "world_id": "ACL27-D-009",
+  "shared": "amber cupboard",
+  "other": "amber locker",
+  "reality_head": "cupboard"
+ },
+ {
+  "world_id": "ACL27-D-010",
+  "shared": "amber counter",
+  "other": "amber cabinet",
+  "reality_head": "counter"
+ },
+ {
+  "world_id": "ACL27-D-011",
+  "shared": "amber chest",
+  "other": "amber cabinet",
+  "reality_head": "chest"
+ },
+ {
+  "world_id": "ACL27-D-012",
+  "shared": "aqua office",
+  "other": "amber cabinet",
+  "reality_head": "office"
+ },
+ {
+  "world_id": "ACL27-D-013",
+  "shared": "amber bench",
+  "other": "amber cabinet",
+  "reality_head": "bench"
+ },
+ {
+  "world_id": "ACL27-D-014",
+  "shared": "amber cabinet",
+  "other": "amber cupboard",
+  "reality_head": "cabinet"
+ },
+ {
+  "world_id": "ACL27-D-015",
+  "shared": "blue closet",
+  "other": "aqua cupboard",
+  "reality_head": "closet"
+ },
+ {
+  "world_id": "ACL27-D-016",
+  "shared": "aqua sideboard",
+  "other": "amber cabinet",
+  "reality_head": "sideboard"
+ },
+ {
+  "world_id": "ACL27-D-017",
+  "shared": "aqua foyer",
+  "other": "amber cupboard",
+  "reality_head": "foyer"
+ },
+ {
+  "world_id": "ACL27-D-018",
+  "shared": "amber pantry",
+  "other": "amber cupboard",
+  "reality_head": "pantry"
+ },
+ {
+  "world_id": "ACL27-D-019",
+  "shared": "amber drawer",
+  "other": "amber cabinet",
+  "reality_head": "drawer"
+ },
+ {
+  "world_id": "ACL27-D-020",
+  "shared": "amber workshop",
+  "other": "amber cabinet",
+  "reality_head": "workshop"
+ },
+ {
+  "world_id": "ACL27-D-021",
+  "shared": "aqua kitchen",
+  "other": "amber cabinet",
+  "reality_head": "kitchen"
+ },
+ {
+  "world_id": "ACL27-D-022",
+  "shared": "amber hutch",
+  "other": "amber cabinet",
+  "reality_head": "hutch"
+ },
+ {
+  "world_id": "ACL27-D-023",
+  "shared": "aqua studio",
+  "other": "amber cabinet",
+  "reality_head": "studio"
+ },
+ {
+  "world_id": "ACL27-D-024",
+  "shared": "aqua studio",
+  "other": "amber cabinet",
+  "reality_head": "studio"
+ },
+ {
+  "world_id": "ACL27-D-025",
+  "shared": "aqua sideboard",
+  "other": "amber cabinet",
+  "reality_head": "sideboard"
+ },
+ {
+  "world_id": "ACL27-D-026",
+  "shared": "aqua kitchen",
+  "other": "amber cabinet",
+  "reality_head": "kitchen"
+ },
+ {
+  "world_id": "ACL27-D-027",
+  "shared": "amber cart",
+  "other": "amber cabinet",
+  "reality_head": "cart"
+ },
+ {
+  "world_id": "ACL27-D-028",
+  "shared": "amber locker",
+  "other": "amber cabinet",
+  "reality_head": "locker"
+ },
+ {
+  "world_id": "ACL27-D-029",
+  "shared": "amber porch",
+  "other": "amber cabinet",
+  "reality_head": "porch"
+ },
+ {
+  "world_id": "ACL27-D-030",
+  "shared": "amber cabana",
+  "other": "amber cabinet",
+  "reality_head": "cabana"
+ },
+ {
+  "world_id": "ACL27-D-031",
+  "shared": "aqua sideboard",
+  "other": "aqua cupboard",
+  "reality_head": "sideboard"
+ },
+ {
+  "world_id": "ACL27-D-032",
+  "shared": "amber trunk",
+  "other": "amber cabinet",
+  "reality_head": "trunk"
+ },
+ {
+  "world_id": "ACL27-D-033",
+  "shared": "amber counter",
+  "other": "amber cabinet",
+  "reality_head": "counter"
+ },
+ {
+  "world_id": "ACL27-D-034",
+  "shared": "amber cellar",
+  "other": "amber cabinet",
+  "reality_head": "cellar"
+ },
+ {
+  "world_id": "ACL27-D-035",
+  "shared": "blue closet",
+  "other": "amber cabinet",
+  "reality_head": "closet"
+ },
+ {
+  "world_id": "ACL27-D-036",
+  "shared": "amber stall",
+  "other": "amber cabinet",
+  "reality_head": "stall"
+ },
+ {
+  "world_id": "ACL27-D-037",
+  "shared": "amber bookcase",
+  "other": "amber cabinet",
+  "reality_head": "bookcase"
+ },
+ {
+  "world_id": "ACL27-D-038",
+  "shared": "amber alcove",
+  "other": "amber cabinet",
+  "reality_head": "alcove"
+ },
+ {
+  "world_id": "ACL27-D-039",
+  "shared": "aqua kitchen",
+  "other": "aqua cupboard",
+  "reality_head": "kitchen"
+ },
+ {
+  "world_id": "ACL27-D-040",
+  "shared": "amber shelf",
+  "other": "amber cabinet",
+  "reality_head": "shelf"
+ },
+ {
+  "world_id": "ACL27-D-041",
+  "shared": "amber table",
+  "other": "amber cabinet",
+  "reality_head": "table"
+ },
+ {
+  "world_id": "ACL27-D-042",
+  "shared": "amber bookcase",
+  "other": "amber cabinet",
+  "reality_head": "bookcase"
+ },
+ {
+  "world_id": "ACL27-D-043",
+  "shared": "amber alcove",
+  "other": "amber cabinet",
+  "reality_head": "alcove"
+ },
+ {
+  "world_id": "ACL27-D-044",
+  "shared": "amber shed",
+  "other": "amber cabinet",
+  "reality_head": "shed"
+ },
+ {
+  "world_id": "ACL27-D-045",
+  "shared": "amber shed",
+  "other": "amber cabinet",
+  "reality_head": "shed"
+ },
+ {
+  "world_id": "ACL27-D-046",
+  "shared": "aqua hallway",
+  "other": "aqua cupboard",
+  "reality_head": "hallway"
+ },
+ {
+  "world_id": "ACL27-D-047",
+  "shared": "amber workshop",
+  "other": "amber cabinet",
+  "reality_head": "workshop"
+ },
+ {
+  "world_id": "ACL27-D-048",
+  "shared": "amber drawer",
+  "other": "amber cabinet",
+  "reality_head": "drawer"
+ },
+ {
+  "world_id": "ACL27-D-049",
+  "shared": "amber hutch",
+  "other": "amber cabinet",
+  "reality_head": "hutch"
+ },
+ {
+  "world_id": "ACL27-D-050",
+  "shared": "amber mantel",
+  "other": "amber cabinet",
+  "reality_head": "mantel"
+ },
+ {
+  "world_id": "ACL27-D-051",
+  "shared": "aqua locker",
+  "other": "aqua cupboard",
+  "reality_head": "locker"
+ },
+ {
+  "world_id": "ACL27-D-052",
+  "shared": "amber room",
+  "other": "amber cabinet",
+  "reality_head": "room"
+ },
+ {
+  "world_id": "ACL27-D-053",
+  "shared": "blue closet",
+  "other": "amber cabinet",
+  "reality_head": "closet"
+ },
+ {
+  "world_id": "ACL27-D-054",
+  "shared": "amber warehouse",
+  "other": "amber cabinet",
+  "reality_head": "warehouse"
+ },
+ {
+  "world_id": "ACL27-D-055",
+  "shared": "amber workshop",
+  "other": "amber cabinet",
+  "reality_head": "workshop"
+ },
+ {
+  "world_id": "ACL27-D-056",
+  "shared": "amber locker",
+  "other": "amber cabinet",
+  "reality_head": "locker"
+ },
+ {
+  "world_id": "ACL27-D-057",
+  "shared": "amber mantel",
+  "other": "amber cabinet",
+  "reality_head": "mantel"
+ },
+ {
+  "world_id": "ACL27-D-058",
+  "shared": "aqua hallway",
+  "other": "amber cabinet",
+  "reality_head": "hallway"
+ },
+ {
+  "world_id": "ACL27-D-059",
+  "shared": "amber hutch",
+  "other": "amber cabinet",
+  "reality_head": "hutch"
+ },
+ {
+  "world_id": "ACL27-D-060",
+  "shared": "amber workroom",
+  "other": "amber cabinet",
+  "reality_head": "workroom"
+ },
+ {
+  "world_id": "ACL27-D-061",
+  "shared": "aqua carport",
+  "other": "amber cabinet",
+  "reality_head": "carport"
+ },
+ {
+  "world_id": "ACL27-D-062",
+  "shared": "amber platform",
+  "other": "amber cupboard",
+  "reality_head": "platform"
+ },
+ {
+  "world_id": "ACL27-D-063",
+  "shared": "amber booth",
+  "other": "amber cabinet",
+  "reality_head": "booth"
+ },
+ {
+  "world_id": "ACL27-D-064",
+  "shared": "amber cabana",
+  "other": "amber cabinet",
+  "reality_head": "cabana"
+ },
+ {
+  "world_id": "ACL27-D-065",
+  "shared": "aqua kitchen",
+  "other": "amber cupboard",
+  "reality_head": "kitchen"
+ },
+ {
+  "world_id": "ACL27-D-066",
+  "shared": "aqua hallway",
+  "other": "amber cabinet",
+  "reality_head": "hallway"
+ },
+ {
+  "world_id": "ACL27-D-067",
+  "shared": "amber warehouse",
+  "other": "amber cabinet",
+  "reality_head": "warehouse"
+ },
+ {
+  "world_id": "ACL27-D-068",
+  "shared": "aqua basket",
+  "other": "amber cupboard",
+  "reality_head": "basket"
+ },
+ {
+  "world_id": "ACL27-D-069",
+  "shared": "amber cart",
+  "other": "amber cabinet",
+  "reality_head": "cart"
+ },
+ {
+  "world_id": "ACL27-D-070",
+  "shared": "amber bookcase",
+  "other": "amber cabinet",
+  "reality_head": "bookcase"
+ },
+ {
+  "world_id": "ACL27-D-071",
+  "shared": "aqua crate",
+  "other": "aqua cupboard",
+  "reality_head": "crate"
+ },
+ {
+  "world_id": "ACL27-D-072",
+  "shared": "amber table",
+  "other": "amber cupboard",
+  "reality_head": "table"
+ },
+ {
+  "world_id": "ACL27-D-073",
+  "shared": "amber table",
+  "other": "amber cabinet",
+  "reality_head": "table"
+ },
+ {
+  "world_id": "ACL27-D-074",
+  "shared": "aqua crate",
+  "other": "amber cabinet",
+  "reality_head": "crate"
+ },
+ {
+  "world_id": "ACL27-D-075",
+  "shared": "amber cabana",
+  "other": "amber cabinet",
+  "reality_head": "cabana"
+ },
+ {
+  "world_id": "ACL27-D-076",
+  "shared": "amber cart",
+  "other": "amber cabinet",
+  "reality_head": "cart"
+ },
+ {
+  "world_id": "ACL27-D-077",
+  "shared": "amber attic",
+  "other": "amber cabinet",
+  "reality_head": "attic"
+ },
+ {
+  "world_id": "ACL27-D-078",
+  "shared": "amber bench",
+  "other": "amber cabinet",
+  "reality_head": "bench"
+ },
+ {
+  "world_id": "ACL27-D-079",
+  "shared": "aqua kitchen",
+  "other": "amber cabinet",
+  "reality_head": "kitchen"
+ },
+ {
+  "world_id": "ACL27-D-080",
+  "shared": "amber alcove",
+  "other": "amber cabinet",
+  "reality_head": "alcove"
+ },
+ {
+  "world_id": "ACL27-D-081",
+  "shared": "amber bench",
+  "other": "amber cabinet",
+  "reality_head": "bench"
+ },
+ {
+  "world_id": "ACL27-D-082",
+  "shared": "amber cabinet",
+  "other": "amber cupboard",
+  "reality_head": "cabinet"
+ },
+ {
+  "world_id": "ACL27-D-083",
+  "shared": "aqua basket",
+  "other": "aqua cupboard",
+  "reality_head": "basket"
+ },
+ {
+  "world_id": "ACL27-D-084",
+  "shared": "amber shed",
+  "other": "amber cabinet",
+  "reality_head": "shed"
+ },
+ {
+  "world_id": "ACL27-D-085",
+  "shared": "amber cupboard",
+  "other": "amber cabinet",
+  "reality_head": "cupboard"
+ },
+ {
+  "world_id": "ACL27-D-086",
+  "shared": "amber shelf",
+  "other": "amber cabinet",
+  "reality_head": "shelf"
+ },
+ {
+  "world_id": "ACL27-D-087",
+  "shared": "amber trunk",
+  "other": "amber cabinet",
+  "reality_head": "trunk"
+ },
+ {
+  "world_id": "ACL27-D-088",
+  "shared": "amber room",
+  "other": "amber cabinet",
+  "reality_head": "room"
+ },
+ {
+  "world_id": "ACL27-D-089",
+  "shared": "amber storeroom",
+  "other": "amber cabinet",
+  "reality_head": "storeroom"
+ },
+ {
+  "world_id": "ACL27-D-090",
+  "shared": "aqua garage",
+  "other": "amber cabinet",
+  "reality_head": "garage"
+ },
+ {
+  "world_id": "ACL27-D-091",
+  "shared": "amber cart",
+  "other": "amber cabinet",
+  "reality_head": "cart"
+ },
+ {
+  "world_id": "ACL27-D-092",
+  "shared": "azure carport",
+  "other": "amber cabinet",
+  "reality_head": "carport"
+ },
+ {
+  "world_id": "ACL27-D-093",
+  "shared": "aqua hallway",
+  "other": "amber cabinet",
+  "reality_head": "hallway"
+ },
+ {
+  "world_id": "ACL27-D-094",
+  "shared": "amber stall",
+  "other": "amber cabinet",
+  "reality_head": "stall"
+ },
+ {
+  "world_id": "ACL27-D-095",
+  "shared": "amber cabinet",
+  "other": "amber cupboard",
+  "reality_head": "cabinet"
+ },
+ {
+  "world_id": "ACL27-D-096",
+  "shared": "amber chest",
+  "other": "amber cabinet",
+  "reality_head": "chest"
+ },
+ {
+  "world_id": "ACL27-D-097",
+  "shared": "aqua garage",
+  "other": "aqua cupboard",
+  "reality_head": "garage"
+ },
+ {
+  "world_id": "ACL27-D-098",
+  "shared": "amber cabinet",
+  "other": "amber cupboard",
+  "reality_head": "cabinet"
+ },
+ {
+  "world_id": "ACL27-D-099",
+  "shared": "amber cellar",
+  "other": "amber cabinet",
+  "reality_head": "cellar"
+ },
+ {
+  "world_id": "ACL27-D-100",
+  "shared": "amber porch",
+  "other": "amber cabinet",
+  "reality_head": "porch"
+ },
+ {
+  "world_id": "ACL27-D-101",
+  "shared": "aqua garage",
+  "other": "amber cupboard",
+  "reality_head": "garage"
+ },
+ {
+  "world_id": "ACL27-D-102",
+  "shared": "amber chest",
+  "other": "amber cabinet",
+  "reality_head": "chest"
+ },
+ {
+  "world_id": "ACL27-D-103",
+  "shared": "amber shelf",
+  "other": "amber cabinet",
+  "reality_head": "shelf"
+ },
+ {
+  "world_id": "ACL27-D-104",
+  "shared": "aqua room",
+  "other": "aqua cupboard",
+  "reality_head": "room"
+ },
+ {
+  "world_id": "ACL27-D-105",
+  "shared": "amber bookcase",
+  "other": "amber cabinet",
+  "reality_head": "bookcase"
+ },
+ {
+  "world_id": "ACL27-D-106",
+  "shared": "amber attic",
+  "other": "amber cabinet",
+  "reality_head": "attic"
+ },
+ {
+  "world_id": "ACL27-D-107",
+  "shared": "aqua office",
+  "other": "amber cabinet",
+  "reality_head": "office"
+ },
+ {
+  "world_id": "ACL27-D-108",
+  "shared": "amber drawer",
+  "other": "amber cabinet",
+  "reality_head": "drawer"
+ },
+ {
+  "world_id": "ACL27-D-109",
+  "shared": "amber attic",
+  "other": "amber cabinet",
+  "reality_head": "attic"
+ },
+ {
+  "world_id": "ACL27-D-110",
+  "shared": "amber cabana",
+  "other": "amber cabinet",
+  "reality_head": "cabana"
+ },
+ {
+  "world_id": "ACL27-D-111",
+  "shared": "amber cupboard",
+  "other": "amber cabinet",
+  "reality_head": "cupboard"
+ },
+ {
+  "world_id": "ACL27-D-112",
+  "shared": "amber table",
+  "other": "amber cabinet",
+  "reality_head": "table"
+ },
+ {
+  "world_id": "ACL27-D-113",
+  "shared": "aqua mantel",
+  "other": "aqua cupboard",
+  "reality_head": "mantel"
+ },
+ {
+  "world_id": "ACL27-D-114",
+  "shared": "aqua sideboard",
+  "other": "amber cabinet",
+  "reality_head": "sideboard"
+ },
+ {
+  "world_id": "ACL27-D-115",
+  "shared": "amber shelf",
+  "other": "amber cabinet",
+  "reality_head": "shelf"
+ },
+ {
+  "world_id": "ACL27-D-116",
+  "shared": "aqua foyer",
+  "other": "aqua cupboard",
+  "reality_head": "foyer"
+ },
+ {
+  "world_id": "ACL27-D-117",
+  "shared": "amber shelf",
+  "other": "amber cabinet",
+  "reality_head": "shelf"
+ },
+ {
+  "world_id": "ACL27-D-118",
+  "shared": "amber pantry",
+  "other": "amber cabinet",
+  "reality_head": "pantry"
+ },
+ {
+  "world_id": "ACL27-D-119",
+  "shared": "amber room",
+  "other": "amber cabinet",
+  "reality_head": "room"
+ },
+ {
+  "world_id": "ACL27-D-120",
+  "shared": "aqua office",
+  "other": "amber cupboard",
+  "reality_head": "office"
+ }
+]

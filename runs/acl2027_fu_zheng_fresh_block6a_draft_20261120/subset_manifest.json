@@ -1,0 +1,307 @@
+{
+  "artifact_status": "locally_frozen_design_draft_claim_ineligible_scoring_unauthorized",
+  "build_id": "acl2027_fu_zheng_fresh_block6a_20261120",
+  "claim_eligible": false,
+  "context_demo_policy": {
+    "all_context_targets_excluded_from_demo_pool": true,
+    "nested_support_prefixes": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "ordered_demo_world_ids": {
+      "ACL27-D-022": [
+        "ACL27-D-027",
+        "ACL27-D-079",
+        "ACL27-D-117",
+        "ACL27-D-068"
+      ],
+      "ACL27-D-035": [
+        "ACL27-D-012",
+        "ACL27-D-017",
+        "ACL27-D-014",
+        "ACL27-D-038"
+      ],
+      "ACL27-D-036": [
+        "ACL27-D-001",
+        "ACL27-D-085",
+        "ACL27-D-110",
+        "ACL27-D-055"
+      ],
+      "ACL27-D-047": [
+        "ACL27-D-108",
+        "ACL27-D-001",
+        "ACL27-D-013",
+        "ACL27-D-090"
+      ],
+      "ACL27-D-048": [
+        "ACL27-D-058",
+        "ACL27-D-024",
+        "ACL27-D-025",
+        "ACL27-D-040"
+      ],
+      "ACL27-D-053": [
+        "ACL27-D-055",
+        "ACL27-D-119",
+        "ACL27-D-101",
+        "ACL27-D-027"
+      ],
+      "ACL27-D-061": [
+        "ACL27-D-080",
+        "ACL27-D-055",
+        "ACL27-D-039",
+        "ACL27-D-117"
+      ],
+      "ACL27-D-070": [
+        "ACL27-D-010",
+        "ACL27-D-120",
+        "ACL27-D-083",
+        "ACL27-D-117"
+      ],
+      "ACL27-D-078": [
+        "ACL27-D-007",
+        "ACL27-D-080",
+        "ACL27-D-087",
+        "ACL27-D-116"
+      ],
+      "ACL27-D-081": [
+        "ACL27-D-069",
+        "ACL27-D-021",
+        "ACL27-D-117",
+        "ACL27-D-029"
+      ],
+      "ACL27-D-092": [
+        "ACL27-D-043",
+        "ACL27-D-002",
+        "ACL27-D-042",
+        "ACL27-D-102"
+      ],
+      "ACL27-D-099": [
+        "ACL27-D-056",
+        "ACL27-D-055",
+        "ACL27-D-064",
+        "ACL27-D-023"
+      ],
+      "ACL27-T-013": [
+        "ACL27-T-064",
+        "ACL27-T-077",
+        "ACL27-T-038",
+        "ACL27-T-159"
+      ],
+      "ACL27-T-026": [
+        "ACL27-T-164",
+        "ACL27-T-052",
+        "ACL27-T-029",
+        "ACL27-T-172"
+      ],
+      "ACL27-T-031": [
+        "ACL27-T-157",
+        "ACL27-T-063",
+        "ACL27-T-153",
+        "ACL27-T-136"
+      ],
+      "ACL27-T-053": [
+        "ACL27-T-123",
+        "ACL27-T-104",
+        "ACL27-T-168",
+        "ACL27-T-019"
+      ],
+      "ACL27-T-066": [
+        "ACL27-T-014",
+        "ACL27-T-172",
+        "ACL27-T-036",
+        "ACL27-T-174"
+      ],
+      "ACL27-T-082": [
+        "ACL27-T-021",
+        "ACL27-T-058",
+        "ACL27-T-142",
+        "ACL27-T-106"
+      ],
+      "ACL27-T-088": [
+        "ACL27-T-079",
+        "ACL27-T-019",
+        "ACL27-T-150",
+        "ACL27-T-156"
+      ],
+      "ACL27-T-097": [
+        "ACL27-T-146",
+        "ACL27-T-075",
+        "ACL27-T-108",
+        "ACL27-T-135"
+      ],
+      "ACL27-T-119": [
+        "ACL27-T-102",
+        "ACL27-T-154",
+        "ACL27-T-174",
+        "ACL27-T-094"
+      ],
+      "ACL27-T-124": [
+        "ACL27-T-116",
+        "ACL27-T-078",
+        "ACL27-T-126",
+        "ACL27-T-125"
+      ],
+      "ACL27-T-176": [
+        "ACL27-T-162",
+        "ACL27-T-175",
+        "ACL27-T-033",
+        "ACL27-T-064"
+      ],
+      "ACL27-T-179": [
+        "ACL27-T-107",
+        "ACL27-T-028",
+        "ACL27-T-160",
+        "ACL27-T-080"
+      ],
+      "ACL27-V-016": [
+        "ACL27-V-036",
+        "ACL27-V-042",
+        "ACL27-V-039",
+        "ACL27-V-055"
+      ],
+      "ACL27-V-022": [
+        "ACL27-V-033",
+        "ACL27-V-025",
+        "ACL27-V-034",
+        "ACL27-V-057"
+      ],
+      "ACL27-V-028": [
+        "ACL27-V-052",
+        "ACL27-V-042",
+        "ACL27-V-054",
+        "ACL27-V-020"
+      ],
+      "ACL27-V-030": [
+        "ACL27-V-051",
+        "ACL27-V-055",
+        "ACL27-V-038",
+        "ACL27-V-029"
+      ],
+      "ACL27-V-031": [
+        "ACL27-V-038",
+        "ACL27-V-029",
+        "ACL27-V-012",
+        "ACL27-V-011"
+      ],
+      "ACL27-V-035": [
+        "ACL27-V-032",
+        "ACL27-V-019",
+        "ACL27-V-044",
+        "ACL27-V-017"
+      ],
+      "ACL27-V-037": [
+        "ACL27-V-003",
+        "ACL27-V-015",
+        "ACL27-V-014",
+        "ACL27-V-052"
+      ],
+      "ACL27-V-043": [
+        "ACL27-V-008",
+        "ACL27-V-006",
+        "ACL27-V-054",
+        "ACL27-V-009"
+      ],
+      "ACL27-V-045": [
+        "ACL27-V-003",
+        "ACL27-V-005",
+        "ACL27-V-025",
+        "ACL27-V-007"
+      ],
+      "ACL27-V-046": [
+        "ACL27-V-040",
+        "ACL27-V-051",
+        "ACL27-V-005",
+        "ACL27-V-059"
+      ],
+      "ACL27-V-049": [
+        "ACL27-V-051",
+        "ACL27-V-026",
+        "ACL27-V-017",
+        "ACL27-V-003"
+      ],
+      "ACL27-V-056": [
+        "ACL27-V-038",
+        "ACL27-V-034",
+        "ACL27-V-017",
+        "ACL27-V-003"
+      ]
+    },
+    "same_original_source_split_only": true,
+    "target_and_demo_world_disjoint": true
+  },
+  "context_targets_per_topology_per_split": 3,
+  "schema_version": "1.0.0",
+  "scoring_authorized": false,
+  "selection_rule": "sha256_rank_within_original_split_and_topology",
+  "selection_seed": 20261120,
+  "sentinel_per_topology_per_split": 2,
+  "subsets": {
+    "context_support": [
+      "ACL27-D-022",
+      "ACL27-D-035",
+      "ACL27-D-036",
+      "ACL27-D-047",
+      "ACL27-D-048",
+      "ACL27-D-053",
+      "ACL27-D-061",
+      "ACL27-D-070",
+      "ACL27-D-078",
+      "ACL27-D-081",
+      "ACL27-D-092",
+      "ACL27-D-099",
+      "ACL27-T-013",
+      "ACL27-T-026",
+      "ACL27-T-031",
+      "ACL27-T-053",
+      "ACL27-T-066",
+      "ACL27-T-082",
+      "ACL27-T-088",
+      "ACL27-T-097",
+      "ACL27-T-119",
+      "ACL27-T-124",
+      "ACL27-T-176",
+      "ACL27-T-179",
+      "ACL27-V-016",
+      "ACL27-V-022",
+      "ACL27-V-028",
+      "ACL27-V-030",
+      "ACL27-V-031",
+      "ACL27-V-035",
+      "ACL27-V-037",
+      "ACL27-V-043",
+      "ACL27-V-045",
+      "ACL27-V-046",
+      "ACL27-V-049",
+      "ACL27-V-056"
+    ],
+    "no_description_sentinel": [
+      "ACL27-D-005",
+      "ACL27-D-026",
+      "ACL27-D-058",
+      "ACL27-D-060",
+      "ACL27-D-069",
+      "ACL27-D-075",
+      "ACL27-D-088",
+      "ACL27-D-095",
+      "ACL27-T-012",
+      "ACL27-T-028",
+      "ACL27-T-034",
+      "ACL27-T-042",
+      "ACL27-T-063",
+      "ACL27-T-079",
+      "ACL27-T-093",
+      "ACL27-T-133",
+      "ACL27-V-008",
+      "ACL27-V-019",
+      "ACL27-V-021",
+      "ACL27-V-024",
+      "ACL27-V-034",
+      "ACL27-V-039",
+      "ACL27-V-053",
+      "ACL27-V-054"
+    ]
+  },
+  "subsets_disjoint": true
+}

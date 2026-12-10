@@ -1,0 +1,20 @@
+{
+  "evidence_class": "real_data_exploratory_smoke",
+  "claim_eligible": false,
+  "model": {
+    "checkpoint_id": "olmo2_7b_base",
+    "commit": "7df9a82518afdecae4e8c026b27adccc8c1f0032"
+  },
+  "bank_sha256": "192fed3a9c2d778ba0e0ba26d4ea29257351b4aacf2466ee6cf5bd89e249109d",
+  "sample_sha256": "0254c97953eb11744fe09db22d269f2cda2d3f8ac9f47f3570b3f7bcd8e68d35",
+  "experiment_label": "B",
+  "decoding": {
+    "strategy": "greedy",
+    "temperature": 0.0,
+    "max_new_tokens": 16,
+    "prompt": "identical to scoring prompt"
+  },
+  "rows_decoded": 8,
+  "seconds": 6.5,
+  "generations_sha256": "3ddca0701aa6dc97b9b626b45bb21ee97ab671bc804486fe3220d2879e43a9e7"
+}

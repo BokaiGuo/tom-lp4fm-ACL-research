@@ -1,0 +1,3013 @@
+{
+  "post_hoc": true,
+  "evidence_class": "real_data_exploratory_pilot",
+  "claim_eligible": false,
+  "reason": "the protocol's crossover criterion on m is confounded by its max operator",
+  "qwen25_7b_instruct": {
+    "effects": {
+      "queried_belief:MxO": {
+        "interaction": {
+          "estimate": 2.949833829291968,
+          "ci95": [
+            2.1585373591398933,
+            3.746996498358221
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.6302757210926373,
+        "simple_at_g0": {
+          "estimate": -6.155144520713653,
+          "ci95": [
+            -7.072099426573461,
+            -5.25836823185017
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": -3.205310691421685,
+          "ci95": [
+            -3.953065675279757,
+            -2.4662703333683758
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "queried_belief:MxD": {
+        "interaction": {
+          "estimate": 0.5097309347269008,
+          "ci95": [
+            0.06149355570566925,
+            0.9493487100183668
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.10891156961384985,
+        "simple_at_g0": {
+          "estimate": -4.935093073431119,
+          "ci95": [
+            -5.638161796281992,
+            -4.208381029767439
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": -4.425362138704219,
+          "ci95": [
+            -5.221441322983457,
+            -3.6327591080385155
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "queried_belief:MxT": {
+        "interaction": {
+          "estimate": 0.4270740345421285,
+          "ci95": [
+            -0.002114169134253885,
+            0.8567497153322653
+          ],
+          "excludes_0": false,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.09125069772001033,
+        "simple_at_g0": {
+          "estimate": -4.8937646233387335,
+          "ci95": [
+            -5.649500177665309,
+            -4.139767504477557
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": -4.466690588796605,
+          "ci95": [
+            -5.2313213825309965,
+            -3.6728650691563067
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "queried_belief:OxD": {
+        "interaction": {
+          "estimate": -0.11302706146523865,
+          "ci95": [
+            -0.524283464312294,
+            0.3406952998775465
+          ],
+          "excludes_0": false,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.0241499070085192,
+        "simple_at_g0": {
+          "estimate": -1.3842432144222903,
+          "ci95": [
+            -1.9695365475726516,
+            -0.837026775535841
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": -1.4972702758875287,
+          "ci95": [
+            -2.022255563547084,
+            -1.0217333124344847
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "queried_belief:OxT": {
+        "interaction": {
+          "estimate": -1.5542349974466567,
+          "ci95": [
+            -1.9017257051018925,
+            -1.2183803615354354
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.3320853446169312,
+        "simple_at_g0": {
+          "estimate": -0.6636392464315811,
+          "ci95": [
+            -1.2348752442373152,
+            -0.1448726304092024
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": -2.2178742438782377,
+          "ci95": [
+            -2.744155811974276,
+            -1.752173516428959
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "queried_belief:DxT": {
+        "interaction": {
+          "estimate": -0.9726893508640774,
+          "ci95": [
+            -1.227875311494764,
+            -0.7201057856470157
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.2078294973524443,
+        "simple_at_g0": {
+          "estimate": 0.7312903823596199,
+          "ci95": [
+            0.45993569496870457,
+            0.995786446000728
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": -0.2413989685044573,
+          "ci95": [
+            -0.5202490904913822,
+            0.027621212436262105
+          ],
+          "excludes_0": false,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "reality:MxO": {
+        "interaction": {
+          "estimate": -3.8904035673950745,
+          "ci95": [
+            -4.862000345184644,
+            -2.90994085409756
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.1353791103647892,
+        "simple_at_g0": {
+          "estimate": 30.682305735053767,
+          "ci95": [
+            29.200902293620906,
+            32.129650116439244
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 26.79190216765869,
+          "ci95": [
+            25.460998538634417,
+            28.176904446496255
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "reality:MxD": {
+        "interaction": {
+          "estimate": -3.1046841627826294,
+          "ci95": [
+            -3.921469147973215,
+            -2.329915805238054
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.10803747545465889,
+        "simple_at_g0": {
+          "estimate": 30.28944603274754,
+          "ci95": [
+            28.96615447805865,
+            31.675249652887068
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 27.184761869964913,
+          "ci95": [
+            25.751669236664405,
+            28.62321296358833
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "reality:MxT": {
+        "interaction": {
+          "estimate": -0.04474410229512931,
+          "ci95": [
+            -0.316708242709549,
+            0.21758443728711327
+          ],
+          "excludes_0": false,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.0015570150134428435,
+        "simple_at_g0": {
+          "estimate": 28.759476002503792,
+          "ci95": [
+            27.458887145452348,
+            30.094181915667296
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 28.714731900208662,
+          "ci95": [
+            27.33248704204748,
+            30.05818282002179
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "reality:OxD": {
+        "interaction": {
+          "estimate": -0.845601693628875,
+          "ci95": [
+            -1.3483594445651463,
+            -0.32725379528034126
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.029425431841017768,
+        "simple_at_g0": {
+          "estimate": 0.6465502828095189,
+          "ci95": [
+            0.03888851334564455,
+            1.276762195810968
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": -0.1990514108193562,
+          "ci95": [
+            -0.6953161301488211,
+            0.2951641285119325
+          ],
+          "excludes_0": false,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "reality:OxT": {
+        "interaction": {
+          "estimate": 0.619976639546973,
+          "ci95": [
+            0.3895004931014242,
+            0.8690885393641653
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.02157408208553018,
+        "simple_at_g0": {
+          "estimate": -0.08623888377840515,
+          "ci95": [
+            -0.6057604207213712,
+            0.43815351435577315
+          ],
+          "excludes_0": false,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 0.5337377557685679,
+          "ci95": [
+            0.01791809293617462,
+            1.0678289160560113
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "reality:DxT": {
+        "interaction": {
+          "estimate": 0.5624829880805569,
+          "ci95": [
+            0.36994706622785273,
+            0.770027555742038
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.01957340548416713,
+        "simple_at_g0": {
+          "estimate": 0.7532390832407975,
+          "ci95": [
+            0.3389126722299293,
+            1.186213921735114
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 1.3157220713213542,
+          "ci95": [
+            0.8896316600960279,
+            1.7635657971938556
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "other_agent:MxO": {
+        "interaction": {
+          "estimate": -1.792826226152485,
+          "ci95": [
+            -2.747454810084915,
+            -0.7822264871115917
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.06070153593928647,
+        "simple_at_g0": {
+          "estimate": 2.2817072533765357,
+          "ci95": [
+            1.3619237535977489,
+            3.1925089733183056
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 0.48888102722405047,
+          "ci95": [
+            -0.04645725016273367,
+            1.001491836935236
+          ],
+          "excludes_0": false,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "other_agent:MxD": {
+        "interaction": {
+          "estimate": -0.5282246771379114,
+          "ci95": [
+            -1.040667047726983,
+            -0.04722042624190526
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.0178846386535277,
+        "simple_at_g0": {
+          "estimate": 1.6494064788692484,
+          "ci95": [
+            1.0502739464160105,
+            2.265144093275731
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 1.121181801731337,
+          "ci95": [
+            0.5023863672233886,
+            1.7277401039067315
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "other_agent:MxT": {
+        "interaction": {
+          "estimate": 0.17963248136193938,
+          "ci95": [
+            -0.10801652530469921,
+            0.48412574589417495
+          ],
+          "excludes_0": false,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.006081999116364753,
+        "simple_at_g0": {
+          "estimate": 1.2954778996193232,
+          "ci95": [
+            0.7213309218683324,
+            1.870631560292522
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 1.4751103809812625,
+          "ci95": [
+            0.8965612576802037,
+            2.052557607020315
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "other_agent:OxD": {
+        "interaction": {
+          "estimate": -2.3461126078845296,
+          "ci95": [
+            -3.038769288666657,
+            -1.6747830707685456
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.07943471414446124,
+        "simple_at_g0": {
+          "estimate": 30.708161114892448,
+          "ci95": [
+            29.515618343387004,
+            31.81625021473885
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 28.362048507007913,
+          "ci95": [
+            27.221401003563763,
+            29.433553531958758
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "other_agent:OxT": {
+        "interaction": {
+          "estimate": -0.32111062223402403,
+          "ci95": [
+            -0.6354872434218675,
+            -0.01866562530471733
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.010872168028161926,
+        "simple_at_g0": {
+          "estimate": 29.695660122067192,
+          "ci95": [
+            28.53846654905965,
+            30.754990493955233
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 29.374549499833172,
+          "ci95": [
+            28.248127730942066,
+            30.453950569735404
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "other_agent:DxT": {
+        "interaction": {
+          "estimate": 0.030476417160762326,
+          "ci95": [
+            -0.19241223873516072,
+            0.25513500696337194
+          ],
+          "excludes_0": false,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.0010318709669675237,
+        "simple_at_g0": {
+          "estimate": 0.897379183570635,
+          "ci95": [
+            0.4937381500849808,
+            1.2874726392605575
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 0.9278556007313973,
+          "ci95": [
+            0.5517773579038266,
+            1.330465639861832
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "object_distractor:MxO": {
+        "interaction": {
+          "estimate": 0.40520030812767893,
+          "ci95": [
+            -0.3164701750019242,
+            1.1366429477911604
+          ],
+          "excludes_0": false,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.01786627370363631,
+        "simple_at_g0": {
+          "estimate": 0.8885931460784177,
+          "ci95": [
+            0.013698736338188707,
+            1.744976406990087
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 1.2937934542060965,
+          "ci95": [
+            0.6673499606349325,
+            1.9202034332822522
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "object_distractor:MxD": {
+        "interaction": {
+          "estimate": -4.222291484360984,
+          "ci95": [
+            -5.248735821505146,
+            -3.1445359352882565
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.18617116967333605,
+        "simple_at_g0": {
+          "estimate": 3.202339042322749,
+          "ci95": [
+            2.412744204233279,
+            4.017672546942474
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": -1.0199524420382349,
+          "ci95": [
+            -1.8747864814713482,
+            -0.14303006084439918
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": true
+      },
+      "object_distractor:MxT": {
+        "interaction": {
+          "estimate": 0.21405533471910967,
+          "ci95": [
+            -0.0344084450951257,
+            0.4828151166425402
+          ],
+          "excludes_0": false,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.009438223814504196,
+        "simple_at_g0": {
+          "estimate": 0.9841656327827022,
+          "ci95": [
+            0.3067625669597393,
+            1.6371704401680989
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 1.198220967501812,
+          "ci95": [
+            0.5150836228042528,
+            1.8780510245874467
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "object_distractor:OxD": {
+        "interaction": {
+          "estimate": -2.219681276906836,
+          "ci95": [
+            -3.149937317258419,
+            -1.2581839204316034
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.09787118230808053,
+        "simple_at_g0": {
+          "estimate": 2.8048033842701545,
+          "ci95": [
+            1.8991144955352577,
+            3.7158528146551664
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 0.5851221073633184,
+          "ci95": [
+            0.018055115411605184,
+            1.1305681735276882
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "object_distractor:OxT": {
+        "interaction": {
+          "estimate": 0.281793434580703,
+          "ci95": [
+            0.02991541367792334,
+            0.5446253799694123
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.012424962491687362,
+        "simple_at_g0": {
+          "estimate": 1.5540660285263852,
+          "ci95": [
+            0.9579805322046772,
+            2.163659052940224
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 1.8358594631070881,
+          "ci95": [
+            1.2480460953459742,
+            2.4363135539684797
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "object_distractor:DxT": {
+        "interaction": {
+          "estimate": 0.3592323018810589,
+          "ci95": [
+            0.060634142374937014,
+            0.6287628959301564
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.015839431757223497,
+        "simple_at_g0": {
+          "estimate": 22.500004392721504,
+          "ci95": [
+            21.336151958658817,
+            23.680977886001106
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 22.859236694602565,
+          "ci95": [
+            21.613853830287454,
+            24.11230524641503
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      }
+    },
+    "sign_reversals": [
+      "object_distractor:MxD"
+    ],
+    "max_interaction_ratio": 0.6302757210926373
+  },
+  "llama32_3b_instruct": {
+    "effects": {
+      "queried_belief:MxO": {
+        "interaction": {
+          "estimate": -0.4482496714872506,
+          "ci95": [
+            -0.6248386899816164,
+            -0.2730031733827881
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.4813410066587434,
+        "simple_at_g0": {
+          "estimate": 1.15537662041662,
+          "ci95": [
+            1.0360370615592036,
+            1.28018799901553
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 0.7071269489293693,
+          "ci95": [
+            0.5223313040405818,
+            0.8975735509701698
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "queried_belief:MxD": {
+        "interaction": {
+          "estimate": -0.005535298713660571,
+          "ci95": [
+            -0.10199727255888433,
+            0.10023201640627236
+          ],
+          "excludes_0": false,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.005943933536303792,
+        "simple_at_g0": {
+          "estimate": 0.9340194340298249,
+          "ci95": [
+            0.7917185328223847,
+            1.0680433395853177
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 0.9284841353161644,
+          "ci95": [
+            0.7883870194857167,
+            1.066672341882105
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "queried_belief:MxT": {
+        "interaction": {
+          "estimate": -0.43798548186560804,
+          "ci95": [
+            -0.5193428572623588,
+            -0.3592819876404955
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.47031907919446825,
+        "simple_at_g0": {
+          "estimate": 1.1502445256057987,
+          "ci95": [
+            1.0048679260267535,
+            1.2915463912125935
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 0.7122590437401907,
+          "ci95": [
+            0.5823630955758365,
+            0.8371240535727319
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "queried_belief:OxD": {
+        "interaction": {
+          "estimate": -0.5843649808807773,
+          "ci95": [
+            -0.6983318155402969,
+            -0.4701877498808206
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.6275048171703367,
+        "simple_at_g0": {
+          "estimate": 0.8115351450743229,
+          "ci95": [
+            0.6712284487341823,
+            0.9477824245334925
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 0.22717016419354555,
+          "ci95": [
+            0.12934369811449925,
+            0.324912717167057
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "queried_belief:OxT": {
+        "interaction": {
+          "estimate": -0.31535653150339915,
+          "ci95": [
+            -0.37780677114414707,
+            -0.2550403261325395
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.3386372372044746,
+        "simple_at_g0": {
+          "estimate": 0.6770309203856338,
+          "ci95": [
+            0.5643663057968449,
+            0.7888184122289241
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 0.36167438888223463,
+          "ci95": [
+            0.2472907592429427,
+            0.4712460791427323
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "queried_belief:DxT": {
+        "interaction": {
+          "estimate": -0.5517089931256616,
+          "ci95": [
+            -0.6352840178309975,
+            -0.46749450180192675
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.5924380518845309,
+        "simple_at_g0": {
+          "estimate": 0.8941220681068159,
+          "ci95": [
+            0.7907538852365443,
+            0.9891416414499418
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 0.34241307498115436,
+          "ci95": [
+            0.19929233801378624,
+            0.48430838084790745
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "reality:MxO": {
+        "interaction": {
+          "estimate": -0.945590069475808,
+          "ci95": [
+            -1.2774390766571533,
+            -0.628770989792785
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.06812113491275326,
+        "simple_at_g0": {
+          "estimate": 14.353803780215806,
+          "ci95": [
+            13.84201273507235,
+            14.8742665211573
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 13.408213710739998,
+          "ci95": [
+            12.883990726131609,
+            13.952580917734627
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "reality:MxD": {
+        "interaction": {
+          "estimate": -1.030194174244184,
+          "ci95": [
+            -1.3603611128095565,
+            -0.7121366418148474
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.07421608855190703,
+        "simple_at_g0": {
+          "estimate": 14.396105832599995,
+          "ci95": [
+            13.87789235660628,
+            14.93175842034155
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 13.36591165835581,
+          "ci95": [
+            12.842307066150925,
+            13.883345646770561
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "reality:MxT": {
+        "interaction": {
+          "estimate": 0.5393625195041712,
+          "ci95": [
+            0.432800605198986,
+            0.646763323961801
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.038856147229204975,
+        "simple_at_g0": {
+          "estimate": 13.611327485725816,
+          "ci95": [
+            13.110439585371157,
+            14.112480068618849
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 14.150690005229988,
+          "ci95": [
+            13.66048253226158,
+            14.653739937146414
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "reality:OxD": {
+        "interaction": {
+          "estimate": -0.5991645970489458,
+          "ci95": [
+            -0.727918891838552,
+            -0.471904107168289
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.04316434115381846,
+        "simple_at_g0": {
+          "estimate": 1.8056868737390688,
+          "ci95": [
+            1.5884725938617634,
+            2.0242399539344587
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 1.206522276690123,
+          "ci95": [
+            1.0107734103470951,
+            1.3967336767700411
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "reality:OxT": {
+        "interaction": {
+          "estimate": -0.7268080079272219,
+          "ci95": [
+            -0.8301036103607373,
+            -0.6316388732024412
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.052359884015201585,
+        "simple_at_g0": {
+          "estimate": 1.8695085791782067,
+          "ci95": [
+            1.6596735816017845,
+            2.081816242692499
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 1.1427005712509848,
+          "ci95": [
+            0.9446924320354261,
+            1.3340105254502796
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "reality:DxT": {
+        "interaction": {
+          "estimate": -0.47999627939311723,
+          "ci95": [
+            -0.5561389739582258,
+            -0.40452379881415934
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.03457935141417503,
+        "simple_at_g0": {
+          "estimate": 0.9594941208060789,
+          "ci95": [
+            0.7704350099186816,
+            1.163973758526701
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 0.47949784141296165,
+          "ci95": [
+            0.2714738948642264,
+            0.6853328363711436
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "other_agent:MxO": {
+        "interaction": {
+          "estimate": -1.3615840536003134,
+          "ci95": [
+            -1.722835849076349,
+            -1.0060191792877844
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.09388290921055671,
+        "simple_at_g0": {
+          "estimate": 1.4582558480357988,
+          "ci95": [
+            1.150627563633543,
+            1.7671621843769572
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 0.09667179443548549,
+          "ci95": [
+            -0.08641254184691813,
+            0.26161145151034665
+          ],
+          "excludes_0": false,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "other_agent:MxD": {
+        "interaction": {
+          "estimate": -0.22234629169442996,
+          "ci95": [
+            -0.36214835716230404,
+            -0.08835494717132329
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.015331052578983671,
+        "simple_at_g0": {
+          "estimate": 0.8886369670828571,
+          "ci95": [
+            0.6814859606459626,
+            1.100427174064714
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 0.6662906753884272,
+          "ci95": [
+            0.47728029445456743,
+            0.844250011263019
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "other_agent:MxT": {
+        "interaction": {
+          "estimate": -0.17622514709175902,
+          "ci95": [
+            -0.2607413187578876,
+            -0.08887130136962469
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.01215094245653466,
+        "simple_at_g0": {
+          "estimate": 0.8655763947815217,
+          "ci95": [
+            0.6780300738826289,
+            1.048730344991577
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 0.6893512476897626,
+          "ci95": [
+            0.4927422080143136,
+            0.8811044314853841
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "other_agent:OxD": {
+        "interaction": {
+          "estimate": -1.4598369728853717,
+          "ci95": [
+            -1.7281155383022488,
+            -1.2100099643489557
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.10065756985418013,
+        "simple_at_g0": {
+          "estimate": 15.232920843843106,
+          "ci95": [
+            14.6302002605125,
+            15.82047845347989
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 13.773083870957732,
+          "ci95": [
+            13.181720382182819,
+            14.335707385009176
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "other_agent:OxT": {
+        "interaction": {
+          "estimate": -0.30643627391513445,
+          "ci95": [
+            -0.4050723361847304,
+            -0.2090594179034042
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.02112916114633118,
+        "simple_at_g0": {
+          "estimate": 14.656220494357987,
+          "ci95": [
+            14.075935711945366,
+            15.202746109314045
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 14.349784220442851,
+          "ci95": [
+            13.771928306071352,
+            14.901381521333573
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "other_agent:DxT": {
+        "interaction": {
+          "estimate": -0.4014965191693894,
+          "ci95": [
+            -0.46987446164470537,
+            -0.3349207863026322
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.027683682955792842,
+        "simple_at_g0": {
+          "estimate": 0.960114602715214,
+          "ci95": [
+            0.7981765194540041,
+            1.1292218535513294
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 0.5586180835458247,
+          "ci95": [
+            0.3839833363350446,
+            0.7320384847063792
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "object_distractor:MxO": {
+        "interaction": {
+          "estimate": -0.2935609625107645,
+          "ci95": [
+            -0.46178491921208814,
+            -0.14218448065338976
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.02207503797847276,
+        "simple_at_g0": {
+          "estimate": 0.6615814712468657,
+          "ci95": [
+            0.444320947201868,
+            0.9035346472497224
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 0.3680205087361012,
+          "ci95": [
+            0.19197963743821636,
+            0.5531218648457202
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "object_distractor:MxD": {
+        "interaction": {
+          "estimate": -1.5879409295679523,
+          "ci95": [
+            -1.9813717739036283,
+            -1.2467045477137608
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.11940912043609513,
+        "simple_at_g0": {
+          "estimate": 1.3087714547754596,
+          "ci95": [
+            0.9989564093290407,
+            1.6682412816395034
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": -0.27916947479249266,
+          "ci95": [
+            -0.434582475854441,
+            -0.12155095728218347
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": true
+      },
+      "object_distractor:MxT": {
+        "interaction": {
+          "estimate": -0.16334985261477755,
+          "ci95": [
+            -0.2450509057779603,
+            -0.08524459109367892
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.012283493586504768,
+        "simple_at_g0": {
+          "estimate": 0.5964759162988723,
+          "ci95": [
+            0.41603402942647466,
+            0.7920430160527815
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 0.43312606368409473,
+          "ci95": [
+            0.2433398840872731,
+            0.6429807157334854
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "object_distractor:OxD": {
+        "interaction": {
+          "estimate": -1.2780993758761856,
+          "ci95": [
+            -1.643204409834048,
+            -0.9530842256287257
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.09610982339552233,
+        "simple_at_g0": {
+          "estimate": 2.030975982958925,
+          "ci95": [
+            1.726648256262725,
+            2.3608241248958164
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 0.7528766070827392,
+          "ci95": [
+            0.5776343334108257,
+            0.9330539147394215
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "object_distractor:OxT": {
+        "interaction": {
+          "estimate": -0.19412540244193793,
+          "ci95": [
+            -0.2614809465991319,
+            -0.13097199810087165
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.014597736684198776,
+        "simple_at_g0": {
+          "estimate": 1.488988996241801,
+          "ci95": [
+            1.2974812689784927,
+            1.6883329055488427
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 1.2948635937998632,
+          "ci95": [
+            1.11282816158444,
+            1.4869379186279104
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "object_distractor:DxT": {
+        "interaction": {
+          "estimate": -0.26514509338682424,
+          "ci95": [
+            -0.3410475406759967,
+            -0.18702533848594857
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.0199382368699831,
+        "simple_at_g0": {
+          "estimate": 13.43089451547284,
+          "ci95": [
+            12.90144576749924,
+            13.96566384423102
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 13.165749422086016,
+          "ci95": [
+            12.63737794708752,
+            13.707948659402481
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      }
+    },
+    "sign_reversals": [
+      "object_distractor:MxD"
+    ],
+    "max_interaction_ratio": 0.6275048171703367
+  },
+  "mistral7b_instruct_v03": {
+    "effects": {
+      "queried_belief:MxO": {
+        "interaction": {
+          "estimate": -0.1178736337423798,
+          "ci95": [
+            -0.34591670326592466,
+            0.13676951137789495
+          ],
+          "excludes_0": false,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.14642386944033522,
+        "simple_at_g0": {
+          "estimate": 0.8639533363288384,
+          "ci95": [
+            0.70954680448301,
+            1.037298485841943
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 0.7460797025864586,
+          "ci95": [
+            0.5251222657258041,
+            0.9908074749079891
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "queried_belief:MxD": {
+        "interaction": {
+          "estimate": 0.06645311548366503,
+          "ci95": [
+            -0.11109862317131795,
+            0.250491140349408
+          ],
+          "excludes_0": false,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.08254876002847182,
+        "simple_at_g0": {
+          "estimate": 0.771789961715816,
+          "ci95": [
+            0.6420370972942079,
+            0.9036435721625419
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 0.838243077199481,
+          "ci95": [
+            0.6138181722484156,
+            1.0791775908425782
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "queried_belief:MxT": {
+        "interaction": {
+          "estimate": -0.35528843399191407,
+          "ci95": [
+            -0.44349720627838657,
+            -0.2725662817684727
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.4413430350861336,
+        "simple_at_g0": {
+          "estimate": 0.9826607364536054,
+          "ci95": [
+            0.798621149378799,
+            1.1765711938860048
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 0.6273723024616914,
+          "ci95": [
+            0.48485127048419846,
+            0.787795640771884
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "queried_belief:OxD": {
+        "interaction": {
+          "estimate": -0.156379075748532,
+          "ci95": [
+            -0.3192120688012681,
+            0.012844967590853903
+          ],
+          "excludes_0": false,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.19425573509210334,
+        "simple_at_g0": {
+          "estimate": 0.4279332386360985,
+          "ci95": [
+            0.2277990075648778,
+            0.6131855488633096
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 0.2715541628875665,
+          "ci95": [
+            0.0961971288617935,
+            0.4497658008632019
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "queried_belief:OxT": {
+        "interaction": {
+          "estimate": -0.36829500109191243,
+          "ci95": [
+            -0.4484701511300812,
+            -0.2829517662428506
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.4574999297406198,
+        "simple_at_g0": {
+          "estimate": 0.5338912013077888,
+          "ci95": [
+            0.34945013926636587,
+            0.7043521854069698
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 0.16559620021587626,
+          "ci95": [
+            0.001351675394761879,
+            0.32405184030288203
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "queried_belief:DxT": {
+        "interaction": {
+          "estimate": -0.25299630747860197,
+          "ci95": [
+            -0.3234361045996851,
+            -0.17573607833053295
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.31427467805138876,
+        "simple_at_g0": {
+          "estimate": 0.29063072211107044,
+          "ci95": [
+            0.1405488303821618,
+            0.43164881198842303
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 0.037634414632468464,
+          "ci95": [
+            -0.06132000313641572,
+            0.13379255972476056
+          ],
+          "excludes_0": false,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "reality:MxO": {
+        "interaction": {
+          "estimate": -1.6130317015951723,
+          "ci95": [
+            -2.238076911375999,
+            -0.972784342209898
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.10284468263388023,
+        "simple_at_g0": {
+          "estimate": 16.490668500064352,
+          "ci95": [
+            15.595916745660558,
+            17.388353957957158
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 14.87763679846918,
+          "ci95": [
+            14.030675685976643,
+            15.738287660569316
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "reality:MxD": {
+        "interaction": {
+          "estimate": -1.1138930157919373,
+          "ci95": [
+            -1.6888589229355313,
+            -0.5883068670358175
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.07102028657212871,
+        "simple_at_g0": {
+          "estimate": 16.241099157162736,
+          "ci95": [
+            15.401153246240877,
+            17.123032026992814
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 15.127206141370797,
+          "ci95": [
+            14.266979862114397,
+            16.021877854551033
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "reality:MxT": {
+        "interaction": {
+          "estimate": -0.7028150463789653,
+          "ci95": [
+            -0.9148862151688971,
+            -0.506948768587476
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.04481052066346867,
+        "simple_at_g0": {
+          "estimate": 16.03556017245625,
+          "ci95": [
+            15.210623907195027,
+            16.878339534996893
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 15.332745126077283,
+          "ci95": [
+            14.520799949571181,
+            16.175270512868156
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "reality:OxD": {
+        "interaction": {
+          "estimate": -0.6105425606483604,
+          "ci95": [
+            -0.8384470020674059,
+            -0.4008636042308839
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.03892735389035526,
+        "simple_at_g0": {
+          "estimate": 2.009030350140952,
+          "ci95": [
+            1.6675085696870005,
+            2.3454729650501855
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 1.3984877894925911,
+          "ci95": [
+            1.0571443058581078,
+            1.7160029124662448
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "reality:OxT": {
+        "interaction": {
+          "estimate": -0.31100148711534675,
+          "ci95": [
+            -0.4329463590818557,
+            -0.19451258688626658
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.019829027048514865,
+        "simple_at_g0": {
+          "estimate": 1.8592598133744451,
+          "ci95": [
+            1.51933714836647,
+            2.1717761327143563
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 1.5482583262590983,
+          "ci95": [
+            1.2276117188911257,
+            1.870438933359855
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "reality:DxT": {
+        "interaction": {
+          "estimate": -0.4199552031412706,
+          "ci95": [
+            -0.5334773423398469,
+            -0.3102757621115028
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.02677576612090061,
+        "simple_at_g0": {
+          "estimate": 1.4029625410483864,
+          "ci95": [
+            1.1195121465431106,
+            1.696265735309467
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 0.9830073379071157,
+          "ci95": [
+            0.711048145710294,
+            1.28588282274301
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "other_agent:MxO": {
+        "interaction": {
+          "estimate": -2.643396490713484,
+          "ci95": [
+            -3.2114951088395127,
+            -2.057153292279361
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.1379479441353746,
+        "simple_at_g0": {
+          "estimate": 0.8554166724481218,
+          "ci95": [
+            0.3895807392770064,
+            1.3357508308686088
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": -1.7879798182653621,
+          "ci95": [
+            -2.0943363763485534,
+            -1.4986417132230234
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": true
+      },
+      "other_agent:MxD": {
+        "interaction": {
+          "estimate": 0.009583682790736129,
+          "ci95": [
+            -0.25710428444483946,
+            0.2801272807069405
+          ],
+          "excludes_0": false,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.0005001328188457955,
+        "simple_at_g0": {
+          "estimate": -0.47107341430398825,
+          "ci95": [
+            -0.7750717412989168,
+            -0.13272207840235747
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": -0.4614897315132521,
+          "ci95": [
+            -0.7329655253986733,
+            -0.17432759305282536
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "other_agent:MxT": {
+        "interaction": {
+          "estimate": -0.4309602753819186,
+          "ci95": [
+            -0.5557397298185305,
+            -0.3103996237092084
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.022490036663741,
+        "simple_at_g0": {
+          "estimate": -0.2508014352176609,
+          "ci95": [
+            -0.5163073279643037,
+            0.0454911259700881
+          ],
+          "excludes_0": false,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": -0.6817617105995795,
+          "ci95": [
+            -0.9463705800487249,
+            -0.40354793895544494
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "other_agent:OxD": {
+        "interaction": {
+          "estimate": -1.468007137386779,
+          "ci95": [
+            -2.031923621644249,
+            -0.9103228530889962
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.07660922880468192,
+        "simple_at_g0": {
+          "estimate": 19.896278927573686,
+          "ci95": [
+            18.906660987554254,
+            20.879582497769775
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 18.428271790186905,
+          "ci95": [
+            17.510248849335085,
+            19.306113922321654
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "other_agent:OxT": {
+        "interaction": {
+          "estimate": -0.30202961303884795,
+          "ci95": [
+            -0.4420590428004753,
+            -0.16319081896906198
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.015761677952241697,
+        "simple_at_g0": {
+          "estimate": 19.31329016539972,
+          "ci95": [
+            18.378753650266848,
+            20.18683371803038
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 19.01126055236087,
+          "ci95": [
+            18.075405884783663,
+            19.89285610296592
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "other_agent:DxT": {
+        "interaction": {
+          "estimate": -0.46716408873600024,
+          "ci95": [
+            -0.5769901763131429,
+            -0.35396826103867746
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.024379364140569258,
+        "simple_at_g0": {
+          "estimate": 1.125945687898121,
+          "ci95": [
+            0.8453226033265742,
+            1.4316334278732252
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 0.6587815991621209,
+          "ci95": [
+            0.3947443992903487,
+            0.9487870950486035
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "object_distractor:MxO": {
+        "interaction": {
+          "estimate": -1.1241468110232473,
+          "ci95": [
+            -1.462535760531711,
+            -0.7809456799731246
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.06673562884805175,
+        "simple_at_g0": {
+          "estimate": -0.36202584753665973,
+          "ci95": [
+            -0.6850187993159096,
+            -0.028853121762151563
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": -1.486172658559907,
+          "ci95": [
+            -1.8467717064316862,
+            -1.1058996652315765
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "object_distractor:MxD": {
+        "interaction": {
+          "estimate": -3.174204685326361,
+          "ci95": [
+            -3.7059257963905217,
+            -2.6776965897526237
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.18843850615460778,
+        "simple_at_g0": {
+          "estimate": 0.6630030896148972,
+          "ci95": [
+            0.21319465311757213,
+            1.1474547318883488
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": -2.511201595711464,
+          "ci95": [
+            -2.824571981678942,
+            -2.197960427693687
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": true
+      },
+      "object_distractor:MxT": {
+        "interaction": {
+          "estimate": -0.5420142777450269,
+          "ci95": [
+            -0.6642436992878699,
+            -0.41820387673629933
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.03217699264477023,
+        "simple_at_g0": {
+          "estimate": -0.65309211417577,
+          "ci95": [
+            -0.9465227301771935,
+            -0.35178496351071026
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": -1.1951063919207967,
+          "ci95": [
+            -1.514947374062538,
+            -0.869338325984222
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "object_distractor:OxD": {
+        "interaction": {
+          "estimate": -1.592416641403723,
+          "ci95": [
+            -2.2798382070959784,
+            -0.9154591025698465
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.0945347395109786,
+        "simple_at_g0": {
+          "estimate": 2.1344668984442126,
+          "ci95": [
+            1.5300585762676142,
+            2.7479103799615663
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 0.5420502570404894,
+          "ci95": [
+            0.24925032516505172,
+            0.8501585747804052
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "object_distractor:OxT": {
+        "interaction": {
+          "estimate": -0.3090317602263996,
+          "ci95": [
+            -0.419367180368315,
+            -0.20222208104680028
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.018345850070914476,
+        "simple_at_g0": {
+          "estimate": 1.4927744578555506,
+          "ci95": [
+            1.1696235908417194,
+            1.8554162176365665
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 1.183742697629151,
+          "ci95": [
+            0.8486476365842961,
+            1.5398336096529097
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "object_distractor:DxT": {
+        "interaction": {
+          "estimate": -0.8857003609718191,
+          "ci95": [
+            -1.021427430868284,
+            -0.7515386100452306
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.05258011674346904,
+        "simple_at_g0": {
+          "estimate": 17.28762755694222,
+          "ci95": [
+            16.36243317741652,
+            18.232994060104815
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 16.401927195970405,
+          "ci95": [
+            15.486691561711238,
+            17.366873204586536
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      }
+    },
+    "sign_reversals": [
+      "other_agent:MxO",
+      "object_distractor:MxD"
+    ],
+    "max_interaction_ratio": 0.4574999297406198
+  },
+  "phi35_mini_instruct": {
+    "effects": {
+      "queried_belief:MxO": {
+        "interaction": {
+          "estimate": -0.023137388619678845,
+          "ci95": [
+            -0.1056738978048518,
+            0.05558292144801434
+          ],
+          "excludes_0": false,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.04630403399240133,
+        "simple_at_g0": {
+          "estimate": 0.2726135739806004,
+          "ci95": [
+            0.16071890553064455,
+            0.38442445456890956
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 0.2494761853609215,
+          "ci95": [
+            0.15093770163810355,
+            0.3471584650032875
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "queried_belief:MxD": {
+        "interaction": {
+          "estimate": -0.2717542409830198,
+          "ci95": [
+            -0.36746041901770177,
+            -0.1765681615706683
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.543852109626347,
+        "simple_at_g0": {
+          "estimate": 0.3969220001622709,
+          "ci95": [
+            0.30282069700770464,
+            0.4930580667708094
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 0.12516775917925105,
+          "ci95": [
+            0.0029898609163309924,
+            0.2468729106154291
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "queried_belief:MxT": {
+        "interaction": {
+          "estimate": 0.05381457703948899,
+          "ci95": [
+            0.007357683078516667,
+            0.0992271995543296
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.10769720150716758,
+        "simple_at_g0": {
+          "estimate": 0.23413759115101646,
+          "ci95": [
+            0.13545517785766564,
+            0.33350556545558196
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 0.2879521681905055,
+          "ci95": [
+            0.18572568443635087,
+            0.38747924378668824
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "queried_belief:OxD": {
+        "interaction": {
+          "estimate": -0.6995971240148229,
+          "ci95": [
+            -0.7713740336569309,
+            -0.6307124271396771
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 1.400078874234607,
+        "simple_at_g0": {
+          "estimate": 0.7016371918165644,
+          "ci95": [
+            0.618389963986881,
+            0.7811533700329139
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 0.0020400678017412853,
+          "ci95": [
+            -0.07467737697541764,
+            0.07941943347968743
+          ],
+          "excludes_0": false,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "queried_belief:OxT": {
+        "interaction": {
+          "estimate": -0.22001024655034768,
+          "ci95": [
+            -0.2595654117300099,
+            -0.18011202630208054
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.4402986915420233,
+        "simple_at_g0": {
+          "estimate": 0.4618437530843266,
+          "ci95": [
+            0.38315023167937906,
+            0.5426912887702525
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 0.24183350653397895,
+          "ci95": [
+            0.17842609184896427,
+            0.30499411536171706
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "queried_belief:DxT": {
+        "interaction": {
+          "estimate": -0.041156452229132036,
+          "ci95": [
+            -0.08281374123777632,
+            0.0014044630738819564
+          ],
+          "excludes_0": false,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.08236494594742313,
+        "simple_at_g0": {
+          "estimate": 0.5202623059827646,
+          "ci95": [
+            0.4510954828151083,
+            0.5908870727094455
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 0.4791058537536325,
+          "ci95": [
+            0.40802383394229647,
+            0.5530876788301345
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "reality:MxO": {
+        "interaction": {
+          "estimate": 0.8307556939512675,
+          "ci95": [
+            0.316568610915367,
+            1.4137243952707865
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.061747094749012334,
+        "simple_at_g0": {
+          "estimate": 13.038788657992693,
+          "ci95": [
+            12.2635706763711,
+            13.836361865242797
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 13.869544351943961,
+          "ci95": [
+            13.092691998255953,
+            14.672384954863924
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "reality:MxD": {
+        "interaction": {
+          "estimate": 1.1745874664910867,
+          "ci95": [
+            0.628850191108011,
+            1.7297420914245683
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.08730287870730137,
+        "simple_at_g0": {
+          "estimate": 12.866872771722784,
+          "ci95": [
+            12.124411911080111,
+            13.599132555201587
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 14.041460238213869,
+          "ci95": [
+            13.20076794021062,
+            14.892342023710723
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "reality:MxT": {
+        "interaction": {
+          "estimate": 0.5824176295615289,
+          "ci95": [
+            0.45911310262501875,
+            0.7081226877691578
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.043289016034286094,
+        "simple_at_g0": {
+          "estimate": 13.162957690187563,
+          "ci95": [
+            12.453913754696345,
+            13.900629402857714
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 13.745375319749092,
+          "ci95": [
+            13.001526489734859,
+            14.540503041367913
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "reality:OxD": {
+        "interaction": {
+          "estimate": -0.6569019590372162,
+          "ci95": [
+            -0.8395244968527198,
+            -0.4828773409102668
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.04882516942202527,
+        "simple_at_g0": {
+          "estimate": 2.0348557002027134,
+          "ci95": [
+            1.6962495091799263,
+            2.3590803753380305
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 1.3779537411654976,
+          "ci95": [
+            1.0408279061214827,
+            1.6719237512493046
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "reality:OxT": {
+        "interaction": {
+          "estimate": -0.2568039158942688,
+          "ci95": [
+            -0.3504462210199085,
+            -0.16071003755112148
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.019087315130181925,
+        "simple_at_g0": {
+          "estimate": 1.8348066786312398,
+          "ci95": [
+            1.5113621588496557,
+            2.1439889255273537
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 1.578002762736971,
+          "ci95": [
+            1.2509082360820798,
+            1.877015904789814
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "reality:DxT": {
+        "interaction": {
+          "estimate": -0.057653412958939824,
+          "ci95": [
+            -0.1394642282719923,
+            0.022139507389143616
+          ],
+          "excludes_0": false,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.004285171655758065,
+        "simple_at_g0": {
+          "estimate": 2.040644091204084,
+          "ci95": [
+            1.752840497036974,
+            2.294701983360304
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 1.982990678245144,
+          "ci95": [
+            1.6691270950402723,
+            2.2615096680482765
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "other_agent:MxO": {
+        "interaction": {
+          "estimate": -2.6680544883745245,
+          "ci95": [
+            -3.3355372280954723,
+            -1.9899581835312565
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.17626751249211092,
+        "simple_at_g0": {
+          "estimate": -0.057089972925888036,
+          "ci95": [
+            -0.7307489720756574,
+            0.5544227981110778
+          ],
+          "excludes_0": false,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": -2.7251444613004128,
+          "ci95": [
+            -3.162848002225473,
+            -2.322247693066222
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "other_agent:MxD": {
+        "interaction": {
+          "estimate": 0.11720715296165878,
+          "ci95": [
+            -0.1646429111289385,
+            0.3977752044010777
+          ],
+          "excludes_0": false,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.007743400065049141,
+        "simple_at_g0": {
+          "estimate": -1.4497207935939798,
+          "ci95": [
+            -1.897757820055809,
+            -1.0451453213365294
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": -1.332513640632321,
+          "ci95": [
+            -1.8342038611420948,
+            -0.8785390657037766
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "other_agent:MxT": {
+        "interaction": {
+          "estimate": 0.6212413028080512,
+          "ci95": [
+            0.5257611865249369,
+            0.727760795780604
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.041042887085131326,
+        "simple_at_g0": {
+          "estimate": -1.7017378685171758,
+          "ci95": [
+            -2.1680193207019074,
+            -1.2890974413481786
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": -1.080496565709125,
+          "ci95": [
+            -1.5181965244557847,
+            -0.68094447511136
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "other_agent:OxD": {
+        "interaction": {
+          "estimate": -0.2618260613246384,
+          "ci95": [
+            -0.693915630459365,
+            0.21209357504569
+          ],
+          "excludes_0": false,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.0172977833610205,
+        "simple_at_g0": {
+          "estimate": 15.26730685986517,
+          "ci95": [
+            14.59245420489799,
+            15.896773525539492
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 15.005480798540532,
+          "ci95": [
+            14.261887655562141,
+            15.70502437316026
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "other_agent:OxT": {
+        "interaction": {
+          "estimate": -0.4007479314301831,
+          "ci95": [
+            -0.5184084948473516,
+            -0.2807747225884653
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.02647578650186907,
+        "simple_at_g0": {
+          "estimate": 15.336767794917943,
+          "ci95": [
+            14.659384430786258,
+            15.955596151108884
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 14.93601986348776,
+          "ci95": [
+            14.243279733658417,
+            15.554958021604083
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "other_agent:DxT": {
+        "interaction": {
+          "estimate": 0.04340377417968491,
+          "ci95": [
+            -0.03660274003453152,
+            0.12099422418160262
+          ],
+          "excludes_0": false,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.0028675108925842966,
+        "simple_at_g0": {
+          "estimate": 1.4982103925727595,
+          "ci95": [
+            1.2741914714218112,
+            1.710290909803831
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 1.5416141667524446,
+          "ci95": [
+            1.3172519503111162,
+            1.759736877554398
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "object_distractor:MxO": {
+        "interaction": {
+          "estimate": 0.08105385323490438,
+          "ci95": [
+            -0.16743935264829074,
+            0.3308418771185084
+          ],
+          "excludes_0": false,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.005633009662068544,
+        "simple_at_g0": {
+          "estimate": -1.4273804285362874,
+          "ci95": [
+            -1.8454925642827287,
+            -1.0068745892842714
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": -1.3463265753013829,
+          "ci95": [
+            -1.706985818703886,
+            -1.0073587162543594
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "object_distractor:MxD": {
+        "interaction": {
+          "estimate": -2.6562907680298484,
+          "ci95": [
+            -3.2815022865622137,
+            -2.02053137426217
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.18460456800506678,
+        "simple_at_g0": {
+          "estimate": -0.05870811790391084,
+          "ci95": [
+            -0.5666403990214494,
+            0.3992469511328754
+          ],
+          "excludes_0": false,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": -2.7149988859337593,
+          "ci95": [
+            -3.1894408664857257,
+            -2.226354196089558
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "object_distractor:MxT": {
+        "interaction": {
+          "estimate": 0.35333636847462485,
+          "ci95": [
+            0.25846608061591453,
+            0.4495230906919033
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.024555861296433293,
+        "simple_at_g0": {
+          "estimate": -1.5635216861561476,
+          "ci95": [
+            -1.9359666332873426,
+            -1.2051896958257222
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": -1.2101853176815225,
+          "ci95": [
+            -1.574968099475438,
+            -0.8550050848608409
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "object_distractor:OxD": {
+        "interaction": {
+          "estimate": -0.37278655636197144,
+          "ci95": [
+            -0.7816308624286592,
+            0.029001224239605664
+          ],
+          "excludes_0": false,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.025907593409414325,
+        "simple_at_g0": {
+          "estimate": 1.513091461341993,
+          "ci95": [
+            1.0705477071865546,
+            1.9585323405486676
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 1.1403049049800216,
+          "ci95": [
+            0.8979190024858696,
+            1.3766296175501698
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "object_distractor:OxT": {
+        "interaction": {
+          "estimate": -0.09182115706471118,
+          "ci95": [
+            -0.1672084069048048,
+            -0.016601825216581673
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.006381306307904136,
+        "simple_at_g0": {
+          "estimate": 1.3726087616933629,
+          "ci95": [
+            1.075138046943811,
+            1.6749358131516965
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 1.2807876046286515,
+          "ci95": [
+            0.9799740355281663,
+            1.5758051373936939
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      },
+      "object_distractor:DxT": {
+        "interaction": {
+          "estimate": 0.06775575726285082,
+          "ci95": [
+            -0.03848937814037672,
+            0.17084495447551662
+          ],
+          "excludes_0": false,
+          "worlds": 120
+        },
+        "ratio_to_largest_main": 0.004708830241744149,
+        "simple_at_g0": {
+          "estimate": 14.355206837608868,
+          "ci95": [
+            13.64549924190515,
+            15.063029989337462
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "simple_at_g1": {
+          "estimate": 14.422962594871716,
+          "ci95": [
+            13.697884557413277,
+            15.169838376108821
+          ],
+          "excludes_0": true,
+          "worlds": 120
+        },
+        "sign_reversal": false
+      }
+    },
+    "sign_reversals": [],
+    "max_interaction_ratio": 1.400078874234607
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "evidence_class": "real_data_exploratory_pilot",
+  "claim_eligible": false,
+  "qwen25_7b_instruct": {
+    "success": {
+      "estimate": 0.11666666666666667,
+      "ci95": [
+        0.058333333333333334,
+        0.175
+      ],
+      "excludes_0": true,
+      "worlds": 60
+    },
+    "arbitration_failure": {
+      "estimate": 0.5833333333333334,
+      "ci95": [
+        0.49166666666666664,
+        0.675
+      ],
+      "excludes_0": true,
+      "worlds": 60
+    },
+    "extraction_failure": {
+      "estimate": 0.3,
+      "ci95": [
+        0.23333333333333334,
+        0.36666666666666664
+      ],
+      "excludes_0": true,
+      "worlds": 60
+    },
+    "extraction_accuracy_by_source": {
+      "queried_belief": 0.9916666666666667,
+      "reality": 0.775,
+      "other_agent": 0.95,
+      "object_distractor": 0.9833333333333333
+    },
+    "arbitration_failure_winner": {
+      "queried_belief": 0,
+      "reality": 53,
+      "other_agent": 14,
+      "object_distractor": 3
+    },
+    "units": 120
+  },
+  "llama32_3b_instruct": {
+    "success": {
+      "estimate": 0.475,
+      "ci95": [
+        0.38333333333333336,
+        0.575
+      ],
+      "excludes_0": true,
+      "worlds": 60
+    },
+    "arbitration_failure": {
+      "estimate": 0.18333333333333332,
+      "ci95": [
+        0.10833333333333334,
+        0.26666666666666666
+      ],
+      "excludes_0": true,
+      "worlds": 60
+    },
+    "extraction_failure": {
+      "estimate": 0.3416666666666667,
+      "ci95": [
+        0.25833333333333336,
+        0.43333333333333335
+      ],
+      "excludes_0": true,
+      "worlds": 60
+    },
+    "extraction_accuracy_by_source": {
+      "queried_belief": 1.0,
+      "reality": 0.8666666666666667,
+      "other_agent": 0.9,
+      "object_distractor": 0.875
+    },
+    "arbitration_failure_winner": {
+      "queried_belief": 0,
+      "reality": 17,
+      "other_agent": 2,
+      "object_distractor": 3
+    },
+    "units": 120
+  },
+  "mistral7b_instruct_v03": {
+    "success": {
+      "estimate": 0.35833333333333334,
+      "ci95": [
+        0.275,
+        0.45
+      ],
+      "excludes_0": true,
+      "worlds": 60
+    },
+    "arbitration_failure": {
+      "estimate": 0.175,
+      "ci95": [
+        0.10833333333333334,
+        0.24166666666666667
+      ],
+      "excludes_0": true,
+      "worlds": 60
+    },
+    "extraction_failure": {
+      "estimate": 0.4666666666666667,
+      "ci95": [
+        0.38333333333333336,
+        0.55
+      ],
+      "excludes_0": true,
+      "worlds": 60
+    },
+    "extraction_accuracy_by_source": {
+      "queried_belief": 0.975,
+      "reality": 0.8416666666666667,
+      "other_agent": 0.7916666666666666,
+      "object_distractor": 0.8083333333333333
+    },
+    "arbitration_failure_winner": {
+      "queried_belief": 0,
+      "reality": 10,
+      "other_agent": 10,
+      "object_distractor": 1
+    },
+    "units": 120
+  },
+  "phi35_mini_instruct": {
+    "success": {
+      "estimate": 0.6916666666666667,
+      "ci95": [
+        0.6166666666666667,
+        0.7666666666666667
+      ],
+      "excludes_0": true,
+      "worlds": 60
+    },
+    "arbitration_failure": {
+      "estimate": 0.03333333333333333,
+      "ci95": [
+        0.0,
+        0.075
+      ],
+      "excludes_0": false,
+      "worlds": 60
+    },
+    "extraction_failure": {
+      "estimate": 0.275,
+      "ci95": [
+        0.2,
+        0.3416666666666667
+      ],
+      "excludes_0": true,
+      "worlds": 60
+    },
+    "extraction_accuracy_by_source": {
+      "queried_belief": 0.9916666666666667,
+      "reality": 0.8333333333333334,
+      "other_agent": 0.9583333333333334,
+      "object_distractor": 0.9083333333333333
+    },
+    "arbitration_failure_winner": {
+      "queried_belief": 0,
+      "reality": 1,
+      "other_agent": 2,
+      "object_distractor": 1
+    },
+    "units": 120
+  }
+}

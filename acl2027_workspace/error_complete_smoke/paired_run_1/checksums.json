@@ -1,0 +1,11 @@
+{
+  "baseline_replay.csv": "fa3284c9ffe98cc3e81125c498f5b395d6a435805e0ecc9666ace0fab7819b39",
+  "discovery_layer_summary.csv": "08b1bc08f981342ad4691d07d23e642f4f1bd8bea1304556f1ea2873c2950885",
+  "discovery_layer_sweep.csv": "0c9b042a5e470ee2824cca2ec4546c1f4e84477a78d924da81ce88022616cca2",
+  "final_info.json": "35d10a15e68f0b13597ffa6219ccd83ef83378ad3134c1dce64da87f925543b8",
+  "heldout_bidirectional_patch.csv": "38534352b4e33a097c2bbb82534db387286e4be7a4ce54c350628f426b12d005",
+  "mismatched_world_control.csv": "25d241081404bb93ab65f203d5ecdee9fef7dd39b38c6ed21cb91544272cff03",
+  "notes.txt": "9ac44e65a56b7fb5a294a8fa5893f53cbef47d01b8a29fbe87ede8106a69a513",
+  "query_post_gate_states.npz": "f9ac99d209b0775cf69dd304d11ca3569ce32dd07a81963f41ca5547542e530c",
+  "rewrite_pairs.csv": "9f787d5d6dc8a9070a80924b7805e8f78af3aa82cefdbd0faced1d6eef0c88ef"
+}

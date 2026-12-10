@@ -1,0 +1,67 @@
+{
+  "identity": {
+    "lattice_sha256": "3b04d3210e682afd50f58db5d02809d0c52c5f3b8087dd81ebc43c9d7bda66c8",
+    "model": "llama32_3b_instruct",
+    "revision": "e443548a5da3c59ed14484f4bf4a3c61cccd7cab",
+    "evidence_class": "real_data_exploratory_pilot",
+    "targets_sha256": "f79ffaf9fc020de1966a17aa167c1687c28e16f4a4aa96abad8d3c9f44d8a85c",
+    "target_count": 1740,
+    "chunk_size": 200
+  },
+  "chunks": [
+    {
+      "file": "chunk_00000.jsonl",
+      "rows": 200,
+      "first_row": 0,
+      "sha256": "4a81e9596d0c053534a6ded27385262496f8946c67aaa1c0eca1691b98e7690f"
+    },
+    {
+      "file": "chunk_00001.jsonl",
+      "rows": 200,
+      "first_row": 200,
+      "sha256": "e1d3674040bd44b6761a815677c63394f2a79cba758277b8a6e1b30c727822a8"
+    },
+    {
+      "file": "chunk_00002.jsonl",
+      "rows": 200,
+      "first_row": 400,
+      "sha256": "c5821e70211cee96df5d9fb10f252d999a6fd8ae45cfa3c48dfcae0bb001fab0"
+    },
+    {
+      "file": "chunk_00003.jsonl",
+      "rows": 200,
+      "first_row": 600,
+      "sha256": "d8165b3872fc892285d320c0b1259bbecd9f374ef785f2da7c491becd9e3fab0"
+    },
+    {
+      "file": "chunk_00004.jsonl",
+      "rows": 200,
+      "first_row": 800,
+      "sha256": "9b72104f4b12e01c2a8e09371fbb33c1cbdf4cb87103a991adde27b61dc3f195"
+    },
+    {
+      "file": "chunk_00005.jsonl",
+      "rows": 200,
+      "first_row": 1000,
+      "sha256": "ab358e53d22aa15df54052f9fd3709323030b074e9a64a7c7d6675c121f4ba21"
+    },
+    {
+      "file": "chunk_00006.jsonl",
+      "rows": 200,
+      "first_row": 1200,
+      "sha256": "2b5d7adba4dedcd8036185846d7d12b4247d442ccf74b3265e9ee7440a0d569c"
+    },
+    {
+      "file": "chunk_00007.jsonl",
+      "rows": 200,
+      "first_row": 1400,
+      "sha256": "d30d7e365adec31cf8c4711305982feb7f58035e1269626dbc08adfd85ba3202"
+    },
+    {
+      "file": "chunk_00008.jsonl",
+      "rows": 140,
+      "first_row": 1600,
+      "sha256": "6dcc351572bc2fc6f18c5ad652598c11b43610c212176bae4b5c990ba5bf1450"
+    }
+  ]
+}

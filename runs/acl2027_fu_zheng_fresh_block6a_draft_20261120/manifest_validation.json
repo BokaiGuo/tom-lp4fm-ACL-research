@@ -1,0 +1,20 @@
+{
+  "authorization_boundary": "Validation of a local claim-ineligible, scoring-unauthorized design artifact; no empirical result.",
+  "build_id": "acl2027_fu_zheng_fresh_block6a_20261120",
+  "bundle_dir": "/home/gbk/code/ToM/runs/acl2027_fu_zheng_fresh_block6a_draft_20261120",
+  "counts": {
+    "candidate_boundary_failures": 0,
+    "context_rows": 1296,
+    "context_target_worlds": 36,
+    "main_rows": 3240,
+    "sentinel_rows": 72,
+    "sentinel_worlds": 24,
+    "source_worlds": 360,
+    "token_budget_failures": 0,
+    "total_rows": 4608
+  },
+  "decision": "PASS",
+  "errors": [],
+  "recomputed_tokenization": true,
+  "schema_version": "1.0.0"
+}

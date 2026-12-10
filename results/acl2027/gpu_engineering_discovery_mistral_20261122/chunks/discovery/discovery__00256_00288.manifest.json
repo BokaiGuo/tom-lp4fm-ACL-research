@@ -1,0 +1,69 @@
+{
+  "artifacts": {
+    "activations": {
+      "path": "chunks/discovery/discovery__00256_00288.activations.npz",
+      "sha256": "4ccc4744ab1d1042d6a2b75ba15972170fa2a779aab4ede91a34ba7441370865"
+    },
+    "behavioral": {
+      "path": "chunks/discovery/discovery__00256_00288.behavior.jsonl",
+      "sha256": "dc11bb96242fe583bfad748e63e8d7c7e17c73839dec2a37e0cba34dc3a04fc7"
+    }
+  },
+  "cell_ids": [
+    "ACL27-D-033__FF01",
+    "ACL27-D-033__FF02",
+    "ACL27-D-033__FF03",
+    "ACL27-D-033__FF04",
+    "ACL27-D-033__FF05",
+    "ACL27-D-033__FF06",
+    "ACL27-D-033__FF07",
+    "ACL27-D-033__FF08",
+    "ACL27-D-034__FF01",
+    "ACL27-D-034__FF02",
+    "ACL27-D-034__FF03",
+    "ACL27-D-034__FF04",
+    "ACL27-D-034__FF05",
+    "ACL27-D-034__FF06",
+    "ACL27-D-034__FF07",
+    "ACL27-D-034__FF08",
+    "ACL27-D-035__FF01",
+    "ACL27-D-035__FF02",
+    "ACL27-D-035__FF03",
+    "ACL27-D-035__FF04",
+    "ACL27-D-035__FF05",
+    "ACL27-D-035__FF06",
+    "ACL27-D-035__FF07",
+    "ACL27-D-035__FF08",
+    "ACL27-D-036__FF01",
+    "ACL27-D-036__FF02",
+    "ACL27-D-036__FF03",
+    "ACL27-D-036__FF04",
+    "ACL27-D-036__FF05",
+    "ACL27-D-036__FF06",
+    "ACL27-D-036__FF07",
+    "ACL27-D-036__FF08"
+  ],
+  "chunk_id": "discovery__00256_00288",
+  "claim_eligible": false,
+  "end": 288,
+  "evidence_class": "real_data_exploratory_smoke",
+  "fixture": false,
+  "microbatch_size_requested": 1,
+  "microbatch_size_used": 1,
+  "numerical_policy_id": "exploratory_variable_microbatch_bf16_diagnostic_v1",
+  "oom_attempts": [
+    {
+      "microbatch_size": 1,
+      "status": "success"
+    }
+  ],
+  "parameter_update_count": 0,
+  "row_count": 32,
+  "run_signature_sha256": "9561870068d1ec7dd21ccb1862a8b8734840b98fe28d256ab42a4cdd14b1f551",
+  "schema_version": "acl2027_joint_scoring_chunk_manifest_v1",
+  "scientific_gate_pass": false,
+  "scientific_gate_status": "not_evaluated_chunk_artifact",
+  "scientific_gate_verdict": null,
+  "split": "discovery",
+  "start": 256
+}

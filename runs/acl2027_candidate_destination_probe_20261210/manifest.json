@@ -1,0 +1,14 @@
+{
+  "rows": 720,
+  "worlds": 120,
+  "std_matches_lattice": 120,
+  "conditions": [
+    "std",
+    "dest_other",
+    "dest_obj"
+  ],
+  "evidence_class": "real_data_exploratory_pilot",
+  "claim_eligible": false,
+  "prereg": "docs/research/acl2027_candidate_destination_prereg_20261210.md",
+  "probe_sha256": "fb92c3b346711664e723597421c3195fcfcc2e5435c6fb4041df8586765fa8d8"
+}

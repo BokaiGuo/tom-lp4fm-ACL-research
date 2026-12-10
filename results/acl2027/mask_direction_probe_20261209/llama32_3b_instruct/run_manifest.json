@@ -1,0 +1,15 @@
+{
+  "model": "llama32_3b_instruct",
+  "rows_scored": 960,
+  "evidence_class": "real_data_exploratory_pilot",
+  "claim_eligible": false,
+  "other_gpu_users_at_load": [
+    {
+      "pid": null,
+      "used_mib": null,
+      "cmd": "nvidia-smi unavailable: Command '['nvidia-smi', '--query-compute-apps=pid,used_memory', '--format=csv,noheader,nounits']' returned non-zero exit status 18."
+    }
+  ],
+  "gpu_memory_fraction": 0.97,
+  "scoring_contract": "joint_prompt_space_candidate_suffix_v2; raw prompt; microbatch 1"
+}

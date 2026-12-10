@@ -1,0 +1,18 @@
+{
+  "decision": "linguistic_validity_annotation_pack_ready",
+  "n_pairs": 120,
+  "n_crossed_items": 20,
+  "n_contrasts_per_item": 6,
+  "manifest_sha256": "4f26e34732c6d17c31ff7455952b58cfb66aa863114ecde3ef4c6d8110c6e137",
+  "blinding_seed": 5301,
+  "primary_gate": {
+    "minimum_completed_annotators": 2,
+    "minimum_nonexcluded_pair_rate": 0.9,
+    "minimum_event_state_preservation_rate": 0.9,
+    "minimum_answer_target_preservation_rate": 0.95,
+    "minimum_source_identity_preservation_rate": 0.9,
+    "minimum_mean_grammaticality": 4.0
+  },
+  "allowed_now": "Use the pack for stimulus-validity auditing; it is not a human psycholinguistic experiment.",
+  "forbidden_now": "Do not inspect hidden_pair_key.csv while annotating or infer human processing from these judgments."
+}

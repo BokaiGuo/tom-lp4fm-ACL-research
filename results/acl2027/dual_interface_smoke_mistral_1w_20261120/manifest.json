@@ -1,0 +1,75 @@
+{
+  "artifact": {
+    "path": "interface_diagnostic.jsonl",
+    "rows": 8,
+    "sha256": "1a727d630673b646860e7c90ac8a80e7741d8da04eee0e27ed31923577ec3cbd"
+  },
+  "claim_eligible": false,
+  "evidence_class": "real_data_exploratory_interface_smoke",
+  "fixture": false,
+  "gate_evaluation_performed": false,
+  "generation": {
+    "do_sample": false,
+    "max_new_tokens": 16,
+    "num_beams": 1
+  },
+  "input_hashes": {
+    "corpus": "688a5e9e92fee7c35654727d1ca26e0a981b8a799b401e1f47a0c62ed9439160",
+    "corpus_decision": "39c33117fd158a04a52b99504b52823928f383db8d73176c833093e6449951cf",
+    "corpus_validation": "7e4c02f4eb689ff685c6610f6d5e30dc5ca8db0455aa35628c6414923775c59a",
+    "design_contract": "a4675d887e41aec9e824042107d79d41fc35d34f41b56c4b73c969ff231d935a",
+    "diagnostic_contract": "fbf73639a671af00298473ac8c7026af881289be1206213f138718a56e4a9a54",
+    "model_panel": "72ab3437c237254c30617bcc6037ec6aceffc15c13afd5e2436e8c1ea69513c5",
+    "primary_scorer_contract": "705a7ed13ddf8be3c5f052355cb706d452d4e0082e56b075ffa7cc390c9d5838",
+    "primary_scorer_runner": "fbaed17726bd8f5d2a31911a02d61bcc37c148bc1bd95c9661a31006c3947a53",
+    "split_manifest": "b197747dc0e3588efd888972872d564f25bf9e7a9a2a82ae4c830a2cb29c4be8"
+  },
+  "microbatch_size_used": 1,
+  "mode": "engineering_smoke",
+  "model": {
+    "analysis_id": "mistral7b_instruct_v03",
+    "model_id": "LLM-Research/Mistral-7B-Instruct-v0.3",
+    "precision": "bfloat16",
+    "revision": "weights:1636781052754611a9d5d96c5b8684dbcef260a2;config:f2dab2b66b262f0fdf9f5001fe4072ac3960ba69",
+    "runtime_precision_audit": {
+      "accelerate_dispatch_or_offload_active": true,
+      "all_requires_grad_false": true,
+      "floating_parameter_dtype_counts": {
+        "torch.bfloat16": 291
+      },
+      "is_quantized": false,
+      "meta_parameter_content_identity_source": "pre_and_post_complete_checkpoint_file_hashes",
+      "meta_parameter_count": 29,
+      "parameter_device_type_counts": {
+        "cuda": 262,
+        "meta": 29
+      }
+    }
+  },
+  "numerical_policy_id": "interface_isolation_canonical_microbatch1_v1",
+  "oom_attempts": [
+    {
+      "microbatch_size": 1,
+      "status": "success"
+    }
+  ],
+  "optimizer_steps": 0,
+  "parameter_update_count": 0,
+  "post_run_weight_fingerprint": {
+    "checkpoint_files": "7ad6ba0735fce909b203dce4f4f856463ffbf8840a887303f38d2951916a4a7b",
+    "runtime_parameters": "57859c3e9a485d86c6293ce3135f68eceb3444d7b8b4710e5bd0f5c33b16e311"
+  },
+  "pre_run_weight_fingerprint": {
+    "checkpoint_files": "7ad6ba0735fce909b203dce4f4f856463ffbf8840a887303f38d2951916a4a7b",
+    "runtime_parameters": "57859c3e9a485d86c6293ce3135f68eceb3444d7b8b4710e5bd0f5c33b16e311"
+  },
+  "row_count": 8,
+  "schema_version": "acl2027_discovery_interface_diagnostic_run_v1",
+  "scientific_gate_verdict": null,
+  "selected_split": "discovery",
+  "selected_world_ids": [
+    "ACL27-D-001"
+  ],
+  "status": "complete_exploratory_smoke",
+  "target_model_training_performed": false
+}

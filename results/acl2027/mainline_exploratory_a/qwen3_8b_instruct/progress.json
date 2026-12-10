@@ -1,0 +1,16 @@
+{
+  "identity": {
+    "bank_sha256": "b39960c0a2b3f44d01c43401f6ef1101a9bc87ebcaabe63b04e7f190ecdaab43",
+    "model": "qwen3_8b_instruct",
+    "revision": "modelscope-snapshot-20261209",
+    "evidence_class": "real_data_exploratory_pilot",
+    "splits": [
+      "discovery",
+      "validation"
+    ],
+    "targets_sha256": "cbe200276e1ffba9fb1a9961e56d24894fd91a6308ebb6dbefa5be9b558dbb47",
+    "target_count": 8562,
+    "chunk_size": 200
+  },
+  "chunks": []
+}

@@ -1,0 +1,37 @@
+{
+  "identity": {
+    "probe_sha256": "fce80be98c11c94082593bd3f8de68729f44eb45086a46a7480cf23385eef01b",
+    "model": "mistral7b_instruct_v03",
+    "revision": "weights:1636781052754611a9d5d96c5b8684dbcef260a2;config:f2dab2b66b262f0fdf9f5001fe4072ac3960ba69",
+    "evidence_class": "real_data_exploratory_pilot",
+    "targets_sha256": "c5b4c04eab351820679e8c60de20e3bcac716f2c08260874a516e9df4a9ab808",
+    "target_count": 720,
+    "chunk_size": 200
+  },
+  "chunks": [
+    {
+      "file": "chunk_00000.jsonl",
+      "rows": 200,
+      "first_row": 0,
+      "sha256": "ce45912118b4ca4e8a635ad0b0ce077547efac55766ad15b66f35d238dbf828e"
+    },
+    {
+      "file": "chunk_00001.jsonl",
+      "rows": 200,
+      "first_row": 200,
+      "sha256": "08ea0807a1a93f480356814ea4b5ffb5100d5f71aa628febe5feb572ebd32c13"
+    },
+    {
+      "file": "chunk_00002.jsonl",
+      "rows": 200,
+      "first_row": 400,
+      "sha256": "a40fa259a4f6c999c4f89cef52d087f2ae2e18b3d7888d97b82f068e0449eb01"
+    },
+    {
+      "file": "chunk_00003.jsonl",
+      "rows": 120,
+      "first_row": 600,
+      "sha256": "21844785aae052f94adf529c2c46d144336443881076a234d9d98e7b01426f7a"
+    }
+  ]
+}

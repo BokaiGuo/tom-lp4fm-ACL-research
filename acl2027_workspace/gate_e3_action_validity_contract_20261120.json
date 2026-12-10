@@ -1,0 +1,152 @@
+{
+  "schema_version": "1.0",
+  "contract_id": "acl2027_gate_e3_action_validity_20261120",
+  "status": "locally_frozen_design_draft_not_preregistered",
+  "external_timestamp": null,
+  "scope": {
+    "inference_only": true,
+    "fixed_checkpoint": true,
+    "target_model_parameter_updates": false,
+    "pretraining": false,
+    "continued_pretraining": false,
+    "fine_tuning": false,
+    "lora": false,
+    "weight_editing": false,
+    "auxiliary_statistical_fit_allowed": true,
+    "auxiliary_fit_splits": [
+      "discovery",
+      "validation"
+    ],
+    "locked_test_fit_forbidden": true
+  },
+  "authorization": {
+    "human_validation_gate_pass": false,
+    "scoring_authorized": false,
+    "reason": "Genuine independent human candidate validation, an independently verified action key, and external timestamping are incomplete."
+  },
+  "scientific_question": "Do full candidate-set audit variables add held-out prediction and fixed-budget screening utility for independently verified belief-conditioned action failures beyond pairwise and surface baselines?",
+  "independent_unit": "world",
+  "splits": [
+    "discovery",
+    "validation",
+    "locked_test"
+  ],
+  "split_disjointness_axes": [
+    "world_id",
+    "template_family",
+    "lexicon_family"
+  ],
+  "endpoint": {
+    "name": "action_failure",
+    "type": "binary",
+    "positive_value": 1,
+    "gold_requirement": "independently_verifiable_action_outcome_with_genuine_human_verification",
+    "state_inference_source_selection_and_action_must_remain_separate": true
+  },
+  "feature_sets": {
+    "baseline": [
+      "pairwise_margin",
+      "answer_length",
+      "candidate_frequency"
+    ],
+    "audit_increment": [
+      "H",
+      "V",
+      "W_reality",
+      "W_other_agent",
+      "W_object_or_location",
+      "W_other_licensed"
+    ],
+    "prohibited": [
+      "locked_test_labels",
+      "post_outcome_explanations",
+      "human_adjudication_notes",
+      "future_action_tokens"
+    ]
+  },
+  "modeling": {
+    "estimator": "standardized_l2_logistic_regression",
+    "regularization_grid_C": [
+      0.01,
+      0.1,
+      1.0,
+      10.0,
+      100.0
+    ],
+    "selection_metric": "validation_log_loss",
+    "selection_tie_break": "smallest_C",
+    "fit_unit": "named_model_dataset_endpoint_cell",
+    "pool_models": false,
+    "pool_datasets": false,
+    "locked_test_predictions_frozen_after_validation_selection": true
+  },
+  "thresholds": {
+    "action_mapping_coverage_min": 0.9,
+    "minimum_locked_test_worlds_per_cell": 120,
+    "incremental_log_loss_improvement_min": 0.005,
+    "incremental_log_loss_ci_low_must_exceed": 0.0,
+    "review_budget_fraction": 0.2,
+    "screening_recall_gain_min": 0.05,
+    "screening_recall_gain_ci_low_must_exceed": 0.0,
+    "confidence_level": 0.95,
+    "bootstrap_resamples": 20000,
+    "bootstrap_seed": 20261120
+  },
+  "required_result_metadata": [
+    "schema_version",
+    "evidence_class",
+    "human_validation_gate_pass",
+    "scoring_authorized",
+    "contract_sha256",
+    "renderer_version",
+    "rows"
+  ],
+  "required_row_fields": [
+    "dataset_id",
+    "model_id",
+    "model_revision",
+    "endpoint_id",
+    "split",
+    "world_id",
+    "template_family",
+    "lexicon_family",
+    "action_failure",
+    "action_mapping_status",
+    "human_gold_verified",
+    "pairwise_margin",
+    "answer_length",
+    "candidate_frequency",
+    "H",
+    "V",
+    "W",
+    "world_semantics_sha256",
+    "action_key_sha256",
+    "prompt_sha256",
+    "renderer_version"
+  ],
+  "allowed_winner_types": [
+    "queried_belief",
+    "reality",
+    "other_agent",
+    "object_or_location",
+    "other_licensed",
+    "TIE"
+  ],
+  "invariants": [
+    "Discovery, validation, and locked-test partitions are jointly disjoint in world, template family, and lexicon family.",
+    "Target-model weights and tokenizers remain immutable; only an auxiliary statistical predictor may be fitted.",
+    "No locked-test label participates in feature selection, scaling, regularization selection, threshold selection, or model fitting.",
+    "Every mapped endpoint has independently verified action gold and preserved world, action-key, prompt, renderer, model-revision, and split identifiers.",
+    "Audit variables H, W, and V are computed before the action endpoint and cannot include generated action tokens or adjudication notes.",
+    "Models, datasets, and endpoints are reported as named cells rather than pooled into a universal effect.",
+    "Mapping coverage, predictive improvement, and fixed-budget screening utility are reported separately."
+  ],
+  "pass_rule": "Every named cell must meet mapping coverage and locked-test size requirements, exceed both the minimum point improvement and zero lower confidence bound for log-loss improvement, and exceed both the minimum point gain and zero lower confidence bound for failure recall at the frozen review budget.",
+  "failure_interpretation": {
+    "mapping_failure": "Remain not evaluable; do not condition only on conveniently mapped actions.",
+    "no_incremental_prediction": "The candidate-set audit does not add action-validity evidence beyond pairwise and surface baselines.",
+    "prediction_without_screening_utility": "Report predictive association without a decision-utility claim.",
+    "cell_heterogeneity": "Report model-, dataset-, or endpoint-conditional validity; do not pool to manufacture a pass."
+  },
+  "claim_boundary": "This draft specifies an auxiliary held-out prediction and screening test. It contains no natural action data, empirical result, or authorization to score models."
+}

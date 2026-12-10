@@ -1,0 +1,129 @@
+{
+  "world_count": 360,
+  "rows_by_split": {
+    "discovery": 120,
+    "validation": 60,
+    "locked_test": 180
+  },
+  "field_label_map": {
+    "field": "rulton_noltit",
+    "queried_agent": "munsum_kilvok",
+    "target_object": "roltut_renked",
+    "initial_location": "karkok_neskut",
+    "current_reality": "vonser_tortol",
+    "other_source_location": "rimbor_tolkid",
+    "object_source_location": "bortor_firnat",
+    "queried_agent_observed_relocation": "vastem_kelmer",
+    "queried_agent_received_later_statement": "tolver_rombal",
+    "report_to_other_agent": "surnil_gimpad",
+    "nearby_storage": "gelmek_taltok"
+  },
+  "checks": {
+    "shape_valid": {
+      "pass": true,
+      "failure_count": 0,
+      "examples": []
+    },
+    "not_english": {
+      "pass": true,
+      "failure_count": 0,
+      "examples": []
+    },
+    "globally_unique": {
+      "pass": true,
+      "failure_count": 0,
+      "examples": [],
+      "word_count": 6502
+    },
+    "multi_token_and_qwen_llama_equal": {
+      "pass": true,
+      "failure_count": 0,
+      "examples": []
+    },
+    "candidate_joint_boundary_equal_length": {
+      "pass": true,
+      "failure_count": 0,
+      "examples": [],
+      "signature_counts": {
+        "6,7,7,6,6": 50,
+        "7,7,7,7,7": 66,
+        "6,7,6,6,6": 14,
+        "6,6,6,6,6": 94,
+        "5,6,6,5,5": 26,
+        "5,5,5,5,5": 31,
+        "5,7,7,5,5": 8,
+        "6,5,5,6,6": 2,
+        "6,6,7,6,6": 15,
+        "7,7,6,7,7": 6,
+        "5,6,7,5,5": 4,
+        "5,6,5,5,5": 8,
+        "7,8,8,7,7": 2,
+        "6,8,8,6,6": 1,
+        "5,5,6,5,5": 9,
+        "6,5,6,6,6": 2,
+        "5,7,6,5,5": 4,
+        "7,8,7,7,7": 3,
+        "6,6,5,6,6": 4,
+        "7,6,7,7,7": 2,
+        "7,6,6,7,7": 4,
+        "6,8,7,6,6": 2,
+        "6,7,8,6,6": 1,
+        "8,8,8,8,8": 1,
+        "7,7,8,7,7": 1
+      }
+    },
+    "split_lexicon_disjoint": {
+      "pass": true,
+      "failure_count": 0,
+      "examples": []
+    },
+    "field_labels_complete": {
+      "pass": true,
+      "failure_count": 0,
+      "examples": []
+    }
+  },
+  "all_checks_pass": true,
+  "build_id": "acl2027_r2_pseudoword_corpus_20261122",
+  "scope": "tokenizer_only_no_model_weights_no_inference",
+  "seed": 20261122,
+  "tokenizers": [
+    "llama32_3b_instruct",
+    "mistral7b_instruct_v03",
+    "phi35_mini_instruct",
+    "qwen25_7b_instruct"
+  ],
+  "extra_boundary_tokenizers": [
+    "runs/acl2027_r5_olmo2_panel_draft_20261122/tokenizers/olmo2_7b_base"
+  ],
+  "rejections": {
+    "english": 77,
+    "qwen_llama_count_mismatch": 202,
+    "duplicate": 573,
+    "single_token": 11
+  },
+  "inputs": {
+    "world_split_manifest": {
+      "path": "runs/acl2027_fresh_controlled_corpus_draft_20261120/world_split_manifest.jsonl",
+      "sha256": "f8a78d2d64e55ec03011d1b84715f8d636113114983e58b77fa6cd48a78ccf9d"
+    },
+    "english_word_list": {
+      "path": "/usr/share/dict/american-english",
+      "sha256": "9f513f1ceadb6a01c5485b7dbdfd5118dc66cd70b59cae2851292112d4066a32"
+    },
+    "builder": "scripts/build_acl2027_r2_pseudoword_corpus.py",
+    "builder_sha256": "7cf288eebef1be05adee9fe79b10a0636c2063d972844d2065aaea0c0b114ab5"
+  },
+  "outputs": {
+    "world_split_manifest.jsonl": "aab36bf6a675f345452da83fa9a00d08755ae32032b234a31302c742f63d1002",
+    "field_label_map.json": "481a3718e7df0d0c6ae9bf7e16e96aab566eddc266d5864299d8bad1e2516f48"
+  },
+  "notes": [
+    "candidate_identity_sha256 is recomputed as digest_json(candidate_answers) over the pseudoword strings.",
+    "world_id is preserved so each pseudoword world pairs with its natural-wording world.",
+    "Template prose, status column, and question frame stay in English; only names, objects, candidates, and typed-table field labels change."
+  ],
+  "scoring_authorized": false,
+  "claim_eligible": false,
+  "status": "PASS"
+}

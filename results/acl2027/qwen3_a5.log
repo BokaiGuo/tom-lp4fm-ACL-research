@@ -1,0 +1,47 @@
+/home/gbk/.local/lib/python3.12/site-packages/torch/cuda/__init__.py:829: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+/home/gbk/.local/lib/python3.12/site-packages/torch/cuda/__init__.py:829: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:01<00:06,  1.60s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:03<00:04,  1.64s/it]Loading checkpoint shards:  60%|██████    | 3/5 [00:05<00:03,  1.72s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:05<00:00,  1.04s/it]
+WARNING:accelerate.big_modeling:Some parameters are on the meta device because they were offloaded to the cpu.
+{
+  "evidence_class": "real_data_exploratory_pilot",
+  "claim_eligible": false,
+  "mode": "exploratory_discovery_validation_only",
+  "model": {
+    "analysis_id": "qwen3_8b_instruct",
+    "model_id": "Qwen/Qwen3-8B",
+    "revision": "modelscope-snapshot-20261209"
+  },
+  "bank": "runs/acl2027_mainline_banks_qwen3_20261209/experiment_a_banks.jsonl",
+  "bank_sha256": "1202b436d3b9299819290da1d2406f40df14ca21eb21ba0a074be72e69c77e84",
+  "splits": [
+    "discovery",
+    "validation"
+  ],
+  "rows_scored_this_run": 8562,
+  "locked_test_rows_present_in_bank": 8550,
+  "locked_test_rows_scored": 0,
+  "scoring_contract": "joint_prompt_space_candidate_suffix_v2; raw prompt; microbatch 1; no chat template",
+  "seconds": 9566.9,
+  "other_gpu_users_at_load": [
+    {
+      "pid": null,
+      "used_mib": null,
+      "cmd": "nvidia-smi unavailable: Command '['nvidia-smi', '--query-compute-apps=pid,used_memory', '--format=csv,noheader,nounits']' returned non-zero exit status 18."
+    }
+  ],
+  "gpu_memory_fraction": 0.85,
+  "preflight_longest_row": {
+    "row_id": "ACL27-D-096__compact_symbolic__consistent__k4__c0.75",
+    "prompt_tokens": 803
+  },
+  "cells_scored": {
+    "conflicting": 1620,
+    "consistent": 3162,
+    "irrelevant": 1620,
+    "relation_shuffled": 1620,
+    "zero_shot": 540
+  },
+  "scores_sha256": "1e791704fdf19973c96b33907555f73d7ddeb876eaad76a057924213c95ef03f"
+}

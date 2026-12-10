@@ -1,0 +1,611 @@
+{
+  "audit_date": "2026-11-20",
+  "claim_eligible": false,
+  "external_registration_verified": false,
+  "external_timestamp": null,
+  "network_access_performed_by_validator": false,
+  "model_files_modified": false,
+  "models": {
+    "llama32_3b_instruct": {
+      "captured_manifest_reconciliation": {
+        "captured_at_utc": "2026-10-11T06:13:55.577310+00:00",
+        "full_provider_repository_match": false,
+        "interpretation": "The captured ModelScope manifest binds every runner-required runtime file to revision e443548a5da3c59ed14484f4bf4a3c61cccd7cab. Documentation and other non-runtime repository files are absent locally, so this is not a full repository snapshot claim.",
+        "missing_local_remote_runtime_files": [],
+        "provider_manifest_sha256": "3cd307f6f7b970000aa43d767f1cab4de585aa9390bc640ab93e69f189f709f1",
+        "source_audit_local_presence_conflicts": []
+      },
+      "local_path": "runs/stage65_llama32_3b_cross_family_20260930/model",
+      "model_id": "LLM-Research/Llama-3.2-3B-Instruct",
+      "panel_exact_snapshot_verified": null,
+      "proposed_network_command_not_executed": null,
+      "revision": "e443548a5da3c59ed14484f4bf4a3c61cccd7cab",
+      "revision_provenance": {
+        "kind": "modelscope_cache_metadata",
+        "msc": {
+          "bytes": 673,
+          "sha256": "b97a58a2512a7934ec7ca8dba2d2dab6afb4f4094e422d480a91b5ce28dea8c1"
+        },
+        "mv": {
+          "bytes": 36,
+          "content": "Revision:master,CreatedAt:1740594750",
+          "sha256": "f61c3d6ded58fd267d379dafea0e74cd84e0149aefef16464fb1c9bf0cf768da"
+        },
+        "runtime_revisions": [
+          "e443548a5da3c59ed14484f4bf4a3c61cccd7cab"
+        ]
+      },
+      "runtime_files": {
+        ".msc": {
+          "bytes": 673,
+          "sha256": "b97a58a2512a7934ec7ca8dba2d2dab6afb4f4094e422d480a91b5ce28dea8c1",
+          "storage_kind": "regular_file",
+          "symlink_target": null
+        },
+        ".mv": {
+          "bytes": 36,
+          "sha256": "f61c3d6ded58fd267d379dafea0e74cd84e0149aefef16464fb1c9bf0cf768da",
+          "storage_kind": "regular_file",
+          "symlink_target": null
+        },
+        "config.json": {
+          "bytes": 878,
+          "sha256": "39fb36dc5416f445ebc4e71cb71fbcf6727e80a35836d8ba1a1474c318467b7a",
+          "storage_kind": "regular_file",
+          "symlink_target": null
+        },
+        "generation_config.json": {
+          "bytes": 189,
+          "sha256": "88effbb63300dbbc7390143fbbdd9d9fa50587b37e8bfd16c8c90d4970a74a36",
+          "storage_kind": "regular_file",
+          "symlink_target": null
+        },
+        "model-00001-of-00002.safetensors": {
+          "bytes": 4965799096,
+          "sha256": "13cbd6d16e927a0c5bad54102514e6e18b4a47b3a6eb911e39d678d328d19f55",
+          "storage_kind": "regular_file",
+          "symlink_target": null
+        },
+        "model-00002-of-00002.safetensors": {
+          "bytes": 1459729952,
+          "sha256": "7b770216613ac5c34d7c54bdff1fa616bc4e338a9d0b20af6303e48c295ee23c",
+          "storage_kind": "regular_file",
+          "symlink_target": null
+        },
+        "model.safetensors.index.json": {
+          "bytes": 20919,
+          "sha256": "0a57c30afc07c81610ae7fe013bea3b9d50365f9a8145ae98e8714220f3d7c7c",
+          "storage_kind": "regular_file",
+          "symlink_target": null
+        },
+        "special_tokens_map.json": {
+          "bytes": 296,
+          "sha256": "6f38c73729248f6c127296386e3cdde96e254636cc58b4169d3fd32328d9a8ec",
+          "storage_kind": "regular_file",
+          "symlink_target": null
+        },
+        "tokenizer.json": {
+          "bytes": 9085657,
+          "sha256": "79e3e522635f3171300913bb421464a87de6222182a0570b9b2ccba2a964b2b4",
+          "storage_kind": "regular_file",
+          "symlink_target": null
+        },
+        "tokenizer_config.json": {
+          "bytes": 54528,
+          "sha256": "9823dcfdc1121869029da45192238e85cf44f0b232a6d9dc20e4fe6f4242a14e",
+          "storage_kind": "regular_file",
+          "symlink_target": null
+        }
+      },
+      "storage": {
+        "blob_backed_runtime_file_count": 0,
+        "runtime_storage_mode": "regular_files_no_symlinks_or_blob_targets",
+        "symlink_count": 0,
+        "top_level_regular_file_count": 10
+      },
+      "upstream_blocker": null,
+      "verification_status": {
+        "captured_cross_provider_runtime_byte_match": false,
+        "captured_upstream_full_runtime_filename_set_verified": true,
+        "captured_upstream_required_runtime_bytes_verified": true,
+        "frozen_revision_bound_upstream_manifest_verified": true,
+        "full_repository_snapshot_verified": false,
+        "live_upstream_query_verified": false,
+        "local_runtime_bytes_verified": true
+      },
+      "weight_index": {
+        "complete_against_index": true,
+        "extra_shards": [],
+        "index_file": "model.safetensors.index.json",
+        "index_tensor_payload_bytes": 6425499648,
+        "indexed_shards": [
+          "model-00001-of-00002.safetensors",
+          "model-00002-of-00002.safetensors"
+        ],
+        "missing_shards": [],
+        "present_shards": [
+          "model-00001-of-00002.safetensors",
+          "model-00002-of-00002.safetensors"
+        ],
+        "shard_file_bytes_total": 6425529048
+      }
+    },
+    "mistral7b_instruct_v03": {
+      "captured_manifest_reconciliation": {
+        "captured_at_utc": "2026-10-11T06:13:55.577310+00:00",
+        "full_provider_repository_match": false,
+        "interpretation": "Weights, index, config, tokenizer.json, and tokenizer.model match the captured ModelScope records and the frozen compound weight/config revisions. The provider also lists tokenizer.model.v3; the historical audit mapped that name to byte-identical tokenizer.model, but the alias is not physically present, so exact runtime filename-set verification remains false.",
+        "missing_local_remote_runtime_files": [
+          "tokenizer.model.v3"
+        ],
+        "provider_manifest_sha256": "d066b9cb35f18ef18532304a44dab3662a5c01bea6bb391f617f2bdf6e4ac521",
+        "source_audit_local_presence_conflicts": [
+          "tokenizer.model.v3"
+        ]
+      },
+      "local_path": "runs/stage64_mistral7b_independent_topology_20260930/model",
+      "model_id": "LLM-Research/Mistral-7B-Instruct-v0.3",
+      "panel_exact_snapshot_verified": null,
+      "proposed_network_command_not_executed": null,
+      "revision": "weights:1636781052754611a9d5d96c5b8684dbcef260a2;config:f2dab2b66b262f0fdf9f5001fe4072ac3960ba69",
+      "revision_provenance": {
+        "kind": "modelscope_cache_metadata",
+        "msc": {
+          "bytes": 842,
+          "sha256": "d32d0ccdd28956aeaf744a37d5f5bd64076188e66f0fa8020f4e0e0dbca35eba"
+        },
+        "mv": {
+          "bytes": 36,
+          "content": "Revision:master,CreatedAt:1726035964",
+          "sha256": "2b4db94d331503511848887feebbe2b6d073d1a8d9fa9973a665f8a4bdd2f03e"
+        },
+        "runtime_revisions": [
+          "0072a8caf1282a42c8d823a0a5b40d69548a580a",
+          "1636781052754611a9d5d96c5b8684dbcef260a2",
+          "f2dab2b66b262f0fdf9f5001fe4072ac3960ba69"
+        ]
+      },
+      "runtime_files": {
+        ".msc": {
+          "bytes": 842,
+          "sha256": "d32d0ccdd28956aeaf744a37d5f5bd64076188e66f0fa8020f4e0e0dbca35eba",
+          "storage_kind": "regular_file",
+          "symlink_target": null
+        },
+        ".mv": {
+          "bytes": 36,
+          "sha256": "2b4db94d331503511848887feebbe2b6d073d1a8d9fa9973a665f8a4bdd2f03e",
+          "storage_kind": "regular_file",
+          "symlink_target": null
+        },
+        "config.json": {
+          "bytes": 724,
+          "sha256": "9262d15f830e511429ccd175a71680e51c656ef3a4aa7460f3e9596508d32487",
+          "storage_kind": "regular_file",
+          "symlink_target": null
+        },
+        "generation_config.json": {
+          "bytes": 157,
+          "sha256": "1be59aba03aa1e31bef5bc190a3a2591ad1a754f96afcecc42bd342722447220",
+          "storage_kind": "regular_file",
+          "symlink_target": null
+        },
+        "model-00001-of-00003.safetensors": {
+          "bytes": 4949453792,
+          "sha256": "ce6fb6f6f4d0183f4813cbf4ece24109da629a08d4210da46f77e1d8b0bd5c19",
+          "storage_kind": "regular_file",
+          "symlink_target": null
+        },
+        "model-00002-of-00003.safetensors": {
+          "bytes": 4999819336,
+          "sha256": "8c0e72f148366b6a3709e002a98706a33d31aec8515090c856c95b2044f92ae0",
+          "storage_kind": "regular_file",
+          "symlink_target": null
+        },
+        "model-00003-of-00003.safetensors": {
+          "bytes": 4546807800,
+          "sha256": "905dd405363e43d95779c1c1155a2dbfd36155914ae95dbd934e12e490cfb4ca",
+          "storage_kind": "regular_file",
+          "symlink_target": null
+        },
+        "model.safetensors.index.json": {
+          "bytes": 23950,
+          "sha256": "e489ba553b87cde188d921b1a8283c2e0b9d33d635b88147d96ff0fcd6250016",
+          "storage_kind": "regular_file",
+          "symlink_target": null
+        },
+        "special_tokens_map.json": {
+          "bytes": 446,
+          "sha256": "63b489faa6ae280faead386b49f5b0de0fb72d7401dea2e3ce169f26a0b8bc2d",
+          "storage_kind": "regular_file",
+          "symlink_target": null
+        },
+        "tokenizer.json": {
+          "bytes": 1961548,
+          "sha256": "60b945759e27a63c3c5c0ca675881f5a73b4aa38b5d1d6818570308d4f1a3c59",
+          "storage_kind": "regular_file",
+          "symlink_target": null
+        },
+        "tokenizer.model": {
+          "bytes": 587404,
+          "sha256": "37f00374dea48658ee8f5d0f21895b9bc55cb0103939607c8185bfd1c6ca1f89",
+          "storage_kind": "regular_file",
+          "symlink_target": null
+        },
+        "tokenizer_config.json": {
+          "bytes": 140911,
+          "sha256": "b0c776216a54c6d031866d1dff0b31715bd73f5ba87f8a30eb35e8c603dff95d",
+          "storage_kind": "regular_file",
+          "symlink_target": null
+        }
+      },
+      "storage": {
+        "blob_backed_runtime_file_count": 0,
+        "runtime_storage_mode": "regular_files_no_symlinks_or_blob_targets",
+        "symlink_count": 0,
+        "top_level_regular_file_count": 12
+      },
+      "upstream_blocker": null,
+      "verification_status": {
+        "captured_cross_provider_runtime_byte_match": false,
+        "captured_upstream_full_runtime_filename_set_verified": false,
+        "captured_upstream_required_runtime_bytes_verified": true,
+        "frozen_revision_bound_upstream_manifest_verified": true,
+        "full_repository_snapshot_verified": false,
+        "live_upstream_query_verified": false,
+        "local_runtime_bytes_verified": true
+      },
+      "weight_index": {
+        "complete_against_index": true,
+        "extra_shards": [],
+        "index_file": "model.safetensors.index.json",
+        "index_tensor_payload_bytes": 14496047104,
+        "indexed_shards": [
+          "model-00001-of-00003.safetensors",
+          "model-00002-of-00003.safetensors",
+          "model-00003-of-00003.safetensors"
+        ],
+        "missing_shards": [],
+        "present_shards": [
+          "model-00001-of-00003.safetensors",
+          "model-00002-of-00003.safetensors",
+          "model-00003-of-00003.safetensors"
+        ],
+        "shard_file_bytes_total": 14496080928
+      }
+    },
+    "phi35_mini_instruct": {
+      "captured_manifest_reconciliation": {
+        "captured_at_utc": "2026-10-11T06:13:55.577310+00:00",
+        "full_provider_repository_match": false,
+        "interpretation": "The frozen panel's independently recorded Hugging Face hashes for config.json, tokenizer.model, and both shards match current local bytes; the captured ModelScope manifest also matches required runtime bytes. This does not claim every repository file or a live 2026-11-20 upstream query.",
+        "missing_local_remote_runtime_files": [],
+        "provider_manifest_sha256": "470d4bb11c7bb7b32c8e4e26f682df9cf07835d5464b06eb52ef1943bf694142",
+        "source_audit_local_presence_conflicts": []
+      },
+      "local_path": "runs/coling2027_frozen_model_panel_20261008/phi35_model",
+      "model_id": "microsoft/Phi-3.5-mini-instruct",
+      "panel_exact_snapshot_verified": true,
+      "proposed_network_command_not_executed": null,
+      "revision": "2fe192450127e6a83f7441aef6e3ca586c338b77",
+      "revision_provenance": {
+        "huggingface_metadata_commit": "2fe192450127e6a83f7441aef6e3ca586c338b77",
+        "huggingface_metadata_file_count": 11,
+        "kind": "modelscope_cache_metadata_plus_huggingface_commit_metadata",
+        "modelscope_cache_revisions": [
+          "08756d77eca83b8d0971729012b44a38e74adc99",
+          "587caa7dcc3598f0660243d04c17d8c24bbb1e0e"
+        ],
+        "modelscope_runtime_revisions": [
+          "587caa7dcc3598f0660243d04c17d8c24bbb1e0e"
+        ],
+        "msc": {
+          "bytes": 1500,
+          "sha256": "02a9db4be3598ca40eb73e06ade80c3fd869c744362b4763c39cd1eb7137a0e2"
+        },
+        "mv": {
+          "bytes": 36,
+          "content": "Revision:master,CreatedAt:1784005837",
+          "sha256": "6d2b9bd4df73fef5cf852f0d3498781860e4245409ad0b44eee1eeb45a3ef2e1"
+        },
+        "weight_metadata_present": false
+      },
+      "runtime_files": {
+        "added_tokens.json": {
+          "bytes": 306,
+          "sha256": "f8e5a880c6c563a126d9efacb654e105fc4b66f21e5a540f04436e9487a955fb",
+          "storage_kind": "regular_file",
+          "symlink_target": null
+        },
+        "config.json": {
+          "bytes": 3451,
+          "sha256": "224de4f6a15b9d2a89695ec04b7f7ab2dd93a008a506979925e5a88cb5804974",
+          "storage_kind": "regular_file",
+          "symlink_target": null
+        },
+        "generation_config.json": {
+          "bytes": 195,
+          "sha256": "71ff75d883319b53e16cbb8c7b61363a5138e3d342fc79dd96c2b1cb208d8ff8",
+          "storage_kind": "regular_file",
+          "symlink_target": null
+        },
+        "model-00001-of-00002.safetensors": {
+          "bytes": 4972489328,
+          "sha256": "c5214cdb995ed3dd716add8d9efbfe016b76bb2f1c4c1e6c1c6a95497d7a8837",
+          "storage_kind": "regular_file",
+          "symlink_target": null
+        },
+        "model-00002-of-00002.safetensors": {
+          "bytes": 2669692552,
+          "sha256": "41246eed2b75b66526339c5d32d6f7acdefe0bd24180f97c74303f4656877344",
+          "storage_kind": "regular_file",
+          "symlink_target": null
+        },
+        "model.safetensors.index.json": {
+          "bytes": 16331,
+          "sha256": "6eec78ee2a442445d9d342a7cd9a763da40a49bd91d8611b7db5e9a29c90a428",
+          "storage_kind": "regular_file",
+          "symlink_target": null
+        },
+        "special_tokens_map.json": {
+          "bytes": 665,
+          "sha256": "4e87d5e13d218af26da10a072490ebc08ccadddaef10ab0ec52b33204a49e918",
+          "storage_kind": "regular_file",
+          "symlink_target": null
+        },
+        "tokenizer.json": {
+          "bytes": 1844408,
+          "sha256": "9e2ae3d66819f163cdcfedba5078f3a3af8118c2712491ed60912f77886bda6f",
+          "storage_kind": "regular_file",
+          "symlink_target": null
+        },
+        "tokenizer.model": {
+          "bytes": 499723,
+          "sha256": "9e556afd44213b6bd1be2b850ebbbd98f5481437a8021afaf58ee7fb1818d347",
+          "storage_kind": "regular_file",
+          "symlink_target": null
+        },
+        "tokenizer_config.json": {
+          "bytes": 3984,
+          "sha256": "92a6e3f894075fda19f47d8755c6ce65b2a974716307d13ae5d79196011ebb44",
+          "storage_kind": "regular_file",
+          "symlink_target": null
+        }
+      },
+      "storage": {
+        "blob_backed_runtime_file_count": 0,
+        "runtime_storage_mode": "regular_files_no_symlinks_or_blob_targets",
+        "symlink_count": 0,
+        "top_level_regular_file_count": 23
+      },
+      "upstream_blocker": null,
+      "verification_status": {
+        "captured_cross_provider_runtime_byte_match": true,
+        "captured_upstream_full_runtime_filename_set_verified": false,
+        "captured_upstream_required_runtime_bytes_verified": true,
+        "frozen_revision_bound_upstream_manifest_verified": true,
+        "full_repository_snapshot_verified": false,
+        "live_upstream_query_verified": false,
+        "local_runtime_bytes_verified": true
+      },
+      "weight_index": {
+        "complete_against_index": true,
+        "extra_shards": [],
+        "index_file": "model.safetensors.index.json",
+        "index_tensor_payload_bytes": 7642159104,
+        "indexed_shards": [
+          "model-00001-of-00002.safetensors",
+          "model-00002-of-00002.safetensors"
+        ],
+        "missing_shards": [],
+        "present_shards": [
+          "model-00001-of-00002.safetensors",
+          "model-00002-of-00002.safetensors"
+        ],
+        "shard_file_bytes_total": 7642181880
+      }
+    },
+    "qwen25_7b_instruct": {
+      "captured_manifest_reconciliation": {
+        "captured_at_utc": "2026-10-11T06:13:55.577310+00:00",
+        "full_provider_repository_match": false,
+        "interpretation": "Required runtime bytes match both the historical ModelScope manifest and the supplied hf-mirror API response for Hugging Face commit a09a35458c702b33eeacc393d103063234e8bc28. The hf-mirror response binds all four LFS SHA-256 values and seven non-LFS Git blob IDs to that revision. This is provider-labeled mirror verification, not direct huggingface.co verification.",
+        "missing_local_remote_runtime_files": [],
+        "provider_manifest_sha256": "01c956d7b51706e5f8dc26467baa9fb3719fabb7c2186948eb76299028b92974",
+        "source_audit_local_presence_conflicts": []
+      },
+      "local_path": "runs/stage44_linguistic_smoke_20260801/model_slot/hf/hub/models--Qwen--Qwen2.5-7B-Instruct/snapshots/a09a35458c702b33eeacc393d103063234e8bc28",
+      "model_id": "Qwen/Qwen2.5-7B-Instruct",
+      "panel_exact_snapshot_verified": null,
+      "proposed_network_command_not_executed": null,
+      "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+      "revision_provenance": {
+        "cache_ref": {
+          "bytes": 40,
+          "content": "a09a35458c702b33eeacc393d103063234e8bc28",
+          "path": "runs/stage44_linguistic_smoke_20260801/model_slot/hf/hub/models--Qwen--Qwen2.5-7B-Instruct/refs/main",
+          "sha256": "093186ae54b3aee1732dda07e2f9822294c6a985223e52cd50b184c7b37854ba"
+        },
+        "download_manifest": {
+          "bytes": 690,
+          "independent_upstream_evidence": false,
+          "mirror": "https://hf-mirror.com",
+          "path": "runs/stage44_linguistic_smoke_20260801/model_slot/hf/hub/models--Qwen--Qwen2.5-7B-Instruct/snapshots/a09a35458c702b33eeacc393d103063234e8bc28/mirror_download_manifest.json",
+          "sha256": "00799706c7a0344a37a14310c9f08438d8c429744d219555e83e83f28d786b5e"
+        },
+        "kind": "huggingface_mirror_cache_ref_and_download_manifest"
+      },
+      "runtime_files": {
+        "config.json": {
+          "bytes": 663,
+          "sha256": "7463bb0ea78315365e6c6b74de4e73bbcc8359dfb0c5a737584e077d42c0b03c",
+          "storage_kind": "regular_file",
+          "symlink_target": null
+        },
+        "generation_config.json": {
+          "bytes": 243,
+          "sha256": "3a8f9087e486054c8a4a08dae2e5a3ba62e23da212b5b8c08bc42cb983c3459f",
+          "storage_kind": "regular_file",
+          "symlink_target": null
+        },
+        "merges.txt": {
+          "bytes": 1671839,
+          "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+          "storage_kind": "regular_file",
+          "symlink_target": null
+        },
+        "model-00001-of-00004.safetensors": {
+          "bytes": 3945441440,
+          "sha256": "a1333e6293854747c481288ea83b348226af178dd565c49b6f9495ba1966aba7",
+          "storage_kind": "regular_file",
+          "symlink_target": null
+        },
+        "model-00002-of-00004.safetensors": {
+          "bytes": 3864726352,
+          "sha256": "f5d25a2772cb825164a2a2c0fb6d51a87e282abf21e4dd75bc5cfb3cd0ea6185",
+          "storage_kind": "regular_file",
+          "symlink_target": null
+        },
+        "model-00003-of-00004.safetensors": {
+          "bytes": 3864726424,
+          "sha256": "8efdec4c1bc12317ae1a38dc42b595ce777738a64deea3fcb8a0a91381bcdfd5",
+          "storage_kind": "regular_file",
+          "symlink_target": null
+        },
+        "model-00004-of-00004.safetensors": {
+          "bytes": 3556377672,
+          "sha256": "1a72d403cdf0c1ec3cb7f289f17b394a01e64394c2e9b3c0f94dbce3faf879bd",
+          "storage_kind": "regular_file",
+          "symlink_target": null
+        },
+        "model.safetensors.index.json": {
+          "bytes": 27752,
+          "sha256": "624bf7c47cd12468fdc16e38a47cf4f19e0415b859a223ba3c027eed2f0e1028",
+          "storage_kind": "regular_file",
+          "symlink_target": null
+        },
+        "tokenizer.json": {
+          "bytes": 7031645,
+          "sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+          "storage_kind": "regular_file",
+          "symlink_target": null
+        },
+        "tokenizer_config.json": {
+          "bytes": 7305,
+          "sha256": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+          "storage_kind": "regular_file",
+          "symlink_target": null
+        },
+        "vocab.json": {
+          "bytes": 2776833,
+          "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+          "storage_kind": "regular_file",
+          "symlink_target": null
+        }
+      },
+      "storage": {
+        "blob_backed_runtime_file_count": 0,
+        "runtime_storage_mode": "regular_files_no_symlinks_or_blob_targets",
+        "symlink_count": 0,
+        "top_level_regular_file_count": 12
+      },
+      "upstream_blocker": null,
+      "upstream_identity_evidence": {
+        "direct_huggingface_co_verified": false,
+        "endpoint": "https://hf-mirror.com/api/models/Qwen/Qwen2.5-7B-Instruct/revision/a09a35458c702b33eeacc393d103063234e8bc28?blobs=true",
+        "git_blob_file_count": 7,
+        "lfs_file_count": 4,
+        "lfs_sha256_and_size_verified": true,
+        "local_required_file_count": 11,
+        "local_required_file_set_verified": true,
+        "non_lfs_git_blob_id_and_size_verified": true,
+        "provider": "hf-mirror.com",
+        "raw_manifest": {
+          "path": "acl2027_workspace/model_identity_manifests/qwen25_7b_instruct_a09_hf_mirror_api_blobs_20261120.json",
+          "sha256": "2a2f22be421c869ee6ce5a270990504e521c37815afbf9e35ba7bc662960ba73"
+        },
+        "remote_repository_files_absent_locally": [
+          ".gitattributes",
+          "LICENSE",
+          "README.md"
+        ],
+        "response_last_modified": "2025-01-12T02:10:10.000Z",
+        "response_model_id": "Qwen/Qwen2.5-7B-Instruct",
+        "response_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+        "sibling_count": 14
+      },
+      "verification_status": {
+        "captured_cross_provider_runtime_byte_match": true,
+        "captured_upstream_full_runtime_filename_set_verified": true,
+        "captured_upstream_required_runtime_bytes_verified": true,
+        "frozen_revision_bound_upstream_manifest_verified": true,
+        "full_repository_snapshot_verified": false,
+        "live_upstream_query_verified": true,
+        "local_runtime_bytes_verified": true
+      },
+      "weight_index": {
+        "complete_against_index": true,
+        "extra_shards": [],
+        "index_file": "model.safetensors.index.json",
+        "index_tensor_payload_bytes": 15231233024,
+        "indexed_shards": [
+          "model-00001-of-00004.safetensors",
+          "model-00002-of-00004.safetensors",
+          "model-00003-of-00004.safetensors",
+          "model-00004-of-00004.safetensors"
+        ],
+        "missing_shards": [],
+        "present_shards": [
+          "model-00001-of-00004.safetensors",
+          "model-00002-of-00004.safetensors",
+          "model-00003-of-00004.safetensors",
+          "model-00004-of-00004.safetensors"
+        ],
+        "shard_file_bytes_total": 15231271888
+      }
+    }
+  },
+  "non_claim_boundary": "This artifact records a 2026-11-20 offline rehash and reconciliation of already-local fixed-checkpoint files plus a supplied hf-mirror API response. It does not authorize scoring, alter frozen panel fields, create an external timestamp, or claim direct huggingface.co verification.",
+  "provided_network_manifest_ingested": true,
+  "scoring_authorized": false,
+  "schema_version": "acl2027_fixed_checkpoint_model_identity_audit_v1",
+  "sources": {
+    "captured_modelscope_manifest_audit": {
+      "path": "results/coling2027/reproducibility_lock_20261011/model_panel_modelscope_manifest_audit.json",
+      "sha256": "eb12d45efcfea2852e0ebde1c7f284d760024b42e84edc72f0dc85b8576e46dd"
+    },
+    "frozen_model_panel": {
+      "path": "results/coling2027/candidate_set_program_20261008/frozen_model_panel.json",
+      "sha256": "72ab3437c237254c30617bcc6037ec6aceffc15c13afd5e2436e8c1ea69513c5"
+    },
+    "qwen_hf_mirror_api_manifest": {
+      "path": "acl2027_workspace/model_identity_manifests/qwen25_7b_instruct_a09_hf_mirror_api_blobs_20261120.json",
+      "sha256": "2a2f22be421c869ee6ce5a270990504e521c37815afbf9e35ba7bc662960ba73"
+    }
+  },
+  "status": "offline_local_identity_audit_non_claim",
+  "summary": {
+    "captured_provider_required_runtime_verified": [
+      "llama32_3b_instruct",
+      "mistral7b_instruct_v03",
+      "phi35_mini_instruct",
+      "qwen25_7b_instruct"
+    ],
+    "direct_huggingface_co_verified": [],
+    "frozen_upstream_critical_files_verified": [
+      "phi35_mini_instruct"
+    ],
+    "local_runtime_bytes_verified": [
+      "llama32_3b_instruct",
+      "mistral7b_instruct_v03",
+      "phi35_mini_instruct",
+      "qwen25_7b_instruct"
+    ],
+    "provider_api_revision_file_set_verified": {
+      "hf-mirror.com": [
+        "qwen25_7b_instruct"
+      ]
+    },
+    "upstream_exact_revision_blocked": []
+  }
+}

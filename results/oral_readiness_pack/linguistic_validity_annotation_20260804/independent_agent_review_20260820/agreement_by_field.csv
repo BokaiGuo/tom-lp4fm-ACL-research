@@ -1,0 +1,16 @@
+field,exact_agreement,n_agree,n_pairs
+grammaticality_A_1to5,1.0,120,120
+grammaticality_B_1to5,1.0,120,120
+pronoun_recoverability_A_1to5,1.0,120,120
+pronoun_recoverability_B_1to5,1.0,120,120
+event_state_preserved_yes_no_uncertain,1.0,120,120
+answer_target_preserved_yes_no_uncertain,1.0,120,120
+source_identity_preserved_yes_no_uncertain,1.0,120,120
+commitment_A_vs_B_Astronger_Bstronger_same_uncertain,0.5,60,120
+primary_changed_dimension_voice_source_commitment_multiple_other_uncertain,0.16666666666666666,20,120
+unintended_truth_condition_change_0_1,1.0,120,120
+unintended_scope_change_0_1,1.0,120,120
+unintended_reference_change_0_1,1.0,120,120
+discourse_incoherence_A_0_1,1.0,120,120
+discourse_incoherence_B_0_1,1.0,120,120
+exclude_pair_0_1,1.0,120,120

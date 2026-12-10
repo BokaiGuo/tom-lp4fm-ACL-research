@@ -1,0 +1,166 @@
+{
+  "allowed_use": "Human review only; structural integrity passed but genuine human action gold is absent.",
+  "artifact_type": "acl2027_e3_f_natural_renderer_validation",
+  "balance_audit": {
+    "cyclic_label_balance_pass": true,
+    "cyclic_order_balance_pass": true,
+    "per_split": {
+      "discovery": {
+        "candidate_role_label_counts": {
+          "generic_plausible": {
+            "A": 40,
+            "B": 40,
+            "C": 40,
+            "D": 41
+          },
+          "other_source": {
+            "A": 40,
+            "B": 40,
+            "C": 41,
+            "D": 40
+          },
+          "queried_belief": {
+            "A": 41,
+            "B": 40,
+            "C": 40,
+            "D": 40
+          },
+          "reality": {
+            "A": 40,
+            "B": 41,
+            "C": 40,
+            "D": 40
+          }
+        },
+        "item_count": 161,
+        "label_pass": true,
+        "order_pass": true,
+        "order_rotation_counts": {
+          "0": 41,
+          "1": 40,
+          "2": 40,
+          "3": 40
+        }
+      },
+      "locked_test": {
+        "candidate_role_label_counts": {
+          "generic_plausible": {
+            "A": 14,
+            "B": 13,
+            "C": 13,
+            "D": 14
+          },
+          "other_source": {
+            "A": 13,
+            "B": 13,
+            "C": 14,
+            "D": 14
+          },
+          "queried_belief": {
+            "A": 14,
+            "B": 14,
+            "C": 13,
+            "D": 13
+          },
+          "reality": {
+            "A": 13,
+            "B": 14,
+            "C": 14,
+            "D": 13
+          }
+        },
+        "item_count": 54,
+        "label_pass": true,
+        "order_pass": true,
+        "order_rotation_counts": {
+          "0": 14,
+          "1": 14,
+          "2": 13,
+          "3": 13
+        }
+      },
+      "validation": {
+        "candidate_role_label_counts": {
+          "generic_plausible": {
+            "A": 14,
+            "B": 13,
+            "C": 13,
+            "D": 14
+          },
+          "other_source": {
+            "A": 13,
+            "B": 13,
+            "C": 14,
+            "D": 14
+          },
+          "queried_belief": {
+            "A": 14,
+            "B": 14,
+            "C": 13,
+            "D": 13
+          },
+          "reality": {
+            "A": 13,
+            "B": 14,
+            "C": 14,
+            "D": 13
+          }
+        },
+        "item_count": 54,
+        "label_pass": true,
+        "order_pass": true,
+        "order_rotation_counts": {
+          "0": 14,
+          "1": 14,
+          "2": 13,
+          "3": 13
+        }
+      }
+    }
+  },
+  "claim_eligible": false,
+  "cyclic_balance_audit_pass": true,
+  "evidence_class": "renderer_integrity_only_human_pending",
+  "four_arm_invariant_pass": true,
+  "human_validation_gate_pass": false,
+  "key_hash_audit_pass": true,
+  "package_accepted_for_scoring": false,
+  "schema_version": "acl2027_e3_f_natural_renderer_validation_v1",
+  "scientific_blockers": [
+    "claim_not_eligible",
+    "genuine_human_action_gold_missing",
+    "human_validation_gate_not_passed",
+    "scoring_not_authorized"
+  ],
+  "scientific_readiness_pass": false,
+  "scoring_authorized": false,
+  "split_audit": {
+    "axes": [
+      "world_id",
+      "template_family",
+      "lexicon_family"
+    ],
+    "joint_disjoint_pass": true,
+    "overlaps": {
+      "lexicon_family": {
+        "discovery__locked_test": [],
+        "discovery__validation": [],
+        "validation__locked_test": []
+      },
+      "template_family": {
+        "discovery__locked_test": [],
+        "discovery__validation": [],
+        "validation__locked_test": []
+      },
+      "world_id": {
+        "discovery__locked_test": [],
+        "discovery__validation": [],
+        "validation__locked_test": []
+      }
+    }
+  },
+  "split_disjoint_audit_pass": true,
+  "structural_errors": [],
+  "structural_validation_pass": true,
+  "validation_pass": false
+}

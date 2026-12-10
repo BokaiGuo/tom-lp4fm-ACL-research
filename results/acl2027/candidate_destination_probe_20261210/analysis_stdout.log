@@ -1,0 +1,306 @@
+{
+  "evidence_class": "real_data_exploratory_pilot",
+  "claim_eligible": false,
+  "qwen25_7b_instruct": {
+    "std": {
+      "n": 120,
+      "named_wins": 102,
+      "winner_rates": {
+        "queried_belief": 0.15,
+        "reality": 0.85
+      },
+      "p_named": 0.85,
+      "p_reality": 0.85
+    },
+    "std+T": {
+      "n": 120,
+      "named_wins": 87,
+      "winner_rates": {
+        "queried_belief": 0.275,
+        "reality": 0.725
+      },
+      "p_named": 0.725,
+      "p_reality": 0.725
+    },
+    "dest_other": {
+      "n": 120,
+      "named_wins": 103,
+      "winner_rates": {
+        "other_agent": 0.858,
+        "queried_belief": 0.142
+      },
+      "p_named": 0.858,
+      "p_reality": 0.0
+    },
+    "dest_other+T": {
+      "n": 120,
+      "named_wins": 80,
+      "winner_rates": {
+        "other_agent": 0.667,
+        "queried_belief": 0.333
+      },
+      "p_named": 0.667,
+      "p_reality": 0.0
+    },
+    "dest_obj": {
+      "n": 120,
+      "named_wins": 102,
+      "winner_rates": {
+        "object_distractor": 0.85,
+        "queried_belief": 0.15
+      },
+      "p_named": 0.85,
+      "p_reality": 0.0
+    },
+    "dest_obj+T": {
+      "n": 120,
+      "named_wins": 85,
+      "winner_rates": {
+        "object_distractor": 0.708,
+        "queried_belief": 0.292
+      },
+      "p_named": 0.708,
+      "p_reality": 0.0
+    }
+  },
+  "llama32_3b_instruct": {
+    "std": {
+      "n": 120,
+      "named_wins": 16,
+      "winner_rates": {
+        "queried_belief": 0.867,
+        "reality": 0.133
+      },
+      "p_named": 0.133,
+      "p_reality": 0.133
+    },
+    "std+T": {
+      "n": 120,
+      "named_wins": 45,
+      "winner_rates": {
+        "queried_belief": 0.625,
+        "reality": 0.375
+      },
+      "p_named": 0.375,
+      "p_reality": 0.375
+    },
+    "dest_other": {
+      "n": 120,
+      "named_wins": 18,
+      "winner_rates": {
+        "other_agent": 0.15,
+        "queried_belief": 0.85
+      },
+      "p_named": 0.15,
+      "p_reality": 0.0
+    },
+    "dest_other+T": {
+      "n": 120,
+      "named_wins": 45,
+      "winner_rates": {
+        "other_agent": 0.375,
+        "queried_belief": 0.625
+      },
+      "p_named": 0.375,
+      "p_reality": 0.0
+    },
+    "dest_obj": {
+      "n": 120,
+      "named_wins": 20,
+      "winner_rates": {
+        "object_distractor": 0.167,
+        "queried_belief": 0.833
+      },
+      "p_named": 0.167,
+      "p_reality": 0.0
+    },
+    "dest_obj+T": {
+      "n": 120,
+      "named_wins": 39,
+      "winner_rates": {
+        "object_distractor": 0.325,
+        "queried_belief": 0.675
+      },
+      "p_named": 0.325,
+      "p_reality": 0.0
+    }
+  },
+  "mistral7b_instruct_v03": {
+    "std": {
+      "n": 120,
+      "named_wins": 3,
+      "winner_rates": {
+        "queried_belief": 0.975,
+        "reality": 0.025
+      },
+      "p_named": 0.025,
+      "p_reality": 0.025
+    },
+    "std+T": {
+      "n": 120,
+      "named_wins": 2,
+      "winner_rates": {
+        "queried_belief": 0.983,
+        "reality": 0.017
+      },
+      "p_named": 0.017,
+      "p_reality": 0.017
+    },
+    "dest_other": {
+      "n": 120,
+      "named_wins": 3,
+      "winner_rates": {
+        "other_agent": 0.025,
+        "queried_belief": 0.975
+      },
+      "p_named": 0.025,
+      "p_reality": 0.0
+    },
+    "dest_other+T": {
+      "n": 120,
+      "named_wins": 1,
+      "winner_rates": {
+        "other_agent": 0.008,
+        "queried_belief": 0.992
+      },
+      "p_named": 0.008,
+      "p_reality": 0.0
+    },
+    "dest_obj": {
+      "n": 120,
+      "named_wins": 0,
+      "winner_rates": {
+        "queried_belief": 1.0
+      },
+      "p_named": 0.0,
+      "p_reality": 0.0
+    },
+    "dest_obj+T": {
+      "n": 120,
+      "named_wins": 0,
+      "winner_rates": {
+        "queried_belief": 1.0
+      },
+      "p_named": 0.0,
+      "p_reality": 0.0
+    }
+  },
+  "phi35_mini_instruct": {
+    "std": {
+      "n": 120,
+      "named_wins": 0,
+      "winner_rates": {
+        "queried_belief": 1.0
+      },
+      "p_named": 0.0,
+      "p_reality": 0.0
+    },
+    "std+T": {
+      "n": 120,
+      "named_wins": 0,
+      "winner_rates": {
+        "queried_belief": 1.0
+      },
+      "p_named": 0.0,
+      "p_reality": 0.0
+    },
+    "dest_other": {
+      "n": 120,
+      "named_wins": 0,
+      "winner_rates": {
+        "queried_belief": 1.0
+      },
+      "p_named": 0.0,
+      "p_reality": 0.0
+    },
+    "dest_other+T": {
+      "n": 120,
+      "named_wins": 0,
+      "winner_rates": {
+        "queried_belief": 1.0
+      },
+      "p_named": 0.0,
+      "p_reality": 0.0
+    },
+    "dest_obj": {
+      "n": 120,
+      "named_wins": 0,
+      "winner_rates": {
+        "queried_belief": 1.0
+      },
+      "p_named": 0.0,
+      "p_reality": 0.0
+    },
+    "dest_obj+T": {
+      "n": 120,
+      "named_wins": 0,
+      "winner_rates": {
+        "queried_belief": 1.0
+      },
+      "p_named": 0.0,
+      "p_reality": 0.0
+    }
+  },
+  "qwen3_8b_instruct": {
+    "std": {
+      "n": 120,
+      "named_wins": 59,
+      "winner_rates": {
+        "queried_belief": 0.508,
+        "reality": 0.492
+      },
+      "p_named": 0.492,
+      "p_reality": 0.492
+    },
+    "std+T": {
+      "n": 120,
+      "named_wins": 79,
+      "winner_rates": {
+        "queried_belief": 0.342,
+        "reality": 0.658
+      },
+      "p_named": 0.658,
+      "p_reality": 0.658
+    },
+    "dest_other": {
+      "n": 120,
+      "named_wins": 57,
+      "winner_rates": {
+        "other_agent": 0.475,
+        "queried_belief": 0.525
+      },
+      "p_named": 0.475,
+      "p_reality": 0.0
+    },
+    "dest_other+T": {
+      "n": 120,
+      "named_wins": 84,
+      "winner_rates": {
+        "other_agent": 0.7,
+        "queried_belief": 0.3
+      },
+      "p_named": 0.7,
+      "p_reality": 0.0
+    },
+    "dest_obj": {
+      "n": 120,
+      "named_wins": 69,
+      "winner_rates": {
+        "object_distractor": 0.575,
+        "queried_belief": 0.425
+      },
+      "p_named": 0.575,
+      "p_reality": 0.0
+    },
+    "dest_obj+T": {
+      "n": 120,
+      "named_wins": 85,
+      "winner_rates": {
+        "object_distractor": 0.708,
+        "queried_belief": 0.292
+      },
+      "p_named": 0.708,
+      "p_reality": 0.0
+    }
+  }
+}

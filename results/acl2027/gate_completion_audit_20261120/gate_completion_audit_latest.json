@@ -1,0 +1,802 @@
+{
+  "active_protocol": {
+    "exists": true,
+    "path": "docs/research/acl2027_error_complete_mechanistic_plan_20261119.md",
+    "sha256": "3234bfe3336299af235669917fc48cd8f475c34d0ceaf3292d8b22d5751398a4"
+  },
+  "all_gates_complete": false,
+  "audit_type": "acl2027_gate_completion_fail_closed",
+  "audit_validation": {
+    "errors": [],
+    "status": "PASS"
+  },
+  "authoritative_registry": {
+    "exists": true,
+    "path": "acl2027_workspace/evidence_status_20261119.json",
+    "sha256": "2ea29833b67b00b4ab6924a4d2523ea40209de9ba20b918a439c93984a8faefe"
+  },
+  "captured_at_utc": "2026-11-20T13:48:10.554347+00:00",
+  "cross_cutting_blockers": [
+    {
+      "blocks": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "id": "fresh_split_power_and_external_freeze",
+      "status": "local_split_and_power_complete_external_freeze_missing"
+    },
+    {
+      "blocks": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "id": "claim_eligible_real_activation_and_intervention_runs",
+      "status": "exploratory_gpu_replay_complete_powered_runs_missing"
+    },
+    {
+      "blocks": [
+        "E",
+        "F"
+      ],
+      "id": "genuine_human_natural_validation",
+      "status": "pending_external_human_observation"
+    },
+    {
+      "blocks": [
+        "E3",
+        "E4",
+        "F"
+      ],
+      "id": "action_and_elicitation_execution_branch",
+      "status": "contracts_analyzers_and_conjunction_validator_complete_real_inputs_missing"
+    }
+  ],
+  "gates": {
+    "A_representation_value": {
+      "authoritative_evidence": [
+        {
+          "exists": true,
+          "path": "docs/research/acl2027_error_complete_mechanistic_plan_20261119.md",
+          "sha256": "3234bfe3336299af235669917fc48cd8f475c34d0ceaf3292d8b22d5751398a4"
+        },
+        {
+          "exists": true,
+          "path": "acl2027_workspace/evidence_status_20261119.json",
+          "sha256": "2ea29833b67b00b4ab6924a4d2523ea40209de9ba20b918a439c93984a8faefe"
+        },
+        {
+          "exists": true,
+          "path": "results/coling2027/oral_best_paper_asset_readiness_joint_v2_20261120.json",
+          "sha256": "9a0a7896097841d366f1b100c672eaad564ce2de8a98ddbd2aa6ecd1b8b0ba1b"
+        },
+        {
+          "exists": true,
+          "path": "results/coling2027/candidate_set_program_20261008/execution_status.json",
+          "sha256": "d52351eecec89f031f2cdd34c34f15d46433ae259b7a4cbcdcd0c7349c994b95"
+        },
+        {
+          "exists": true,
+          "path": "acl2027_workspace/VALIDITY_AUDIT_20261119.md",
+          "sha256": "1fc5c56cf2a3fcc9a6ef600f576069ffa34550f8a8510d2e3d996b54ac9a1539"
+        },
+        {
+          "exists": true,
+          "path": "runs/acl2027_fresh_controlled_corpus_draft_20261120/manifest_decision.json",
+          "sha256": "b3866d1ea0e1e4d0eb4aab1d2b310d640bc955dc909809bdc21f3e17dbb48b48"
+        },
+        {
+          "exists": true,
+          "path": "scripts/run_acl2027_gate_a_representation_value.py",
+          "sha256": "211467a4fafd8cbfeebddf421c9fea67923b4c3afa5b8d997746cab1bde1d08f"
+        },
+        {
+          "exists": true,
+          "path": "tests/test_acl2027_gate_a_representation_value.py",
+          "sha256": "74fce4b6af0d14a758a2e42c2f0623a7fc0d7fb2afe753ce26fb356c338c1c4a"
+        },
+        {
+          "exists": true,
+          "path": "acl2027_workspace/gate_a_representation_value_contract_20261120.json",
+          "sha256": "0e62de1d3193ac529892ebc56508d0847d5ba9e6683c05ed7fbe715f6f7688ed"
+        },
+        {
+          "exists": true,
+          "path": "scripts/validate_acl2027_gate_a_authorization_template.py",
+          "sha256": "6b9be18a971c6e52c6288694973275e49929b026c4faa53fdcdd7bc334dd3f19"
+        },
+        {
+          "exists": true,
+          "path": "acl2027_workspace/fresh_joint_scoring_activation_contract_20261120.json",
+          "sha256": "3ab1ab85f20ae34a4b648524156b8b229143dc1562e02090f21caa91c8273765"
+        },
+        {
+          "exists": true,
+          "path": "scripts/run_acl2027_fresh_joint_scoring_activations.py",
+          "sha256": "fbaed17726bd8f5d2a31911a02d61bcc37c148bc1bd95c9661a31006c3947a53"
+        },
+        {
+          "exists": true,
+          "path": "tests/test_acl2027_fresh_joint_scoring_activations.py",
+          "sha256": "191a9b0ba04506e78d0b3c36b46e3106efbc803576f72bfa918a4f7b54fde5c7"
+        },
+        {
+          "exists": true,
+          "path": "acl2027_workspace/acl2027_fixed_checkpoint_model_identity_audit_20261120.json",
+          "sha256": "5153cff4b08fa8802874b9b43ad02f987fff7ee1f0ee4da598f34c1f19437472"
+        },
+        {
+          "exists": true,
+          "path": "scripts/validate_acl2027_fixed_checkpoint_model_identities.py",
+          "sha256": "b78f003e2f3609f1a26891d0dd438125ba24eeeeaa58fcf2c6a9fc230dad7957"
+        }
+      ],
+      "claim_boundary": "No L1 prediction claim is licensed.",
+      "cpu_ready_now": [
+        "freeze the exact activation extraction run manifest against the fresh corpus",
+        "externally timestamp the design before any confirmatory model scoring"
+      ],
+      "evidence_facts": {
+        "all_four_local_runtime_byte_sets_verified": true,
+        "all_four_provider_required_runtime_sets_reconciled": true,
+        "all_four_weight_indices_complete": true,
+        "claim_eligible_internal_artifacts": [],
+        "discovery_only_engineering_smoke_available": true,
+        "engineering_smoke_claim_eligible": false,
+        "engineering_smoke_validation_or_locked_access_allowed": false,
+        "fixed_checkpoint_identity_audit_registered": true,
+        "four_tokenizer_joint_boundary_gate_passed": true,
+        "fresh_joint_scorer_present": true,
+        "fresh_joint_scorer_registered": true,
+        "fresh_split_joint_world_template_lexicon_disjoint": true,
+        "fresh_split_registered": true,
+        "fresh_split_world_counts": {
+          "discovery": 120,
+          "locked_test": 180,
+          "validation": 60
+        },
+        "full_repository_snapshot_verified_for_all_models": false,
+        "gate_a_authorization_template_validator_present": true,
+        "gate_a_local_threshold_contract_registered": true,
+        "gate_a_min_bootstrap_resamples": 5000,
+        "gate_a_min_locked_test_rows": 1440,
+        "gate_a_min_locked_test_worlds": 180,
+        "gate_a_min_permutations": 499,
+        "gate_a_runner_present": true,
+        "gate_a_runner_registered": true,
+        "historical_workspace_activation_results_are_mock": true,
+        "qwen_revision_bound_via_hf_mirror_not_direct_huggingface": true,
+        "registered_claim_eligible_probe_result": false,
+        "registered_real_exploratory_activation_result": true
+      },
+      "gpu_required_for_scientific_result": true,
+      "missing_executors": [],
+      "missing_inputs": [
+        "real pre-output query-token activations for the frozen split",
+        "complete behavioral/surface baseline table",
+        "locked-test H and W labels",
+        "external immutable timestamp and scoring authorization"
+      ],
+      "status": "contract_executor_split_complete_activations_pending"
+    },
+    "B_basis_stability": {
+      "authoritative_evidence": [
+        {
+          "exists": true,
+          "path": "docs/research/acl2027_error_complete_mechanistic_plan_20261119.md",
+          "sha256": "3234bfe3336299af235669917fc48cd8f475c34d0ceaf3292d8b22d5751398a4"
+        },
+        {
+          "exists": true,
+          "path": "acl2027_workspace/evidence_status_20261119.json",
+          "sha256": "2ea29833b67b00b4ab6924a4d2523ea40209de9ba20b918a439c93984a8faefe"
+        },
+        {
+          "exists": true,
+          "path": "results/coling2027/oral_best_paper_asset_readiness_joint_v2_20261120.json",
+          "sha256": "9a0a7896097841d366f1b100c672eaad564ce2de8a98ddbd2aa6ecd1b8b0ba1b"
+        },
+        {
+          "exists": true,
+          "path": "results/coling2027/candidate_set_program_20261008/execution_status.json",
+          "sha256": "d52351eecec89f031f2cdd34c34f15d46433ae259b7a4cbcdcd0c7349c994b95"
+        },
+        {
+          "exists": true,
+          "path": "acl2027_workspace/gate_b_basis_tournament_contract_20261120.json",
+          "sha256": "32c48b84de20434dbdb6ed6b869a93f4b24de99024d87eea7774a710f86c2a25"
+        },
+        {
+          "exists": true,
+          "path": "scripts/analyze_acl2027_gate_b_basis_tournament.py",
+          "sha256": "f22f1ca81a6a25c4e28b1e7cc62e67299a9e15e80bfe1e96e4eb73c1d5540a73"
+        },
+        {
+          "exists": true,
+          "path": "tests/test_acl2027_gate_b_basis_tournament.py",
+          "sha256": "0ae7f82bddcf0bd11042e829d8c80e744e87547f9a378fb67fe35107c65e986c"
+        }
+      ],
+      "claim_boundary": "No basis is licensed as stable or mechanistically privileged.",
+      "cpu_ready_now": [
+        "externally timestamp the final Gate-B thresholds and common budget after Gate A passes",
+        "validate future real basis, activation-metadata, stability, and matched-control manifests"
+      ],
+      "depends_on": [
+        "Gate A"
+      ],
+      "evidence_facts": {
+        "continuation_only_negative_control_registered": true,
+        "correct_and_hidden_error_fidelity_separate": true,
+        "corrected_query_only_exploratory_smoke_registered": true,
+        "cpu_tournament_analyzer_present": true,
+        "fixture_success_can_pass_gate": false,
+        "four_bases_required": [
+          "native_post_gating_mlp_neurons",
+          "neuron_communities",
+          "learned_features",
+          "residual_subspaces"
+        ],
+        "gate_a_passed": false,
+        "historical_native_neuron_smokes_claim_eligible": false,
+        "locked_test_excluded_from_gate_b_selection_tuning_and_effect_rows": true,
+        "matched_control_families_required": [
+          "random_same_layer",
+          "high_activation",
+          "magnitude_matched"
+        ],
+        "matched_four_basis_contract_present": true,
+        "registered_claim_eligible_basis_stability_result": false,
+        "target_model_updates_prohibited": true
+      },
+      "gpu_required_for_scientific_result": true,
+      "missing_executors": [],
+      "missing_inputs": [
+        "claim-eligible Gate-A pass and authorized real discovery/validation activations",
+        "externally timestamped Gate-B successor contract with frozen thresholds and matched budgets",
+        "materialized four-basis component artifacts plus paired validation-world stability/effect records"
+      ],
+      "status": "contract_and_analyzer_complete_dependency_blocked"
+    },
+    "C_exact_errors": {
+      "authoritative_evidence": [
+        {
+          "exists": true,
+          "path": "docs/research/acl2027_error_complete_mechanistic_plan_20261119.md",
+          "sha256": "3234bfe3336299af235669917fc48cd8f475c34d0ceaf3292d8b22d5751398a4"
+        },
+        {
+          "exists": true,
+          "path": "acl2027_workspace/evidence_status_20261119.json",
+          "sha256": "2ea29833b67b00b4ab6924a4d2523ea40209de9ba20b918a439c93984a8faefe"
+        },
+        {
+          "exists": true,
+          "path": "results/coling2027/oral_best_paper_asset_readiness_joint_v2_20261120.json",
+          "sha256": "9a0a7896097841d366f1b100c672eaad564ce2de8a98ddbd2aa6ecd1b8b0ba1b"
+        },
+        {
+          "exists": true,
+          "path": "results/coling2027/candidate_set_program_20261008/execution_status.json",
+          "sha256": "d52351eecec89f031f2cdd34c34f15d46433ae259b7a4cbcdcd0c7349c994b95"
+        },
+        {
+          "exists": true,
+          "path": "acl2027_workspace/error_complete_smoke/experiment.py",
+          "sha256": "56ea0f895f481ec14b821cfe74b30648f95363fbbe7b263475328afc2c6899d1"
+        },
+        {
+          "exists": true,
+          "path": "acl2027_workspace/error_complete_smoke/paired_patching.py",
+          "sha256": "efd198052f2f7decd630705ce2d9f36d77b634cda84e7f30cd859f78f0224221"
+        },
+        {
+          "exists": true,
+          "path": "tests/test_acl2027_error_complete_smoke.py",
+          "sha256": "fe2d06c1981e7c916dc7acfb9351530959c4766fb128a39e5545e232063ca127"
+        },
+        {
+          "exists": true,
+          "path": "tests/test_acl2027_paired_patching.py",
+          "sha256": "b504543d3271ef5f32884afd6c81b73d4b1d3745f6b43820439a7f2e73a43cbf"
+        },
+        {
+          "exists": true,
+          "path": "acl2027_workspace/error_complete_smoke/paired_run_v3/final_info.json",
+          "sha256": "8525145ec426d8aa1b476b8258339f9c572f52e92e064cf462f28c145e051771"
+        },
+        {
+          "exists": true,
+          "path": "results/acl2027/paired_patching_v3_analysis_20261120/verdict.json",
+          "sha256": "b67dd96e382666074c8cd4046d7ebce494b8b0db2e55c9048888275a4e66ed7a"
+        },
+        {
+          "exists": true,
+          "path": "results/acl2027/intervention_scope_smoke_comparison_20261120/comparison.json",
+          "sha256": "22a750ef01f8dafb041903de6d95bb006fbdc0ff8021ac6bac9373a51c29af0b"
+        },
+        {
+          "exists": true,
+          "path": "results/acl2027/gate_c_power_draft_20261120/power_plan.json",
+          "sha256": "b5e23b7a397d91c7fa3c6b500c11e497c0843dc81e5d5e2bce2f720d30872f1f"
+        },
+        {
+          "exists": true,
+          "path": "acl2027_workspace/gate_c_exact_error_contract_20261120.json",
+          "sha256": "e467428c036c671b97b64fa3dc3d9b923b305cbc1b9b7dd7e40ac5e46042588b"
+        },
+        {
+          "exists": true,
+          "path": "scripts/analyze_acl2027_gate_c_exact_errors.py",
+          "sha256": "f8ab8926ab77793322e2d0c4aec8381f41e069b093156ac633891d3aa99017ff"
+        },
+        {
+          "exists": true,
+          "path": "tests/test_acl2027_gate_c_exact_errors.py",
+          "sha256": "18298ca19796934e0ee1bfce926e4422da5385d8cd43fd58f3eb34988611ae15"
+        }
+      ],
+      "claim_boundary": "No L2 causal or L3 error-complete mechanism claim is licensed.",
+      "cpu_ready_now": [
+        "repin the local Gate-C child contract after the parent design hash is finalized",
+        "externally timestamp the already materialized split, power contract, and exact-error execution manifest"
+      ],
+      "depends_on": [
+        "Gate B"
+      ],
+      "evidence_facts": {
+        "all_three_matched_controls_required": true,
+        "baseline_replay_exact": true,
+        "baseline_replay_rows": 36,
+        "canonical_design_split_and_power_hashes_required": true,
+        "corrected_real_gpu_replay_registered": true,
+        "exact_correct_and_hidden_wrong_winners_separate": true,
+        "exploratory_exact_transfer_advantage": 0.16666666666666666,
+        "exploratory_exact_transfer_ci_includes_zero": true,
+        "exploratory_margin_advantage_absent": true,
+        "fixture_success_can_pass_gate": false,
+        "fresh_controlled_split_registered": true,
+        "fresh_split_rewrite_factorial_cells_per_world": 8,
+        "fresh_split_world_template_lexicon_disjoint": true,
+        "gate_c_analyzer_registered": true,
+        "gate_c_contract_present": true,
+        "heldout_rewrite_transfer_required": true,
+        "historical_smokes_superseded": true,
+        "planned_joint_power": 0.85495,
+        "planned_locked_test_worlds": 180,
+        "prospective_power_draft_registered": true,
+        "query_only_intervention_implemented": true,
+        "self_patch_identity_control_implemented": true,
+        "self_patch_identity_exact": true,
+        "self_patch_identity_rows": 18,
+        "unchanged_weight_fingerprint_and_zero_updates_required": true
+      },
+      "gpu_required_for_scientific_result": true,
+      "missing_executors": [],
+      "missing_inputs": [
+        "Gate-B-frozen component set",
+        "external timestamp and authorization for the materialized 180-world locked test split and locally frozen 5 pp margins",
+        "authorized full-corpus scores, activations, and matched-control intervention outputs on the fresh rewrite families"
+      ],
+      "status": "contract_and_analyzer_complete_dependency_blocked"
+    },
+    "D_structural_contextual_linkage": {
+      "authoritative_evidence": [
+        {
+          "exists": true,
+          "path": "docs/research/acl2027_error_complete_mechanistic_plan_20261119.md",
+          "sha256": "3234bfe3336299af235669917fc48cd8f475c34d0ceaf3292d8b22d5751398a4"
+        },
+        {
+          "exists": true,
+          "path": "acl2027_workspace/evidence_status_20261119.json",
+          "sha256": "2ea29833b67b00b4ab6924a4d2523ea40209de9ba20b918a439c93984a8faefe"
+        },
+        {
+          "exists": true,
+          "path": "results/coling2027/oral_best_paper_asset_readiness_joint_v2_20261120.json",
+          "sha256": "9a0a7896097841d366f1b100c672eaad564ce2de8a98ddbd2aa6ecd1b8b0ba1b"
+        },
+        {
+          "exists": true,
+          "path": "results/coling2027/candidate_set_program_20261008/execution_status.json",
+          "sha256": "d52351eecec89f031f2cdd34c34f15d46433ae259b7a4cbcdcd0c7349c994b95"
+        },
+        {
+          "exists": true,
+          "path": "acl2027_workspace/fu_zheng_inference_only_design_20261120.json",
+          "sha256": "bce6323b5693340a3348c82ea58badec7360ddd3dc644ccee90c6a53cb3d04c5"
+        },
+        {
+          "exists": true,
+          "path": "scripts/validate_fu_zheng_inference_only_design.py",
+          "sha256": "0a1fb4f56eeb0be041d34c7a163c4488f79d5d5775e6900f924795f24c9c4df9"
+        },
+        {
+          "exists": true,
+          "path": "acl2027_workspace/gate_d_g6_structural_context_contract_20261120.json",
+          "sha256": "93e1ef8a4121563b0f3ca2cfe7fda09ee1e3644dd908971f1bd2dc3885508696"
+        },
+        {
+          "exists": true,
+          "path": "scripts/analyze_acl2027_gate_d_g6_structural_context.py",
+          "sha256": "4c0ee474df147972078ece9f5dfeda7cf4fc308708ba650f4a82b24dd22d1473"
+        },
+        {
+          "exists": true,
+          "path": "tests/test_acl2027_gate_d_g6_structural_context.py",
+          "sha256": "e9809e557499e689df0164a0cdaab953921e7350e4ab91ab9be22578e47d1a26"
+        },
+        {
+          "exists": true,
+          "path": "runs/acl2027_fu_zheng_fresh_block6a_draft_20261120/manifest_decision.json",
+          "sha256": "769077ee2f24d656cd4a93c204b156c89a3735e8b85224a4dc55fb20ebcadbce"
+        },
+        {
+          "exists": true,
+          "path": "scripts/build_acl2027_fu_zheng_fresh_block6a.py",
+          "sha256": "5826166944e5c0b9e71447bd82db0124c30fcc2c2b6ed2f90126ceb647d26845"
+        },
+        {
+          "exists": true,
+          "path": "scripts/validate_acl2027_fu_zheng_fresh_block6a.py",
+          "sha256": "368f28d57ac0f81d20bd0e6cddf8acabccf222c31ed8ac32f7b175747c2585e7"
+        },
+        {
+          "exists": true,
+          "path": "tests/test_acl2027_fu_zheng_fresh_block6a.py",
+          "sha256": "36106bda3351403847e8d47bebff7c7bb51deaa0e5995ffc3a687157c747a92e"
+        }
+      ],
+      "claim_boundary": "No L4 source-structure or pretraining-origin claim is licensed.",
+      "cpu_ready_now": [
+        "externally timestamp the final design before scoring",
+        "validate future real fixed-checkpoint manifests and upstream Gate-A/B/C hashes",
+        "run the implemented relation, permutation-null, transfer, and coherence analyzer after inputs exist"
+      ],
+      "depends_on": [
+        "Gate A",
+        "Gate B",
+        "Gate C"
+      ],
+      "evidence_facts": {
+        "design_registration_status": "internal_design_draft_not_externally_timestamped",
+        "executed_empirical_result": false,
+        "fixed_checkpoint_only": true,
+        "fresh_fu_zheng_block6a_registered": true,
+        "fresh_fu_zheng_block6a_rows": 4608,
+        "fresh_fu_zheng_context_rows": 1296,
+        "fresh_fu_zheng_joint_boundary_failures": 0,
+        "fresh_fu_zheng_main_rows": 3240,
+        "fresh_fu_zheng_model_execution_performed": false,
+        "fresh_fu_zheng_sentinel_rows": 72,
+        "fresh_fu_zheng_token_budget_failures": 0,
+        "fresh_relation_factorial_split_registered": true,
+        "gate_d_g6_analyzer_registered": true,
+        "gate_d_g6_contract_registered": true,
+        "geometry_only_promotion_prohibited": true,
+        "per_model_only_and_no_universal_pooling": true,
+        "target_model_updates_prohibited": true
+      },
+      "gpu_required_for_scientific_result": true,
+      "missing_executors": [],
+      "missing_inputs": [
+        "scientific Gate-A/B/C decisions with matching hashes",
+        "authorized real behavior, pre-output representation, and matched-control causal outputs",
+        "executed context-consistent/conflicting/shuffled and held-out representation results",
+        "human semantic-equivalence audit for the three Block-6A serializations before confirmatory scoring",
+        "external timestamp and scientific-analysis authorization"
+      ],
+      "status": "contract_and_analyzer_complete_dependency_blocked"
+    },
+    "E_external_validity": {
+      "authoritative_evidence": [
+        {
+          "exists": true,
+          "path": "docs/research/acl2027_error_complete_mechanistic_plan_20261119.md",
+          "sha256": "3234bfe3336299af235669917fc48cd8f475c34d0ceaf3292d8b22d5751398a4"
+        },
+        {
+          "exists": true,
+          "path": "acl2027_workspace/evidence_status_20261119.json",
+          "sha256": "2ea29833b67b00b4ab6924a4d2523ea40209de9ba20b918a439c93984a8faefe"
+        },
+        {
+          "exists": true,
+          "path": "results/coling2027/oral_best_paper_asset_readiness_joint_v2_20261120.json",
+          "sha256": "9a0a7896097841d366f1b100c672eaad564ce2de8a98ddbd2aa6ecd1b8b0ba1b"
+        },
+        {
+          "exists": true,
+          "path": "results/coling2027/candidate_set_program_20261008/execution_status.json",
+          "sha256": "d52351eecec89f031f2cdd34c34f15d46433ae259b7a4cbcdcd0c7349c994b95"
+        },
+        {
+          "exists": true,
+          "path": "scripts/audit_natural_candidate_annotations.py",
+          "sha256": "7eb8561f678504690a6b0866a4a180eb98d3840bf17207c0a05ff81828faed09"
+        },
+        {
+          "exists": true,
+          "path": "scripts/adjudicate_natural_candidate_annotations.py",
+          "sha256": "3fc2a52706955019090d4ef55270c2787da5a57947df5bae56baaec6cfbd1018"
+        },
+        {
+          "exists": true,
+          "path": "scripts/analyze_natural_candidate_audit.py",
+          "sha256": "8924fd637ed88320eb130457d87fb00d355967b703d0f1d88aa88bb70f109076"
+        },
+        {
+          "exists": true,
+          "path": "scripts/analyze_cross_dataset_option_free_prediction.py",
+          "sha256": "9ccbdcf9e3d1c81a115b47ad50c60b2827798661242cb1daf04473152dac2d4e"
+        },
+        {
+          "exists": true,
+          "path": "scripts/run_option_free_generation.py",
+          "sha256": "7b8b109910160d473fedb3cb536b3842b6f1e1f3b377710359ce347f682a8c83"
+        },
+        {
+          "exists": true,
+          "path": "acl2027_workspace/gate_e_conjunction_contract_20261120.json",
+          "sha256": "b188ccf4a51c2f229ae3405e03cf8ef3513b10628e9bb53093a853072a1ae2db"
+        },
+        {
+          "exists": true,
+          "path": "scripts/validate_acl2027_gate_e_conjunction.py",
+          "sha256": "17bef932ec7941c3533145aeb3e77e868cfdac2600ba24cfe1dbd20e97f461fc"
+        },
+        {
+          "exists": true,
+          "path": "tests/test_acl2027_gate_e_conjunction.py",
+          "sha256": "d3b74af7aa8a78acd0ac2074226c1b0219e62df07d139c42dcbba8e624fb7fc1"
+        },
+        {
+          "exists": true,
+          "path": "acl2027_workspace/e3_f_natural_renderer_contract_20261120.json",
+          "sha256": "f8ab12e6acdb5d366c5f1869b0d6669690b6ece83af685385f7dd45f556929ca"
+        },
+        {
+          "exists": true,
+          "path": "scripts/build_acl2027_e3_f_natural_renderer.py",
+          "sha256": "d7f0a6ae4e8904a3558c746e9f767ba2248f1cb08715901f1c7895a12510c88f"
+        },
+        {
+          "exists": true,
+          "path": "scripts/validate_acl2027_e3_f_natural_renderer.py",
+          "sha256": "6976644a4f9533792234694c3e5918d8b817e4773f57d46589ef2623c00fb9a3"
+        },
+        {
+          "exists": true,
+          "path": "acl2027_workspace/e3_f_natural_renderer_pending_20261120/build_decision.json",
+          "sha256": "901434109e164027fb3eb0c48467c3ca826f4f8f81785959b7c454039a28935d"
+        }
+      ],
+      "claim_boundary": "No L5 natural-benchmark generalization claim is licensed.",
+      "cpu_ready_now": [
+        "verify all current E1/E2 fail-closed paths and input hashes",
+        "validate the future E3 action renderer against the locally frozen contract",
+        "externally timestamp the common E1--E4 renderer/model/data boundary before execution"
+      ],
+      "external_preregistration": {
+        "external_timestamp": null,
+        "status": "frozen_locally_archive_prepared_pending_external_timestamp"
+      },
+      "genuine_human_gate": {
+        "evidence": {
+          "FANToM_rows": 237,
+          "OpenToM_rows": 343,
+          "genuine_human_responses_present": false,
+          "human_marked_eligible": 0
+        },
+        "status": "blocked_external_human_observation"
+      },
+      "gpu_required_for_scientific_result": true,
+      "human_observation_required": true,
+      "status": "contracts_and_conjunction_validator_complete_human_execution_blocked",
+      "subgates": {
+        "E1_decision_consequence": {
+          "evidence": {
+            "evidence": {
+              "benchmark_decision_reversal_observed": false,
+              "full_set_selected_model": "Mistral-7B-Instruct-v0.3",
+              "natural_model_scoring_authorized": false,
+              "pairwise_selected_model": "Mistral-7B-Instruct-v0.3"
+            },
+            "status": "not_met_on_controlled_bridge_and_natural_scores_not_authorized"
+          },
+          "missing": [
+            "two genuine independent annotators plus human adjudication",
+            "human-frozen candidate key and authorized natural four-model scores",
+            "observed ranking/conclusion change or preregistered selection regret"
+          ],
+          "runner_status": "implemented_pending_inputs",
+          "status": "blocked"
+        },
+        "E2_option_free_prediction": {
+          "evidence": {
+            "evidence": "analysis_and_dual_human_mapping_implemented_pending_inputs",
+            "status": "blocked_by_human_validation_and_scores"
+          },
+          "missing": [
+            "authorized natural scores and option-free generations",
+            "two blind human mappings plus adjudication where exact mapping is unresolved",
+            "locked FANToM-fit/OpenToM-test prediction table"
+          ],
+          "runner_status": "implemented_pending_inputs",
+          "status": "blocked"
+        },
+        "E3_action_validity": {
+          "evidence": [
+            {
+              "exists": true,
+              "path": "acl2027_workspace/gate_e3_action_validity_contract_20261120.json",
+              "sha256": "01e24781d0d899651ee8068edd08d2eeca8af43522b6aae53ee90774bda6a688"
+            },
+            {
+              "exists": true,
+              "path": "scripts/analyze_acl2027_gate_e3_action_validity.py",
+              "sha256": "2e570558589624660785eeff99330176f5bb7f1cffcd87fc2f50d2a386eead2c"
+            },
+            {
+              "exists": true,
+              "path": "tests/test_acl2027_gate_e3_action_validity.py",
+              "sha256": "0f43c233b31cbb64e29654fc17d13ed3a5b2beb3e71044bedcf0f618bc77786b"
+            }
+          ],
+          "evidence_facts": {
+            "action_mapping_coverage_min": 0.9,
+            "contract_registered": true,
+            "fixed_review_budget_fraction": 0.2,
+            "incremental_log_loss_improvement_min": 0.005,
+            "minimum_locked_test_worlds_per_cell": 120,
+            "natural_four_arm_pending_package_registered": true,
+            "pending_cyclic_order_and_label_balance_pass": true,
+            "pending_human_gold_verified": false,
+            "pending_package_items": 269,
+            "pending_package_rendered_arms": 1076,
+            "pending_scoring_authorized": false,
+            "pending_split_worlds": {
+              "discovery": 161,
+              "locked_test": 54,
+              "validation": 54
+            },
+            "pending_world_template_lexicon_disjoint": true,
+            "screening_recall_gain_min": 0.05,
+            "target_model_updates_prohibited": true
+          },
+          "missing": [
+            "genuine human-verified action mapping with at least 90% coverage",
+            "externally timestamped renderer and action-run manifest",
+            "authorized discovery/validation/locked-test action outputs"
+          ],
+          "runner_status": "implemented_fail_closed_pending_inputs",
+          "status": "contract_and_analyzer_complete_human_data_blocked"
+        },
+        "E4_transport": {
+          "missing": [
+            "passed/characterized E1--E3 outputs under frozen renderer and model-family boundary"
+          ],
+          "runner_status": "top_level_fail_closed_conjunction_validator_implemented",
+          "status": "conjunction_contract_and_validator_complete_dependency_blocked"
+        }
+      }
+    },
+    "F_elicitation_non_interference": {
+      "authoritative_evidence": [
+        {
+          "exists": true,
+          "path": "docs/research/acl2027_error_complete_mechanistic_plan_20261119.md",
+          "sha256": "3234bfe3336299af235669917fc48cd8f475c34d0ceaf3292d8b22d5751398a4"
+        },
+        {
+          "exists": true,
+          "path": "acl2027_workspace/evidence_status_20261119.json",
+          "sha256": "2ea29833b67b00b4ab6924a4d2523ea40209de9ba20b918a439c93984a8faefe"
+        },
+        {
+          "exists": true,
+          "path": "results/coling2027/oral_best_paper_asset_readiness_joint_v2_20261120.json",
+          "sha256": "9a0a7896097841d366f1b100c672eaad564ce2de8a98ddbd2aa6ecd1b8b0ba1b"
+        },
+        {
+          "exists": true,
+          "path": "results/coling2027/candidate_set_program_20261008/execution_status.json",
+          "sha256": "d52351eecec89f031f2cdd34c34f15d46433ae259b7a4cbcdcd0c7349c994b95"
+        },
+        {
+          "exists": true,
+          "path": "acl2027_workspace/gate_f_elicitation_contract_20261120.json",
+          "sha256": "1eea5c74e93ac3fde859788f490ab2121342703759eb13f4a520664e90a057b4"
+        },
+        {
+          "exists": true,
+          "path": "scripts/analyze_acl2027_gate_f_elicitation.py",
+          "sha256": "fd017cc72e0e48a97179d270e0df1d3b1d7cbd7b454adb48a2a77e0b3ead8228"
+        },
+        {
+          "exists": true,
+          "path": "tests/test_acl2027_gate_f_elicitation.py",
+          "sha256": "7c698cff82c2048505234ec6f3bbbe3374e3b806a0ea5ccaa983db72578dec8c"
+        },
+        {
+          "exists": true,
+          "path": "acl2027_workspace/e3_f_natural_renderer_contract_20261120.json",
+          "sha256": "f8ab12e6acdb5d366c5f1869b0d6669690b6ece83af685385f7dd45f556929ca"
+        },
+        {
+          "exists": true,
+          "path": "scripts/build_acl2027_e3_f_natural_renderer.py",
+          "sha256": "d7f0a6ae4e8904a3558c746e9f767ba2248f1cb08715901f1c7895a12510c88f"
+        },
+        {
+          "exists": true,
+          "path": "scripts/validate_acl2027_e3_f_natural_renderer.py",
+          "sha256": "6976644a4f9533792234694c3e5918d8b817e4773f57d46589ef2623c00fb9a3"
+        },
+        {
+          "exists": true,
+          "path": "acl2027_workspace/e3_f_natural_renderer_pending_20261120/build_decision.json",
+          "sha256": "901434109e164027fb3eb0c48467c3ca826f4f8f81785959b7c454039a28935d"
+        }
+      ],
+      "claim_boundary": "No unelicited belief-use failure claim is licensed.",
+      "cpu_ready_now": [
+        "validate the future human renderer manifest against the frozen four-arm invariants",
+        "externally timestamp the contract after the natural candidate key is frozen"
+      ],
+      "evidence_facts": {
+        "equivalence_margin_risk_difference": 0.05,
+        "four_arm_human_gold_verified": false,
+        "four_arm_natural_result_present": false,
+        "four_arm_pending_package_registered": true,
+        "four_arm_pending_rows": 1076,
+        "four_arm_pending_worlds": 269,
+        "four_arm_scoring_authorized": false,
+        "four_arm_structural_audits_pass": true,
+        "gate_f_contract_registered": true,
+        "gate_f_fail_closed_human_authorization": true,
+        "gate_f_runner_present": true,
+        "locally_frozen_equivalence_margin_present": true,
+        "minimum_world_clusters_per_model_dataset_endpoint": 120,
+        "preregistered_equivalence_margin_present_in_active_machine_readable_contract": false
+      },
+      "gpu_required_for_scientific_result": true,
+      "human_observation_required": true,
+      "missing_executors": [],
+      "missing_inputs": [
+        "primary generation/action outcomes with no preceding belief report",
+        "genuine human-verified gold outcomes and passed annotation gate",
+        "external immutable timestamp before scoring"
+      ],
+      "status": "contract_and_analyzer_complete_human_data_blocked"
+    }
+  },
+  "immediate_cpu_priority": [
+    "freeze and validate the full-corpus scorer/activation-extraction run manifest against the completed 120/60/180 split",
+    "materialize externally frozen real Gate-B basis inputs and implement the remaining Gate-C aggregate verdict builder",
+    "complete Gate-D/G6 structure-context analyzer and the common E3/F renderer contracts",
+    "externally timestamp the final preregistration before human/model scoring"
+  ],
+  "integrity_assertions": {
+    "no_gate_status_inferred_from_code_presence": true,
+    "no_gpu_run_performed_by_this_audit": true,
+    "no_mock_or_smoke_promoted": true,
+    "no_paper_files_modified": true
+  },
+  "overall_status": "incomplete",
+  "registry_summary": {
+    "artifact_count": 47,
+    "claim_eligible_ids": [
+      "fresh_four_model_candidate_landscape",
+      "controlled_generation_interface_boundaries",
+      "controlled_generation_bridge_joint_v2"
+    ],
+    "claim_eligible_internal_ids": []
+  },
+  "schema_version": "1.0",
+  "scientific_gate_passes": []
+}

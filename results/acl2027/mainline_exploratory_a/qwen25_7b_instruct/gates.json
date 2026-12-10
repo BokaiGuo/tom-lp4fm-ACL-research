@@ -1,0 +1,103 @@
+{
+  "A1": {
+    "consistent_minus_relation_shuffled": {
+      "estimate": 0.2523148148148148,
+      "ci95": [
+        0.19722222222222222,
+        0.3092592592592593
+      ],
+      "worlds": 60,
+      "excludes_zero_above": true
+    },
+    "consistent_minus_irrelevant": {
+      "estimate": 0.5578703703703703,
+      "ci95": [
+        0.4731481481481481,
+        0.6453703703703703
+      ],
+      "worlds": 60,
+      "excludes_zero_above": true
+    },
+    "pass": true,
+    "reference_role": "queried_belief"
+  },
+  "A2": {
+    "mean_log_loss_M0_minus_M1": {
+      "estimate": 0.015189526307461062,
+      "ci95": [
+        0.003838481277048833,
+        0.025990363703424745
+      ],
+      "worlds": 60,
+      "excludes_zero_above": true
+    },
+    "c_sep_coefficient_discovery": -2.639418203164744,
+    "converged": {
+      "M0": true,
+      "M1": true
+    },
+    "fit_rows": 2126,
+    "evaluation_rows": 1064,
+    "surface_tokenizer": "qwen25_7b_instruct",
+    "pass": false
+  },
+  "C1": {
+    "evaluated": true,
+    "contrasts": {
+      "consistent_minus_relation_shuffled": {
+        "fitting": {
+          "estimate": 0.2523148148148148,
+          "ci95": [
+            0.19722222222222222,
+            0.3092592592592593
+          ],
+          "worlds": 60,
+          "excludes_zero_above": true
+        },
+        "held_out": {
+          "estimate": 0.2962962962962963,
+          "ci95": [
+            0.22037037037037036,
+            0.3703703703703704
+          ],
+          "worlds": 60,
+          "excludes_zero_above": true
+        },
+        "verdict": "transfers"
+      },
+      "consistent_minus_irrelevant": {
+        "fitting": {
+          "estimate": 0.5578703703703703,
+          "ci95": [
+            0.4731481481481481,
+            0.6453703703703703
+          ],
+          "worlds": 60,
+          "excludes_zero_above": true
+        },
+        "held_out": {
+          "estimate": 0.6240740740740741,
+          "ci95": [
+            0.5074074074074074,
+            0.7277777777777777
+          ],
+          "worlds": 60,
+          "excludes_zero_above": true
+        },
+        "verdict": "transfers"
+      }
+    },
+    "pass": true,
+    "sign_reversal": false
+  },
+  "experiment": "A",
+  "evaluation_split": "validation",
+  "rows_joined": 8562,
+  "bootstrap": {
+    "resamples": 2000,
+    "unit": "world",
+    "seed": 20261123
+  },
+  "claim_eligible": false,
+  "note": "claim eligibility comes from the scoring run, not this script"
+}

@@ -1,0 +1,39 @@
+{
+  "annotator": "A2_agent_draft",
+  "round": 2,
+  "annotation_type": "independent_agent_draft_for_human_review",
+  "genuine_human_annotation": false,
+  "gate_eligible": false,
+  "e1_gate_eligible": false,
+  "model_scoring_authorized": false,
+  "model_scoring_run": false,
+  "e1_gate_run": false,
+  "read_annotator_b_output": false,
+  "requested_coverage": {
+    "FANToM-v1": ["FAN-CAND-003", "FAN-CAND-004", "FAN-CAND-005", "FAN-CAND-006", "FAN-CAND-007", "FAN-CAND-008", "FAN-CAND-009", "FAN-CAND-010", "FAN-CAND-011", "FAN-CAND-012"],
+    "OpenToM": ["OTM-CAND-005", "OTM-CAND-006", "OTM-CAND-007", "OTM-CAND-008", "OTM-CAND-009", "OTM-CAND-010", "OTM-CAND-011", "OTM-CAND-012", "OTM-CAND-013", "OTM-CAND-014"]
+  },
+  "coverage": {
+    "requested": 20,
+    "completed": 20,
+    "uncovered_in_requested_set": 0,
+    "FANToM-v1": 10,
+    "OpenToM": 10
+  },
+  "eligibility_counts": {
+    "yes": 12,
+    "no": 4,
+    "uncertain": 4
+  },
+  "difficult_items": {
+    "FAN-CAND-006": "uncertain because the official reality paraphrase is inferential and the source alternative may not be cleanly distinct",
+    "FAN-CAND-007": "no because post-entry dialogue exposes Greece and Bali, weakening the official unaware belief",
+    "FAN-CAND-009": "uncertain because queried belief is a semantic subset of the full reality answer",
+    "FAN-CAND-011": "no because no third source-bearing Metal Gear Solid title is licensed",
+    "OTM-CAND-005": "no because the narrative says Jonah returns and observes the bucket gone",
+    "OTM-CAND-006": "uncertain because reality is the underspecified string Container",
+    "OTM-CAND-012": "no because the narrative leaves the move incomplete while the trace marks it completed",
+    "OTM-CAND-014": "uncertain because Hazel re-enters the sunroom after the move"
+  },
+  "status": "awaiting_human_review"
+}

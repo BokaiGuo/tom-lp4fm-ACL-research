@@ -1,0 +1,45 @@
+{
+  "artifacts": {
+    "activations": {
+      "path": "chunks/discovery/discovery__00728_00736.activations.npz",
+      "sha256": "c660e062fa2e663bacaffcf0b0d1fbb125619303c1c474605feaa468254d2155"
+    },
+    "behavioral": {
+      "path": "chunks/discovery/discovery__00728_00736.behavior.jsonl",
+      "sha256": "076cebb3dc717a515d8ba053d1c01b624d6109ac77421c532f02d5c7603659bc"
+    }
+  },
+  "cell_ids": [
+    "ACL27-D-092__FF01",
+    "ACL27-D-092__FF02",
+    "ACL27-D-092__FF03",
+    "ACL27-D-092__FF04",
+    "ACL27-D-092__FF05",
+    "ACL27-D-092__FF06",
+    "ACL27-D-092__FF07",
+    "ACL27-D-092__FF08"
+  ],
+  "chunk_id": "discovery__00728_00736",
+  "claim_eligible": false,
+  "end": 736,
+  "evidence_class": "real_data_exploratory_smoke",
+  "fixture": false,
+  "microbatch_size_requested": 1,
+  "microbatch_size_used": 1,
+  "numerical_policy_id": "exploratory_variable_microbatch_bf16_diagnostic_v1",
+  "oom_attempts": [
+    {
+      "microbatch_size": 1,
+      "status": "success"
+    }
+  ],
+  "parameter_update_count": 0,
+  "row_count": 8,
+  "run_signature_sha256": "8f731d19b155ac226704a9a2489d0c30058009def6b8e81271de84667710e342",
+  "schema_version": "acl2027_joint_scoring_chunk_manifest_v1",
+  "scientific_gate_pass": false,
+  "scientific_gate_status": "not_evaluated_chunk_artifact",
+  "scientific_gate_verdict": null,
+  "split": "discovery",
+  "start": 728
+}

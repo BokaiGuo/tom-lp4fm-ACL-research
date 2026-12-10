@@ -1,0 +1,32 @@
+{
+  "decision": "independent_agent_invariance_passed_dimension_purity_unresolved",
+  "reviewer_type": "two_independent_blinded_reviewer_agents",
+  "n_pairs": 120,
+  "n_excluded_pairs": 0,
+  "mean_grammaticality": 4.566666666666666,
+  "mean_pronoun_recoverability": 5.0,
+  "joint_preservation_rates": {
+    "event_state_preserved_yes_no_uncertain": 1.0,
+    "answer_target_preserved_yes_no_uncertain": 1.0,
+    "source_identity_preserved_yes_no_uncertain": 1.0
+  },
+  "joint_no_unintended_change_rates": {
+    "unintended_truth_condition_change_0_1": 1.0,
+    "unintended_scope_change_0_1": 1.0,
+    "unintended_reference_change_0_1": 1.0,
+    "discourse_incoherence_A_0_1": 1.0,
+    "discourse_incoherence_B_0_1": 1.0,
+    "exclude_pair_0_1": 1.0
+  },
+  "diagnostic_exact_agreement": {
+    "commitment_A_vs_B_Astronger_Bstronger_same_uncertain": 0.5,
+    "primary_changed_dimension_voice_source_commitment_multiple_other_uncertain": 0.16666666666666666
+  },
+  "n_unresolved_diagnostic_cells": 160,
+  "n_pairs_with_any_diagnostic_disagreement": 100,
+  "invariance_gate": true,
+  "dimension_purity_gate": false,
+  "allowed_now": "For these 120 pairs, report a dual independent reviewer-agent audit supporting event-state, answer-target, source-identity, reference, and grammaticality invariance.",
+  "required_disclosure": "The reviewers were agents rather than human annotators, and agreement on the unique changed dimension and commitment relation was low.",
+  "forbidden_now": "Do not call the stimuli human-validated, a pure accessibility manipulation, or evidence that a unique linguistic primitive caused the model effect."
+}

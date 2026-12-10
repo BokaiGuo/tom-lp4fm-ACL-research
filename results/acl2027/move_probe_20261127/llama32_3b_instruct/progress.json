@@ -1,0 +1,37 @@
+{
+  "identity": {
+    "probe_sha256": "fce80be98c11c94082593bd3f8de68729f44eb45086a46a7480cf23385eef01b",
+    "model": "llama32_3b_instruct",
+    "revision": "e443548a5da3c59ed14484f4bf4a3c61cccd7cab",
+    "evidence_class": "real_data_exploratory_pilot",
+    "targets_sha256": "c5b4c04eab351820679e8c60de20e3bcac716f2c08260874a516e9df4a9ab808",
+    "target_count": 720,
+    "chunk_size": 200
+  },
+  "chunks": [
+    {
+      "file": "chunk_00000.jsonl",
+      "rows": 200,
+      "first_row": 0,
+      "sha256": "fa5685b7c3e104c93365bc34c0f3258f6154a418805c44e2778b8d7a0382ec20"
+    },
+    {
+      "file": "chunk_00001.jsonl",
+      "rows": 200,
+      "first_row": 200,
+      "sha256": "471d588c41ee933e717b14aaef09540e27dde43943db0e1aa4a2af0f9c7d3b78"
+    },
+    {
+      "file": "chunk_00002.jsonl",
+      "rows": 200,
+      "first_row": 400,
+      "sha256": "4711707312137b576a6886fd16a1c644297748649b93faf739d060b780d9792e"
+    },
+    {
+      "file": "chunk_00003.jsonl",
+      "rows": 120,
+      "first_row": 600,
+      "sha256": "5d8d7ed8a1380f21f138fb5709937e718186d5709f71feff4a52d2559eebcfa7"
+    }
+  ]
+}

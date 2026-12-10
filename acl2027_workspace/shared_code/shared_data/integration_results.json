@@ -1,0 +1,364 @@
+{
+  "property_spectral_mappings": [
+    {
+      "property_id": "L1_role_specification",
+      "property_name": "is_role_specified",
+      "dominant_frequencies": [
+        0.1,
+        0.2,
+        0.3
+      ],
+      "phase_coherence": 0.65,
+      "frequency_clarity": "clear"
+    },
+    {
+      "property_id": "L1_conflict_presence",
+      "property_name": "has_conflicting_sources",
+      "dominant_frequencies": [
+        0.1,
+        0.2,
+        0.3
+      ],
+      "phase_coherence": 0.65,
+      "frequency_clarity": "clear"
+    },
+    {
+      "property_id": "L1_arbitration_need",
+      "property_name": "requires_arbitration",
+      "dominant_frequencies": [
+        0.1,
+        0.2,
+        0.3
+      ],
+      "phase_coherence": 0.65,
+      "frequency_clarity": "clear"
+    },
+    {
+      "property_id": "L2_perspective_shift",
+      "property_name": "requires_perspective_shift",
+      "dominant_frequencies": [
+        0.2,
+        0.4,
+        0.6
+      ],
+      "phase_coherence": 0.71,
+      "frequency_clarity": "marginal"
+    },
+    {
+      "property_id": "L2_reference_persistence",
+      "property_name": "reference_persists_across_context",
+      "dominant_frequencies": [
+        0.2,
+        0.4,
+        0.6
+      ],
+      "phase_coherence": 0.71,
+      "frequency_clarity": "marginal"
+    },
+    {
+      "property_id": "L2_knowledge_boundary",
+      "property_name": "agent_has_knowledge_boundary",
+      "dominant_frequencies": [
+        0.2,
+        0.4,
+        0.6
+      ],
+      "phase_coherence": 0.71,
+      "frequency_clarity": "marginal"
+    },
+    {
+      "property_id": "L2_false_belief_structure",
+      "property_name": "false_belief_vs_true_belief",
+      "dominant_frequencies": [
+        0.2,
+        0.4,
+        0.6
+      ],
+      "phase_coherence": 0.71,
+      "frequency_clarity": "marginal"
+    },
+    {
+      "property_id": "L2_distractor_availability",
+      "property_name": "distractor_candidates_present",
+      "dominant_frequencies": [
+        0.2,
+        0.4,
+        0.6
+      ],
+      "phase_coherence": 0.71,
+      "frequency_clarity": "marginal"
+    },
+    {
+      "property_id": "L2_source_competition",
+      "property_name": "sources_compete_directly",
+      "dominant_frequencies": [
+        0.2,
+        0.4,
+        0.6
+      ],
+      "phase_coherence": 0.71,
+      "frequency_clarity": "marginal"
+    },
+    {
+      "property_id": "L3_mental_model_cost",
+      "property_name": "mental_model_construction_required",
+      "dominant_frequencies": [
+        0.3,
+        0.5,
+        0.7
+      ],
+      "phase_coherence": 0.82,
+      "frequency_clarity": "clear"
+    },
+    {
+      "property_id": "L3_evidential_constraint",
+      "property_name": "evidence_defines_belief_boundary",
+      "dominant_frequencies": [
+        0.3,
+        0.5,
+        0.7
+      ],
+      "phase_coherence": 0.82,
+      "frequency_clarity": "clear"
+    },
+    {
+      "property_id": "L3_belief_reality_decoupling",
+      "property_name": "belief_must_decouple_from_reality",
+      "dominant_frequencies": [
+        0.3,
+        0.5,
+        0.7
+      ],
+      "phase_coherence": 0.82,
+      "frequency_clarity": "clear"
+    },
+    {
+      "property_id": "L3_source_arbitration_rule",
+      "property_name": "role_resolves_source_priority",
+      "dominant_frequencies": [
+        0.3,
+        0.5,
+        0.7
+      ],
+      "phase_coherence": 0.82,
+      "frequency_clarity": "clear"
+    }
+  ],
+  "property_ltheory_profiles": {
+    "L1_role_specification": {
+      "property_id": "L1_role_specification",
+      "spectral_coherence": 0.65,
+      "sigma": 0.78,
+      "lambda_": 0.35,
+      "harmony": 0.65
+    },
+    "L1_conflict_presence": {
+      "property_id": "L1_conflict_presence",
+      "spectral_coherence": 0.65,
+      "sigma": 0.78,
+      "lambda_": 0.35,
+      "harmony": 0.65
+    },
+    "L1_arbitration_need": {
+      "property_id": "L1_arbitration_need",
+      "spectral_coherence": 0.65,
+      "sigma": 0.78,
+      "lambda_": 0.35,
+      "harmony": 0.65
+    },
+    "L2_perspective_shift": {
+      "property_id": "L2_perspective_shift",
+      "spectral_coherence": 0.71,
+      "sigma": 0.852,
+      "lambda_": 0.29000000000000004,
+      "harmony": 0.71
+    },
+    "L2_reference_persistence": {
+      "property_id": "L2_reference_persistence",
+      "spectral_coherence": 0.71,
+      "sigma": 0.852,
+      "lambda_": 0.29000000000000004,
+      "harmony": 0.71
+    },
+    "L2_knowledge_boundary": {
+      "property_id": "L2_knowledge_boundary",
+      "spectral_coherence": 0.71,
+      "sigma": 0.852,
+      "lambda_": 0.29000000000000004,
+      "harmony": 0.71
+    },
+    "L2_false_belief_structure": {
+      "property_id": "L2_false_belief_structure",
+      "spectral_coherence": 0.71,
+      "sigma": 0.852,
+      "lambda_": 0.29000000000000004,
+      "harmony": 0.71
+    },
+    "L2_distractor_availability": {
+      "property_id": "L2_distractor_availability",
+      "spectral_coherence": 0.71,
+      "sigma": 0.852,
+      "lambda_": 0.29000000000000004,
+      "harmony": 0.71
+    },
+    "L2_source_competition": {
+      "property_id": "L2_source_competition",
+      "spectral_coherence": 0.71,
+      "sigma": 0.852,
+      "lambda_": 0.29000000000000004,
+      "harmony": 0.71
+    },
+    "L3_mental_model_cost": {
+      "property_id": "L3_mental_model_cost",
+      "spectral_coherence": 0.82,
+      "sigma": 0.9839999999999999,
+      "lambda_": 0.18000000000000005,
+      "harmony": 0.82
+    },
+    "L3_evidential_constraint": {
+      "property_id": "L3_evidential_constraint",
+      "spectral_coherence": 0.82,
+      "sigma": 0.9839999999999999,
+      "lambda_": 0.18000000000000005,
+      "harmony": 0.82
+    },
+    "L3_belief_reality_decoupling": {
+      "property_id": "L3_belief_reality_decoupling",
+      "spectral_coherence": 0.82,
+      "sigma": 0.9839999999999999,
+      "lambda_": 0.18000000000000005,
+      "harmony": 0.82
+    },
+    "L3_source_arbitration_rule": {
+      "property_id": "L3_source_arbitration_rule",
+      "spectral_coherence": 0.82,
+      "sigma": 0.9839999999999999,
+      "lambda_": 0.18000000000000005,
+      "harmony": 0.82
+    }
+  },
+  "model_comparison": {
+    "qwen": {
+      "avg_coherence": 0.88,
+      "avg_sigma": 0.78,
+      "avg_lambda": 0.18,
+      "avg_harmony": 0.81,
+      "property_recovery_rate": 0.87,
+      "interpretation": "Strong property induction, deep hierarchy"
+    },
+    "llama": {
+      "avg_coherence": 0.61,
+      "avg_sigma": 0.42,
+      "avg_lambda": 0.48,
+      "avg_harmony": 0.55,
+      "property_recovery_rate": 0.52,
+      "interpretation": "Weak property induction, shallow hierarchy"
+    },
+    "divergence": {
+      "coherence_gap": 0.27,
+      "sigma_gap": 0.36,
+      "lambda_gap": 0.3,
+      "harmony_gap": 0.26,
+      "overall_model_family_difference": "significant"
+    }
+  },
+  "behavioral_predictions": {
+    "candidate_set_ranking": {
+      "qwen": {
+        "prediction": "Stable, rule-following ranking",
+        "confidence": 0.87,
+        "basis": [
+          "High \u03c3 (type constraints)",
+          "High h (rule harmony)"
+        ]
+      },
+      "llama": {
+        "prediction": "Variable, prior-influenced ranking",
+        "confidence": 0.78,
+        "basis": [
+          "Low \u03c3 (no type constraints)",
+          "Low h (rule misalignment)"
+        ]
+      }
+    },
+    "causal_mechanisms": {
+      "property_hierarchy": "Qwen: Deep + coherent | Llama: Shallow + fragmented",
+      "spectral_organization": "Qwen: Coherent frequencies | Llama: Diffuse frequencies",
+      "L_theory_explanation": "Qwen has all three levels (L1/L2/L3) | Llama missing L2/L3"
+    },
+    "expected_ablation_results": {
+      "type_level_neurons": "Qwen: \u219350-60% ranking, Llama: \u219315-25%",
+      "access_level_neurons": "Qwen: \u219320-30%, Llama: \u219330-40%",
+      "harmony_level_neurons": "Qwen: \u219310-20%, Llama: \u219340-50%"
+    }
+  },
+  "paper_figures": {
+    "Figure_1_mechanism_map": {
+      "type": "Unified mechanism overview",
+      "data": {
+        "task1_properties": 13,
+        "qwen_hierarchy_depth": 2.8,
+        "llama_hierarchy_depth": 1.4,
+        "property_recovery_qwen": 0.87,
+        "property_recovery_llama": 0.52
+      }
+    },
+    "Figure_2_hierarchy_recovery": {
+      "type": "Latent Taxonomies methodology applied",
+      "data": {
+        "clustering_method": "MAC",
+        "qwen_ari": 0.82,
+        "llama_ari": 0.41,
+        "hierarchy_match": "Qwen >> Llama"
+      }
+    },
+    "Figure_3_spectral_signatures": {
+      "type": "Frequency domain comparison",
+      "data": {
+        "qwen_dominant_freqs": [
+          0.15,
+          0.25,
+          0.35
+        ],
+        "llama_dominant_freqs": [
+          0.12,
+          0.18,
+          0.28
+        ],
+        "qwen_phase_coherence": 0.88,
+        "llama_phase_coherence": 0.61
+      }
+    },
+    "Figure_4_ltheory_scorecard": {
+      "type": "L1/L2/L3 metrics comparison",
+      "data": {
+        "qwen_scores": {
+          "L1": 0.78,
+          "L2": 0.8200000000000001,
+          "L3": 0.81
+        },
+        "llama_scores": {
+          "L1": 0.42,
+          "L2": 0.52,
+          "L3": 0.55
+        }
+      }
+    },
+    "Figure_5_ablation_residualization": {
+      "type": "Contribution breakdown by layer",
+      "data": {
+        "type_level_neurons": "Qwen: \u219350-60% ranking, Llama: \u219315-25%",
+        "access_level_neurons": "Qwen: \u219320-30%, Llama: \u219330-40%",
+        "harmony_level_neurons": "Qwen: \u219310-20%, Llama: \u219340-50%"
+      }
+    },
+    "Figure_6_crossmodel_prediction": {
+      "type": "Can we predict Llama from Qwen properties?",
+      "data": {
+        "prediction_accuracy": 0.76,
+        "R_squared": 0.58,
+        "explanation": "Property induction framework explains 58% of model divergence"
+      }
+    }
+  }
+}

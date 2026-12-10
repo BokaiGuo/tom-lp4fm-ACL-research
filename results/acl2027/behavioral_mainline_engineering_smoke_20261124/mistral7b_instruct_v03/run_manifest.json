@@ -1,0 +1,56 @@
+{
+  "build_id": "acl2027_behavioral_mainline_scoring_20261124",
+  "evidence_class": "real_data_exploratory_smoke",
+  "claim_eligible": false,
+  "model": {
+    "analysis_id": "mistral7b_instruct_v03",
+    "model_id": "LLM-Research/Mistral-7B-Instruct-v0.3",
+    "revision": "weights:1636781052754611a9d5d96c5b8684dbcef260a2;config:f2dab2b66b262f0fdf9f5001fe4072ac3960ba69"
+  },
+  "files": {
+    "path": "/home/gbk/code/ToM/runs/stage64_mistral7b_independent_topology_20260930/model",
+    "files_checked": 12,
+    "full_hash_verified": true
+  },
+  "hashes": {
+    "bank": "192fed3a9c2d778ba0e0ba26d4ea29257351b4aacf2466ee6cf5bd89e249109d",
+    "contract": "d5da419d451b773700677fbd5e3c5a6d342f599551887f8a3bd19a506bbce32c",
+    "panel": "72ab3437c237254c30617bcc6037ec6aceffc15c13afd5e2436e8c1ea69513c5"
+  },
+  "splits": [
+    "discovery"
+  ],
+  "scoring_contract": "joint_prompt_space_candidate_suffix_v2; raw prompt; microbatch 1; no chat template",
+  "rows_scored": 48,
+  "seconds": 42.5,
+  "load_report": {
+    "is_quantized": false,
+    "floating_parameter_dtype_counts": {
+      "torch.bfloat16": 291
+    },
+    "parameter_device_type_counts": {
+      "cuda": 291
+    },
+    "meta_parameter_count": 0,
+    "accelerate_dispatch_or_offload_active": false,
+    "meta_parameter_content_identity_source": "runtime_samples_plus_pre_and_post_complete_checkpoint_file_hashes",
+    "all_requires_grad_false": true,
+    "non_gpu_modules": []
+  },
+  "peak_gpu_memory_gib": 13.83,
+  "cells_scored": {
+    "A": 6,
+    "AB": 6,
+    "B": 6,
+    "explicit_rule": 6,
+    "grid_a0_b1": 3,
+    "grid_a1_b0": 3,
+    "grid_a1_b1": 3,
+    "grid_a1_b2": 3,
+    "grid_a2_b1": 3,
+    "heldout_binary_A": 3,
+    "heldout_binary_B": 3,
+    "zero": 3
+  },
+  "scores_sha256": "8733caedf87fa5b7c5efc95f598145519125962309ae203f1f42e7477c0308db"
+}

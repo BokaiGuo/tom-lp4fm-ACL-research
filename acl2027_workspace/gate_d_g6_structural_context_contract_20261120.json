@@ -1,0 +1,268 @@
+{
+  "schema_version": "acl2027_gate_d_g6_structural_context_contract_v1",
+  "contract_id": "acl2027_gate_d_g6_structural_context_contract_20261120",
+  "status": "locally_frozen_pending_external_timestamp",
+  "scientific_role": "A fixed-checkpoint, inference-only Gate-D/G6 analysis contract. It asks whether a preregistered source relation adds held-out behavioral prediction beyond the complete surface baseline and whether a context-implied regrouping produces coherent behavioral, representational, and matched-control causal changes. This local contract contains no model evidence and cannot authorize a scientific pass.",
+  "authorization": {
+    "scientific_analysis_authorized": false,
+    "external_timestamp": null,
+    "required_authorized_status": "externally_timestamped_and_authorized",
+    "fixture_can_be_claim_eligible": false
+  },
+  "scope": {
+    "fixed_checkpoint_only": true,
+    "target_model_parameter_updates_allowed": false,
+    "pretraining_allowed": false,
+    "continued_pretraining_allowed": false,
+    "fine_tuning_allowed": false,
+    "lora_or_adapter_training_allowed": false,
+    "weight_editing_allowed": false,
+    "optimizer_steps_allowed": false,
+    "analyzer_runs_model": false,
+    "analyzer_extracts_activations": false,
+    "analyzer_performs_interventions": false,
+    "developmental_or_pretraining_origin_claim_allowed": false,
+    "geometry_alone_claim_eligible": false,
+    "pooled_universal_effect_allowed": false
+  },
+  "required_upstream_gates": [
+    "G0",
+    "A",
+    "B",
+    "C"
+  ],
+  "input_contract": {
+    "run_manifest_schema": "acl2027_gate_d_g6_run_manifest_v1",
+    "required_input_roles": [
+      "behavior",
+      "representation",
+      "causal"
+    ],
+    "repo_relative_paths_required": true,
+    "sha256_match_required": true,
+    "same_exact_model_panel_required": true,
+    "real_data_class": "real_fixed_checkpoint_forward_pass",
+    "fixtures_allowed_for_software_tests_only": true,
+    "mock_fallback_allowed": false
+  },
+  "model_metadata_required_fields": [
+    "model_id",
+    "model_family",
+    "exact_revision",
+    "weights_manifest_sha256",
+    "config_sha256",
+    "tokenizer_sha256",
+    "precision",
+    "data_class",
+    "fixture",
+    "mock_fallback_used",
+    "target_model_parameters_updated",
+    "parameter_update_count",
+    "no_grad_or_inference_mode",
+    "pre_run_weight_fingerprint",
+    "post_run_weight_fingerprint"
+  ],
+  "renderer_metadata_required_fields": [
+    "renderer_id",
+    "renderer_sha256",
+    "prompt_schema_sha256",
+    "scorer_sha256",
+    "final_query_token_verified"
+  ],
+  "table_contract": {
+    "splits": [
+      "discovery",
+      "validation",
+      "locked_test"
+    ],
+    "behavior_required_columns": [
+      "stimulus_id",
+      "pair_id",
+      "world_id",
+      "split",
+      "model_id",
+      "template_family",
+      "lexicon_family",
+      "representation_family",
+      "rewrite_family",
+      "context_arm",
+      "expected_direction",
+      "expected_post_winner",
+      "H",
+      "W",
+      "V",
+      "pairwise_margin",
+      "answer_token_length",
+      "answer_token_frequency",
+      "mention_count",
+      "mention_position",
+      "token_count",
+      "lexical_similarity",
+      "evidence_order",
+      "source_relation_type",
+      "hierarchy_distance",
+      "relation_depth"
+    ],
+    "representation_required_columns": [
+      "stimulus_id",
+      "pair_id",
+      "world_id",
+      "split",
+      "model_id",
+      "context_arm",
+      "expected_direction",
+      "relation_alignment",
+      "representation_family"
+    ],
+    "causal_required_columns": [
+      "stimulus_id",
+      "pair_id",
+      "world_id",
+      "split",
+      "model_id",
+      "context_arm",
+      "expected_direction",
+      "comparison_arm",
+      "causal_effect",
+      "component_selection_freeze_sha256"
+    ],
+    "context_arms": [
+      "baseline",
+      "regrouped"
+    ],
+    "causal_arms": [
+      "selected",
+      "random_same_layer",
+      "high_activation",
+      "magnitude_matched"
+    ],
+    "surface_numeric_columns": [
+      "pairwise_margin",
+      "answer_token_length",
+      "answer_token_frequency",
+      "mention_count",
+      "mention_position",
+      "token_count",
+      "lexical_similarity"
+    ],
+    "surface_categorical_columns": [
+      "template_family",
+      "lexicon_family",
+      "rewrite_family",
+      "evidence_order",
+      "representation_family"
+    ],
+    "relation_numeric_columns": [
+      "hierarchy_distance",
+      "relation_depth"
+    ],
+    "relation_categorical_columns": [
+      "source_relation_type"
+    ],
+    "transfer_axes": [
+      "lexicon_family",
+      "template_family",
+      "representation_family"
+    ],
+    "joint_disjoint_transfer_required": true,
+    "world_disjoint_splits_required": true,
+    "exact_behavior_representation_stimulus_alignment_required": true,
+    "complete_causal_arm_crossing_required": true,
+    "exact_winner_retained": true
+  },
+  "analysis": {
+    "selection_split": "discovery",
+    "tuning_split": "validation",
+    "evaluation_split": "locked_test",
+    "binary_H_model": "regularized_logistic_regression",
+    "multinomial_W_model": "regularized_multinomial_logistic_regression",
+    "continuous_V_model": "regularized_ridge_regression",
+    "surface_baseline_must_include_every_frozen_surface_column": true,
+    "relation_model_adds_only_frozen_relation_columns": true,
+    "regularization_grid": [
+      0.01,
+      0.1,
+      1.0,
+      10.0
+    ],
+    "primary_targets": [
+      "H",
+      "W",
+      "V"
+    ],
+    "classification_metric": "locked_test_log_loss",
+    "continuous_metric": "locked_test_mean_squared_error",
+    "advantage_definition": "surface_loss_minus_surface_plus_relation_loss; positive favors the relation model",
+    "world_cluster_bootstrap_resamples": 2000,
+    "world_cluster_bootstrap_seed": 20261120,
+    "confidence_level": 0.95,
+    "hierarchy_permutation_method": "jointly permute frozen relation-column vectors within locked-test world and score the already frozen relation model",
+    "hierarchy_permutation_resamples": 1999,
+    "minimum_scientific_permutation_resamples": 999,
+    "hierarchy_permutation_seed": 20261121,
+    "minimum_rows_per_transfer_slice": 8,
+    "minimum_worlds_per_model_split": 4,
+    "context_pairing_unit": "model_id plus pair_id",
+    "context_linkage_evaluation_split": "locked_test",
+    "matched_controls_required_separately": true,
+    "per_model_only": true,
+    "pooled_effect_estimation_prohibited": true
+  },
+  "thresholds": {
+    "relation_advantage_lcb_min": 0.0,
+    "hierarchy_permutation_alpha": 0.05,
+    "transfer_slice_advantage_min": 0.0,
+    "directional_behavior_V_change_min": 0.0,
+    "directional_H_change_min": 0.0,
+    "exact_W_target_gain_min": 0.0,
+    "directional_representation_change_min": 0.0,
+    "directional_selected_minus_control_change_min": 0.0,
+    "three_way_positive_sign_agreement_min": 0.6,
+    "selected_minus_each_control_locked_mean_min": 0.0
+  },
+  "gate_rules": {
+    "Gate_D_diagnostic_pass_if_all": [
+      "H, W, and V relation models beat the complete surface baseline on locked test by the frozen lower-confidence-bound threshold",
+      "each H, W, and V relation advantage rejects the within-world hierarchy-label permutation null",
+      "the context intervention has aligned H, exact-W, and V behavioral changes",
+      "the representation metric changes in the registered direction",
+      "the selected causal component changes in the same registered direction beyond every matched control",
+      "the three-way behavior/representation/causal positive-sign agreement threshold is met"
+    ],
+    "G6_diagnostic_pass_if_all": [
+      "Gate D diagnostic passes for the same named checkpoint",
+      "lexicon-, template-, and representation-disjoint locked-test transfer slices each retain positive relation advantage",
+      "the nominated causal component beats every matched control on locked test",
+      "no pooled cross-model effect is used"
+    ],
+    "scientific_pass_additionally_requires": [
+      "the exact contract is externally timestamped and authorizes analysis",
+      "the run manifest is externally timestamped and authorizes analysis",
+      "fixture=false and every input is a real fixed-checkpoint artifact",
+      "complete immutable model, tokenizer, renderer, prompt, scorer, and weight-fingerprint metadata",
+      "zero parameter updates and identical pre/post weight fingerprints",
+      "claim-eligible G0, Gate A, Gate B, and Gate C verdict hashes",
+      "at least the frozen scientific minimum number of hierarchy permutations"
+    ],
+    "named_panel_conjunction_is_not_a_pooled_effect": true,
+    "universal_effect_claim_allowed": false,
+    "geometry_alone_may_not_pass_gate_d_or_g6": true,
+    "on_gate_d_fail": "Reject the source-structure account for the named checkpoint and retain only separately supported behavioral claims.",
+    "on_gate_g6_fail": "Report checkpoint-, representation-, or interface-conditional transfer; do not claim an invariant schema.",
+    "forbidden_claims": [
+      "pretraining created the source relation",
+      "a universal source-routing law exists",
+      "geometry alone establishes a mechanism or schema",
+      "a pooled average licenses a claim for every model",
+      "fixture success is scientific evidence"
+    ]
+  },
+  "planned_output": {
+    "artifact_type": "acl2027_gate_d_g6_structural_context_verdict",
+    "evidence_class_if_claim_eligible": "real_fixed_checkpoint_structural_context_linkage_analysis",
+    "evidence_class_otherwise": "gate_d_g6_diagnostic_or_incomplete",
+    "separate_model_results_required": true,
+    "pooled_effect_forbidden": true
+  },
+  "current_claim_boundary": "This locally frozen contract is software and protocol infrastructure only. It contains no real forward pass, representation, intervention, or causal result and cannot pass Gate D or G6 until externally timestamped and separately authorized."
+}

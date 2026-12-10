@@ -1,0 +1,146 @@
+{
+  "schema_version": "acl2027_gate_a_authorization_v1",
+  "contract_version": "1.0.0",
+  "contract_id": "acl2027_gate_a_representation_value_contract_20261120",
+  "artifact_type": "gate_a_analysis_authorization_template",
+  "status": "locally_frozen_scoring_unauthorized",
+  "authorization_origin": "local_template_only",
+  "scoring_authorized": false,
+  "claim_eligible": false,
+  "external_timestamp": null,
+  "fixture": false,
+  "data_class": "real_fixed_checkpoint_forward_pass",
+  "selection_frozen_before_locked_test": true,
+  "checkpoint_identity_verified": true,
+  "analysis_settings": {
+    "random_seed": 20261120,
+    "calibration_bins": 10,
+    "discovery_crossfit_max_folds": 5,
+    "source_frequency_quantile_bins": 4
+  },
+  "execution_counts": {
+    "permutations": 499,
+    "bootstrap_resamples": 5000
+  },
+  "surface_feature_columns": [
+    "pairwise_margin",
+    "answer_token_length",
+    "answer_token_frequency",
+    "mention_count",
+    "mention_position",
+    "template_family",
+    "lexicon_family",
+    "evidence_order"
+  ],
+  "regularization_grid": [
+    0.01,
+    0.1,
+    1.0,
+    10.0
+  ],
+  "ridge_grid": [
+    0.01,
+    0.1,
+    1.0,
+    10.0,
+    100.0
+  ],
+  "required_transfer_axes": [
+    "lexicon_family",
+    "template_family",
+    "rewrite_family"
+  ],
+  "thresholds": {
+    "heldout_log_loss_improvement_lcb_min": 0.005,
+    "calibration_improvement_lcb_min": 0.0,
+    "permutation_alpha": 0.05,
+    "reverse_r2_improvement_min": 0.0,
+    "transfer_log_loss_improvement_min": 0.0025,
+    "frequency_matched_log_loss_improvement_min": 0.005,
+    "min_locked_test_rows": 1440,
+    "min_locked_test_worlds": 180,
+    "min_rows_per_target_class": 20,
+    "min_permutations": 499,
+    "min_bootstrap_resamples": 5000
+  },
+  "input_artifacts": {
+    "sample_manifest": {
+      "status": "pending_external_timestamped_successor",
+      "path": null,
+      "sha256": null
+    },
+    "activation_npz": {
+      "status": "pending_external_timestamped_successor",
+      "path": null,
+      "sha256": null
+    },
+    "behavioral_surface_features": {
+      "status": "pending_external_timestamped_successor",
+      "path": null,
+      "sha256": null
+    }
+  },
+  "target_model_policy": {
+    "target_model_updates_allowed": false,
+    "pretraining_allowed": false,
+    "continued_pretraining_allowed": false,
+    "fine_tuning_allowed": false,
+    "lora_allowed": false,
+    "weight_editing_allowed": false,
+    "optimizer_steps_allowed": false,
+    "checkpoint_substitution_allowed": false
+  },
+  "selection_policy": {
+    "selection_data": [
+      "discovery",
+      "validation"
+    ],
+    "locked_test_used_for_selection": false,
+    "locked_test_access_before_selection_freeze": false
+  },
+  "frozen_sources": {
+    "fresh_controlled_corpus": {
+      "path": "runs/acl2027_fresh_controlled_corpus_draft_20261120/fresh_controlled_corpus.jsonl",
+      "sha256": "8a0af2e6c154184b3ffe5b9e352c07535f9ae296aaf08304bddaa1139156e80b",
+      "row_count": 2880
+    },
+    "world_split_manifest": {
+      "path": "runs/acl2027_fresh_controlled_corpus_draft_20261120/world_split_manifest.jsonl",
+      "sha256": "f8a78d2d64e55ec03011d1b84715f8d636113114983e58b77fa6cd48a78ccf9d",
+      "world_count": 360,
+      "split_world_counts": {
+        "discovery": 120,
+        "validation": 60,
+        "locked_test": 180
+      }
+    },
+    "inference_only_design_contract": {
+      "path": "acl2027_workspace/acl2027_inference_only_design_contract_20261120.json",
+      "sha256": "1927131bbeddc342cc8f3726a00990d9537e584b6a8abed996b1ca2bf6a0bdad"
+    }
+  },
+  "promotion_requirements": {
+    "successor_required": true,
+    "external_timestamp_required": true,
+    "external_timestamp_fields": [
+      "kind",
+      "uri",
+      "timestamp_utc"
+    ],
+    "local_code_may_set_scoring_authorized_true": false,
+    "required_successor_status": "frozen_scoring_authorized",
+    "required_runner_arguments": {
+      "permutations": 499,
+      "bootstrap_resamples": 5000,
+      "seed": 20261120
+    }
+  },
+  "forbidden_claims": [
+    "external_preregistration",
+    "scoring_authorization",
+    "confirmatory_result",
+    "gate_pass",
+    "fixture_as_scientific_evidence",
+    "target_model_training_or_weight_update"
+  ]
+}

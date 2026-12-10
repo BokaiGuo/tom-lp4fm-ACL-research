@@ -1,0 +1,10 @@
+{
+  "rows": 720,
+  "worlds": 120,
+  "prompts_per_world": 6,
+  "fifth_location": "amber cabinet",
+  "condition_A_matches_lattice": 120,
+  "evidence_class": "real_data_exploratory_pilot",
+  "claim_eligible": false,
+  "probe_sha256": "fce80be98c11c94082593bd3f8de68729f44eb45086a46a7480cf23385eef01b"
+}

@@ -1,0 +1,69 @@
+{
+  "artifacts": {
+    "activations": {
+      "path": "chunks/discovery/discovery__00128_00160.activations.npz",
+      "sha256": "9dd7f795f85f7b34ae113e52d0279d9cfdb8b18ae128200c2b8836d3776ff11c"
+    },
+    "behavioral": {
+      "path": "chunks/discovery/discovery__00128_00160.behavior.jsonl",
+      "sha256": "069950bb2a2ff92a745e4ebd9040b83b400e58030da62054bda2eb94271a6679"
+    }
+  },
+  "cell_ids": [
+    "ACL27-D-017__FF01",
+    "ACL27-D-017__FF02",
+    "ACL27-D-017__FF03",
+    "ACL27-D-017__FF04",
+    "ACL27-D-017__FF05",
+    "ACL27-D-017__FF06",
+    "ACL27-D-017__FF07",
+    "ACL27-D-017__FF08",
+    "ACL27-D-018__FF01",
+    "ACL27-D-018__FF02",
+    "ACL27-D-018__FF03",
+    "ACL27-D-018__FF04",
+    "ACL27-D-018__FF05",
+    "ACL27-D-018__FF06",
+    "ACL27-D-018__FF07",
+    "ACL27-D-018__FF08",
+    "ACL27-D-019__FF01",
+    "ACL27-D-019__FF02",
+    "ACL27-D-019__FF03",
+    "ACL27-D-019__FF04",
+    "ACL27-D-019__FF05",
+    "ACL27-D-019__FF06",
+    "ACL27-D-019__FF07",
+    "ACL27-D-019__FF08",
+    "ACL27-D-020__FF01",
+    "ACL27-D-020__FF02",
+    "ACL27-D-020__FF03",
+    "ACL27-D-020__FF04",
+    "ACL27-D-020__FF05",
+    "ACL27-D-020__FF06",
+    "ACL27-D-020__FF07",
+    "ACL27-D-020__FF08"
+  ],
+  "chunk_id": "discovery__00128_00160",
+  "claim_eligible": false,
+  "end": 160,
+  "evidence_class": "real_data_exploratory_smoke",
+  "fixture": false,
+  "microbatch_size_requested": 1,
+  "microbatch_size_used": 1,
+  "numerical_policy_id": "exploratory_variable_microbatch_bf16_diagnostic_v1",
+  "oom_attempts": [
+    {
+      "microbatch_size": 1,
+      "status": "success"
+    }
+  ],
+  "parameter_update_count": 0,
+  "row_count": 32,
+  "run_signature_sha256": "53d7f040f01a7a5e320f471b87567c769a84f89de3d7e4a56e116446dba91a62",
+  "schema_version": "acl2027_joint_scoring_chunk_manifest_v1",
+  "scientific_gate_pass": false,
+  "scientific_gate_status": "not_evaluated_chunk_artifact",
+  "scientific_gate_verdict": null,
+  "split": "discovery",
+  "start": 128
+}

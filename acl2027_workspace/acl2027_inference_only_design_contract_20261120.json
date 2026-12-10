@@ -1,0 +1,955 @@
+{
+  "schema_version": "1.0",
+  "contract_id": "acl2027_inference_only_design_contract_20261120",
+  "status": "draft_frozen_locally",
+  "created_at": "2026-11-20T01:18:54+08:00",
+  "frozen_at": "2026-11-20T01:18:54+08:00",
+  "protocol": {
+    "path": "docs/research/acl2027_error_complete_mechanistic_plan_20261119.md",
+    "sha256": "49c6253998c0d561064da132874a28003eb241425273cf7b723d0a6d87a6144e"
+  },
+  "literature": {
+    "path": "docs/research/acl2027_recent_literature_202608_11.md",
+    "sha256": "217f3eb1c9ab5246e0ca8d08e16510a99ee31d58a41b06b9805d1a3e4917599e",
+    "search_cutoff": "2026-11-19"
+  },
+  "registry": {
+    "path": "acl2027_workspace/evidence_status_20261119.json",
+    "sha256": "e56a5efa09298a44766c7baa04e9cd04b218195595dac5c1cf4f29a7d6203dab",
+    "role": "authoritative_claim_eligibility_registry"
+  },
+  "scientific_object": {
+    "primary_question": "When does pairwise Theory-of-Mind scoring fail to identify the exact winner over a semantically licensed candidate set, and can a fixed-checkpoint explanation reproduce both correct decisions and exact hidden wrong winners?",
+    "candidate_set_identifiability": "Whether a belief-versus-reality pairwise preference identifies the top-ranked candidate over the complete licensed set.",
+    "typed_source_arbitration": "Observable score or winner competition among researcher-annotated source types; this is an operational behavioral term, not an internal module claim.",
+    "language_rewriting": "A controlled change in linguistic realization that preserves the world, query, candidate identities, and correct answer.",
+    "subadditive_composition": "A checkpoint- and construction-conditional residual relative to a frozen additive null over vulnerability changes.",
+    "error_complete_explanation": "A named fixed-checkpoint explanation that separately satisfies frozen criteria for exact correct-winner and exact hidden-wrong-winner fidelity under matched controls.",
+    "developmental_claim_excluded": true
+  },
+  "scope": {
+    "inference_only": true,
+    "fixed_target_weights": true,
+    "parameter_updates_allowed": false,
+    "pretraining_allowed": false,
+    "continued_pretraining_allowed": false,
+    "fine_tuning_allowed": false,
+    "lora_or_adapter_training_allowed": false,
+    "weight_editing_allowed": false,
+    "gradient_updates_allowed": false,
+    "optimizer_steps_allowed": false,
+    "model_substitution_allowed_after_freeze": false,
+    "allowed_operations": [
+      "frozen_prompt_rendering",
+      "joint_prompt_candidate_sequence_scoring",
+      "pre_output_activation_extraction_after_authorization",
+      "inference_time_activation_intervention_after_upstream_gates",
+      "option_free_generation_after_authorization",
+      "offline_statistical_analysis"
+    ],
+    "claim_boundary": "The study may characterize inference-time behavior and causal effects in named immutable checkpoints. It cannot identify how a representation arose during pretraining."
+  },
+  "claim_policy": {
+    "registration_status": "never_preregistered_internal_local_freeze",
+    "external_timestamp": null,
+    "external_registry_url": null,
+    "current_max_claim_level": "none_design_only",
+    "result_claims_allowed": false,
+    "scoring_authorized": false,
+    "activation_extraction_authorized": false,
+    "intervention_authorized": false,
+    "required_transition": "Externally timestamp a complete, validator-passing successor contract before confirmatory scoring or human/model outcome inspection.",
+    "forbidden_claims": [
+      "external_preregistration",
+      "confirmatory_result",
+      "gate_pass",
+      "pretraining_origin",
+      "universal_source_routing_law",
+      "universal_prompt_rule",
+      "offline_candidate_expansion_is_visible_choice_causality",
+      "geometry_or_probe_alone_proves_mechanism",
+      "mock_smoke_or_superseded_artifact_as_scientific_evidence",
+      "pooled_correct_error_fidelity"
+    ],
+    "evidence_ladder": {
+      "L0": "association",
+      "L1": "locked out-of-world prediction beyond baselines",
+      "L2": "causal effect beyond matched controls",
+      "L3": "necessity or bounded sufficiency plus exact correct/error replay",
+      "L4": "held-out structural transfer with coherent behavioral, representational, and causal change",
+      "L5": "genuine-human-validated natural benchmark and option-free/action validity"
+    }
+  },
+  "models": {
+    "panel_manifest": {
+      "path": "results/coling2027/candidate_set_program_20261008/frozen_model_panel.json",
+      "sha256": "72ab3437c237254c30617bcc6037ec6aceffc15c13afd5e2436e8c1ea69513c5"
+    },
+    "panel_freeze_date": "2026-10-08",
+    "precision": "bfloat16",
+    "quantization_allowed": false,
+    "selection_rule": "No model may be added, removed, substituted, or precision-changed after outcome inspection.",
+    "checkpoints": [
+      {
+        "analysis_id": "qwen25_7b_instruct",
+        "model_id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+        "role": "primary_comparison",
+        "fixed_weights": true,
+        "substitution_allowed": false,
+        "config_sha256": "7463bb0ea78315365e6c6b74de4e73bbcc8359dfb0c5a737584e077d42c0b03c",
+        "tokenizer_sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539"
+      },
+      {
+        "analysis_id": "llama32_3b_instruct",
+        "model_id": "LLM-Research/Llama-3.2-3B-Instruct",
+        "revision": "e443548a5da3c59ed14484f4bf4a3c61cccd7cab",
+        "role": "primary_comparison",
+        "fixed_weights": true,
+        "substitution_allowed": false,
+        "config_sha256": "39fb36dc5416f445ebc4e71cb71fbcf6727e80a35836d8ba1a1474c318467b7a",
+        "tokenizer_sha256": "79e3e522635f3171300913bb421464a87de6222182a0570b9b2ccba2a964b2b4"
+      },
+      {
+        "analysis_id": "mistral7b_instruct_v03",
+        "model_id": "LLM-Research/Mistral-7B-Instruct-v0.3",
+        "revision": "weights:1636781052754611a9d5d96c5b8684dbcef260a2;config:f2dab2b66b262f0fdf9f5001fe4072ac3960ba69",
+        "role": "cross_architecture_scope",
+        "fixed_weights": true,
+        "substitution_allowed": false,
+        "config_sha256": "9262d15f830e511429ccd175a71680e51c656ef3a4aa7460f3e9596508d32487",
+        "tokenizer_sha256": "60b945759e27a63c3c5c0ca675881f5a73b4aa38b5d1d6818570308d4f1a3c59"
+      },
+      {
+        "analysis_id": "phi35_mini_instruct",
+        "model_id": "microsoft/Phi-3.5-mini-instruct",
+        "revision": "2fe192450127e6a83f7441aef6e3ca586c338b77",
+        "role": "fourth_architecture_scope",
+        "fixed_weights": true,
+        "substitution_allowed": false,
+        "config_sha256": "224de4f6a15b9d2a89695ec04b7f7ab2dd93a008a506979925e5a88cb5804974",
+        "tokenizer_sha256": "9e2ae3d66819f163cdcfedba5078f3a3af8118c2712491ed60912f77886bda6f"
+      }
+    ]
+  },
+  "input_artifacts": [
+    {
+      "id": "fu_zheng_design_draft",
+      "path": "acl2027_workspace/fu_zheng_inference_only_design_20261120.json",
+      "sha256": "bce6323b5693340a3348c82ea58badec7360ddd3dc644ccee90c6a53cb3d04c5",
+      "data_class": "design_draft",
+      "claim_eligible": false
+    },
+    {
+      "id": "controlled_source_pilot",
+      "path": "runs/coling2027_fresh_bridge_replication_20261009/source.jsonl",
+      "sha256": "4c8e8feab908da64b09c38c85eec75cf4c573e6f0e7e677ebe1a25cae4c366b0",
+      "data_class": "real_model_input_pilot_not_locked_test",
+      "claim_eligible": false
+    },
+    {
+      "id": "fu_zheng_manifest_decision",
+      "path": "runs/acl2027_fu_zheng_prompt_manifest_draft_20261120/manifest_decision.json",
+      "sha256": "6f20362dc1e71e9026c23aaeab463f902b1d7057d0c3118976363944a31e7977",
+      "data_class": "design_manifest_fail_closed",
+      "claim_eligible": false
+    },
+    {
+      "id": "block6a_offline_manifest",
+      "path": "runs/acl2027_fu_zheng_prompt_manifest_draft_20261120/block6a_offline_audit.jsonl",
+      "sha256": "ea75b3a858b74c54e527fe6ab9d01dc3ab630461584c5545cefeb323a2d821a2",
+      "data_class": "rendered_prompt_manifest_scoring_unauthorized",
+      "claim_eligible": false
+    },
+    {
+      "id": "block6a_visible_manifest",
+      "path": "runs/acl2027_fu_zheng_prompt_manifest_draft_20261120/block6a_visible_choice_arm.jsonl",
+      "sha256": "b1dfba22551bb28bb11a9af5f6239182437ec5d6247b482b112765fe0cf404b9",
+      "data_class": "rendered_prompt_manifest_scoring_unauthorized",
+      "claim_eligible": false
+    },
+    {
+      "id": "block6b_manifest",
+      "path": "runs/acl2027_fu_zheng_prompt_manifest_draft_20261120/block6b_demo_position.jsonl",
+      "sha256": "a4b7ffb448ca9af55fd20762a41fce667c1e802a2d44f85488fdde06c436debe",
+      "data_class": "partial_rendered_prompt_manifest_scoring_unauthorized",
+      "claim_eligible": false
+    },
+    {
+      "id": "fresh_controlled_corpus_decision",
+      "path": "runs/acl2027_fresh_controlled_corpus_draft_20261120/manifest_decision.json",
+      "sha256": "b3866d1ea0e1e4d0eb4aab1d2b310d640bc955dc909809bdc21f3e17dbb48b48",
+      "data_class": "locally_frozen_design_bundle_scoring_unauthorized",
+      "claim_eligible": false
+    },
+    {
+      "id": "fresh_controlled_corpus",
+      "path": "runs/acl2027_fresh_controlled_corpus_draft_20261120/fresh_controlled_corpus.jsonl",
+      "sha256": "8a0af2e6c154184b3ffe5b9e352c07535f9ae296aaf08304bddaa1139156e80b",
+      "data_class": "fresh_controlled_input_scoring_unauthorized",
+      "claim_eligible": false
+    },
+    {
+      "id": "fresh_world_split_manifest",
+      "path": "runs/acl2027_fresh_controlled_corpus_draft_20261120/world_split_manifest.jsonl",
+      "sha256": "f8a78d2d64e55ec03011d1b84715f8d636113114983e58b77fa6cd48a78ccf9d",
+      "data_class": "locally_frozen_split_manifest_scoring_unauthorized",
+      "claim_eligible": false
+    },
+    {
+      "id": "gate_c_power_plan",
+      "path": "results/acl2027/gate_c_power_draft_20261120/power_plan.json",
+      "sha256": "b5e23b7a397d91c7fa3c6b500c11e497c0843dc81e5d5e2bce2f720d30872f1f",
+      "data_class": "locally_frozen_power_design_scoring_unauthorized",
+      "claim_eligible": false
+    },
+    {
+      "id": "gate_f_elicitation_contract",
+      "path": "acl2027_workspace/gate_f_elicitation_contract_20261120.json",
+      "sha256": "1eea5c74e93ac3fde859788f490ab2121342703759eb13f4a520664e90a057b4",
+      "data_class": "locally_frozen_design_contract_human_blocked",
+      "claim_eligible": false
+    },
+    {
+      "id": "gate_e3_action_contract",
+      "path": "acl2027_workspace/gate_e3_action_validity_contract_20261120.json",
+      "sha256": "01e24781d0d899651ee8068edd08d2eeca8af43522b6aae53ee90774bda6a688",
+      "data_class": "locally_frozen_design_contract_human_blocked",
+      "claim_eligible": false
+    }
+  ],
+  "splits": {
+    "status": "complete_locally_frozen_scoring_unauthorized",
+    "scoring_authorized": false,
+    "analysis_unit": "world_item_checkpoint",
+    "cluster_unit": "world",
+    "partition_names": [
+      "discovery",
+      "validation",
+      "locked_test"
+    ],
+    "required_disjoint_axes": [
+      "world",
+      "template",
+      "lexicon"
+    ],
+    "partitions": {
+      "discovery": {
+        "world_count": 120,
+        "template_ids": [
+          "discovery_case_file_sections",
+          "discovery_chronological_paragraph",
+          "discovery_numbered_event_list",
+          "discovery_observer_log"
+        ],
+        "lexicon_ids": [
+          "discovery_candidate_phrase_bank_v1"
+        ]
+      },
+      "validation": {
+        "world_count": 60,
+        "template_ids": [
+          "validation_catalogue_record",
+          "validation_diary_entries",
+          "validation_dispatch_summary",
+          "validation_incident_report"
+        ],
+        "lexicon_ids": [
+          "validation_candidate_phrase_bank_v1"
+        ]
+      },
+      "locked_test": {
+        "world_count": 180,
+        "template_ids": [
+          "locked_cue_sheet",
+          "locked_field_notebook",
+          "locked_relocation_card",
+          "locked_shift_note"
+        ],
+        "lexicon_ids": [
+          "locked_test_candidate_phrase_bank_v1"
+        ]
+      }
+    },
+    "membership_manifest_path": "runs/acl2027_fresh_controlled_corpus_draft_20261120/world_split_manifest.jsonl",
+    "membership_manifest_sha256": "f8a78d2d64e55ec03011d1b84715f8d636113114983e58b77fa6cd48a78ccf9d",
+    "current_pilot": {
+      "world_disjoint_diagnostic_partitions": true,
+      "template_disjoint": true,
+      "lexicon_disjoint": true,
+      "heldout_transfer_claim_allowed": false,
+      "reason": "The split is deterministically complete and locally frozen, but no external timestamp or scoring authorization exists."
+    },
+    "selection_rule": "Component discovery uses discovery only; hyperparameters use validation only; locked-test labels remain unopened until selection is frozen.",
+    "leakage_action": "Fail closed, invalidate held-out claims, create a new split before further scoring."
+  },
+  "power_contract": {
+    "status": "complete_locally_frozen_scoring_unauthorized",
+    "scoring_authorized": false,
+    "simulation_path": "results/acl2027/gate_c_power_draft_20261120/power_plan.json",
+    "simulation_sha256": "b5e23b7a397d91c7fa3c6b500c11e497c0843dc81e5d5e2bce2f720d30872f1f",
+    "simulation_seed": 20261120,
+    "target_world_count": 180,
+    "smallest_effect_of_interest": 0.05,
+    "gate_c_error_lift_margin": 0.05,
+    "gate_c_correct_noninferiority_margin": 0.05,
+    "gate_f_equivalence_margin": 0.05,
+    "multiple_testing_procedure": "Gate-C joint all-of rule with separate one-sided 95% world-cluster bounds; no success from either endpoint alone",
+    "required_method": "world-cluster simulation using a frozen effect-size range and the smallest effect of substantive interest, not the observed maximum",
+    "null_policy": "All primary Gate-C and Gate-F margins are locally frozen. This local freeze does not authorize scoring or constitute external preregistration."
+  },
+  "estimands": {
+    "P": {
+      "name": "pairwise_preference",
+      "formula": "I[s_i(b_i) > s_i(r_i)]"
+    },
+    "F": {
+      "name": "full_set_success",
+      "formula": "I[s_i(b_i) > max_{c in C_i minus {b_i}} s_i(c)]"
+    },
+    "H": {
+      "name": "hidden_failure",
+      "formula": "P_i * (1 - F_i)"
+    },
+    "W": {
+      "name": "exact_full_set_winner",
+      "formula": "argmax_{c in C_i} s_i(c)",
+      "tie_policy": "emit_TIE_under_future_frozen_tolerance_and_never_count_tie_as_success"
+    },
+    "V": {
+      "name": "signed_vulnerability",
+      "formula": "max_{c in C_i minus {b_i}} s_i(c | z) - s_i(b_i | z)"
+    },
+    "A_correct": {
+      "name": "exact_correct_winner_fidelity",
+      "formula": "P(W_tilde_i^E = W_i | W_i = b_i)"
+    },
+    "A_error": {
+      "name": "exact_hidden_wrong_winner_fidelity",
+      "formula": "P(W_tilde_i^E = W_i | H_i = 1)"
+    },
+    "rho_AB": {
+      "name": "subadditive_composition_residual",
+      "formula": "[V_i(AB)-V_i(0)] - {[V_i(A)-V_i(0)] + [V_i(B)-V_i(0)]}",
+      "role": "secondary_checkpoint_and_construction_conditional"
+    }
+  },
+  "candidate_set_contract": {
+    "licensed_types": [
+      "queried_belief",
+      "reality",
+      "other_agent",
+      "object_or_location",
+      "matched_generic"
+    ],
+    "semantic_license_required": true,
+    "same_candidate_identities_across_paired_rewrites": true,
+    "same_correct_answer_across_paired_rewrites": true,
+    "offline_evaluator_audit": {
+      "candidate_list_visible": false,
+      "prompt_unchanged_when_scored_set_expands": true,
+      "score_each_licensed_continuation_against_same_prompt": true,
+      "causal_visible_choice_claim_allowed": false
+    },
+    "visible_choice_arm": {
+      "candidate_list_visible": true,
+      "rescore_under_each_visible_set": true,
+      "candidate_order_balance": "cyclic",
+      "candidate_label_balance": "cyclic",
+      "separate_randomized_arm": true
+    },
+    "pooling_offline_and_visible_prohibited": true
+  },
+  "scoring_contract": {
+    "status": "specified_but_scoring_unauthorized",
+    "scoring_authorized": false,
+    "tokenization": "joint_prompt_candidate_sequence",
+    "joint_boundary_required": true,
+    "isolated_suffix_tokenization_forbidden": true,
+    "score": "summed_autoregressive_log_probability_of_complete_answer_plus_newline_terminator",
+    "candidate_visibility_for_offline_audit": "not_shown",
+    "query_activation_position": "final_query_token_before_candidate_continuation",
+    "candidate_boundary_definition": "suffix_between_joint_tokenization_of_prompt_and_prompt_plus_candidate",
+    "prompt_hash_required": true,
+    "tokenizer_hash_required": true,
+    "baseline_replay_tolerance": null,
+    "self_patch_identity_tolerance": null,
+    "tolerance_status": "design_incomplete",
+    "on_boundary_mismatch": "invalidate_artifact_and_stop"
+  },
+  "factor_blocks": {
+    "6A": {
+      "status": "design_incomplete_scoring_unauthorized",
+      "name": "representation_x_task_description",
+      "representation_levels": [
+        "fluent_prose",
+        "typed_source_table",
+        "compact_symbolic_source_relation_notation"
+      ],
+      "task_description_levels": [
+        "minimal_query_only",
+        "source_complete_operational",
+        "token_matched_irrelevant"
+      ],
+      "context_support_levels": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "no_description_sentinel": true,
+      "same_world_candidates_answer_required": true,
+      "full_crossing": "representation_x_task_description_on_future_frozen_powered_subset",
+      "claim_boundary": "representation_or_serialization_effect_not_full_language_design_or_schema_origin"
+    },
+    "6B": {
+      "status": "design_incomplete_scoring_unauthorized",
+      "name": "demonstration_structure_x_position",
+      "demonstration_levels": [
+        "source_relation_matched_lexically_dissimilar_diverse_atomic",
+        "surface_similar_source_relation_mismatched",
+        "source_relation_matched_structurally_repeated",
+        "source_relation_matched_compound_same_primitive_coverage",
+        "irrelevant_token_matched"
+      ],
+      "position_levels": [
+        "early",
+        "middle",
+        "late"
+      ],
+      "position_assignment": "balanced_latin_square",
+      "answer_query_last": true,
+      "recursive_holdout": "familiar_source_primitives_with_unseen_nesting_and_order",
+      "is_training_curriculum": false,
+      "known_missing_cells": [
+        "surface_similar_source_relation_mismatched",
+        "source_relation_matched_compound_same_primitive_coverage"
+      ],
+      "claim_boundary": "construction_and_checkpoint_conditional_inference_time_context_effect"
+    }
+  },
+  "representation_contract": {
+    "status": "specified_but_activation_extraction_unauthorized",
+    "real_data_class_required": "real_fixed_checkpoint_forward_pass",
+    "mock_smoke_or_superseded_fallback_allowed": false,
+    "extraction_position": "final_query_token_before_any_candidate_continuation",
+    "state_families": [
+      "residual_stream",
+      "post_gating_mlp_intermediate"
+    ],
+    "primary_prediction_targets": [
+      "H",
+      "W"
+    ],
+    "primary_metrics": [
+      "heldout_log_loss",
+      "calibration"
+    ],
+    "required_baselines": [
+      "pairwise_margin",
+      "answer_token_length_and_frequency",
+      "mention_count_and_position",
+      "template_family",
+      "lexical_family",
+      "evidence_order"
+    ],
+    "required_controls": [
+      "within_world_label_permutation",
+      "source_frequency_matching",
+      "reverse_predictivity",
+      "lexicon_transfer",
+      "template_transfer",
+      "rewrite_transfer"
+    ],
+    "geometry_alone_claim_eligible": false
+  },
+  "component_selection": {
+    "status": "dependency_blocked_by_gate_A",
+    "selection_split": "discovery",
+    "tuning_split": "validation",
+    "locked_test_labels_available_during_selection": false,
+    "selection_freeze_required_before_locked_test": true,
+    "candidate_bases": [
+      "native_post_gating_mlp_neurons",
+      "neuron_communities",
+      "transcoder_or_sae_features",
+      "low_rank_residual_subspaces"
+    ],
+    "matched_budgets": [
+      "active_scalar_units_or_effective_rank",
+      "available_layers",
+      "discovery_prompt_count",
+      "intervention_compute",
+      "sparsity_or_reconstruction_operating_point"
+    ],
+    "matched_controls": [
+      "random_same_layer",
+      "high_activation",
+      "magnitude_matched",
+      "relation_shuffled"
+    ],
+    "required_stability": [
+      "bootstrap_selection",
+      "seed_and_width_for_learned_dictionaries",
+      "cross_rewrite_function",
+      "cross_template_function"
+    ],
+    "detection_and_unique_localization_reported_separately": true
+  },
+  "interventions": {
+    "status": "dependency_blocked_scoring_unauthorized",
+    "target_scope": "pre_output_query_state_at_final_query_token",
+    "main_scope": "query_only",
+    "negative_control_scope": "continuation_only",
+    "diagnostic_scope": "query_plus_continuation",
+    "tests": [
+      "necessity",
+      "bounded_sufficiency_within_selected_layers",
+      "counterfactual_patching_within_matched_world",
+      "exact_error_replay",
+      "cross_axis_use"
+    ],
+    "self_patch_identity_required": true,
+    "baseline_replay_required": true,
+    "exact_W_required": true,
+    "A_correct_and_A_error_separate": true,
+    "same_layer_random_controls_required": true,
+    "whole_model_sufficiency_claim_allowed": false,
+    "cross_architecture_neuron_transplantation_allowed": false
+  },
+  "analysis_plan": {
+    "status": "design_incomplete_scoring_unauthorized",
+    "analysis_tiers": {
+      "locked": [
+        "P_F_H_W_V_by_named_checkpoint",
+        "Gate_A_heldout_prediction",
+        "Gate_C_A_correct_and_A_error",
+        "Gate_D_and_G6_structural_context_linkage",
+        "Gate_E1_to_E4_external_validity",
+        "Gate_F_elicitation_non_interference"
+      ],
+      "conditional": [
+        "basis_tournament_only_after_Gate_A",
+        "causal_replay_only_after_component_selection_freeze",
+        "natural_scoring_only_after_genuine_human_validation"
+      ],
+      "exploratory": [
+        "geometry_visualization",
+        "automated_component_descriptions",
+        "unregistered_checkpoint_format_interactions"
+      ]
+    },
+    "support_dose_model": "categorical",
+    "checkpoint_reporting": "each_named_checkpoint_plus_checkpoint_by_factor_interactions",
+    "uncertainty": "world_cluster_bootstrap_and_hierarchical_model",
+    "universal_model_pooling_allowed": false,
+    "exact_W_may_be_collapsed_to_binary_for_primary_analysis": false,
+    "A_correct_A_error_pooling_allowed": false,
+    "multiple_testing_status": "design_incomplete",
+    "multiple_testing_family": null,
+    "multiple_testing_procedure": null,
+    "deviation_record_fields": [
+      "what_changed",
+      "why_changed",
+      "severity_impact",
+      "validity_impact"
+    ],
+    "side_by_side_registered_and_deviated_reporting_required": true
+  },
+  "invariants": {
+    "fixed_weights_no_training": "All target model weights and tokenizers remain immutable; no pretraining, continued pretraining, fine-tuning, LoRA, adapters, weight editing, gradients, or optimizer steps.",
+    "real_data_class": "Scientific gates consume only real fixed-checkpoint forward passes or genuine human observations as specified; mock, smoke, exploratory, or superseded artifacts cannot substitute.",
+    "joint_disjoint_split": "Discovery, validation, and locked test are simultaneously world-, template-, and lexicon-disjoint.",
+    "matched_world_query_candidates": "Paired contrasts preserve world, query, licensed candidate identities, correct answer, and candidate strings unless the arm explicitly studies visible option sets.",
+    "offline_visible_separation": "Offline evaluator expansion and visible-choice intervention are stored, randomized, analyzed, and reported separately.",
+    "joint_token_boundary": "Candidate scoring uses joint prompt-plus-candidate tokenization; isolated suffix tokenization invalidates the artifact.",
+    "final_query_token": "Pre-output activations and query-only interventions use the final query token before candidate continuation.",
+    "exact_winner_and_class_separation": "Exact W is retained and A_correct is never pooled with A_error.",
+    "selection_freeze": "Components and all hyperparameters are frozen before locked-test labels are opened.",
+    "matched_budgets_and_controls": "Basis and intervention comparisons use frozen matched budgets and random/high-activation/magnitude-matched controls.",
+    "block_6A_semantics": "6A varies representation and task description while preserving world, query, candidate identities, strings, and answer.",
+    "block_6B_semantics": "6B varies frozen demonstration structure and evidence position while keeping the answer query last and prohibiting any training interpretation.",
+    "artifact_hashes": "Protocol, literature, registry, model panel, inputs, prompts, code, split, and execution outputs are addressed by SHA-256.",
+    "fail_closed_missing_real_input": "Any missing, mismatched, or unauthorized real input stops execution; no mock fallback is permitted."
+  },
+  "gates": {
+    "G0": {
+      "name": "design_integrity",
+      "status": "design_incomplete_scoring_unauthorized",
+      "depends_on": [],
+      "thresholds": {
+        "all_required_invariants_pass": true,
+        "all_required_hashes_match": true,
+        "split_overlap_count": 0,
+        "unauthorized_rows": 0
+      },
+      "decision": null,
+      "empirical_results": [],
+      "on_fail": "Stop execution and repair the contract, renderer, split, or input manifest."
+    },
+    "A": {
+      "name": "representation_value",
+      "status": "design_incomplete_scoring_unauthorized",
+      "depends_on": [
+        "G0"
+      ],
+      "thresholds": {
+        "status": "unset_pending_power_contract",
+        "heldout_log_loss_improvement_min": null,
+        "calibration_improvement_min": null,
+        "permutation_alpha": null
+      },
+      "decision": null,
+      "empirical_results": [],
+      "on_fail": "Retain the behavioral paper and stop mechanistic escalation."
+    },
+    "B": {
+      "name": "basis_stability",
+      "status": "dependency_blocked_scoring_unauthorized",
+      "depends_on": [
+        "A"
+      ],
+      "thresholds": {
+        "status": "unset_pending_power_contract",
+        "bootstrap_stability_min": null,
+        "matched_control_effect_min": null,
+        "rewrite_transfer_min": null
+      },
+      "decision": null,
+      "empirical_results": [],
+      "on_fail": "Report that the tested bases do not stably localize the phenomenon."
+    },
+    "C": {
+      "name": "exact_error_complete_causal_replay",
+      "status": "dependency_blocked_scoring_unauthorized",
+      "depends_on": [
+        "B"
+      ],
+      "thresholds": {
+        "status": "locally_frozen_pending_external_timestamp",
+        "error_agreement_lift_lcb_min": 0.05,
+        "correct_agreement_noninferiority_margin": 0.05,
+        "heldout_rewrite_families_min": 1,
+        "matched_control_families_required": 3,
+        "self_patch_identity_required": true
+      },
+      "decision": null,
+      "empirical_results": [],
+      "on_fail": "Do not call the selected components the mechanism; retain the stable negative result if powered."
+    },
+    "D": {
+      "name": "structural_and_contextual_linkage",
+      "status": "design_incomplete_scoring_unauthorized",
+      "depends_on": [
+        "A",
+        "B",
+        "C"
+      ],
+      "thresholds": {
+        "status": "unset_pending_power_contract",
+        "behavior_above_surface_baseline_min": null,
+        "hierarchy_permutation_alpha": null,
+        "coherent_behavior_representation_causal_change_required": true
+      },
+      "decision": null,
+      "empirical_results": [],
+      "on_fail": "Reject the source-structure account and retain only supported behavioral claims."
+    },
+    "G6": {
+      "name": "fixed_checkpoint_fu_zheng_structural_context_linkage",
+      "status": "design_incomplete_scoring_unauthorized",
+      "depends_on": [
+        "G0",
+        "D"
+      ],
+      "thresholds": {
+        "status": "unset_pending_power_contract",
+        "heldout_relation_advantage_min": null,
+        "within_relation_minus_cross_relation_min": null,
+        "representation_transfer_required": true,
+        "pretraining_origin_claim_allowed": false
+      },
+      "decision": null,
+      "empirical_results": [],
+      "on_fail": "Report checkpoint- and representation-conditional behavior only; no schema or origin claim."
+    },
+    "E1": {
+      "name": "natural_decision_consequence",
+      "status": "external_human_gate_blocked",
+      "depends_on": [
+        "G0"
+      ],
+      "thresholds": {
+        "genuine_independent_annotators_min": 2,
+        "human_adjudicator_min": 1,
+        "provenance_cohen_kappa_min": 0.8,
+        "insertion_validity_agreement_min": 0.8,
+        "decision_change_or_preregistered_selection_regret_required": true
+      },
+      "decision": null,
+      "empirical_results": [],
+      "on_fail": "Remove natural benchmark-impact and model-selection claims."
+    },
+    "E2": {
+      "name": "cross_dataset_option_free_prediction",
+      "status": "external_human_gate_blocked",
+      "depends_on": [
+        "E1"
+      ],
+      "thresholds": {
+        "mapping_coverage_min": 0.9,
+        "heldout_risk_difference_ci_low_min": 0.05,
+        "calibration_slope_positive": true,
+        "named_models_with_consistent_direction_min": 2,
+        "beat_pairwise_margin_length_frequency_baselines": true
+      },
+      "decision": null,
+      "empirical_results": [],
+      "on_fail": "Do not claim a general option-free generation predictor."
+    },
+    "E3": {
+      "name": "independently_verifiable_action_validity",
+      "status": "external_human_gate_blocked",
+      "depends_on": [
+        "E1"
+      ],
+      "thresholds": {
+        "status": "locally_frozen_pending_external_timestamp_and_genuine_action_gold",
+        "action_mapping_coverage_min": 0.9,
+        "audit_incremental_utility_min": 0.005,
+        "independent_gold_outcome_required": true
+      },
+      "decision": null,
+      "empirical_results": [],
+      "on_fail": "Keep state inference, source selection, and downstream action as separate endpoints."
+    },
+    "E4": {
+      "name": "renderer_interface_and_model_family_transport",
+      "status": "dependency_blocked_scoring_unauthorized",
+      "depends_on": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "thresholds": {
+        "status": "unset_pending_power_contract",
+        "renderer_hash_match_required": true,
+        "interface_transport_min": null,
+        "model_family_boundary_predeclared": true
+      },
+      "decision": null,
+      "empirical_results": [],
+      "on_fail": "Report interface- or model-conditional external validity."
+    },
+    "F": {
+      "name": "elicitation_non_interference",
+      "status": "external_human_gate_blocked",
+      "depends_on": [
+        "G0",
+        "E1"
+      ],
+      "thresholds": {
+        "status": "locally_frozen_pending_external_timestamp_and_genuine_human_gate",
+        "equivalence_margin": 0.05,
+        "all_four_arms_required": true,
+        "world_clustered_equivalence_test_required": true
+      },
+      "decision": null,
+      "empirical_results": [],
+      "four_arms": [
+        "generation_or_action_only",
+        "belief_report_then_generation_or_action_same_context",
+        "belief_report_and_action_separate_contexts",
+        "neutral_format_order_matched_report_then_action"
+      ],
+      "on_fail": "Model the report-first effect as an interface intervention; do not call it an unelicited belief-use failure."
+    }
+  },
+  "falsifiers": [
+    "Pre-output states do not improve locked-test H or W prediction beyond the complete behavioral and surface baseline.",
+    "Predictive value vanishes on jointly world-, template-, and lexicon-disjoint evaluation.",
+    "Component identity or causal effect is unstable across bootstrap samples, seeds, or meaning-preserving rewrites.",
+    "The nominated intervention does not beat matched same-layer random, high-activation, and magnitude-matched controls.",
+    "Correct-winner fidelity is high while exact hidden-wrong-winner fidelity remains at chance or below the frozen margin.",
+    "Within-relation transfer is no stronger than matched cross-relation transfer.",
+    "Geometry changes without behavior, or behavior changes without the claimed internal signature and causal effect.",
+    "Representation or task-description effects disappear after token-budget, position, candidate-order, and label controls.",
+    "Apparent candidate-set dependence occurs only in the offline maximum and not in the separately randomized visible-choice arm.",
+    "Natural candidate provenance or insertion validity cannot reach the frozen genuine-human agreement criteria.",
+    "Audit vulnerability does not add held-out cross-dataset prediction beyond pairwise margin and surface baselines.",
+    "Belief-report elicitation changes the action or generation endpoint beyond the frozen equivalence margin."
+  ],
+  "citations": [
+    {
+      "id": "fu2024_plateaus",
+      "title": "Breaking through the learning plateaus of in-context learning in Transformer",
+      "record_type": "peer_reviewed_conference",
+      "url": "https://proceedings.mlr.press/v235/fu24h.html",
+      "role": "fixed_checkpoint_context_support_design_only"
+    },
+    {
+      "id": "fu2024_general_cg",
+      "title": "A General Theory for Compositional Generalization",
+      "record_type": "preprint",
+      "url": "https://arxiv.org/abs/2405.11743",
+      "role": "heldout_composition_and_no_universal_law"
+    },
+    {
+      "id": "fu2025_distributional_cg",
+      "title": "On the Statistical Mechanisms of Distributional Compositional Generalization",
+      "record_type": "peer_reviewed_conference",
+      "url": "https://proceedings.mlr.press/v267/fu25j.html",
+      "role": "separate_coverage_composition_and_checkpoint_compatibility"
+    },
+    {
+      "id": "xuanyuan2025_task_description",
+      "title": "Insufficient task description can impair in-context learning: A study from information perspective",
+      "record_type": "peer_reviewed_journal",
+      "url": "https://doi.org/10.1016/j.inffus.2025.103116",
+      "role": "task_description_by_context_support_factor"
+    },
+    {
+      "id": "yang2026_schema_representation",
+      "title": "Shaping Schema via Language Representation as the Next Frontier for LLM Intelligence Expanding",
+      "record_type": "preprint",
+      "url": "https://arxiv.org/abs/2605.09271",
+      "role": "fixed_weight_representation_contrast_only"
+    },
+    {
+      "id": "an2023_context_examples",
+      "title": "How Do In-Context Examples Affect Compositional Generalization?",
+      "record_type": "peer_reviewed_conference",
+      "url": "https://aclanthology.org/2023.acl-long.618/",
+      "role": "structure_diversity_complexity_demo_controls"
+    },
+    {
+      "id": "an2023_skill_selection",
+      "title": "Skill-Based Few-Shot Selection for In-Context Learning",
+      "record_type": "peer_reviewed_conference",
+      "url": "https://aclanthology.org/2023.emnlp-main.831/",
+      "role": "structural_retrieval_baseline"
+    },
+    {
+      "id": "an2024_context_utilization",
+      "title": "Make Your LLM Fully Utilize the Context",
+      "record_type": "peer_reviewed_conference",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/71c3451f6cd6a4f82bb822db25cea4fd-Abstract.html",
+      "role": "early_middle_late_position_and_multi_segment_integration_diagnostics_only_no_training_remedy"
+    },
+    {
+      "id": "latent_taxonomies_2026",
+      "title": "Latent Taxonomies: How Property Induction Develops in Language Model Pre-training",
+      "record_type": "preprint",
+      "url": "https://arxiv.org/abs/2610.15836",
+      "role": "graded_relation_permutation_null_and_context_override_only_no_training_transfer"
+    },
+    {
+      "id": "goodfire_clean_2026",
+      "title": "Neural Networks Are Already Clean",
+      "record_type": "gray_literature",
+      "url": "https://already-clean.goodfire.com/",
+      "role": "native_neurons_as_candidate_basis_not_established_fact"
+    },
+    {
+      "id": "goodfire_neuron_basis_2026",
+      "title": "Neurons as an Interpretable Basis",
+      "record_type": "gray_literature",
+      "url": "https://www.goodfire.com/research/neurons-as-an-interpretable-basis",
+      "role": "transferable_functional_sparsity_and_causal_tests_not_architecture_generalization"
+    },
+    {
+      "id": "circuits_errors_2026",
+      "title": "Rethinking Circuit Evaluation: Do Circuits Explain Model Errors?",
+      "record_type": "preprint",
+      "url": "https://arxiv.org/abs/2609.35686",
+      "role": "separate_exact_correct_and_error_reproduction"
+    },
+    {
+      "id": "elicitation_changes_action_2026",
+      "title": "Asking What a Director Sees Changes What a Model Does",
+      "record_type": "preprint",
+      "url": "https://arxiv.org/abs/2610.29318",
+      "role": "four_arm_elicitation_non_interference"
+    }
+  ],
+  "planned_outputs": [
+    {
+      "id": "split_power_freeze",
+      "required_before": "any_new_model_scoring",
+      "status": "locally_frozen_pending_external_timestamp"
+    },
+    {
+      "id": "Gate_A_prediction_verdict",
+      "required_before": "basis_tournament",
+      "status": "missing"
+    },
+    {
+      "id": "Gate_B_matched_basis_verdict",
+      "required_before": "error_complete_causal_replay",
+      "status": "missing"
+    },
+    {
+      "id": "Gate_C_exact_error_verdict",
+      "required_before": "L3_claim",
+      "status": "missing"
+    },
+    {
+      "id": "Gate_D_G6_structural_context_verdict",
+      "required_before": "L4_claim",
+      "status": "missing"
+    },
+    {
+      "id": "Gate_E1_E4_external_validity_verdicts",
+      "required_before": "L5_claim",
+      "status": "blocked_by_genuine_human_observation"
+    },
+    {
+      "id": "Gate_F_four_arm_verdict",
+      "required_before": "unelicited_belief_use_claim",
+      "status": "missing"
+    },
+    {
+      "id": "deviation_log_and_contract_to_paper_concordance",
+      "required_before": "paper_claim_handoff",
+      "status": "missing"
+    }
+  ],
+  "execution_manifest_required_fields": [
+    "contract_id",
+    "contract_sha256",
+    "external_registration_timestamp",
+    "protocol_path",
+    "protocol_sha256",
+    "literature_sha256",
+    "registry_sha256",
+    "model_panel_sha256",
+    "model_analysis_id",
+    "checkpoint_revision",
+    "model_file_hashes",
+    "tokenizer_hashes",
+    "precision",
+    "runtime_versions",
+    "cuda_driver_and_device",
+    "no_grad_or_inference_mode",
+    "pre_run_weight_fingerprint",
+    "post_run_weight_fingerprint",
+    "parameter_update_count",
+    "input_artifact_hashes",
+    "split_manifest_sha256",
+    "split_partition",
+    "renderer_sha256",
+    "scorer_sha256",
+    "prompt_sha256",
+    "joint_token_boundary_verified",
+    "query_position_verified",
+    "candidate_set_hash",
+    "component_selection_manifest_sha256",
+    "intervention_budget_manifest_sha256",
+    "random_seed",
+    "row_ids",
+    "output_artifact_hashes",
+    "deviation_ids",
+    "authorization_status",
+    "gate_dependencies_satisfied"
+  ]
+}

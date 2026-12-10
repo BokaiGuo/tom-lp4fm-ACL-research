@@ -1,0 +1,11 @@
+{
+  "model": "llama32_3b_instruct",
+  "revision": "e443548a5da3c59ed14484f4bf4a3c61cccd7cab",
+  "rows_scored": 1740,
+  "evidence_class": "real_data_exploratory_pilot",
+  "claim_eligible": false,
+  "other_gpu_users_at_load": [],
+  "gpu_memory_fraction": 0.97,
+  "seconds_this_run": 131.0,
+  "scoring_contract": "joint_prompt_space_candidate_suffix_v2; raw prompt; microbatch 1; no chat template"
+}

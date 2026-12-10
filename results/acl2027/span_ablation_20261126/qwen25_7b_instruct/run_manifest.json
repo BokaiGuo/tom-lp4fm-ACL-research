@@ -1,0 +1,14 @@
+{
+  "model": "qwen25_7b_instruct",
+  "split": "discovery",
+  "rows_ablated": 3,
+  "layers": 28,
+  "sources": [
+    "TASKLINE"
+  ],
+  "records": 84,
+  "evidence_class": "real_data_exploratory_mechanistic_pilot",
+  "claim_eligible": false,
+  "other_gpu_users_at_load": [],
+  "seconds": 121.2
+}

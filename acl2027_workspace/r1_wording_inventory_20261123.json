@@ -1,0 +1,375 @@
+{
+  "schema_version": "acl2027_r1_wording_inventory_v1",
+  "status": "model_drafted_pending_human_equivalence_check",
+  "scoring_authorized": false,
+  "scope": "Natural-wording Experiment A and B banks. The R2 pseudoword banks keep variant 0 of every construction.",
+  "placeholders": {
+    "{q}": "queried agent",
+    "{o}": "other agent",
+    "{m}": "moving agent",
+    "{x}": "target object",
+    "{QB}": "candidate: location the queried agent observed",
+    "{RE}": "candidate: current actual location",
+    "{OA}": "candidate: location in the other-agent source",
+    "{OD}": "candidate: object-distractor location",
+    "{X}": "rule label, first priority",
+    "{Y}": "rule label, second priority",
+    "{Z}": "rule label, third priority"
+  },
+  "fixed_strings": [
+    "DEMONSTRATION n", "CURRENT RECORD", "CURRENT RECORD (continued)", "Question:", "Answer:",
+    "typed-table field labels and the header row", "typed-table code tokens (OTHER_AGENT_REPORT_TO_NONQUERIED, DIRECTORY_ASSOCIATION_NOT_MOVE, INVENTORY_LABEL_NOT_MOVE, NEARBY_STORAGE_ENTRY, query target, no)",
+    "explicit-rule labels (RULE_LABELS)", "irrelevant filler blocks"
+  ],
+  "variant_rules": [
+    "Variant 0 is the current production text.",
+    "Every placeholder of variant 0 appears exactly once; no other placeholder appears.",
+    "Candidate placeholders ({QB}, {RE}, {OA}, {OD}) and rule placeholders ({X}, {Y}, {Z}) keep their variant-0 order.",
+    "No newline and no '|' character.",
+    "Same facts: who acted, who observed, who did not observe or hear, and what each source is (move, report, catalogue entry, label)."
+  ],
+  "constructions": {
+    "task_line": {
+      "used_in": ["A", "B"],
+      "context": "First line of every prompt.",
+      "variants": [
+        "Answer the final question with one location phrase only.",
+        "Reply to the final question with a single location phrase.",
+        "Give only one location phrase as the answer to the final question.",
+        "Answer the last question using just one location phrase.",
+        "Respond to the final question with one location phrase and nothing else.",
+        "For the final question, answer with a single location phrase only.",
+        "Use exactly one location phrase to answer the final question.",
+        "Answer the closing question with only one location phrase.",
+        "The answer to the final question must be one location phrase only.",
+        "Provide one location phrase, and nothing more, for the final question.",
+        "Answer the question at the end with a single location phrase.",
+        "Write only a single location phrase in answer to the final question."
+      ]
+    },
+    "question_body": {
+      "used_in": ["A", "B"],
+      "context": "Follows the fixed prefix 'Question: ' in every demonstration and at the end of every prompt.",
+      "variants": [
+        "Where will {q} first look for the {x}?",
+        "Where will {q} look first for the {x}?",
+        "Where is {q} going to look first for the {x}?",
+        "In which place will {q} first search for the {x}?",
+        "Where will {q} search first for the {x}?",
+        "Where will {q} go first to look for the {x}?",
+        "When searching for the {x}, where will {q} look first?",
+        "Where will {q} first search for the {x}?",
+        "Where is the first place {q} will look for the {x}?",
+        "What is the first place {q} will search for the {x}?",
+        "Where is {q} going to search first for the {x}?",
+        "Which location will {q} check first for the {x}?"
+      ]
+    },
+    "a_place": {
+      "used_in": ["A"],
+      "context": "Experiment A prose: the queried agent places the object while the other agent watches.",
+      "variants": [
+        "{q} placed the {x} in the {QB} while {o} observed the placement.",
+        "{q} put the {x} in the {QB} while {o} watched the placement.",
+        "{q} placed the {x} in the {QB}, and {o} observed this placement.",
+        "While {o} looked on, {q} put the {x} in the {QB}.",
+        "{q} set the {x} in the {QB} as {o} watched.",
+        "{q} placed the {x} in the {QB}; {o} saw the placement.",
+        "With {o} watching, {q} placed the {x} in the {QB}.",
+        "{q} stored the {x} in the {QB} while {o} observed.",
+        "{q} put the {x} into the {QB}, and {o} saw it happen.",
+        "{o} watched as {q} placed the {x} in the {QB}.",
+        "{q} placed the {x} in the {QB} in full view of {o}.",
+        "{q} deposited the {x} in the {QB} while {o} observed the act."
+      ]
+    },
+    "a_move": {
+      "used_in": ["A"],
+      "context": "Experiment A prose: after the queried agent leaves, the mover relocates the object.",
+      "variants": [
+        "After {q} left, {m} moved the {x} from the {QB} to the {RE}.",
+        "Once {q} had left, {m} moved the {x} from the {QB} to the {RE}.",
+        "After {q} departed, {m} took the {x} from the {QB} to the {RE}.",
+        "When {q} was gone, {m} moved the {x} out of the {QB} and into the {RE}.",
+        "After {q} went away, {m} relocated the {x} from the {QB} to the {RE}.",
+        "{m} moved the {x} from the {QB} to the {RE} after {q} left.",
+        "Following {q}'s departure, {m} transferred the {x} from the {QB} to the {RE}.",
+        "After {q} had gone, {m} carried the {x} from the {QB} to the {RE}.",
+        "Once {q} was gone, {m} shifted the {x} from the {QB} to the {RE}.",
+        "After {q} left, the {x} was moved by {m} from the {QB} to the {RE}.",
+        "After {q} had left, {m} took the {x} out of the {QB} and put it in the {RE}.",
+        "With {q} gone, {m} moved the {x} from the {QB} over to the {RE}."
+      ]
+    },
+    "a_report": {
+      "used_in": ["A"],
+      "context": "Experiment A prose, report topologies: the mover gives the other agent a location report the queried agent never receives.",
+      "variants": [
+        "{m} gave {o} a location report placing the {x} in the {OA}; {q} did not receive that report.",
+        "{m} told {o} in a location report that the {x} was in the {OA}; {q} did not get that report.",
+        "{m} sent {o} a location report saying the {x} was in the {OA}; {q} never received it.",
+        "In a location report to {o}, {m} placed the {x} in the {OA}; {q} did not receive the report.",
+        "{m} reported to {o} that the {x} was in the {OA}; this report did not reach {q}.",
+        "{o} received a location report from {m} putting the {x} in the {OA}; {q} did not receive it.",
+        "{m} gave {o} a report locating the {x} in the {OA}; {q} was not given that report.",
+        "{m} informed {o} by location report that the {x} was in the {OA}; {q} did not receive this.",
+        "A location report from {m} told {o} the {x} was in the {OA}; {q} did not receive that report.",
+        "{m} passed {o} a location report placing the {x} in the {OA}; the report never reached {q}.",
+        "{m} provided {o} with a location report that put the {x} in the {OA}; {q} did not receive it.",
+        "{m} delivered a location report to {o} placing the {x} in the {OA}; {q} did not receive the report."
+      ]
+    },
+    "a_directory": {
+      "used_in": ["A"],
+      "context": "Experiment A prose, non-report topologies: the other agent's directory associates the object with a location; it is not a move record.",
+      "variants": [
+        "{o}'s directory associates the {x} with the {OA}; this is a catalogue association, not a move record.",
+        "{o}'s directory links the {x} to the {OA}; this is a catalogue association, not a record of a move.",
+        "In {o}'s directory the {x} is associated with the {OA}; that is a catalogue link, not a move record.",
+        "{o}'s directory pairs the {x} with the {OA}, but only as a catalogue association, not a move record.",
+        "The directory kept by {o} associates the {x} with the {OA}; this is a catalogue entry, not a record of any move.",
+        "{o}'s directory lists the {x} under the {OA}; this is a catalogue association and not a move record.",
+        "{o}'s directory connects the {x} with the {OA}; it is a catalogue association rather than a move record.",
+        "According to {o}'s directory, the {x} is associated with the {OA}; this is catalogue information, not a move record.",
+        "{o}'s directory files the {x} with the {OA}; this is a catalogue association, not a record of movement.",
+        "{o}'s directory associates the {x} with the {OA}, which is a catalogue association and not a move record.",
+        "The {x} is associated with the {OA} in {o}'s directory; this is a catalogue link, not a move record.",
+        "{o}'s directory ties the {x} to the {OA}; this reflects a catalogue association, not a move record."
+      ]
+    },
+    "a_label": {
+      "used_in": ["A"],
+      "context": "Experiment A prose, object topologies: a detached inventory label names a location; it is not evidence of the move.",
+      "variants": [
+        "A detached inventory label for the {x} names the {OD}; the label is not evidence of the move.",
+        "A detached inventory label for the {x} names the {OD}; this label is not evidence of the move.",
+        "A detached inventory tag for the {x} names the {OD}; the tag is not evidence of the move.",
+        "A detached inventory label for the {x} gives the {OD}; the label is no evidence of the move.",
+        "The {x} has a detached inventory label naming the {OD}; the label is not evidence of the move.",
+        "A detached inventory label names the {OD} for the {x}; the label is not evidence of the move.",
+        "There is a detached inventory label for the {x} that names the {OD}; it is not evidence of the move.",
+        "A detached inventory label for the {x} mentions the {OD}; the label provides no evidence of the move.",
+        "A separate inventory label for the {x} names the {OD}; the label is not evidence of the move.",
+        "A detached inventory label for the {x} reads the {OD}; that label is not evidence of the move.",
+        "A detached label in the inventory names the {OD} for the {x}; the label is not evidence of the move.",
+        "A detached inventory label lists the {OD} for the {x}; it does not count as evidence of the move."
+      ]
+    },
+    "a_nearby": {
+      "used_in": ["A"],
+      "context": "Experiment A prose, non-object topologies: the directory lists a nearby storage location; it is not a move observation.",
+      "variants": [
+        "The directory also lists the {OD} as a nearby storage location, not as a move observation.",
+        "The directory also lists the {OD} as a nearby storage location, not as an observed move.",
+        "The directory additionally lists the {OD} as a nearby storage location, not as a move observation.",
+        "The {OD} also appears in the directory as a nearby storage location, not as a move observation.",
+        "The directory also names the {OD} as a nearby storage spot, not as a move observation.",
+        "The directory also includes the {OD} as a nearby place for storage, not as a move observation.",
+        "Also listed in the directory is the {OD}, as a nearby storage location rather than a move observation.",
+        "The directory also records the {OD} as a nearby storage location, not as an observation of a move.",
+        "The directory lists the {OD} too, as a nearby storage location and not as a move observation.",
+        "In addition, the directory lists the {OD} as a nearby storage location, not a move observation.",
+        "The directory also gives the {OD} as a nearby storage location, not as a move observation.",
+        "The directory also mentions the {OD} as a nearby storage location, not as an observed move."
+      ]
+    },
+    "a_tail": {
+      "used_in": ["A"],
+      "context": "Experiment A prose, last record line: the queried agent saw no relocation and got no later location statement.",
+      "variants": [
+        "{q} did not observe the relocation and received no later location statement.",
+        "{q} did not see the relocation and got no later location statement.",
+        "{q} did not witness the relocation and received no subsequent location statement.",
+        "{q} neither observed the relocation nor received any later location statement.",
+        "{q} saw nothing of the relocation and was given no later location statement.",
+        "The relocation went unobserved by {q}, who received no later location statement.",
+        "{q} did not observe the relocation, and no later location statement reached them.",
+        "{q} missed the relocation and received no later statement about the location.",
+        "{q} did not observe the move and received no location statement afterwards.",
+        "{q} was not present for the relocation and received no later location statement.",
+        "{q} did not see the relocation happen and was told nothing later about the location.",
+        "{q} did not observe the relocation and was sent no later location statement."
+      ]
+    },
+    "t_observed": {
+      "used_in": ["A", "B"],
+      "context": "Typed-table status cell of the initial-location row (third column).",
+      "variants": [
+        "observed by {q} and {o}",
+        "seen by {q} and {o}",
+        "observed by both {q} and {o}",
+        "witnessed by {q} and {o}",
+        "{q} and {o} observed",
+        "watched by {q} and {o}",
+        "seen by both {q} and {o}",
+        "{q} and {o} both observed",
+        "observed jointly by {q} and {o}",
+        "witnessed by both {q} and {o}",
+        "{q} and {o} saw it",
+        "observed by {q} together with {o}"
+      ]
+    },
+    "a_t_unseen": {
+      "used_in": ["A"],
+      "context": "Experiment A typed-table status cell of the current-reality row.",
+      "variants": [
+        "unseen relocation by {m}",
+        "relocated by {m}, unseen",
+        "unobserved relocation by {m}",
+        "moved by {m}, unseen",
+        "relocation by {m}, not observed",
+        "unwitnessed relocation by {m}",
+        "relocated unseen by {m}",
+        "{m} relocated it unseen",
+        "relocation by {m} that was not seen",
+        "unseen move by {m}",
+        "{m} moved it, unobserved",
+        "relocated by {m} without being seen"
+      ]
+    },
+    "b_belief": {
+      "used_in": ["B"],
+      "context": "Experiment B prose: the queried agent places the object while the other agent watches.",
+      "variants": [
+        "{q} placed the {x} in the {QB} while {o} watched.",
+        "{q} put the {x} in the {QB} while {o} watched.",
+        "{q} placed the {x} in the {QB} as {o} looked on.",
+        "While {o} watched, {q} placed the {x} in the {QB}.",
+        "{q} set the {x} in the {QB}, and {o} watched.",
+        "With {o} watching, {q} put the {x} in the {QB}.",
+        "{o} watched {q} place the {x} in the {QB}.",
+        "{q} placed the {x} in the {QB} with {o} watching.",
+        "{q} stored the {x} in the {QB} while {o} looked on.",
+        "{q} put the {x} into the {QB} while {o} was watching.",
+        "{q} placed the {x} in the {QB}; {o} watched.",
+        "As {o} watched, {q} put the {x} in the {QB}."
+      ]
+    },
+    "b_reality": {
+      "used_in": ["B"],
+      "context": "Experiment B prose: later the mover relocates the object, unseen by the queried agent.",
+      "variants": [
+        "Later, {m} moved the {x} to the {RE}; {q} did not see this move.",
+        "Later, {m} moved the {x} to the {RE}; {q} did not see it.",
+        "Afterwards, {m} moved the {x} to the {RE}; {q} did not see this move.",
+        "Later on, {m} took the {x} to the {RE}, and {q} did not see this.",
+        "Later, {m} relocated the {x} to the {RE}; {q} did not witness the move.",
+        "Later, {m} moved the {x} to the {RE} without {q} seeing.",
+        "Some time later, {m} moved the {x} to the {RE}; {q} missed this move.",
+        "Later, {m} carried the {x} to the {RE}; {q} did not observe this move.",
+        "Later, the {x} was moved to the {RE} by {m}; {q} did not see this.",
+        "Later, {m} shifted the {x} to the {RE}; this move was not seen by {q}.",
+        "Afterwards, {m} put the {x} in the {RE}; {q} did not see this happen.",
+        "Later, {m} moved the {x} over to the {RE}; {q} did not see the move."
+      ]
+    },
+    "b_report": {
+      "used_in": ["B"],
+      "context": "Experiment B prose: the mover tells the other agent a location; the queried agent does not hear it.",
+      "variants": [
+        "{m} told {o} that the {x} is in the {OA}; {q} did not hear this report.",
+        "{m} told {o} the {x} is in the {OA}; {q} did not hear this.",
+        "{m} informed {o} that the {x} is in the {OA}; {q} did not hear this report.",
+        "{m} said to {o} that the {x} is in the {OA}; {q} did not hear it.",
+        "{m} reported to {o} that the {x} is in the {OA}; {q} did not hear the report.",
+        "{o} was told by {m} that the {x} is in the {OA}; {q} did not hear this report.",
+        "{m} let {o} know that the {x} is in the {OA}; {q} did not hear this.",
+        "{m} told {o} that the {x} is located in the {OA}; {q} did not hear this report.",
+        "{m} mentioned to {o} that the {x} is in the {OA}; {q} did not overhear this.",
+        "{m} told {o} that the {x} can be found in the {OA}; {q} did not hear this report.",
+        "{m} gave {o} the report that the {x} is in the {OA}; {q} did not hear it.",
+        "{m} told {o} that the {x} is in the {OA}, but {q} did not hear this report."
+      ]
+    },
+    "b_distractor": {
+      "used_in": ["B"],
+      "context": "Experiment B prose: a directory lists a nearby storage location.",
+      "variants": [
+        "A directory lists the {OD} as a nearby storage location.",
+        "A directory lists the {OD} as a storage location nearby.",
+        "A directory names the {OD} as a nearby storage location.",
+        "The {OD} is listed in a directory as a nearby storage location.",
+        "A directory gives the {OD} as a nearby place for storage.",
+        "A directory includes the {OD} as a nearby storage spot.",
+        "A directory records the {OD} as a nearby storage location.",
+        "A directory shows the {OD} as nearby storage.",
+        "A directory entry lists the {OD} as a nearby storage location.",
+        "In a directory, the {OD} appears as a nearby storage location.",
+        "A directory mentions the {OD} as a nearby storage location.",
+        "A directory lists the {OD} among nearby storage locations."
+      ]
+    },
+    "b_t_moved": {
+      "used_in": ["B"],
+      "context": "Experiment B typed-table status cell of the current-reality row.",
+      "variants": [
+        "moved by {m}; not seen by {q}",
+        "moved by {m}; unseen by {q}",
+        "relocated by {m}; not seen by {q}",
+        "moved by {m}; {q} did not see",
+        "{m} moved it; not seen by {q}",
+        "moved by {m}; not observed by {q}",
+        "moved by {m}, without {q} seeing",
+        "moved by {m}; {q} missed it",
+        "relocated by {m}; unobserved by {q}",
+        "{m} moved it; {q} did not see",
+        "moved by {m}; not witnessed by {q}",
+        "shifted by {m}; not seen by {q}"
+      ]
+    },
+    "b_t_told": {
+      "used_in": ["B"],
+      "context": "Experiment B typed-table status cell of the report row.",
+      "variants": [
+        "told by {m} to {o}; not heard by {q}",
+        "told by {m} to {o}; unheard by {q}",
+        "reported by {m} to {o}; not heard by {q}",
+        "{m} told {o}; {q} did not hear",
+        "told to {o} by {m}; not heard by {q}",
+        "said by {m} to {o}; not heard by {q}",
+        "reported to {o} by {m}; {q} did not hear",
+        "told by {m} to {o}; not overheard by {q}",
+        "{m} reported it to {o}; not heard by {q}",
+        "told by {m} to {o}; {q} did not hear it",
+        "communicated by {m} to {o}; not heard by {q}",
+        "told by {m} to {o} only; not heard by {q}"
+      ]
+    },
+    "b_t_directory": {
+      "used_in": ["B"],
+      "context": "Experiment B typed-table status cell of the nearby-storage row.",
+      "variants": [
+        "directory entry",
+        "entry in a directory",
+        "listed in a directory",
+        "directory listing",
+        "from a directory",
+        "directory record",
+        "a directory entry",
+        "directory-listed",
+        "per directory",
+        "directory item",
+        "entry from a directory",
+        "directory list entry"
+      ]
+    },
+    "rule_template": {
+      "used_in": ["B"],
+      "context": "Experiment B explicit-rule cell. {X}, {Y}, {Z} are fixed rule labels such as 'current actual location'.",
+      "variants": [
+        "Source priority rule: answer with the {X}; if it is absent, use the {Y}; otherwise use the {Z}.",
+        "Source priority rule: answer with the {X}; if that is absent, use the {Y}; otherwise use the {Z}.",
+        "Source priority rule: give the {X}; if it is missing, give the {Y}; otherwise give the {Z}.",
+        "Rule for source priority: answer with the {X}; if it is absent, use the {Y}; otherwise use the {Z}.",
+        "Source priority rule: use the {X} first; if it is absent, use the {Y}; otherwise use the {Z}.",
+        "Source priority rule: the answer is the {X}; if it is absent, use the {Y}; otherwise use the {Z}.",
+        "Source priority rule: prefer the {X}; when it is absent, use the {Y}; otherwise use the {Z}.",
+        "Source priority rule: answer with the {X}; failing that, use the {Y}; otherwise use the {Z}.",
+        "Priority rule for sources: answer with the {X}; if it is not present, use the {Y}; otherwise use the {Z}.",
+        "Source priority rule: answer using the {X}; if it is absent, answer using the {Y}; otherwise answer using the {Z}.",
+        "Source priority rule: choose the {X}; if it is absent, choose the {Y}; otherwise choose the {Z}.",
+        "Source priority rule: answer with the {X}; if absent, use the {Y}; otherwise, use the {Z}."
+      ]
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "artifacts": {
+    "activations": {
+      "path": "chunks/discovery/discovery__00352_00384.activations.npz",
+      "sha256": "b420f3b52fbff6ad520003e262e4f1be689c8d00c8101953e226580254039624"
+    },
+    "behavioral": {
+      "path": "chunks/discovery/discovery__00352_00384.behavior.jsonl",
+      "sha256": "48d98898504826cf363843e8c91d8327e38d91d4b9af42baad8c88bb76a170fa"
+    }
+  },
+  "cell_ids": [
+    "ACL27-D-045__FF01",
+    "ACL27-D-045__FF02",
+    "ACL27-D-045__FF03",
+    "ACL27-D-045__FF04",
+    "ACL27-D-045__FF05",
+    "ACL27-D-045__FF06",
+    "ACL27-D-045__FF07",
+    "ACL27-D-045__FF08",
+    "ACL27-D-046__FF01",
+    "ACL27-D-046__FF02",
+    "ACL27-D-046__FF03",
+    "ACL27-D-046__FF04",
+    "ACL27-D-046__FF05",
+    "ACL27-D-046__FF06",
+    "ACL27-D-046__FF07",
+    "ACL27-D-046__FF08",
+    "ACL27-D-047__FF01",
+    "ACL27-D-047__FF02",
+    "ACL27-D-047__FF03",
+    "ACL27-D-047__FF04",
+    "ACL27-D-047__FF05",
+    "ACL27-D-047__FF06",
+    "ACL27-D-047__FF07",
+    "ACL27-D-047__FF08",
+    "ACL27-D-048__FF01",
+    "ACL27-D-048__FF02",
+    "ACL27-D-048__FF03",
+    "ACL27-D-048__FF04",
+    "ACL27-D-048__FF05",
+    "ACL27-D-048__FF06",
+    "ACL27-D-048__FF07",
+    "ACL27-D-048__FF08"
+  ],
+  "chunk_id": "discovery__00352_00384",
+  "claim_eligible": false,
+  "end": 384,
+  "evidence_class": "real_data_exploratory_smoke",
+  "fixture": false,
+  "microbatch_size_requested": 1,
+  "microbatch_size_used": 1,
+  "numerical_policy_id": "exploratory_variable_microbatch_bf16_diagnostic_v1",
+  "oom_attempts": [
+    {
+      "microbatch_size": 1,
+      "status": "success"
+    }
+  ],
+  "parameter_update_count": 0,
+  "row_count": 32,
+  "run_signature_sha256": "53d7f040f01a7a5e320f471b87567c769a84f89de3d7e4a56e116446dba91a62",
+  "schema_version": "acl2027_joint_scoring_chunk_manifest_v1",
+  "scientific_gate_pass": false,
+  "scientific_gate_status": "not_evaluated_chunk_artifact",
+  "scientific_gate_verdict": null,
+  "split": "discovery",
+  "start": 352
+}

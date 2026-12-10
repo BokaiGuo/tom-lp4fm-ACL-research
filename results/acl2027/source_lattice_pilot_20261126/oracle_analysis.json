@@ -1,0 +1,172 @@
+{
+  "evidence_class": "real_data_exploratory_pilot",
+  "claim_eligible": false,
+  "qwen25_7b_instruct": {
+    "success": {
+      "estimate": 0.15,
+      "ci95": [
+        0.10416666666666667,
+        0.2
+      ],
+      "excludes_0": true,
+      "worlds": 120
+    },
+    "arbitration_failure": {
+      "estimate": 0.6375,
+      "ci95": [
+        0.575,
+        0.7041666666666667
+      ],
+      "excludes_0": true,
+      "worlds": 120
+    },
+    "extraction_failure": {
+      "estimate": 0.2125,
+      "ci95": [
+        0.16666666666666666,
+        0.25833333333333336
+      ],
+      "excludes_0": true,
+      "worlds": 120
+    },
+    "extraction_accuracy_by_source": {
+      "queried_belief": 0.9833333333333333,
+      "reality": 0.8416666666666667,
+      "other_agent": 0.9583333333333334,
+      "object_distractor": 1.0
+    },
+    "arbitration_failure_winner": {
+      "queried_belief": 0,
+      "reality": 119,
+      "other_agent": 31,
+      "object_distractor": 3
+    },
+    "units": 240
+  },
+  "llama32_3b_instruct": {
+    "success": {
+      "estimate": 0.44583333333333336,
+      "ci95": [
+        0.37916666666666665,
+        0.5125
+      ],
+      "excludes_0": true,
+      "worlds": 120
+    },
+    "arbitration_failure": {
+      "estimate": 0.3333333333333333,
+      "ci95": [
+        0.26666666666666666,
+        0.4041666666666667
+      ],
+      "excludes_0": true,
+      "worlds": 120
+    },
+    "extraction_failure": {
+      "estimate": 0.22083333333333333,
+      "ci95": [
+        0.17083333333333334,
+        0.275
+      ],
+      "excludes_0": true,
+      "worlds": 120
+    },
+    "extraction_accuracy_by_source": {
+      "queried_belief": 0.9958333333333333,
+      "reality": 0.8708333333333333,
+      "other_agent": 0.9458333333333333,
+      "object_distractor": 0.9583333333333334
+    },
+    "arbitration_failure_winner": {
+      "queried_belief": 0,
+      "reality": 58,
+      "other_agent": 15,
+      "object_distractor": 7
+    },
+    "units": 240
+  },
+  "mistral7b_instruct_v03": {
+    "success": {
+      "estimate": 0.44583333333333336,
+      "ci95": [
+        0.3875,
+        0.5041666666666667
+      ],
+      "excludes_0": true,
+      "worlds": 120
+    },
+    "arbitration_failure": {
+      "estimate": 0.10833333333333334,
+      "ci95": [
+        0.06666666666666667,
+        0.15416666666666667
+      ],
+      "excludes_0": true,
+      "worlds": 120
+    },
+    "extraction_failure": {
+      "estimate": 0.44583333333333336,
+      "ci95": [
+        0.39166666666666666,
+        0.5041666666666667
+      ],
+      "excludes_0": true,
+      "worlds": 120
+    },
+    "extraction_accuracy_by_source": {
+      "queried_belief": 0.9916666666666667,
+      "reality": 0.8125,
+      "other_agent": 0.8375,
+      "object_distractor": 0.8541666666666666
+    },
+    "arbitration_failure_winner": {
+      "queried_belief": 0,
+      "reality": 9,
+      "other_agent": 16,
+      "object_distractor": 1
+    },
+    "units": 240
+  },
+  "phi35_mini_instruct": {
+    "success": {
+      "estimate": 0.7583333333333333,
+      "ci95": [
+        0.6958333333333333,
+        0.8166666666666667
+      ],
+      "excludes_0": true,
+      "worlds": 120
+    },
+    "arbitration_failure": {
+      "estimate": 0.04583333333333333,
+      "ci95": [
+        0.020833333333333332,
+        0.075
+      ],
+      "excludes_0": true,
+      "worlds": 120
+    },
+    "extraction_failure": {
+      "estimate": 0.19583333333333333,
+      "ci95": [
+        0.14166666666666666,
+        0.25416666666666665
+      ],
+      "excludes_0": true,
+      "worlds": 120
+    },
+    "extraction_accuracy_by_source": {
+      "queried_belief": 1.0,
+      "reality": 0.9333333333333333,
+      "other_agent": 0.9291666666666667,
+      "object_distractor": 0.9291666666666667
+    },
+    "arbitration_failure_winner": {
+      "queried_belief": 0,
+      "reality": 7,
+      "other_agent": 1,
+      "object_distractor": 3
+    },
+    "units": 240
+  }
+}

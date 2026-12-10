@@ -1,0 +1,174 @@
+{
+  "artifact_status": "locally_frozen_design_draft_claim_ineligible_scoring_unauthorized",
+  "artifact_type": "fu_zheng_block6a_fresh_360_world_prompt_design",
+  "authorization_boundary": "This bundle freezes human-inspectable prompts and tokenizer audits only. It is not an external preregistration, does not authorize model scoring, and cannot support empirical claims before external timestamping and the upstream authorization gates.",
+  "build_id": "acl2027_fu_zheng_fresh_block6a_20261120",
+  "claim_eligible": false,
+  "counts": {
+    "context": {
+      "boundary_failures": 0,
+      "by_context_support": {
+        "0": 324,
+        "1": 324,
+        "2": 324,
+        "4": 324
+      },
+      "by_representation": {
+        "compact_symbolic_source_relation_notation": 432,
+        "fluent_prose": 432,
+        "typed_source_table": 432
+      },
+      "by_split": {
+        "discovery": 432,
+        "locked_test": 432,
+        "validation": 432
+      },
+      "by_task_description": {
+        "minimal_query_only": 432,
+        "source_complete_operational": 432,
+        "token_matched_irrelevant": 432
+      },
+      "rows": 1296,
+      "token_budget_failures": 0,
+      "worlds": 36
+    },
+    "main": {
+      "boundary_failures": 0,
+      "by_context_support": {
+        "0": 3240
+      },
+      "by_representation": {
+        "compact_symbolic_source_relation_notation": 1080,
+        "fluent_prose": 1080,
+        "typed_source_table": 1080
+      },
+      "by_split": {
+        "discovery": 1080,
+        "locked_test": 1620,
+        "validation": 540
+      },
+      "by_task_description": {
+        "minimal_query_only": 1080,
+        "source_complete_operational": 1080,
+        "token_matched_irrelevant": 1080
+      },
+      "rows": 3240,
+      "token_budget_failures": 0,
+      "worlds": 360
+    },
+    "sentinel": {
+      "boundary_failures": 0,
+      "by_context_support": {
+        "0": 72
+      },
+      "by_representation": {
+        "compact_symbolic_source_relation_notation": 24,
+        "fluent_prose": 24,
+        "typed_source_table": 24
+      },
+      "by_split": {
+        "discovery": 24,
+        "locked_test": 24,
+        "validation": 24
+      },
+      "by_task_description": {
+        "no_description_sentinel": 72
+      },
+      "rows": 72,
+      "token_budget_failures": 0,
+      "worlds": 24
+    },
+    "total_boundary_failures": 0,
+    "total_rows": 4608,
+    "total_token_budget_failures": 0
+  },
+  "design": {
+    "context_scope": "3 worlds per topology per split x 3 representations x 3 descriptions x 4 support levels",
+    "context_support_levels": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "human_semantic_review_required_for_claims": true,
+    "main_factorial": "360 worlds x 3 representations x 3 task descriptions x support0",
+    "original_split_preserved": true,
+    "original_split_sizes": {
+      "discovery": 120,
+      "locked_test": 180,
+      "validation": 60
+    },
+    "representations": [
+      "fluent_prose",
+      "typed_source_table",
+      "compact_symbolic_source_relation_notation"
+    ],
+    "semantic_equivalence": "same canonical event manifest, query, candidates, and correct answer; mechanically rerendered",
+    "sentinel_scope": "2 worlds per topology per split x 3 representations",
+    "source_worlds": 360,
+    "target_demo_disjointness": "context targets excluded globally from same-split demonstration pools",
+    "task_descriptions": [
+      "minimal_query_only",
+      "source_complete_operational",
+      "token_matched_irrelevant"
+    ]
+  },
+  "external_preregistration": false,
+  "inference_only": true,
+  "model_execution_performed": false,
+  "model_weights_loaded": false,
+  "outputs": {
+    "block6a_context_support.jsonl": {
+      "rows": 1296,
+      "sha256": "d5f8fe907b04630f566a76ddfa644488f20f8a6a7545fa69e0e46feded0a2bc0"
+    },
+    "block6a_main.jsonl": {
+      "rows": 3240,
+      "sha256": "2888b262c45dd8c2ee009617e7a011a0dfb56934fc065c3bf249ac12df6f5c3d"
+    },
+    "block6a_no_description_sentinel.jsonl": {
+      "rows": 72,
+      "sha256": "f2b5a1e6fc45ba0ea4c58e6ec53e2919b9910bf4dc71c73ddf86e687ef456ce0"
+    },
+    "notes.txt": {
+      "sha256": "5863af54135660f9078e3f6253b24cc586d25ebdde19bfe879c983dcf14f8f7f"
+    },
+    "subset_manifest.json": {
+      "sha256": "9b8deb95ae6156fc324eabcee83ea0851902b0d5524dbc456a1928ee68004dcc"
+    }
+  },
+  "parameter_updates": 0,
+  "schema_version": "1.0.0",
+  "scoring_authorized": false,
+  "source_contracts": {
+    "fresh_controlled_corpus": {
+      "path": "runs/acl2027_fresh_controlled_corpus_draft_20261120/fresh_controlled_corpus.jsonl",
+      "sha256": "8a0af2e6c154184b3ffe5b9e352c07535f9ae296aaf08304bddaa1139156e80b"
+    },
+    "fresh_manifest_decision": {
+      "path": "runs/acl2027_fresh_controlled_corpus_draft_20261120/manifest_decision.json",
+      "sha256": "b3866d1ea0e1e4d0eb4aab1d2b310d640bc955dc909809bdc21f3e17dbb48b48"
+    },
+    "fresh_world_split_manifest": {
+      "path": "runs/acl2027_fresh_controlled_corpus_draft_20261120/world_split_manifest.jsonl",
+      "sha256": "f8a78d2d64e55ec03011d1b84715f8d636113114983e58b77fa6cd48a78ccf9d"
+    },
+    "frozen_model_panel": {
+      "path": "results/coling2027/candidate_set_program_20261008/frozen_model_panel.json",
+      "sha256": "72ab3437c237254c30617bcc6037ec6aceffc15c13afd5e2436e8c1ea69513c5"
+    }
+  },
+  "tokenization_contract": {
+    "exact_source_complete_vs_irrelevant_prompt_budget_required": true,
+    "joint_candidate_boundary_all_four_required": true,
+    "mismatch_policy": "retain diagnostic row but set row_scoring_eligible_after_future_authorization=false",
+    "newline_terminated": "joint_prompt_space_candidate_newline_suffix_v1",
+    "primary": "joint_prompt_space_candidate_suffix_v2",
+    "tokenizer_analysis_ids": [
+      "llama32_3b_instruct",
+      "mistral7b_instruct_v03",
+      "phi35_mini_instruct",
+      "qwen25_7b_instruct"
+    ]
+  }
+}

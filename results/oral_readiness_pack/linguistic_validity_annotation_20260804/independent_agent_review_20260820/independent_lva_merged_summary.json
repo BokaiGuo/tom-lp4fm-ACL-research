@@ -1,0 +1,12 @@
+{
+  "n_pairs": 120,
+  "columns": 19,
+  "unresolved_categorical_cells": 160,
+  "unresolved_pairs": 100,
+  "excluded_pairs": 0,
+  "event_state_preservation_yes": 120,
+  "answer_target_preservation_yes": 120,
+  "source_identity_preservation_yes": 120,
+  "mean_grammaticality": 4.566666666666666,
+  "note": "Merged from the NLP and linguistics subagent sheets. Disagreements are retained as uncertain; this is an audit result, not evidence of human psycholinguistic processing."
+}

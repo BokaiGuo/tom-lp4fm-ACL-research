@@ -1,0 +1,19 @@
+/home/gbk/.local/lib/python3.12/site-packages/torch/cuda/__init__.py:829: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+/home/gbk/.local/lib/python3.12/site-packages/torch/cuda/__init__.py:829: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:01<00:06,  1.50s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:02<00:04,  1.43s/it]Loading checkpoint shards:  60%|██████    | 3/5 [00:04<00:02,  1.42s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:04<00:00,  1.15it/s]
+WARNING:accelerate.big_modeling:Some parameters are on the meta device because they were offloaded to the cpu.
+Traceback (most recent call last):
+  File "/home/gbk/code/ToM/scripts/acl2027_mainline_exploratory_score.py", line 133, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/home/gbk/code/ToM/scripts/acl2027_mainline_exploratory_score.py", line 126, in main
+    print(json.dumps(score(a.model_analysis_id, resolve(a.bank), resolve(a.output_dir), tuple(a.splits),
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/gbk/code/ToM/scripts/acl2027_mainline_exploratory_score.py", line 82, in score
+    check_tokenization(tok, targets, model_id)
+  File "/home/gbk/code/ToM/scripts/run_acl2027_behavioral_mainline_scoring.py", line 103, in check_tokenization
+    rec = r["tokenization"][analysis_id]
+          ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+KeyError: 'qwen3_8b_instruct'

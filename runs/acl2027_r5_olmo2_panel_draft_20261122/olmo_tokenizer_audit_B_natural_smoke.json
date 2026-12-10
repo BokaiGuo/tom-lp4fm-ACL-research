@@ -1,0 +1,51 @@
+{
+  "build_id": "acl2027_r5_olmo_tokenizer_audit_20261122",
+  "scope": "tokenizer_only_no_model_weights_no_inference",
+  "tokenizer": {
+    "tokenizer_json_sha256": "73fd5254624f39a88e3faac6a8e11300fc3c735ed37880d4f4f08db898eaecca",
+    "class": "GPT2TokenizerFast",
+    "vocab_size": 100278,
+    "shared_by_checkpoints": [
+      "olmo2_7b_pretrain_step232000",
+      "olmo2_7b_pretrain_step464000",
+      "olmo2_7b_pretrain_step696000",
+      "olmo2_7b_base",
+      "olmo2_7b_sft",
+      "olmo2_7b_dpo",
+      "olmo2_7b_instruct_rlvr"
+    ]
+  },
+  "banks": [
+    {
+      "label": "B_natural",
+      "experiment": "B",
+      "bank": {
+        "path": "/home/gbk/code/ToM/runs/acl2027_behavioral_mainline_experiment_b_draft_20261122/experiment_b_banks.jsonl",
+        "sha256": "1f70323e52a453f3c672e90fcfbc76d6a3094f76efd72652efd583064739f758"
+      },
+      "row_count": 17280,
+      "checks": {
+        "joint_boundary_equal_candidate_lengths": {
+          "pass": true,
+          "failure_count": 0,
+          "examples": []
+        },
+        "token_budget_within_tolerance": {
+          "pass": true,
+          "failure_count": 0,
+          "max_relative_deviation": 0.0,
+          "examples": [],
+          "tolerance": 0.03,
+          "rule_tolerance": 0.1
+        }
+      },
+      "r5_ineligible_row_count": 0,
+      "r5_ineligible_by_split_and_cell": {},
+      "r5_ineligible_row_ids": []
+    }
+  ],
+  "all_checks_pass": true,
+  "policy": "Failing rows are R5-ineligible and excluded from the OLMo panel only; primary banks are not rebuilt.",
+  "scoring_authorized": false,
+  "claim_eligible": false
+}

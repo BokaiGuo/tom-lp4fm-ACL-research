@@ -1,0 +1,12 @@
+{
+  "baseline_replay.csv": "fa3284c9ffe98cc3e81125c498f5b395d6a435805e0ecc9666ace0fab7819b39",
+  "discovery_layer_summary.csv": "16b25fb3cbc886e3e46a6898243c0e1c06074ff74e27ea9086ca7139dd29edc7",
+  "discovery_layer_sweep.csv": "274860a7a48bed12dc49e08d6fdb00479a45834cbd0ec7c668afcf59d1da6144",
+  "final_info.json": "8525145ec426d8aa1b476b8258339f9c572f52e92e064cf462f28c145e051771",
+  "heldout_bidirectional_patch.csv": "d0a19f9d364c95505059fa95421d747ae560c7140b3de28cefd911fdc24956b4",
+  "heldout_self_patch_identity.csv": "1eee9ef3e64963dc7055e822518e8b84aba7b1cebc252df8ba2517dc79653909",
+  "mismatched_world_control.csv": "96fd4901d1c6424d61d96405ed61d6da6b9b1aec986987806f868599dd9615dd",
+  "notes.txt": "9ac44e65a56b7fb5a294a8fa5893f53cbef47d01b8a29fbe87ede8106a69a513",
+  "query_post_gate_states.npz": "01aa762b94bae90010f7bbc52be34d917afc2f04f05153b04c529786331db7c9",
+  "rewrite_pairs.csv": "9f787d5d6dc8a9070a80924b7805e8f78af3aa82cefdbd0faced1d6eef0c88ef"
+}

@@ -1,0 +1,69 @@
+{
+  "artifacts": {
+    "activations": {
+      "path": "chunks/discovery/discovery__00608_00640.activations.npz",
+      "sha256": "b6d6b462debd0d7ec99b4368482d47c9fa6680a828f08178d724f4943b77dc0a"
+    },
+    "behavioral": {
+      "path": "chunks/discovery/discovery__00608_00640.behavior.jsonl",
+      "sha256": "b6ea7daf7cba9dcd128f662ec3735ecfc6e66d7a59b48f970320f42a7d1f8595"
+    }
+  },
+  "cell_ids": [
+    "ACL27-D-077__FF01",
+    "ACL27-D-077__FF02",
+    "ACL27-D-077__FF03",
+    "ACL27-D-077__FF04",
+    "ACL27-D-077__FF05",
+    "ACL27-D-077__FF06",
+    "ACL27-D-077__FF07",
+    "ACL27-D-077__FF08",
+    "ACL27-D-078__FF01",
+    "ACL27-D-078__FF02",
+    "ACL27-D-078__FF03",
+    "ACL27-D-078__FF04",
+    "ACL27-D-078__FF05",
+    "ACL27-D-078__FF06",
+    "ACL27-D-078__FF07",
+    "ACL27-D-078__FF08",
+    "ACL27-D-079__FF01",
+    "ACL27-D-079__FF02",
+    "ACL27-D-079__FF03",
+    "ACL27-D-079__FF04",
+    "ACL27-D-079__FF05",
+    "ACL27-D-079__FF06",
+    "ACL27-D-079__FF07",
+    "ACL27-D-079__FF08",
+    "ACL27-D-080__FF01",
+    "ACL27-D-080__FF02",
+    "ACL27-D-080__FF03",
+    "ACL27-D-080__FF04",
+    "ACL27-D-080__FF05",
+    "ACL27-D-080__FF06",
+    "ACL27-D-080__FF07",
+    "ACL27-D-080__FF08"
+  ],
+  "chunk_id": "discovery__00608_00640",
+  "claim_eligible": false,
+  "end": 640,
+  "evidence_class": "real_data_exploratory_smoke",
+  "fixture": false,
+  "microbatch_size_requested": 1,
+  "microbatch_size_used": 1,
+  "numerical_policy_id": "exploratory_variable_microbatch_bf16_diagnostic_v1",
+  "oom_attempts": [
+    {
+      "microbatch_size": 1,
+      "status": "success"
+    }
+  ],
+  "parameter_update_count": 0,
+  "row_count": 32,
+  "run_signature_sha256": "7a3951e60f710c304cd3e9813dd70d235d92ab099e209f71df60ecedeb5f3441",
+  "schema_version": "acl2027_joint_scoring_chunk_manifest_v1",
+  "scientific_gate_pass": false,
+  "scientific_gate_status": "not_evaluated_chunk_artifact",
+  "scientific_gate_verdict": null,
+  "split": "discovery",
+  "start": 608
+}

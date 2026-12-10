@@ -1,0 +1,20 @@
+{
+  "rows": 960,
+  "worlds": 120,
+  "prompts_per_world": 8,
+  "std_matches_lattice": 120,
+  "tasks": [
+    "std",
+    "mask_belief",
+    "mask_reality",
+    "mask_len"
+  ],
+  "cells": [
+    "PM",
+    "FULL"
+  ],
+  "evidence_class": "real_data_exploratory_pilot",
+  "claim_eligible": false,
+  "prereg": "docs/research/acl2027_mask_direction_prereg_20261209.md",
+  "probe_sha256": "b07a623b707dcc5eb2fdf1697367a0fdd9894d79b553a3d8dcb43134fc010f7b"
+}

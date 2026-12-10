@@ -1,0 +1,69 @@
+{
+  "artifacts": {
+    "activations": {
+      "path": "chunks/discovery/discovery__00448_00480.activations.npz",
+      "sha256": "31c7cae8f232f59e9ef4344aee25d139b5b591e4f5fbd78eadd422342fc84cc4"
+    },
+    "behavioral": {
+      "path": "chunks/discovery/discovery__00448_00480.behavior.jsonl",
+      "sha256": "282fd8d04b26446740c6a9bbeb9a532a252af8a7447bea616a891c9138605eb7"
+    }
+  },
+  "cell_ids": [
+    "ACL27-D-057__FF01",
+    "ACL27-D-057__FF02",
+    "ACL27-D-057__FF03",
+    "ACL27-D-057__FF04",
+    "ACL27-D-057__FF05",
+    "ACL27-D-057__FF06",
+    "ACL27-D-057__FF07",
+    "ACL27-D-057__FF08",
+    "ACL27-D-058__FF01",
+    "ACL27-D-058__FF02",
+    "ACL27-D-058__FF03",
+    "ACL27-D-058__FF04",
+    "ACL27-D-058__FF05",
+    "ACL27-D-058__FF06",
+    "ACL27-D-058__FF07",
+    "ACL27-D-058__FF08",
+    "ACL27-D-059__FF01",
+    "ACL27-D-059__FF02",
+    "ACL27-D-059__FF03",
+    "ACL27-D-059__FF04",
+    "ACL27-D-059__FF05",
+    "ACL27-D-059__FF06",
+    "ACL27-D-059__FF07",
+    "ACL27-D-059__FF08",
+    "ACL27-D-060__FF01",
+    "ACL27-D-060__FF02",
+    "ACL27-D-060__FF03",
+    "ACL27-D-060__FF04",
+    "ACL27-D-060__FF05",
+    "ACL27-D-060__FF06",
+    "ACL27-D-060__FF07",
+    "ACL27-D-060__FF08"
+  ],
+  "chunk_id": "discovery__00448_00480",
+  "claim_eligible": false,
+  "end": 480,
+  "evidence_class": "real_data_exploratory_smoke",
+  "fixture": false,
+  "microbatch_size_requested": 1,
+  "microbatch_size_used": 1,
+  "numerical_policy_id": "exploratory_variable_microbatch_bf16_diagnostic_v1",
+  "oom_attempts": [
+    {
+      "microbatch_size": 1,
+      "status": "success"
+    }
+  ],
+  "parameter_update_count": 0,
+  "row_count": 32,
+  "run_signature_sha256": "7721c77091c1af48ccd6625a668b0411c899f00b6af5cfd6a7c5c3af107d3b2a",
+  "schema_version": "acl2027_joint_scoring_chunk_manifest_v1",
+  "scientific_gate_pass": false,
+  "scientific_gate_status": "not_evaluated_chunk_artifact",
+  "scientific_gate_verdict": null,
+  "split": "discovery",
+  "start": 448
+}

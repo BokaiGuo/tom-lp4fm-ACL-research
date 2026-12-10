@@ -1,0 +1,58 @@
+{
+  "A1": {
+    "consistent_minus_relation_shuffled": {
+      "estimate": 0.475462962962963,
+      "ci95": [
+        0.41759259259259257,
+        0.5328703703703703
+      ],
+      "worlds": 60,
+      "excludes_zero_above": true
+    },
+    "consistent_minus_irrelevant": {
+      "estimate": -0.04675925925925925,
+      "ci95": [
+        -0.09074074074074073,
+        -0.008796296296296297
+      ],
+      "worlds": 60,
+      "excludes_zero_above": false
+    },
+    "pass": false,
+    "reference_role": "queried_belief"
+  },
+  "A2": {
+    "mean_log_loss_M0_minus_M1": {
+      "estimate": 0.004747191244214204,
+      "ci95": [
+        0.0006518577436676316,
+        0.008669937727086801
+      ],
+      "worlds": 60,
+      "excludes_zero_above": true
+    },
+    "c_sep_coefficient_discovery": -1.318502310374055,
+    "converged": {
+      "M0": true,
+      "M1": true
+    },
+    "fit_rows": 2126,
+    "evaluation_rows": 1064,
+    "surface_tokenizer": "phi35_mini_instruct",
+    "pass": false
+  },
+  "C1": {
+    "evaluated": false,
+    "reason": "A1 did not pass on the fitting families"
+  },
+  "experiment": "A",
+  "evaluation_split": "validation",
+  "rows_joined": 8562,
+  "bootstrap": {
+    "resamples": 2000,
+    "unit": "world",
+    "seed": 20261123
+  },
+  "claim_eligible": false,
+  "note": "claim eligibility comes from the scoring run, not this script"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "mock_activations",
+  "purpose": "Week 1 pipeline validation (network timeout workaround)",
+  "n_samples": 10,
+  "layer_indices": [
+    8,
+    16,
+    24
+  ],
+  "qwen_coherence_pattern": "high",
+  "llama_coherence_pattern": "low",
+  "files": {
+    "qwen": "acl2027_workspace/shared_data/qwen_activations_week1.json",
+    "llama": "acl2027_workspace/shared_data/llama_activations_week1.json"
+  }
+}

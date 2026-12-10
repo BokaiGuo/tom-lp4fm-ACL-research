@@ -1,0 +1,69 @@
+{
+  "artifacts": {
+    "activations": {
+      "path": "chunks/discovery/discovery__00544_00576.activations.npz",
+      "sha256": "956fffb989cff3ec8f6d3de48b1ed5927493b7ed8aa2ed4470a53003890a7f36"
+    },
+    "behavioral": {
+      "path": "chunks/discovery/discovery__00544_00576.behavior.jsonl",
+      "sha256": "a1a905bd4b1a128b94b8ec249f17e22577ce9769c5a7641ebacc22e48a97787e"
+    }
+  },
+  "cell_ids": [
+    "ACL27-D-069__FF01",
+    "ACL27-D-069__FF02",
+    "ACL27-D-069__FF03",
+    "ACL27-D-069__FF04",
+    "ACL27-D-069__FF05",
+    "ACL27-D-069__FF06",
+    "ACL27-D-069__FF07",
+    "ACL27-D-069__FF08",
+    "ACL27-D-070__FF01",
+    "ACL27-D-070__FF02",
+    "ACL27-D-070__FF03",
+    "ACL27-D-070__FF04",
+    "ACL27-D-070__FF05",
+    "ACL27-D-070__FF06",
+    "ACL27-D-070__FF07",
+    "ACL27-D-070__FF08",
+    "ACL27-D-071__FF01",
+    "ACL27-D-071__FF02",
+    "ACL27-D-071__FF03",
+    "ACL27-D-071__FF04",
+    "ACL27-D-071__FF05",
+    "ACL27-D-071__FF06",
+    "ACL27-D-071__FF07",
+    "ACL27-D-071__FF08",
+    "ACL27-D-072__FF01",
+    "ACL27-D-072__FF02",
+    "ACL27-D-072__FF03",
+    "ACL27-D-072__FF04",
+    "ACL27-D-072__FF05",
+    "ACL27-D-072__FF06",
+    "ACL27-D-072__FF07",
+    "ACL27-D-072__FF08"
+  ],
+  "chunk_id": "discovery__00544_00576",
+  "claim_eligible": false,
+  "end": 576,
+  "evidence_class": "real_data_exploratory_smoke",
+  "fixture": false,
+  "microbatch_size_requested": 1,
+  "microbatch_size_used": 1,
+  "numerical_policy_id": "exploratory_variable_microbatch_bf16_diagnostic_v1",
+  "oom_attempts": [
+    {
+      "microbatch_size": 1,
+      "status": "success"
+    }
+  ],
+  "parameter_update_count": 0,
+  "row_count": 32,
+  "run_signature_sha256": "7721c77091c1af48ccd6625a668b0411c899f00b6af5cfd6a7c5c3af107d3b2a",
+  "schema_version": "acl2027_joint_scoring_chunk_manifest_v1",
+  "scientific_gate_pass": false,
+  "scientific_gate_status": "not_evaluated_chunk_artifact",
+  "scientific_gate_verdict": null,
+  "split": "discovery",
+  "start": 544
+}

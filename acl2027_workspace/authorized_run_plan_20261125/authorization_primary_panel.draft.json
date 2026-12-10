@@ -1,0 +1,31 @@
+{
+  "schema_version": "acl2027_behavioral_mainline_authorization_v1",
+  "status": "draft_not_authorized",
+  "scoring_authorized": false,
+  "fixture": false,
+  "external_timestamp": {
+    "uri": "FILL_IN (https URL of the registration)",
+    "timestamp": "FILL_IN (ISO 8601)",
+    "verified": false,
+    "artifact_sha256": "22f5c19029b28db2355918617e1c82758e0ade8196bda31bc4e84d1f96133dca"
+  },
+  "contract_sha256": "53f8120fc40e61ac298c993dfdc1c77a4cb8aac80bdb118e14d802151c3edadf",
+  "bank_sha256": [
+    "b39960c0a2b3f44d01c43401f6ef1101a9bc87ebcaabe63b04e7f190ecdaab43",
+    "192fed3a9c2d778ba0e0ba26d4ea29257351b4aacf2466ee6cf5bd89e249109d",
+    "8c2f055f6bfe35ca4a469a4aaa29de873adddb791a0a5585b7b20fc665da8c7c",
+    "b9cc15c940a462016792af1e2064162ea5a85e336b6363b4ca079cf3317cec91"
+  ],
+  "authorized_by": "FILL_IN",
+  "notes": "FILL_IN",
+  "checkpoints": [
+    "qwen25_7b_instruct",
+    "llama32_3b_instruct",
+    "mistral7b_instruct_v03",
+    "phi35_mini_instruct"
+  ],
+  "splits": [
+    "discovery",
+    "validation"
+  ]
+}
