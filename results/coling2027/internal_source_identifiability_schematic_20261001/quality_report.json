@@ -1,0 +1,22 @@
+{
+  "complete": true,
+  "conference_target": true,
+  "decision": "source_identifiability_schematic_quality_pass",
+  "grayscale_preview_created": true,
+  "manual_visual_review_checks": {
+    "arrows_connect_intended_elements": true,
+    "candidate_winner_unambiguous_despite_rounded_percentages": true,
+    "grayscale_interpretable": true,
+    "no_text_clipping": true,
+    "no_text_or_element_overlap": true
+  },
+  "manual_visual_review_iteration": 5,
+  "manual_visual_review_status": "passed",
+  "minimum_font_pt": 7.0,
+  "palette": "Okabe-Ito compatible with redundant marker shapes",
+  "raster_dpi": 400,
+  "vector_outputs": [
+    "pdf",
+    "svg"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "decision": "format_robustness_protocol_ready_scoring_blocked",
+  "variant": "location_only",
+  "definition": "Replace the frozen answer instruction with 'Respond with the location only.' while preserving the 720-row manifest, candidate order, greedy decoding, token budget, and normalization.",
+  "manifest": "runs/coling2027_fresh_bridge_replication_20261009/manifest.csv",
+  "manifest_sha256": "0b2187938861c41db711c0d276ae6eb9dcdda2d5a2c699a62eda96a181ae8c7c",
+  "expected_rows_per_model": 720,
+  "models": [
+    "Qwen2.5-7B-Instruct",
+    "Llama-3.2-3B-Instruct",
+    "Mistral-7B-Instruct-v0.3",
+    "Phi-3.5-mini-instruct"
+  ],
+  "runner": "scripts/run_typed_generation_bridge.py --instruction-variant location_only",
+  "status": "complete_original_gate_failed_repair_sensitivity_passed",
+  "analysis": "results/coling2027/fresh_bridge_replication_20261009/location_only_robustness_analysis.json",
+  "comparison": "results/coling2027/fresh_bridge_replication_20261009/location_only_robustness_comparison.json",
+  "rows_per_model": 720,
+  "mapping_rates": {
+    "Qwen2.5-7B-Instruct": 1.0,
+    "Llama-3.2-3B-Instruct": 1.0,
+    "Mistral-7B-Instruct-v0.3": 0.8875,
+    "Phi-3.5-mini-instruct": 1.0
+  },
+  "gate_pass": false,
+  "repair_sensitivity": {
+    "model": "Mistral-7B-Instruct-v0.3",
+    "max_new_tokens": 16,
+    "mapping_rate": 1.0,
+    "analysis": "results/coling2027/fresh_bridge_replication_20261009/mistral_location_only_max16_analysis.json",
+    "comparison": "results/coling2027/fresh_bridge_replication_20261009/mistral_location_only_budget_repair_comparison.json",
+    "qwen_budget_sensitivity": "results/coling2027/fresh_bridge_replication_20261009/qwen_location_only_budget_sensitivity_comparison.json"
+  },
+  "claim_boundary": "The frozen max-4 gate remains failed at 88.75% Mistral mapping. Separate max-16 sensitivities repair Mistral mapping but leave Qwen's negative risk direction unchanged; these do not replace the preregistered result or license a universal robustness claim."
+}

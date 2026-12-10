@@ -1,0 +1,46 @@
+{
+  "decision": "fresh_four_model_generation_status_recorded",
+  "scope": "same item-disjoint 20-world, 720-row controlled bridge",
+  "models": [
+    {
+      "label": "Qwen2.5-7B-Instruct",
+      "generation_csv": "runs/coling2027_fresh_bridge_replication_20261009/qwen25_7b_bf16_frozen_generations.csv",
+      "rows": 720,
+      "status": "complete_and_analyzed",
+      "analysis": "results/coling2027/fresh_bridge_replication_20261009/three_model_generation_bridge_analysis.json"
+    },
+    {
+      "label": "Llama-3.2-3B-Instruct",
+      "generation_csv": "runs/coling2027_fresh_bridge_replication_20261009/llama32_3b_bf16_frozen_generations.csv",
+      "rows": 720,
+      "status": "complete_and_analyzed",
+      "analysis": "results/coling2027/fresh_bridge_replication_20261009/three_model_generation_bridge_analysis.json"
+    },
+    {
+      "label": "Mistral-7B-Instruct-v0.3",
+      "generation_csv": "runs/coling2027_fresh_bridge_replication_20261009/mistral7b_bf16_frozen_generations.csv",
+      "rows": 720,
+      "status": "complete_and_analyzed",
+      "analysis": "results/coling2027/fresh_bridge_replication_20261009/three_model_generation_bridge_analysis.json"
+    },
+    {
+      "label": "Phi-3.5-mini-instruct",
+      "generation_csv": "runs/coling2027_fresh_bridge_replication_20261009/phi35_bf16_frozen_generations.csv",
+      "rows": 720,
+      "expected_rows": 720,
+      "status": "complete_and_analyzed",
+      "analysis": "results/coling2027/fresh_bridge_replication_20261009/four_model_generation_bridge_analysis.json"
+    }
+  ],
+  "cross_model_gate": "not_passed_model_conditional",
+  "location_only_robustness": {
+    "status": "complete_all_four_models_gate_failed_mistral_mapping",
+    "analysis": "results/coling2027/fresh_bridge_replication_20261009/location_only_robustness_analysis.json",
+    "comparison": "results/coling2027/fresh_bridge_replication_20261009/location_only_robustness_comparison.json"
+  },
+  "natural_human_gate": "blocked_external_observation",
+  "notes": [
+    "The four-model analysis is complete; the pooled gate remains negative.",
+    "No natural benchmark, ranking reversal, or held-out generation-prediction claim is licensed."
+  ]
+}

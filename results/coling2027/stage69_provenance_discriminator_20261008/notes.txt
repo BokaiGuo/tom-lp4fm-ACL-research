@@ -1,0 +1,18 @@
+Purpose
+Test whether assigning active other-agent provenance to the same candidate
+string increases capture relative to the inactive-location Stage 69 control.
+
+Inputs
+- Qwen2.5-7B-Instruct query-aligned Stage 69 scores: 11,520 rows.
+- Llama-3.2-3B-Instruct repaired prompt-identical Stage 69 scores: 11,520 rows.
+- Independent unit: 40 crossed_item_id worlds.
+
+Result
+The cross-model reviewer gate failed. Qwen conditional agent excess capture was
+1.23 percentage points [-0.78, 3.24] with a negative paired margin gain. Llama
+conditional agent excess capture was 57.07 points [52.55, 61.97] with a positive
+paired margin gain. Active-source amplification is checkpoint-conditional, not
+a portable two-model law.
+
+Evidence tier
+Retrospective reviewer discriminator. The score files predate this analysis.

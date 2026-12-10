@@ -1,0 +1,25 @@
+{
+  "causal_instruction_tuning_language_blocked": true,
+  "complete": true,
+  "conference_target": true,
+  "decision": "internal_audit_tables_quality_pass",
+  "distinct_sampling_units_explicit": true,
+  "grayscale_previews_created": true,
+  "manual_visual_review_checks": {
+    "forbidden_causal_extension_visible": true,
+    "grayscale_interpretable": true,
+    "intervals_and_estimand_defined": true,
+    "no_text_clipping": true,
+    "no_text_or_value_overlap": true,
+    "sampling_units_and_denominators_explicit": true
+  },
+  "manual_visual_review_iteration": 4,
+  "manual_visual_review_status": "passed",
+  "minimum_font_pt": 7.0,
+  "raster_dpi": 400,
+  "semantic_labels_only": true,
+  "vector_outputs": [
+    "pdf",
+    "svg"
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "decision": "negative_result_explained_repair_partial_gate",
+  "frozen_inputs": {
+    "results/coling2027/fresh_bridge_replication_20261009/negative_result_repair_diagnosis_beam4.json": {
+      "sha256": "86bcafd48349b5732916d95b6e6aba5a103c1f643ab1c8e853c8f8201e74cf95",
+      "size_bytes": 1657
+    },
+    "results/coling2027/fresh_bridge_replication_20261009/qwen_query_aligned_stage69_20world_analysis.json": {
+      "sha256": "1ee21f22d6b8fe3a652fd0a8e4a59a313823fcc672fa389cbe7b122993416626",
+      "size_bytes": 4809
+    },
+    "results/coling2027/fresh_bridge_replication_20261009/qwen_query_aligned_stage69_20world_complete_analysis.json": {
+      "sha256": "1630ad2206b881bdc329a3f35156a4c092f83000ad43767d2a7a9e18d1062247",
+      "size_bytes": 4793
+    },
+    "results/coling2027/fresh_bridge_replication_20261009/qwen_query_aligned_stage69_20world_complete_interface_strata.json": {
+      "sha256": "bdc7c2a86411c1c6da27407234454e509071d76ecd4fc8249bd4e64e1a2a5253",
+      "size_bytes": 2503
+    },
+    "results/coling2027/fresh_bridge_replication_20261009/qwen_query_aligned_stage69_20world_interface_strata.json": {
+      "sha256": "96746cbae3cdfb83f32eea86df1e13947f935a5c8749eed33f0a39b3fc403d61",
+      "size_bytes": 2514
+    },
+    "runs/coling2027_fresh_bridge_replication_20261009/qwen25_7b_query_aligned_stage69_20world_complete_merged.csv": {
+      "sha256": "7355062af9b8f821d5448fca4258d58a30a6c4c64efd6270cc8b46ea0dac2821",
+      "size_bytes": 15682743
+    }
+  },
+  "gate_status": {
+    "allowed_claim": "interface- and topology-conditional repair",
+    "forbidden_claim": "universal option-free generation predictor",
+    "query_aligned_complete_pooled_positive_gate": false,
+    "reason": "95% world-bootstrap CI lower bound remains below zero"
+  },
+  "interface_comparison": {
+    "complete_minus_single_estimate": 0.046596954743651275,
+    "query_aligned_complete_sequence": {
+      "ci_high": 0.2291410903778187,
+      "ci_low": -0.10240652481397207,
+      "estimate": 0.05672200140285247,
+      "hidden_failures": 47,
+      "mapped": 720,
+      "n_rows": 720,
+      "n_worlds": 20,
+      "pairwise_correct": 502
+    },
+    "query_aligned_single_token": {
+      "ci_high": 0.21799029054832153,
+      "ci_low": -0.14902007918552035,
+      "estimate": 0.010125046659201192,
+      "hidden_failures": 47,
+      "mapped": 720,
+      "n_rows": 720,
+      "n_worlds": 20,
+      "pairwise_correct": 503
+    },
+    "source_conflict_beam4": {
+      "ci_high": -0.0102842547,
+      "ci_low": -0.1889892754,
+      "estimate": -0.1074547723,
+      "mapped": 720,
+      "paired_source_decision_changes_vs_greedy": 14
+    },
+    "source_conflict_greedy_max16": {
+      "ci_high": -0.1013195615,
+      "ci_low": -0.2264367816,
+      "estimate": -0.16539301309999999,
+      "mapped": 720
+    }
+  },
+  "interpretation": {
+    "cause_of_original_negative": "The original source-conflict bridge mixes an instruction target of other_agent with a query target of queried_belief. Its object-decoy stratum has no hidden failures but very high non-hidden generation error, so pooled risk difference is not a single query-aligned behavioural relation.",
+    "remaining_boundary": "The query-aligned pooled 95% interval still crosses zero. The positive object-decoy stratum is conditional and cannot replace the pooled gate or establish a universal predictor.",
+    "repair_effect": "Query alignment removes the strong negative pooled direction; complete-sequence scoring further raises the estimate relative to single-token scoring while preserving full mapping."
+  },
+  "scope": "controlled_query_aligned_qwen_generation_bridge",
+  "score_interface_change": {
+    "complete_sequence_rows": 720,
+    "complete_sequence_score_type": "summed_autoregressive_logprob",
+    "mapping_rate_complete": 1.0,
+    "mapping_rate_single": 1.0,
+    "same_generation_rows": true,
+    "same_model": true,
+    "same_query_aligned_720_row_manifest": true,
+    "single_token_score_type": "single_token_continuation_logprob"
+  },
+  "topology_comparison": {
+    "complete_sequence": {
+      "all": {
+        "bootstrap_resamples": 20000,
+        "generation_error_given_hidden": 0.2127659574468085,
+        "generation_error_given_no_hidden": 0.15604395604395604,
+        "hidden_failures": 47,
+        "mapped": 720,
+        "n_rows": 720,
+        "n_worlds": 20,
+        "pairwise_correct": 502,
+        "risk_difference": 0.05672200140285247,
+        "risk_difference_ci_high": 0.2291410903778187,
+        "risk_difference_ci_low": -0.10240652481397207
+      },
+      "object_decoy": {
+        "bootstrap_resamples": 20000,
+        "generation_error_given_hidden": 1.0,
+        "generation_error_given_no_hidden": 0.8170731707317073,
+        "hidden_failures": 8,
+        "mapped": 240,
+        "n_rows": 240,
+        "n_worlds": 20,
+        "pairwise_correct": 90,
+        "risk_difference": 0.18292682926829273,
+        "risk_difference_ci_high": 0.3564356435643564,
+        "risk_difference_ci_low": 0.04477611940298509
+      },
+      "role_decoy": {
+        "bootstrap_resamples": 20000,
+        "generation_error_given_hidden": 0.0,
+        "generation_error_given_no_hidden": 0.0,
+        "hidden_failures": 14,
+        "mapped": 240,
+        "n_rows": 240,
+        "n_worlds": 20,
+        "pairwise_correct": 231,
+        "risk_difference": 0.0,
+        "risk_difference_ci_high": 0.0,
+        "risk_difference_ci_low": 0.0
+      },
+      "role_object_decoy": {
+        "bootstrap_resamples": 20000,
+        "generation_error_given_hidden": 0.08,
+        "generation_error_given_no_hidden": 0.02564102564102564,
+        "hidden_failures": 25,
+        "mapped": 240,
+        "n_rows": 240,
+        "n_worlds": 20,
+        "pairwise_correct": 181,
+        "risk_difference": 0.05435897435897436,
+        "risk_difference_ci_high": 0.17530864197530865,
+        "risk_difference_ci_low": -0.024844720496894408
+      }
+    },
+    "single_token": {
+      "all": {
+        "bootstrap_resamples": 20000,
+        "generation_error_given_hidden": 0.1702127659574468,
+        "generation_error_given_no_hidden": 0.1600877192982456,
+        "hidden_failures": 47,
+        "mapped": 720,
+        "n_rows": 720,
+        "n_worlds": 20,
+        "pairwise_correct": 503,
+        "risk_difference": 0.010125046659201192,
+        "risk_difference_ci_high": 0.21799029054832153,
+        "risk_difference_ci_low": -0.14902007918552035
+      },
+      "object_decoy": {
+        "bootstrap_resamples": 20000,
+        "generation_error_given_hidden": 1.0,
+        "generation_error_given_no_hidden": 0.8192771084337349,
+        "hidden_failures": 7,
+        "mapped": 240,
+        "n_rows": 240,
+        "n_worlds": 20,
+        "pairwise_correct": 90,
+        "risk_difference": 0.1807228915662651,
+        "risk_difference_ci_high": 0.3516483516483516,
+        "risk_difference_ci_low": 0.042857142857142816
+      },
+      "role_decoy": {
+        "bootstrap_resamples": 20000,
+        "generation_error_given_hidden": 0.0,
+        "generation_error_given_no_hidden": 0.0,
+        "hidden_failures": 13,
+        "mapped": 240,
+        "n_rows": 240,
+        "n_worlds": 20,
+        "pairwise_correct": 234,
+        "risk_difference": 0.0,
+        "risk_difference_ci_high": 0.0,
+        "risk_difference_ci_low": 0.0
+      },
+      "role_object_decoy": {
+        "bootstrap_resamples": 20000,
+        "generation_error_given_hidden": 0.037037037037037035,
+        "generation_error_given_no_hidden": 0.03289473684210526,
+        "hidden_failures": 27,
+        "mapped": 240,
+        "n_rows": 240,
+        "n_worlds": 20,
+        "pairwise_correct": 179,
+        "risk_difference": 0.004142300194931774,
+        "risk_difference_ci_high": 0.130436699639598,
+        "risk_difference_ci_low": -0.06201550387596899
+      }
+    }
+  }
+}

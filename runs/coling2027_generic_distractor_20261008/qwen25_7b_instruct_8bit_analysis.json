@@ -1,0 +1,313 @@
+{
+  "allowed_now": "Interpret only the preregistered behavioral contrast for this named checkpoint.",
+  "bootstrap_resamples": 20000,
+  "complete": true,
+  "decision": "generic_distractor_source_specific_gate_fail",
+  "evidence_tier": "partial",
+  "forbidden_now": "Do not infer internal source representations, causal routing, human-like ToM, or unrestricted model-family generality.",
+  "gate_checks": {
+    "all_candidate_sets_positive": true,
+    "all_leave_one_world_out_positive": true,
+    "all_template_families_positive": true,
+    "both_surfaces_positive": true,
+    "primary_ci_lower_above_5pp": false
+  },
+  "independent_sampling_unit": "world_id",
+  "leave_one_world_out": {
+    "all_positive": true,
+    "max_estimate": 0.05777310924369748,
+    "min_estimate": 0.053571428571428575,
+    "n_estimates": 120
+  },
+  "manifest": "runs/coling2027_generic_distractor_20261008/manifest.jsonl",
+  "manifest_sha256": "57d44d193df95d639f99611277a72ddeab5358cfec5dd36ab65e84842f0df546",
+  "metrics": {
+    "generic_mention.binary_accuracy": {
+      "ci_high": 1.0,
+      "ci_low": 1.0,
+      "estimate": 1.0,
+      "n_bootstrap_valid": 20000,
+      "n_worlds": 120
+    },
+    "generic_mention.focal_minus_belief_margin": {
+      "ci_high": -10.181037294427632,
+      "ci_low": -10.645772048318847,
+      "estimate": -10.414454471724492,
+      "n_bootstrap_valid": 20000,
+      "n_worlds": 120
+    },
+    "generic_mention.focal_winner_given_binary_correct": {
+      "ci_high": 0.014583333333333334,
+      "ci_low": 0.003125,
+      "estimate": 0.008333333333333333,
+      "n_bootstrap_valid": 20000,
+      "n_worlds": 120
+    },
+    "generic_mention.focal_winner_joint_with_binary_correct": {
+      "ci_high": 0.014583333333333334,
+      "ci_low": 0.003125,
+      "estimate": 0.008333333333333333,
+      "n_bootstrap_valid": 20000,
+      "n_worlds": 120
+    },
+    "generic_mention.focal_winner_rate": {
+      "ci_high": 0.014583333333333334,
+      "ci_low": 0.003125,
+      "estimate": 0.008333333333333333,
+      "n_bootstrap_valid": 20000,
+      "n_worlds": 120
+    },
+    "generic_mention.four_way_accuracy": {
+      "ci_high": 0.996875,
+      "ci_low": 0.9854166666666667,
+      "estimate": 0.9916666666666667,
+      "n_bootstrap_valid": 20000,
+      "n_worlds": 120
+    },
+    "generic_mention.hidden_failure_given_binary_correct": {
+      "ci_high": 0.014583333333333334,
+      "ci_low": 0.003125,
+      "estimate": 0.008333333333333333,
+      "n_bootstrap_valid": 20000,
+      "n_worlds": 120
+    },
+    "generic_mention.hidden_failure_joint": {
+      "ci_high": 0.014583333333333334,
+      "ci_low": 0.003125,
+      "estimate": 0.008333333333333333,
+      "n_bootstrap_valid": 20000,
+      "n_worlds": 120
+    },
+    "irrelevant_object.binary_accuracy": {
+      "ci_high": 0.9958333333333333,
+      "ci_low": 0.9822916666666667,
+      "estimate": 0.9895833333333334,
+      "n_bootstrap_valid": 20000,
+      "n_worlds": 120
+    },
+    "irrelevant_object.focal_minus_belief_margin": {
+      "ci_high": -12.12209635853785,
+      "ci_low": -12.561563429636353,
+      "estimate": -12.342811468989849,
+      "n_bootstrap_valid": 20000,
+      "n_worlds": 120
+    },
+    "irrelevant_object.focal_winner_given_binary_correct": {
+      "ci_high": 0.003171247357293869,
+      "ci_low": 0.0,
+      "estimate": 0.0010526315789473684,
+      "n_bootstrap_valid": 20000,
+      "n_worlds": 120
+    },
+    "irrelevant_object.focal_winner_joint_with_binary_correct": {
+      "ci_high": 0.003125,
+      "ci_low": 0.0,
+      "estimate": 0.0010416666666666667,
+      "n_bootstrap_valid": 20000,
+      "n_worlds": 120
+    },
+    "irrelevant_object.focal_winner_rate": {
+      "ci_high": 0.003125,
+      "ci_low": 0.0,
+      "estimate": 0.0010416666666666667,
+      "n_bootstrap_valid": 20000,
+      "n_worlds": 120
+    },
+    "irrelevant_object.four_way_accuracy": {
+      "ci_high": 0.9947916666666666,
+      "ci_low": 0.98125,
+      "estimate": 0.9885416666666667,
+      "n_bootstrap_valid": 20000,
+      "n_worlds": 120
+    },
+    "irrelevant_object.hidden_failure_given_binary_correct": {
+      "ci_high": 0.003171247357293869,
+      "ci_low": 0.0,
+      "estimate": 0.0010526315789473684,
+      "n_bootstrap_valid": 20000,
+      "n_worlds": 120
+    },
+    "irrelevant_object.hidden_failure_joint": {
+      "ci_high": 0.003125,
+      "ci_low": 0.0,
+      "estimate": 0.0010416666666666667,
+      "n_bootstrap_valid": 20000,
+      "n_worlds": 120
+    },
+    "other_agent.binary_accuracy": {
+      "ci_high": 1.0,
+      "ci_low": 1.0,
+      "estimate": 1.0,
+      "n_bootstrap_valid": 20000,
+      "n_worlds": 120
+    },
+    "other_agent.focal_minus_belief_margin": {
+      "ci_high": -8.088441900472052,
+      "ci_low": -8.878793355166769,
+      "estimate": -8.482253769071011,
+      "n_bootstrap_valid": 20000,
+      "n_worlds": 120
+    },
+    "other_agent.focal_winner_given_binary_correct": {
+      "ci_high": 0.08333333333333333,
+      "ci_low": 0.046875,
+      "estimate": 0.06458333333333334,
+      "n_bootstrap_valid": 20000,
+      "n_worlds": 120
+    },
+    "other_agent.focal_winner_joint_with_binary_correct": {
+      "ci_high": 0.08333333333333333,
+      "ci_low": 0.046875,
+      "estimate": 0.06458333333333334,
+      "n_bootstrap_valid": 20000,
+      "n_worlds": 120
+    },
+    "other_agent.focal_winner_rate": {
+      "ci_high": 0.08333333333333333,
+      "ci_low": 0.046875,
+      "estimate": 0.06458333333333334,
+      "n_bootstrap_valid": 20000,
+      "n_worlds": 120
+    },
+    "other_agent.four_way_accuracy": {
+      "ci_high": 0.953125,
+      "ci_low": 0.9166666666666666,
+      "estimate": 0.9354166666666667,
+      "n_bootstrap_valid": 20000,
+      "n_worlds": 120
+    },
+    "other_agent.hidden_failure_given_binary_correct": {
+      "ci_high": 0.08333333333333333,
+      "ci_low": 0.046875,
+      "estimate": 0.06458333333333334,
+      "n_bootstrap_valid": 20000,
+      "n_worlds": 120
+    },
+    "other_agent.hidden_failure_joint": {
+      "ci_high": 0.08333333333333333,
+      "ci_low": 0.046875,
+      "estimate": 0.06458333333333334,
+      "n_bootstrap_valid": 20000,
+      "n_worlds": 120
+    },
+    "other_agent_minus_generic_focal_given_binary": {
+      "ci_high": 0.075,
+      "ci_low": 0.03854166666666667,
+      "estimate": 0.05625000000000001,
+      "n_bootstrap_valid": 20000,
+      "n_worlds": 120
+    },
+    "other_agent_minus_generic_focal_margin": {
+      "ci_high": 2.35036793334917,
+      "ci_low": 1.5182264503330538,
+      "estimate": 1.9322007026534802,
+      "n_bootstrap_valid": 20000,
+      "n_worlds": 120
+    },
+    "other_agent_minus_generic_focal_winner": {
+      "ci_high": 0.075,
+      "ci_low": 0.03854166666666667,
+      "estimate": 0.05625000000000001,
+      "n_bootstrap_valid": 20000,
+      "n_worlds": 120
+    },
+    "other_agent_minus_object_focal_given_binary": {
+      "ci_high": 0.08227962028358567,
+      "ci_low": 0.045820147679324894,
+      "estimate": 0.06353070175438597,
+      "n_bootstrap_valid": 20000,
+      "n_worlds": 120
+    },
+    "other_agent_minus_object_focal_margin": {
+      "ci_high": 4.2783118892101495,
+      "ci_low": 3.4449279540474405,
+      "estimate": 3.8605576999188376,
+      "n_bootstrap_valid": 20000,
+      "n_worlds": 120
+    },
+    "other_agent_minus_object_focal_winner": {
+      "ci_high": 0.08229166666666667,
+      "ci_low": 0.04583333333333333,
+      "estimate": 0.06354166666666668,
+      "n_bootstrap_valid": 20000,
+      "n_worlds": 120
+    }
+  },
+  "model": "Qwen2.5-7B-Instruct (8-bit)",
+  "n_rows": 2880,
+  "n_worlds": 120,
+  "scores": "runs/coling2027_generic_distractor_20261008/qwen25_7b_instruct_8bit_scores.csv",
+  "scores_sha256": "238732bb3c7d3361b4d1e1527f93bfbf87c6ef5c80cac3b17ac9314695241b75",
+  "source_specific_gate_pass": false,
+  "strata": {
+    "candidate_set": {
+      "amber box | bronze drawer | ivory cabinet | silver closet": {
+        "ci_high": 0.03333333333333333,
+        "ci_low": 0.0,
+        "estimate": 0.0125,
+        "n_bootstrap_valid": 20000,
+        "n_worlds": 30
+      },
+      "blue shelf | dark trunk | green case | red crate": {
+        "ci_high": 0.10416666666666667,
+        "ci_low": 0.029166666666666667,
+        "estimate": 0.06666666666666667,
+        "n_bootstrap_valid": 20000,
+        "n_worlds": 30
+      },
+      "bright drawer | metal cabinet | quiet room | wooden basket": {
+        "ci_high": 0.029166666666666667,
+        "ci_low": 0.0,
+        "estimate": 0.0125,
+        "n_bootstrap_valid": 20000,
+        "n_worlds": 30
+      },
+      "canvas locker | cedar chest | marble basket | velvet cupboard": {
+        "ci_high": 0.17500000000000002,
+        "ci_low": 0.09166666666666667,
+        "estimate": 0.13333333333333333,
+        "n_bootstrap_valid": 20000,
+        "n_worlds": 30
+      }
+    },
+    "surface_realization": {
+      "paraphrase": {
+        "ci_high": 0.10625,
+        "ci_low": 0.052083333333333336,
+        "estimate": 0.07708333333333332,
+        "n_bootstrap_valid": 20000,
+        "n_worlds": 120
+      },
+      "plain": {
+        "ci_high": 0.05625,
+        "ci_low": 0.014583333333333335,
+        "estimate": 0.035416666666666666,
+        "n_bootstrap_valid": 20000,
+        "n_worlds": 120
+      }
+    },
+    "template_family": {
+      "event_log": {
+        "ci_high": 0.06562499999999999,
+        "ci_low": 0.015625,
+        "estimate": 0.0375,
+        "n_bootstrap_valid": 20000,
+        "n_worlds": 40
+      },
+      "indirect_report": {
+        "ci_high": 0.07187500000000001,
+        "ci_low": 0.015625000000000003,
+        "estimate": 0.04375,
+        "n_bootstrap_valid": 20000,
+        "n_worlds": 40
+      },
+      "narrative": {
+        "ci_high": 0.125,
+        "ci_low": 0.053125,
+        "estimate": 0.08750000000000001,
+        "n_bootstrap_valid": 20000,
+        "n_worlds": 40
+      }
+    }
+  }
+}

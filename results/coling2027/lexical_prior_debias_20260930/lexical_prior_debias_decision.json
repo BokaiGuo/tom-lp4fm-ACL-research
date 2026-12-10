@@ -1,0 +1,28 @@
+{
+  "decision": "typed_source_gap_survives_loo_lexical_prior_debias",
+  "complete": true,
+  "analysis_role": "post_hoc_robustness_diagnostic",
+  "n_models": 4,
+  "n_worlds_per_model": 40,
+  "n_rows_per_model": 2640,
+  "n_answer_tokens": 8,
+  "score_ids_align": true,
+  "prompt_hashes_align": true,
+  "all_adjusted_hidden_gap_world_ci_lower_bounds_positive": true,
+  "method": "For each held-out world, fit centered candidate log probability to additive typed-role and lexical-token effects on the other 39 worlds; subtract only the centered token effect and recompute binary and four-way typed correctness.",
+  "input_sha256": {
+    "runs/stage58_coling_independent_topology_20260930/stage58_independent_topology_scores.csv": "d297c4ea753c81d759756087a26bb7458ec9b2819369c49860ad4317658ad959",
+    "runs/stage62_qwen25_3b_independent_topology_20260930/qwen25_3b_stage58_scores.csv": "a3449f36ab23ee6da4e1c0ecebbc6b4fcba72e7e18d6be4f8ad1b95264c281ae",
+    "runs/stage63_qwen3_06b_independent_topology_20260930/qwen3_06b_stage58_scores.csv": "9733e05b8bdf80a6b1f2329b8617bf856a8e38bdcca3914f10d08b24da6c10d7",
+    "runs/stage65_llama32_3b_cross_family_20260930/llama32_3b_stage58_scores.csv": "3c88c3497e2fca82f00ca9c9ad0dc8d82a331d4d9887572ed56871aa79f19280"
+  },
+  "data_output_sha256": {
+    "lexical_debias_summary.csv": "719171258577c6825e2c190f8197c590e29edd3c5f8858ad014a201b80784346",
+    "lexical_debias_row_results.csv": "68acaba2f85ab0c4fd8a9051d9d0c39020f906db9493204ab7cd45ffb5f01fca",
+    "lexical_token_effects_by_fold.csv": "8b8db5d7ad21b5a0344f3a4bf2365e80836d32b05d928f1214352d3d5df70ef3",
+    "lexical_token_effect_summary.csv": "41fb02f5b9843f038d10426ef689057831e0350e0caaeb046bbf1d817ae9cdb6",
+    "token_role_balance.csv": "e5ee1157fc221978915c86fa8ec736f2ad138a8f4387d77e9e40fb11c4a09eb7"
+  },
+  "allowed_now": "Report that the binary-correct/typed-wrong gap remains positive after a leave-one-world-out additive global answer-token debias diagnostic in the four tested Instruct checkpoints.",
+  "forbidden_now": "Do not claim all lexical confounds are eliminated, that token debiasing is a causal correction, or that the result generalizes beyond the tested candidate interface."
+}

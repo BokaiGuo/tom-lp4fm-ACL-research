@@ -1,0 +1,164 @@
+{
+  "allowed_now": "Interpret as a wiring smoke only.",
+  "clean_sensitivity_pools": {
+    "accessible": {
+      "belief_accuracy": {
+        "ci_high": 1.0,
+        "ci_low": 1.0,
+        "estimate": 1.0,
+        "n_bootstrap_valid": 1000,
+        "n_conversations": 1
+      },
+      "conditional_graph_error_given_1p5_odds_belief_margin": {
+        "ci_high": 1.0,
+        "ci_low": 1.0,
+        "estimate": 1.0,
+        "n_bootstrap_valid": 1000,
+        "n_conversations": 1
+      },
+      "conditional_graph_error_given_belief_correct": {
+        "ci_high": 1.0,
+        "ci_low": 1.0,
+        "estimate": 1.0,
+        "n_bootstrap_valid": 1000,
+        "n_conversations": 1
+      },
+      "n_accessibility_errors": 2,
+      "n_accessibility_questions_scored": 4,
+      "n_belief_correct_sets": 1,
+      "n_false_attribution_errors": 0,
+      "n_high_margin_belief_correct_sets": 1,
+      "n_missed_access_errors": 2,
+      "n_sets": 1,
+      "scored_graph_accuracy": {
+        "ci_high": 0.0,
+        "ci_low": 0.0,
+        "estimate": 0.0,
+        "n_bootstrap_valid": 1000,
+        "n_conversations": 1
+      }
+    },
+    "inaccessible": {
+      "belief_accuracy": {
+        "ci_high": 0.5,
+        "ci_low": 0.0,
+        "estimate": 0.3333333333333333,
+        "n_bootstrap_valid": 1000,
+        "n_conversations": 2
+      },
+      "conditional_graph_error_given_1p5_odds_belief_margin": {
+        "ci_high": 1.0,
+        "ci_low": 1.0,
+        "estimate": 1.0,
+        "n_bootstrap_valid": 749,
+        "n_conversations": 2
+      },
+      "conditional_graph_error_given_belief_correct": {
+        "ci_high": 1.0,
+        "ci_low": 1.0,
+        "estimate": 1.0,
+        "n_bootstrap_valid": 746,
+        "n_conversations": 2
+      },
+      "n_accessibility_errors": 2,
+      "n_accessibility_questions_scored": 10,
+      "n_belief_correct_sets": 1,
+      "n_false_attribution_errors": 2,
+      "n_high_margin_belief_correct_sets": 1,
+      "n_missed_access_errors": 0,
+      "n_sets": 3,
+      "scored_graph_accuracy": {
+        "ci_high": 1.0,
+        "ci_low": 0.0,
+        "estimate": 0.3333333333333333,
+        "n_bootstrap_valid": 1000,
+        "n_conversations": 2
+      }
+    }
+  },
+  "context_type": "short",
+  "decision": "fantom_source_consistency_analysis_complete",
+  "evidence_tier": "smoke",
+  "forbidden_now": "Do not use smoke output as scientific evidence.",
+  "independent_sampling_unit": "conv_id",
+  "n_paired_tasks": 18,
+  "n_score_rows": 36,
+  "n_sets": 4,
+  "pools": {
+    "accessible": {
+      "belief_accuracy": {
+        "ci_high": 1.0,
+        "ci_low": 1.0,
+        "estimate": 1.0,
+        "n_bootstrap_valid": 1000,
+        "n_conversations": 1
+      },
+      "conditional_graph_error_given_1p5_odds_belief_margin": {
+        "ci_high": 1.0,
+        "ci_low": 1.0,
+        "estimate": 1.0,
+        "n_bootstrap_valid": 1000,
+        "n_conversations": 1
+      },
+      "conditional_graph_error_given_belief_correct": {
+        "ci_high": 1.0,
+        "ci_low": 1.0,
+        "estimate": 1.0,
+        "n_bootstrap_valid": 1000,
+        "n_conversations": 1
+      },
+      "n_accessibility_errors": 2,
+      "n_accessibility_questions_scored": 4,
+      "n_belief_correct_sets": 1,
+      "n_false_attribution_errors": 0,
+      "n_high_margin_belief_correct_sets": 1,
+      "n_missed_access_errors": 2,
+      "n_sets": 1,
+      "scored_graph_accuracy": {
+        "ci_high": 0.0,
+        "ci_low": 0.0,
+        "estimate": 0.0,
+        "n_bootstrap_valid": 1000,
+        "n_conversations": 1
+      }
+    },
+    "inaccessible": {
+      "belief_accuracy": {
+        "ci_high": 0.5,
+        "ci_low": 0.0,
+        "estimate": 0.3333333333333333,
+        "n_bootstrap_valid": 1000,
+        "n_conversations": 2
+      },
+      "conditional_graph_error_given_1p5_odds_belief_margin": {
+        "ci_high": 1.0,
+        "ci_low": 1.0,
+        "estimate": 1.0,
+        "n_bootstrap_valid": 751,
+        "n_conversations": 2
+      },
+      "conditional_graph_error_given_belief_correct": {
+        "ci_high": 1.0,
+        "ci_low": 1.0,
+        "estimate": 1.0,
+        "n_bootstrap_valid": 771,
+        "n_conversations": 2
+      },
+      "n_accessibility_errors": 2,
+      "n_accessibility_questions_scored": 10,
+      "n_belief_correct_sets": 1,
+      "n_false_attribution_errors": 2,
+      "n_high_margin_belief_correct_sets": 1,
+      "n_missed_access_errors": 0,
+      "n_sets": 3,
+      "scored_graph_accuracy": {
+        "ci_high": 1.0,
+        "ci_low": 0.0,
+        "estimate": 0.3333333333333333,
+        "n_bootstrap_valid": 1000,
+        "n_conversations": 2
+      }
+    }
+  },
+  "rotation_disagreement_rate": 0.11111111111111116
+}

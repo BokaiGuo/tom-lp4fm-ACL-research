@@ -1,0 +1,16 @@
+{
+  "claim_boundary": "This is a context-budget/interface conditional repair, not a universal Phi semantic repair.",
+  "context_1024_queried_belief": 6,
+  "context_2048_queried_belief": 2,
+  "decision": "phi_context_length_interaction_diagnosed",
+  "input": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/repair_probes_20261011/phi_typed_object_probe_generations.csv",
+  "input_sha256": "1ffb9cc3fd4a3e3aa3f5616a8c3497c83ebc846ae45841262f2701d24fd5e87c",
+  "paired_arms": 6,
+  "repair_boundary": "Reducing context to 1024 preserves the controlled rewrite and restores the queried-belief output on the paired probe; 2048-token contexts remain vulnerable.",
+  "rows": 12,
+  "transitions": {
+    "belief_to_belief": 2,
+    "belief_to_reality": 4,
+    "other": 0
+  }
+}

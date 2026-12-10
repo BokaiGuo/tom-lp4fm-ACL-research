@@ -1,0 +1,33 @@
+{
+  "files": [
+    {
+      "path": "results/coling2027/paper_typed_source_schematic_20261002/typed_source_audit_schematic.pdf",
+      "exists": true,
+      "bytes": 34422,
+      "format": "pdf",
+      "vector_candidate": true
+    },
+    {
+      "path": "results/coling2027/paper_typed_source_schematic_20261002/typed_source_audit_schematic.svg",
+      "exists": true,
+      "bytes": 51795,
+      "format": "svg",
+      "vector_candidate": true
+    },
+    {
+      "path": "results/coling2027/paper_typed_source_schematic_20261002/typed_source_audit_schematic.png",
+      "exists": true,
+      "bytes": 446653,
+      "format": "png",
+      "width_px": 2239,
+      "height_px": 1293,
+      "mode": "RGBA",
+      "dpi": [
+        399.9992,
+        399.9992
+      ]
+    }
+  ],
+  "has_vector": true,
+  "missing": []
+}

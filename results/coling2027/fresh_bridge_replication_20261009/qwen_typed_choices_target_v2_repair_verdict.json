@@ -1,0 +1,52 @@
+{
+  "claim_boundary": {
+    "not_supported": "This is not yet a natural-benchmark, cross-model, or preregistered universal-law result; the original hidden-failure diagnostic remains in the frozen score profile.",
+    "supported": "The typed-choice interface removes observed source errors across all three controlled topologies for this named Qwen checkpoint and 20-world bridge."
+  },
+  "decision": "typed_choice_interface_repair_complete_on_controlled_720_row_bridge",
+  "generation_error_rate": 0.0,
+  "generation_errors": 0,
+  "input": "runs/coling2027_fresh_bridge_replication_20261009/qwen25_7b_query_aligned_stage69_20world_complete_typed_choices_target_v2_merged.csv",
+  "input_sha256": "7a53fd06c286db82e3c2ff0f893d0ba0c141edde5f9749b40552055e52cedc31",
+  "interface": {
+    "candidate_order": "deterministic per-stimulus SHA-256 permutation",
+    "frozen_score_columns_untouched": true,
+    "output_contract": "location or BELIEF/ACTUAL/OTHER/DISTRACTOR label; parser accepts typed labels",
+    "variant": "query_source_typed_choices"
+  },
+  "mapped_rows": 720,
+  "mapping_rate": 1.0,
+  "rows": 720,
+  "topology_profiles": {
+    "object_decoy": {
+      "emitted_source_counts": {
+        "queried_belief": 240
+      },
+      "generation_error_rate": 0.0,
+      "generation_errors": 0,
+      "mapped_rows": 240,
+      "mapping_rate": 1.0,
+      "rows": 240
+    },
+    "role_decoy": {
+      "emitted_source_counts": {
+        "queried_belief": 240
+      },
+      "generation_error_rate": 0.0,
+      "generation_errors": 0,
+      "mapped_rows": 240,
+      "mapping_rate": 1.0,
+      "rows": 240
+    },
+    "role_object_decoy": {
+      "emitted_source_counts": {
+        "queried_belief": 240
+      },
+      "generation_error_rate": 0.0,
+      "generation_errors": 0,
+      "mapped_rows": 240,
+      "mapping_rate": 1.0,
+      "rows": 240
+    }
+  }
+}

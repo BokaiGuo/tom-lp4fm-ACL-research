@@ -1,0 +1,35 @@
+{
+  "decision": "stage66_balanced_answer_label_primary_gap_validated",
+  "complete": true,
+  "primary_measurement_gate_pass": true,
+  "n_score_rows": 11520,
+  "n_worlds": 40,
+  "n_parent_rotation_groups": 1920,
+  "role_token_balance_exact": true,
+  "hidden_wrong_source_rate": 0.08923611111111111,
+  "hidden_wrong_source_world_ci": [
+    0.07881944444444444,
+    0.10008680555555553
+  ],
+  "description_order_secondary_pass": true,
+  "negation_evidence_secondary_pass": true,
+  "analysis_role": "prospective_exact_label_balance_robustness",
+  "score_sha256": "c6de98ee991fcb905107dda3a693fe661cf00a6975af2b53e57a85c2ff406bc7",
+  "manifest_sha256": "df954c30dc6a9730180eb2b3c15ede2ee31fa5d66629101cb109b290a378ac1c",
+  "manifest_decision_sha256": "3be8aa6a6d1952169b248a2a5541a14c04240c886ae25b01d522099feb3c096c",
+  "score_ids_unique": true,
+  "manifest_ids_unique": true,
+  "score_manifest_ids_align": true,
+  "score_manifest_prompt_hashes_align": true,
+  "multiplicity_control": "Holm correction over three directional sign-flip tests",
+  "output_sha256": {
+    "balanced_source_gap.csv": "aecb604cd8a1a1e3051cde73319b57c2aa198fd8d8d764bb5537f80fafa26bd8",
+    "balanced_world_source_rates.csv": "9a0147a74dfc79744406d7cb2ed6b7b9149ab98467801fa91e5785a092f50b42",
+    "balanced_topology_matrix.csv": "6211413c3a3aa167db125fc5746f06c0666d819616c2608c008dd725d52c8f67",
+    "balanced_topology_by_world.csv": "3e192fbe27fa9d4d4d4eb6250508178c356f2d29c3bbcf1553787ce02a56f9b3",
+    "topology_by_rotation.csv": "f0fd8ad0e1c855716cc0e738eeef3c6121536a8f26dbb1187fe83ddbe5f6a9e4",
+    "role_token_balance.csv": "95914d2537c1780c95aaaf51a1cae897bc4691d8454ea5a33f9096dd15938643"
+  },
+  "allowed_now": "Report persistence of the binary-correct/typed-wrong gap under the exact cyclic answer-label balance intervention in Qwen2.5-7B-Instruct.",
+  "forbidden_now": "Do not claim all lexical confounds are eliminated, arbitrary-vocabulary generality, internal causal source selection, or model-family transport."
+}

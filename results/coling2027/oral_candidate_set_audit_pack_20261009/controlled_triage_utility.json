@@ -1,0 +1,154 @@
+{
+  "models": {
+    "Qwen2.5-7B-Instruct": {
+      "decision": "controlled_audit_triage_utility_descriptive",
+      "n_rows": 720,
+      "pairwise_correct": 514,
+      "hidden_failures": 56,
+      "hidden_failure_prevalence_among_pairwise_correct": 0.10894941634241245,
+      "budgets": [
+        {
+          "review_budget_fraction_of_pairwise_correct": 0.05,
+          "review_n": 26,
+          "hidden_failures_found": 26,
+          "hidden_failure_recall": 0.4642857142857143,
+          "hidden_failure_precision": 1.0,
+          "random_review_expected_precision": 0.10894941634241245,
+          "utility_status": "controlled_retrospective_triage_not_prospective_prediction"
+        },
+        {
+          "review_budget_fraction_of_pairwise_correct": 0.1,
+          "review_n": 51,
+          "hidden_failures_found": 51,
+          "hidden_failure_recall": 0.9107142857142857,
+          "hidden_failure_precision": 1.0,
+          "random_review_expected_precision": 0.10894941634241245,
+          "utility_status": "controlled_retrospective_triage_not_prospective_prediction"
+        },
+        {
+          "review_budget_fraction_of_pairwise_correct": 0.2,
+          "review_n": 103,
+          "hidden_failures_found": 56,
+          "hidden_failure_recall": 1.0,
+          "hidden_failure_precision": 0.5436893203883495,
+          "random_review_expected_precision": 0.10894941634241245,
+          "utility_status": "controlled_retrospective_triage_not_prospective_prediction"
+        }
+      ],
+      "claim_boundary": "This is an oracle score-based diagnostic on the controlled bridge; it is not natural-item utility, held-out prediction, or a human-review deployment result."
+    },
+    "Llama-3.2-3B-Instruct": {
+      "decision": "controlled_audit_triage_utility_descriptive",
+      "n_rows": 720,
+      "pairwise_correct": 511,
+      "hidden_failures": 162,
+      "hidden_failure_prevalence_among_pairwise_correct": 0.31702544031311153,
+      "budgets": [
+        {
+          "review_budget_fraction_of_pairwise_correct": 0.05,
+          "review_n": 26,
+          "hidden_failures_found": 26,
+          "hidden_failure_recall": 0.16049382716049382,
+          "hidden_failure_precision": 1.0,
+          "random_review_expected_precision": 0.31702544031311153,
+          "utility_status": "controlled_retrospective_triage_not_prospective_prediction"
+        },
+        {
+          "review_budget_fraction_of_pairwise_correct": 0.1,
+          "review_n": 51,
+          "hidden_failures_found": 51,
+          "hidden_failure_recall": 0.3148148148148148,
+          "hidden_failure_precision": 1.0,
+          "random_review_expected_precision": 0.31702544031311153,
+          "utility_status": "controlled_retrospective_triage_not_prospective_prediction"
+        },
+        {
+          "review_budget_fraction_of_pairwise_correct": 0.2,
+          "review_n": 102,
+          "hidden_failures_found": 102,
+          "hidden_failure_recall": 0.6296296296296297,
+          "hidden_failure_precision": 1.0,
+          "random_review_expected_precision": 0.31702544031311153,
+          "utility_status": "controlled_retrospective_triage_not_prospective_prediction"
+        }
+      ],
+      "claim_boundary": "This is an oracle score-based diagnostic on the controlled bridge; it is not natural-item utility, held-out prediction, or a human-review deployment result."
+    },
+    "Mistral-7B-Instruct-v0.3": {
+      "decision": "controlled_audit_triage_utility_descriptive",
+      "n_rows": 720,
+      "pairwise_correct": 602,
+      "hidden_failures": 8,
+      "hidden_failure_prevalence_among_pairwise_correct": 0.013289036544850499,
+      "budgets": [
+        {
+          "review_budget_fraction_of_pairwise_correct": 0.05,
+          "review_n": 30,
+          "hidden_failures_found": 8,
+          "hidden_failure_recall": 1.0,
+          "hidden_failure_precision": 0.26666666666666666,
+          "random_review_expected_precision": 0.013289036544850499,
+          "utility_status": "controlled_retrospective_triage_not_prospective_prediction"
+        },
+        {
+          "review_budget_fraction_of_pairwise_correct": 0.1,
+          "review_n": 60,
+          "hidden_failures_found": 8,
+          "hidden_failure_recall": 1.0,
+          "hidden_failure_precision": 0.13333333333333333,
+          "random_review_expected_precision": 0.013289036544850499,
+          "utility_status": "controlled_retrospective_triage_not_prospective_prediction"
+        },
+        {
+          "review_budget_fraction_of_pairwise_correct": 0.2,
+          "review_n": 120,
+          "hidden_failures_found": 8,
+          "hidden_failure_recall": 1.0,
+          "hidden_failure_precision": 0.06666666666666667,
+          "random_review_expected_precision": 0.013289036544850499,
+          "utility_status": "controlled_retrospective_triage_not_prospective_prediction"
+        }
+      ],
+      "claim_boundary": "This is an oracle score-based diagnostic on the controlled bridge; it is not natural-item utility, held-out prediction, or a human-review deployment result."
+    },
+    "Phi-3.5-mini-instruct": {
+      "decision": "controlled_audit_triage_utility_descriptive",
+      "n_rows": 720,
+      "pairwise_correct": 547,
+      "hidden_failures": 51,
+      "hidden_failure_prevalence_among_pairwise_correct": 0.09323583180987204,
+      "budgets": [
+        {
+          "review_budget_fraction_of_pairwise_correct": 0.05,
+          "review_n": 27,
+          "hidden_failures_found": 27,
+          "hidden_failure_recall": 0.5294117647058824,
+          "hidden_failure_precision": 1.0,
+          "random_review_expected_precision": 0.09323583180987204,
+          "utility_status": "controlled_retrospective_triage_not_prospective_prediction"
+        },
+        {
+          "review_budget_fraction_of_pairwise_correct": 0.1,
+          "review_n": 55,
+          "hidden_failures_found": 51,
+          "hidden_failure_recall": 1.0,
+          "hidden_failure_precision": 0.9272727272727272,
+          "random_review_expected_precision": 0.09323583180987204,
+          "utility_status": "controlled_retrospective_triage_not_prospective_prediction"
+        },
+        {
+          "review_budget_fraction_of_pairwise_correct": 0.2,
+          "review_n": 109,
+          "hidden_failures_found": 51,
+          "hidden_failure_recall": 1.0,
+          "hidden_failure_precision": 0.46788990825688076,
+          "random_review_expected_precision": 0.09323583180987204,
+          "utility_status": "controlled_retrospective_triage_not_prospective_prediction"
+        }
+      ],
+      "claim_boundary": "This is an oracle score-based diagnostic on the controlled bridge; it is not natural-item utility, held-out prediction, or a human-review deployment result."
+    }
+  },
+  "decision": "controlled_audit_triage_utility_descriptive",
+  "claim_boundary": "No natural-item, held-out, or human-budget utility is established."
+}

@@ -1,0 +1,27 @@
+Prospective generic-distractor discriminator, 2026-10-08
+
+Question
+Does the same plausible focal candidate win more often when it carries
+other-agent provenance than when it is a generic mentioned-location candidate?
+
+Design
+120 independent worlds x 3 provenance conditions x 4 lexical/answer-position
+rotations x 2 surface realizations = 2,880 rows per model. Candidate strings,
+two-token answer length, mention count, candidate-set size, and focal-candidate
+distance are matched. Inference uses 20,000 percentile-bootstrap resamples of
+worlds, carrying all repeated cells together.
+
+Qwen2.5-7B-Instruct, 8-bit, partial evidence
+Other-agent minus generic focal-winner rate: +0.05625, 95% CI
+[0.0385417, 0.075]. Directional strata and leave-one-world-out checks pass,
+but the frozen lower-bound-above-0.05 gate fails.
+
+Llama-3.2-3B-Instruct, float16, final evidence
+Other-agent minus generic focal-winner rate: -0.197917, 95% CI
+[-0.239583, -0.157292]. Both surfaces, all three template families, all four
+candidate sets, and every leave-one-world-out estimate are negative.
+
+Cross-model decision
+general_pairwise_top1_blind_spot_only. Portable source-specific excess capture
+is rejected. Do not add checkpoints to rescue the failed frozen gate. The
+manuscript and submission package were not modified.

@@ -1,0 +1,34 @@
+{
+  "allowed_now": "If the primary replication passes, report robustness to two frozen equal-length Mistral candidate vocabularies in this named checkpoint.",
+  "complete": true,
+  "decision": "stage74_mistral_second_lexical_profile_replication_validated",
+  "forbidden_now": "Do not claim arbitrary-vocabulary invariance, profile equivalence from a null difference, natural-language prevalence, or an internal causal mechanism.",
+  "input_sha256": {
+    "results/coling2027/stage72_mistral_multitoken_20261001/audit/stage72_decision.json": "2f50cfb27b2ba465b81f3bef15c8e41bef86990c6e4041dbb93499367a24787f",
+    "results/coling2027/stage74_mistral_lexical_profile_20261001/audit/stage74_decision.json": "2bb4b2109f6326ce046601e1974981ba847cd37574bb058280bdf4eb0699a865",
+    "runs/stage72_mistral_multitoken_20261001/manifest.jsonl": "324298c49f95b655b535c027d24304dddf8b3ccd7480eed5b9c91699e98263ee",
+    "runs/stage72_mistral_multitoken_20261001/mistral7b_instruct_v03_multitoken_scores.csv": "b3918bd84add37a664722408956b7bcc5653d8968e015a705cb432e85e0a0100",
+    "runs/stage74_mistral_lexical_profile_20261001/manifest.jsonl": "89e7d2d1da835530781a3751a4ac3fc8b1138479f72f7f545cd1c07dbada976f",
+    "runs/stage74_mistral_lexical_profile_20261001/mistral7b_lexical_b_scores.csv": "22c905cff1cceca3cb9ad8cad25f71cbcf5c5cd1bd25f889d9806c921cf9be22"
+  },
+  "n_worlds": 20,
+  "output_sha256": {
+    "stage74_lexical_profile_comparison.csv": "ffccda0bb8384c1687b68f54e8bbf3fb0617573697f2a7fc276bdbff6c2b6a46"
+  },
+  "paired_profile_difference_is_descriptive": true,
+  "primary_replication_pass": true,
+  "profile_delta_ci_includes_zero": false,
+  "structural_checks": {
+    "aligned_manifest_ids": true,
+    "aligned_score_ids": true,
+    "identity_match_rows": 720,
+    "profile_a_manifest_rows": 720,
+    "profile_a_score_rows": 720,
+    "profile_a_unique_phrases": 8,
+    "profile_b_manifest_rows": 720,
+    "profile_b_score_rows": 720,
+    "profile_b_unique_phrases": 8,
+    "profile_wordpiece_overlap": [],
+    "prompt_change_rows": 720
+  }
+}

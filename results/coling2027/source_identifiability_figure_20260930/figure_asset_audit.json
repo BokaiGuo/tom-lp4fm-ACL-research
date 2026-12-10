@@ -1,0 +1,33 @@
+{
+  "files": [
+    {
+      "path": "results/coling2027/source_identifiability_figure_20260930/source_identifiability_cross_family.pdf",
+      "exists": true,
+      "bytes": 24454,
+      "format": "pdf",
+      "vector_candidate": true
+    },
+    {
+      "path": "results/coling2027/source_identifiability_figure_20260930/source_identifiability_cross_family.svg",
+      "exists": true,
+      "bytes": 28952,
+      "format": "svg",
+      "vector_candidate": true
+    },
+    {
+      "path": "results/coling2027/source_identifiability_figure_20260930/source_identifiability_cross_family.png",
+      "exists": true,
+      "bytes": 279455,
+      "format": "png",
+      "width_px": 2821,
+      "height_px": 1435,
+      "mode": "RGBA",
+      "dpi": [
+        399.9992,
+        399.9992
+      ]
+    }
+  ],
+  "has_vector": true,
+  "missing": []
+}

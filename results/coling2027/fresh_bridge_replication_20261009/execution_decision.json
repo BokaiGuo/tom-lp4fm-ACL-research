@@ -1,0 +1,41 @@
+{
+  "decision": "fresh_bridge_replication_four_model_complete",
+  "protocol": "docs/research/coling2027_fresh_bridge_replication_protocol_20261009.md",
+  "source": "runs/coling2027_fresh_bridge_replication_20261009/source.jsonl",
+  "manifest": "runs/coling2027_fresh_bridge_replication_20261009/manifest.jsonl",
+  "n_worlds": 20,
+  "worlds": [
+    "stage58-crossed-00020",
+    "stage58-crossed-00021",
+    "stage58-crossed-00022",
+    "stage58-crossed-00023",
+    "stage58-crossed-00024",
+    "stage58-crossed-00025",
+    "stage58-crossed-00026",
+    "stage58-crossed-00027",
+    "stage58-crossed-00028",
+    "stage58-crossed-00029",
+    "stage58-crossed-00030",
+    "stage58-crossed-00031",
+    "stage58-crossed-00032",
+    "stage58-crossed-00033",
+    "stage58-crossed-00034",
+    "stage58-crossed-00035",
+    "stage58-crossed-00036",
+    "stage58-crossed-00037",
+    "stage58-crossed-00038",
+    "stage58-crossed-00039"
+  ],
+  "n_rows": 720,
+  "candidate_tokens": 3,
+  "item_disjoint_from_primary": true,
+  "primary_scoring": {
+    "Qwen2.5-7B-Instruct": "complete_720_rows",
+    "Llama-3.2-3B-Instruct": "complete_720_rows",
+    "Mistral-7B-Instruct-v0.3": "complete_720_rows",
+    "Phi-3.5-mini-instruct": "complete_720_rows"
+  },
+  "format_robustness": "complete_original_max4_gate_failed_repair_sensitivity_recorded",
+  "natural_human_gate": "blocked_external_observation",
+  "claim_boundary": "Four-model controlled generation and location-only robustness outputs are complete. The frozen max-4 robustness gate fails for Mistral mapping; max-16 repairs are sensitivity analyses. Natural human gates remain separate."
+}

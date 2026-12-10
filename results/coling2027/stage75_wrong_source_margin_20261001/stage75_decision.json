@@ -1,0 +1,53 @@
+{
+  "bootstrap_resamples": 20000,
+  "complete": true,
+  "decision": "stage75_wrong_source_margin_audit_validated",
+  "figure_review_complete": true,
+  "input_sha256": {
+    "docs/research/coling2027_stage75_wrong_source_margin_protocol_20261001.md": "3bdf7528d383954673d378b4f2b109620d55c7d2985a6e12cdc8e1c6a10c2c62",
+    "results/coling2027/accuracy_source_identifiability_extension_20260930/accuracy_source_extended_summary.csv": "009c2c32f6230c11584553329b968dd41737fa9716504af210f0c94cda326a93",
+    "results/coling2027/stage70_llama_multitoken_20261001/audit/stage70_source_summary.csv": "50f78bb0cd3b231a4815a7e63749e77f59a759a0a6c83f602560de2d619bb494",
+    "results/coling2027/stage71_deepseek_multitoken_20261001/audit/stage71_source_summary.csv": "87fde60e2dbb0e1c8457dbc84cb6b6bfb3f5d8a09f30736657846a4531e9b605",
+    "results/coling2027/stage72_mistral_multitoken_20261001/audit/stage72_source_summary.csv": "4804f7c5d7ab2f6701a6ab26505bb5821f38ebd11c95629cc470b3eb3e2db1ed",
+    "results/coling2027/stage73_qwen25_3b_multitoken_20261001/audit/stage73_source_summary.csv": "0c627def266ecbdb38ef35fcd3c0c5609600eedadba787cbf735029dd9246a7d",
+    "results/coling2027/stage74_mistral_lexical_profile_20261001/audit/stage74_source_summary.csv": "4b32d2dc2deafd0315fbfdd86cb71706f935c264a6b44f121c0cfb42c84fdb3f",
+    "runs/coling2027_multitoken_robustness_20260930/multitoken_sequence_scores.csv": "79dd37c023c5ac051d86b1430ec14b8ee03d48c461ee26db0c1c95f485dafeb7",
+    "runs/stage61_qwen25_base_multitoken_20260930/qwen25_base_multitoken_scores.csv": "0b5066e3087121a5157a5abd95dd4427bacc25b77a7efe201444ff641a88c364",
+    "runs/stage70_llama_multitoken_20261001/llama32_3b_multitoken_scores.csv": "ae17da677aa5ad9b711fe9a0c3aa5ea92b793b8bc379812e0839453226176e37",
+    "runs/stage71_deepseek_multitoken_20261001/deepseek_r1_distill_qwen_7b_multitoken_scores.csv": "54c3edde47e8fb8698fed13fb3abcbd0146d769fc2c7b7e0c5176fa9e543eb5f",
+    "runs/stage72_mistral_multitoken_20261001/mistral7b_instruct_v03_multitoken_scores.csv": "b3918bd84add37a664722408956b7bcc5653d8968e015a705cb432e85e0a0100",
+    "runs/stage73_qwen25_3b_multitoken_20261001/qwen25_3b_multitoken_scores.csv": "564c2e62845234bfb24fd83f9ee0d3987236d018207121ff36c7c4ba9acf841e",
+    "runs/stage74_mistral_lexical_profile_20261001/mistral7b_lexical_b_scores.csv": "22c905cff1cceca3cb9ad8cad25f71cbcf5c5cd1bd25f889d9806c921cf9be22"
+  },
+  "n_profiles": 7,
+  "n_rows_per_profile": 720,
+  "n_worlds_per_profile": 20,
+  "near_tie_only_profiles": [],
+  "no_pooled_family_estimate": true,
+  "observed_but_unresolved_profiles": [],
+  "output_sha256": {
+    "caption_candidate.md": "9510c93df697d9c6f923c871b749a21cb71d225f057d86c08bb2d5849b41b930",
+    "docs/research/coling2027_stage75_wrong_source_margin_verdict_20261001.md": "e44ccdcb85be91a804f094514cc0082c16c8087940336dfc75e4e7b3d4db2e17",
+    "hidden_margin_summary.csv": "69194a342bd84851ea9f89e45f57de47b9b7bc4637010eb9a747b97bf433ab90",
+    "primary_margin_status.csv": "50c5efd83acce86fcfc95de127f4191ebf30684f46bd6a003948dab8c7533fcf",
+    "quality_report.json": "f88a7ddf497f7f3fe6fc9e4312fabaac53f877301ae2ade6e1932013e8757669",
+    "wrong_source_margin_curve.csv": "52bdabf0392755ecebbccb4ad835dc69dcebcd9edd5a5a845ad828bdae105dce",
+    "wrong_source_margin_curve.pdf": "2b4631b2de9d9084855c82ed17fa01ef40867bf4aa9eb990ce6069c89e3ce421",
+    "wrong_source_margin_curve.png": "ac1c84eb1074174e0d9a7d0a2f15f3c1da9c40c509b712da2f42fb1961cbc329",
+    "wrong_source_margin_curve.svg": "8f0e050db6e3f730438c30e7168276531e4928dbc1287a40e4adca62f500eff2",
+    "wrong_source_margin_curve_grayscale.png": "baaa4c8cd0b7c7ff2b4d0416513e8c81b95e965669d49a22b80634a4eeb689bd"
+  },
+  "paper_modified": false,
+  "positive_margin_replication_profiles": [
+    "qwen25_7b_instruct",
+    "qwen25_7b_base",
+    "llama32_3b_instruct",
+    "deepseek_r1_distill_qwen_7b",
+    "qwen25_3b_instruct",
+    "mistral7b_vocab_a",
+    "mistral7b_vocab_b"
+  ],
+  "primary_odds_ratio": 1.5,
+  "research_complete": true,
+  "submission_package_created_inspected_or_modified": false
+}

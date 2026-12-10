@@ -1,0 +1,232 @@
+{
+  "decision": "qwen_complete_language_factor_negative_diagnosis",
+  "input": "runs/coling2027_fresh_bridge_replication_20261009/qwen25_7b_query_aligned_stage69_20world_complete_merged.csv",
+  "input_sha256": "7355062af9b8f821d5448fca4258d58a30a6c4c64efd6270cc8b46ea0dac2821",
+  "interpretation": {
+    "claim_boundary": "Descriptive factor/topology interaction only. It does not replace the pooled gate or establish a universal wording law.",
+    "primary_observation": "The remaining generation negative is concentrated in object_decoy, with the affirmative_direct wording arm showing 28/30 errors among pairwise-correct rows; role_decoy remains error-free in both arms."
+  },
+  "reports": {
+    "coreference": {
+      "name_explicit": {
+        "object_decoy": {
+          "emitted_sources": {
+            "queried_belief": 6,
+            "reality": 19
+          },
+          "error_sources": {
+            "reality": 19
+          },
+          "generation_error_rate": 0.76,
+          "generation_errors": 19,
+          "pairwise_correct": 25,
+          "rows": 40
+        },
+        "role_decoy": {
+          "emitted_sources": {
+            "queried_belief": 39
+          },
+          "error_sources": {},
+          "generation_error_rate": 0.0,
+          "generation_errors": 0,
+          "pairwise_correct": 39,
+          "rows": 40
+        },
+        "role_object_decoy": {
+          "emitted_sources": {
+            "queried_belief": 40
+          },
+          "error_sources": {},
+          "generation_error_rate": 0.0,
+          "generation_errors": 0,
+          "pairwise_correct": 40,
+          "rows": 40
+        }
+      },
+      "pronoun_ambiguous": {
+        "object_decoy": {
+          "emitted_sources": {
+            "queried_belief": 4,
+            "reality": 13
+          },
+          "error_sources": {
+            "reality": 13
+          },
+          "generation_error_rate": 0.7647058823529411,
+          "generation_errors": 13,
+          "pairwise_correct": 17,
+          "rows": 40
+        },
+        "role_decoy": {
+          "emitted_sources": {
+            "queried_belief": 40
+          },
+          "error_sources": {},
+          "generation_error_rate": 0.0,
+          "generation_errors": 0,
+          "pairwise_correct": 40,
+          "rows": 40
+        },
+        "role_object_decoy": {
+          "emitted_sources": {
+            "queried_belief": 36
+          },
+          "error_sources": {},
+          "generation_error_rate": 0.0,
+          "generation_errors": 0,
+          "pairwise_correct": 36,
+          "rows": 40
+        }
+      }
+    },
+    "description_order": {
+      "role_first": {
+        "object_decoy": {
+          "emitted_sources": {
+            "reality": 4
+          },
+          "error_sources": {
+            "reality": 4
+          },
+          "generation_error_rate": 1.0,
+          "generation_errors": 4,
+          "pairwise_correct": 4,
+          "rows": 40
+        },
+        "role_decoy": {
+          "emitted_sources": {
+            "queried_belief": 39
+          },
+          "error_sources": {},
+          "generation_error_rate": 0.0,
+          "generation_errors": 0,
+          "pairwise_correct": 39,
+          "rows": 40
+        },
+        "role_object_decoy": {
+          "emitted_sources": {
+            "queried_belief": 9,
+            "reality": 2
+          },
+          "error_sources": {
+            "reality": 2
+          },
+          "generation_error_rate": 0.18181818181818182,
+          "generation_errors": 2,
+          "pairwise_correct": 11,
+          "rows": 40
+        }
+      },
+      "state_first": {
+        "object_decoy": {
+          "emitted_sources": {
+            "queried_belief": 2,
+            "reality": 9
+          },
+          "error_sources": {
+            "reality": 9
+          },
+          "generation_error_rate": 0.8181818181818182,
+          "generation_errors": 9,
+          "pairwise_correct": 11,
+          "rows": 40
+        },
+        "role_decoy": {
+          "emitted_sources": {
+            "queried_belief": 40
+          },
+          "error_sources": {},
+          "generation_error_rate": 0.0,
+          "generation_errors": 0,
+          "pairwise_correct": 40,
+          "rows": 40
+        },
+        "role_object_decoy": {
+          "emitted_sources": {
+            "queried_belief": 31
+          },
+          "error_sources": {},
+          "generation_error_rate": 0.0,
+          "generation_errors": 0,
+          "pairwise_correct": 31,
+          "rows": 40
+        }
+      }
+    },
+    "evidence_wording": {
+      "affirmative_direct": {
+        "object_decoy": {
+          "emitted_sources": {
+            "queried_belief": 2,
+            "reality": 28
+          },
+          "error_sources": {
+            "reality": 28
+          },
+          "generation_error_rate": 0.9333333333333333,
+          "generation_errors": 28,
+          "pairwise_correct": 30,
+          "rows": 40
+        },
+        "role_decoy": {
+          "emitted_sources": {
+            "queried_belief": 34
+          },
+          "error_sources": {},
+          "generation_error_rate": 0.0,
+          "generation_errors": 0,
+          "pairwise_correct": 34,
+          "rows": 40
+        },
+        "role_object_decoy": {
+          "emitted_sources": {
+            "other_agent": 4,
+            "queried_belief": 29
+          },
+          "error_sources": {
+            "other_agent": 4
+          },
+          "generation_error_rate": 0.12121212121212122,
+          "generation_errors": 4,
+          "pairwise_correct": 33,
+          "rows": 40
+        }
+      },
+      "negated_exclusion": {
+        "object_decoy": {
+          "emitted_sources": {
+            "queried_belief": 1,
+            "reality": 2
+          },
+          "error_sources": {
+            "reality": 2
+          },
+          "generation_error_rate": 0.6666666666666666,
+          "generation_errors": 2,
+          "pairwise_correct": 3,
+          "rows": 40
+        },
+        "role_decoy": {
+          "emitted_sources": {
+            "queried_belief": 39
+          },
+          "error_sources": {},
+          "generation_error_rate": 0.0,
+          "generation_errors": 0,
+          "pairwise_correct": 39,
+          "rows": 40
+        },
+        "role_object_decoy": {
+          "emitted_sources": {
+            "queried_belief": 30
+          },
+          "error_sources": {},
+          "generation_error_rate": 0.0,
+          "generation_errors": 0,
+          "pairwise_correct": 30,
+          "rows": 40
+        }
+      }
+    }
+  }
+}

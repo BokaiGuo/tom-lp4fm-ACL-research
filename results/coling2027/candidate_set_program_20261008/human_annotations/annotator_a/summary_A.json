@@ -1,0 +1,31 @@
+{
+  "status": "agent_constructor_draft_only_not_genuine_human_annotation",
+  "e1_gate_open": false,
+  "model_scoring_authorized": false,
+  "source_hashes": {
+    "runs/coling2027_natural_candidate_audit_20261008/fantom_constructor/candidate_constructor.csv": "cd2d0a5b5ef79a4d8cd13633b4a9ad7fc8ae44289e2899d9a1e20450e798fcfc",
+    "runs/coling2027_natural_candidate_audit_20261008/opentom_constructor/candidate_constructor.csv": "96a0f7945d80cbde80900953c63a723dd345f743d84cd33f25f53b85a335ad6c"
+  },
+  "source_counts": {
+    "FANToM-v1": 237,
+    "OpenToM": 343,
+    "total": 580
+  },
+  "reviewed_counts": {
+    "FANToM-v1": 10,
+    "OpenToM": 9,
+    "total": 19
+  },
+  "uncovered_counts": {
+    "FANToM-v1": 227,
+    "OpenToM": 334,
+    "total": 561
+  },
+  "reviewed_fantom_decisions": {
+    "ineligible": 10
+  },
+  "reviewed_opentom_decisions": {
+    "eligible_draft": 9
+  },
+  "validation_dimensions": "Not scored: constructor candidates must first be frozen, then role-blinded and judged by genuine independent humans."
+}

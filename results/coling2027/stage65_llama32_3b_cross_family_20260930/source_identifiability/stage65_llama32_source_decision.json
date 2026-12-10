@@ -1,0 +1,28 @@
+{
+  "decision": "stage65_llama32_binary_accuracy_gap_validated",
+  "complete": true,
+  "gap_pass": true,
+  "n_rows": 2640,
+  "n_worlds": 40,
+  "model_identity_valid": true,
+  "binary_correct_rate": 0.6227272727272727,
+  "typed_correct_rate": 0.3443181818181818,
+  "hidden_wrong_source_rate": 0.2784090909090909,
+  "hidden_wrong_source_ci": [
+    0.22007575757575756,
+    0.3371212121212121
+  ],
+  "tie_excluded_hidden_wrong_source_ci": [
+    0.22075217620920745,
+    0.34042636400058274
+  ],
+  "allowed_now": "Report whether binary belief-versus-reality accuracy conceals typed wrong-source capture in this Llama checkpoint.",
+  "forbidden_now": "Do not infer internal causal source selection, human ToM deficits, or natural-language prevalence.",
+  "input_sha256": "3c88c3497e2fca82f00ca9c9ad0dc8d82a331d4d9887572ed56871aa79f19280",
+  "output_sha256": {
+    "stage65_llama32_source_summary.csv": "44c385b1b3b20f7cdd1215b0f93aa2835187f8519f9dea06246b5d69b3b0c54f",
+    "stage65_llama32_source_confusion.csv": "e83e2d3f41746d6d9c75da40df53344c4c4dada623606a00dea777b9ce065570",
+    "stage65_llama32_source_strata.csv": "a2c1226305ae579742ece16a70b18647663b6202920949f3473e8adc2d9860a5",
+    "stage65_llama32_hidden_wrong_source_examples.csv": "9aa52efde897c4a41699b15741b77f053cdaf600f075004738b536232c02d209"
+  }
+}

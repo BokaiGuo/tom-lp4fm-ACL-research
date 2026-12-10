@@ -1,0 +1,18 @@
+{
+  "decision": "paper_typed_source_narrative_figure_validated",
+  "complete": true,
+  "dashboard_removed": true,
+  "probabilities_or_fabricated_scores_shown": false,
+  "story_matches_manifest_world_stage58_crossed_00000": true,
+  "source_relations_shown": [
+    "other_agent wins",
+    "queried_belief > reality"
+  ],
+  "counterfactual_replay_holds_world_query_candidates_fixed": true,
+  "construction_effect_marked_profile_conditional": true,
+  "output_sha256": {
+    "typed_source_audit_schematic.pdf": "e2bf1e13a170da74a23c9d3de7f6c4e4ca27127a9d2b58fa22dfee73f4e5b119",
+    "typed_source_audit_schematic.svg": "06203b9c089a29f123e2897d43a0d7d9ef584e6d164eff15f5873368b7784758",
+    "typed_source_audit_schematic.png": "4c7f4bbc08de9734450b3e6b4c036d08d0932cf293dd547115638ab4aa5ee8c8"
+  }
+}

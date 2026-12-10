@@ -1,0 +1,71 @@
+{
+  "decision": "exploratory_generation_interface_stratification",
+  "input": "runs/coling2027_fresh_bridge_replication_20261009/mistral7b_location_only_bridge_merged.csv",
+  "input_sha256": "daadaf20887fb32f01a405f1bc35a5e051cfb9fa004f19361747be5d7ccf654a",
+  "outcome": "mapped generation differs from queried_belief",
+  "reports": {
+    "all": {
+      "bootstrap_resamples": 20000,
+      "generation_error_given_hidden": 0.2857142857142857,
+      "generation_error_given_no_hidden": 0.25757575757575757,
+      "hidden_failures": 8,
+      "mapped": 639,
+      "n_rows": 720,
+      "n_worlds": 20,
+      "pairwise_correct": 602,
+      "risk_difference": 0.02813852813852813,
+      "risk_difference_ci_high": 0.6982563612843801,
+      "risk_difference_ci_low": -0.2808052194890164
+    },
+    "object_decoy": {
+      "bootstrap_resamples": 20000,
+      "generation_error_given_hidden": 1.0,
+      "generation_error_given_no_hidden": 0.6666666666666666,
+      "hidden_failures": 2,
+      "mapped": 239,
+      "n_rows": 240,
+      "n_worlds": 20,
+      "pairwise_correct": 171,
+      "risk_difference": 0.33333333333333337,
+      "risk_difference_ci_high": 0.4709302325581395,
+      "risk_difference_ci_low": 0.20270270270270274
+    },
+    "role_decoy": {
+      "bootstrap_resamples": 20000,
+      "generation_error_given_hidden": 0.0,
+      "generation_error_given_no_hidden": 0.010869565217391304,
+      "hidden_failures": 4,
+      "mapped": 208,
+      "n_rows": 240,
+      "n_worlds": 20,
+      "pairwise_correct": 211,
+      "risk_difference": -0.010869565217391304,
+      "risk_difference_ci_high": 0.0,
+      "risk_difference_ci_low": -0.028248587570621465
+    },
+    "role_object_decoy": {
+      "bootstrap_resamples": 20000,
+      "generation_error_given_hidden": 0.0,
+      "generation_error_given_no_hidden": 0.125,
+      "hidden_failures": 2,
+      "mapped": 192,
+      "n_rows": 240,
+      "n_worlds": 20,
+      "pairwise_correct": 220,
+      "risk_difference": -0.125,
+      "risk_difference_ci_high": -0.04945054945054945,
+      "risk_difference_ci_low": -0.22012578616352202
+    }
+  },
+  "selection_rule": "topology strata are reported; no pooled gate is replaced",
+  "target_audit": {
+    "instruction_query_aligned_rows": 0,
+    "instruction_target_kinds": [
+      "other_agent"
+    ],
+    "note": "The preregistered outcome remains query-relative. The target audit makes the controlled source-conflict interface explicit.",
+    "query_target_kinds": [
+      "queried_belief"
+    ]
+  }
+}

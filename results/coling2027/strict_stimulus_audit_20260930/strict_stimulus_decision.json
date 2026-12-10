@@ -1,0 +1,29 @@
+{
+  "decision": "strict_task_invariance_pass",
+  "complete": true,
+  "manifest_path": "results/coling2027/stage58_independent_topology_20260930/manifest/stage44_linguistic_pressure_stimuli.jsonl",
+  "manifest_sha256": "7ce442b05ecdc2a169932943d2ffb94ec61c3e3975329f66e82c15db7ce1c8ea",
+  "n_manifest_rows": 2640,
+  "n_parent_groups": 240,
+  "n_selected_pair_rows": 1440,
+  "n_prespecified_pairs": 720,
+  "n_exact_invariance_failures": 0,
+  "axes": [
+    "description_order",
+    "coreference_pronoun_ambiguity",
+    "negation_evidential_wording"
+  ],
+  "pair_counts_by_axis": {
+    "description_order": 240,
+    "coreference_pronoun_ambiguity": 240,
+    "negation_evidential_wording": 240
+  },
+  "exact_description_token_length_matches_by_axis": {
+    "description_order": 0,
+    "coreference_pronoun_ambiguity": 0,
+    "negation_evidential_wording": 0
+  },
+  "strict_exact_token_length_subset_available": false,
+  "allowed_now": "Report exact task invariance and descriptive lexical-distance diagnostics for the frozen construction packages.",
+  "forbidden_now": "Lexical diagnostics do not establish manipulation purity or an isolated psycholinguistic primitive. Do not claim an exact token-length-matched subset when no pair has equal description-token length."
+}

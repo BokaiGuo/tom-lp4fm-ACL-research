@@ -1,0 +1,15 @@
+{
+  "decision": "stage48_same_item_conflict_topology_moderation_not_promoted",
+  "n_score_rows": 1980,
+  "n_parent_groups": 180,
+  "n_crossed_items": 30,
+  "confirmatory_axes_passed": 1,
+  "confirmatory_axes_required": 3,
+  "preregistered_directions": {
+    "description_order": 1,
+    "coreference_pronoun_ambiguity": -1,
+    "negation_evidential_wording": 1
+  },
+  "allowed_now": "Report which preregistered interactions failed and retain conflict topology as a bounded candidate.",
+  "forbidden_now": "Do not infer hidden-state mediation, human psycholinguistic universality, or model-family transfer."
+}

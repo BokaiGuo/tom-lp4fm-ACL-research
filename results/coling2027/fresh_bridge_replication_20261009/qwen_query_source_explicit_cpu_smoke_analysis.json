@@ -1,0 +1,43 @@
+{
+  "baseline": {
+    "path": "runs/coling2027_fresh_bridge_replication_20261009/qwen25_7b_query_aligned_stage69_20world_generations.csv",
+    "sha256": "a45030ff7c05991f606d7d3b7a7b68ea66d2f18ce9de0f6124241e767877d628"
+  },
+  "claim_boundary": "CPU smoke only; descriptive interface evidence, not a frozen GPU bridge or preregistered gate.",
+  "decision": "exploratory_explicit_target_smoke",
+  "summary": {
+    "baseline_outcomes": {
+      "reality": 1
+    },
+    "hidden_failure_outcomes": {
+      "baseline": {},
+      "variant": {}
+    },
+    "mapped_rows": {
+      "baseline": 1,
+      "variant": 1
+    },
+    "n_hidden_failure_rows": 0,
+    "n_object_decoy_rows": 1,
+    "n_paired_rows": 1,
+    "object_decoy_outcomes": {
+      "baseline": {
+        "reality": 1
+      },
+      "variant": {
+        "queried_belief": 1
+      }
+    },
+    "paired_source_decision_changes": 1,
+    "transitions": {
+      "reality->queried_belief": 1
+    },
+    "variant_outcomes": {
+      "queried_belief": 1
+    }
+  },
+  "variant": {
+    "path": "runs/coling2027_fresh_bridge_replication_20261009/qwen_query_source_explicit_cpu_smoke.csv",
+    "sha256": "7df685b9e1efd99caabb87b7514a3e2a0b895ad58a809f670a37cebf9f8bb637"
+  }
+}

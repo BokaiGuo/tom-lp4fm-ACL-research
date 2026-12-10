@@ -1,0 +1,62 @@
+{
+  "captured_at_utc": "2026-10-11T06:17:49.597226+00:00",
+  "claim_boundary": "Controlled bridge results remain model-conditional; no universal source-routing or oral/best-paper claim is licensed until the natural human and held-out prediction gates pass.",
+  "decision": "oral_best_paper_asset_readiness_audit_complete",
+  "gates": {
+    "controlled_candidate_set_diagnostic": {
+      "evidence": "experiment_0 validated_complete plus four-model bridge complete",
+      "status": "pass"
+    },
+    "cross_dataset_option_free_prediction": {
+      "evidence": "analysis_and_dual_human_mapping_implemented_pending_inputs",
+      "status": "blocked_by_human_validation_and_scores"
+    },
+    "four_model_controlled_bridge": {
+      "evidence": {
+        "cross_model_gate_pass": false,
+        "four_architecture_complete": true,
+        "path": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/four_model_generation_bridge_analysis.json"
+      },
+      "status": "partial_model_conditional"
+    },
+    "model_identity_and_reproducibility": {
+      "evidence": {
+        "all_runtime_files_match_modelscope": true,
+        "lock_artifact_count": 14,
+        "lock_path": "/home/gbk/code/ToM/results/coling2027/reproducibility_lock_20261011/research_environment_lock.json",
+        "lock_sha256": "b9b7fdd2f48417f2b7adcba90955ab622d91fab8fcd7ae6280b00edda7494168"
+      },
+      "status": "pass_runtime_identity_and_lock_current"
+    },
+    "natural_benchmark_decision_utility": {
+      "evidence": {
+        "benchmark_decision_reversal_observed": false,
+        "full_set_selected_model": "Mistral-7B-Instruct-v0.3",
+        "natural_model_scoring_authorized": false,
+        "pairwise_selected_model": "Mistral-7B-Instruct-v0.3"
+      },
+      "status": "not_met_on_controlled_bridge_and_natural_scores_not_authorized"
+    },
+    "natural_human_candidate_validation": {
+      "evidence": {
+        "FANToM_rows": 237,
+        "OpenToM_rows": 343,
+        "genuine_human_responses_present": false,
+        "human_marked_eligible": 0
+      },
+      "status": "blocked_external_human_observation"
+    },
+    "synthetic_language_intervention": {
+      "evidence": "experiment_1 validated_complete",
+      "status": "pass"
+    }
+  },
+  "remaining_decisive_gates": [
+    "genuine two-annotator plus adjudicator natural candidate validation on FANToM and OpenToM",
+    "authorized natural scoring under the frozen four-model panel",
+    "a preregistered benchmark/model-selection or screening utility change",
+    "no-refit FANToM-to-OpenToM option-free generation prediction"
+  ],
+  "scope": "research assets only; manuscript and submission package untouched",
+  "target": "external-validity, decision-utility, and predictive-validity evidence for oral/best-paper consideration"
+}

@@ -1,0 +1,37 @@
+{
+  "decision": "binary_accuracy_overstates_typed_source_control_extended_validated",
+  "complete": true,
+  "input_validity_pass": true,
+  "primary_validated": true,
+  "extension_validated": true,
+  "primary_full_sample_ci_above_zero": {
+    "stage48_instruct": true,
+    "stage58_independent_instruct": true
+  },
+  "primary_tie_excluded_ci_above_zero": {
+    "stage48_instruct": true,
+    "stage58_independent_instruct": true
+  },
+  "added_full_sample_ci_above_zero": {
+    "stage60_independent_base": true,
+    "multitoken_independent_base": true,
+    "stage62_independent_3b_instruct": true
+  },
+  "added_tie_excluded_ci_above_zero": {
+    "stage60_independent_base": true,
+    "multitoken_independent_base": true,
+    "stage62_independent_3b_instruct": true
+  },
+  "estimand": "belief-over-reality correctness minus belief-over-all-typed-competitors correctness",
+  "sampling_unit": "crossed_item_id",
+  "bootstrap_resamples": 10000,
+  "p_value_policy": "No test against exactly zero: hidden-capture incidence is nonnegative by definition; report world-cluster bootstrap confidence bounds instead.",
+  "allowed_now": "State that binary belief-versus-reality accuracy conceals typed wrong-source capture across the tested checkpoint, answer-length, and within-Qwen2.5 scale settings.",
+  "forbidden_now": "Do not infer internal causal source selection, human-like theory of mind, model-family generality, or natural-language prevalence.",
+  "output_sha256": {
+    "accuracy_source_extended_summary.csv": "009c2c32f6230c11584553329b968dd41737fa9716504af210f0c94cda326a93",
+    "accuracy_source_extended_confusion.csv": "c2527953a3a1ba19f523e316a65fdfd7b9e601653732d9e088a9d403d1711ed5",
+    "accuracy_source_extended_strata.csv": "0b284a0e6d5217a6cbefcf0c69f4f03869b597f4080dc9d68da3a8c3dbcc7cf1",
+    "hidden_wrong_source_extended_examples.csv": "b9f670c8875828e3135cebf9e8d1baff2a61b2820fda3c68608358fd188c4803"
+  }
+}

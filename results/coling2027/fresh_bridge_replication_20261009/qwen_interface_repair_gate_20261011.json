@@ -1,0 +1,36 @@
+{
+  "all_topologies_pass": true,
+  "claim_boundary": "The explicit BELIEF instruction repairs Qwen output selection on this controlled 120-row probe; it does not establish a universal model or neutral-interface repair.",
+  "decision": "qwen_explicit_typed_interface_repair_passed",
+  "input": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/repair_probes_20261011/qwen_typed_choices_repair_generations.csv",
+  "input_sha256": "16838497eeb56ff6e4111499d86e93e43a5a270a4a2d06b0e16532d28c8c7b9f",
+  "instruction_variant": "query_source_typed_choices",
+  "profiles": {
+    "object_decoy": {
+      "queried_belief": 40,
+      "repair_pass": true,
+      "rows": 40,
+      "source_counts": {
+        "queried_belief": 40
+      }
+    },
+    "role_decoy": {
+      "queried_belief": 40,
+      "repair_pass": true,
+      "rows": 40,
+      "source_counts": {
+        "queried_belief": 40
+      }
+    },
+    "role_object_decoy": {
+      "queried_belief": 40,
+      "repair_pass": true,
+      "rows": 40,
+      "source_counts": {
+        "queried_belief": 40
+      }
+    }
+  },
+  "rows": 120,
+  "scope": "exploratory interface repair; frozen neutral/fixed results unchanged"
+}

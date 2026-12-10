@@ -1,0 +1,15 @@
+{
+  "decision": "query_aligned_llama_generation_probe_environment_limited",
+  "input_scores": "runs/coling2027_fresh_bridge_replication_20261009/llama32_3b_query_aligned_stage69_20world_scores.csv",
+  "rows_ready": 720,
+  "generation_rows_completed": 0,
+  "model": "Llama-3.2-3B-Instruct",
+  "attempt": {
+    "device": "cpu-only",
+    "max_items": 10,
+    "max_new_tokens": 4,
+    "result": "terminated_after_cpu_probe_without_output_rows"
+  },
+  "allowed_use": "The query-aligned Llama score subset is frozen and valid; no generation prediction is claimed from this probe.",
+  "claim_boundary": "Do not treat score-only query-aligned hidden-failure rates as option-free generation evidence."
+}

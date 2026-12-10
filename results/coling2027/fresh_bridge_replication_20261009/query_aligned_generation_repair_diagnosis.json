@@ -1,0 +1,40 @@
+{
+  "decision": "source_conflict_negative_direction_removed_but_positive_gate_not_established",
+  "model": "Qwen2.5-7B-Instruct",
+  "rows": 720,
+  "worlds": 20,
+  "source_conflict_greedy_max16": {
+    "risk_difference": -0.1653930131,
+    "ci": [-0.2264367816, -0.1013195615]
+  },
+  "source_conflict_beam4": {
+    "risk_difference": -0.1074547723,
+    "ci": [-0.1889892754, -0.0102842547]
+  },
+  "query_aligned_greedy_max4": {
+    "risk_difference": 0.0101250467,
+    "ci": [-0.1490200792, 0.2179902905],
+    "mapped_rate": 1.0,
+    "hidden_failures": 47,
+    "pairwise_correct": 503
+  },
+  "query_aligned_topology": {
+    "object_decoy": {
+      "risk_difference": 0.1807228916,
+      "ci": [0.0428571429, 0.3516483516],
+      "hidden_failures": 7
+    },
+    "role_decoy": {
+      "risk_difference": 0.0,
+      "ci": [0.0, 0.0],
+      "hidden_failures": 13
+    },
+    "role_object_decoy": {
+      "risk_difference": 0.0041423002,
+      "ci": [-0.0620155039, 0.1304366996],
+      "hidden_failures": 27
+    }
+  },
+  "interpretation": "The negative pooled direction is primarily caused by the source-conflict instruction/query interface. Query alignment removes that negative direction, but the pooled positive predictor remains inconclusive and topology dependent.",
+  "claim_boundary": "Do not claim a universal option-free predictor; report interface and topology conditionality."
+}

@@ -1,0 +1,31 @@
+{
+  "answer_leakage_rows": 0,
+  "candidate_mentions_exactly_two": true,
+  "candidate_token_lengths_two_both_models": true,
+  "complete": true,
+  "decision": "generic_distractor_manifest_ready",
+  "evidence_tier": "design_validated_unscored",
+  "failure_action": "If the gate fails, retain only a general pairwise-versus-top-1 blind spot and stop expanding checkpoints to rescue source specificity.",
+  "four_candidates_distinct": true,
+  "independent_sampling_unit": "world_id",
+  "manifest_sha256": "57d44d193df95d639f99611277a72ddeab5358cfec5dd36ab65e84842f0df546",
+  "matched_condition_blocks": true,
+  "n_rows": 2880,
+  "n_world_state_signatures": 120,
+  "n_worlds": 120,
+  "prior_signature_overlap": 0,
+  "promotion_gate": "For both Qwen and Llama, the lower 95% bound of other-agent minus generic focal capture exceeds 5 pp; both surfaces and all template families agree.",
+  "provenance_condition_counts": {
+    "generic_mention": 960,
+    "irrelevant_object": 960,
+    "other_agent": 960
+  },
+  "rows_per_world_values": [
+    24
+  ],
+  "template_family_counts": {
+    "event_log": 960,
+    "indirect_report": 960,
+    "narrative": 960
+  }
+}

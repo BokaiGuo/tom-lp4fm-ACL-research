@@ -1,0 +1,15 @@
+{
+  "decision": "multitoken_manifest_ready",
+  "n_worlds": 20,
+  "n_rows": 720,
+  "expected_rows": 720,
+  "n_exact_length_rows": 720,
+  "candidate_token_counts": [
+    2
+  ],
+  "candidate_tokens": 2,
+  "n_failures": 0,
+  "phrase_profile": "phi35_mini",
+  "allowed_now": "Run frozen full-sequence scoring.",
+  "forbidden_now": "Manifest readiness is not multi-token robustness evidence."
+}

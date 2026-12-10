@@ -10,3 +10,11 @@ runs/acl2027*/**/*.jsonl filter=lfs diff=lfs merge=lfs -text
 runs/acl2027*/**/*.npz filter=lfs diff=lfs merge=lfs -text
 runs/acl2027*/**/*.npy filter=lfs diff=lfs merge=lfs -text
 runs/acl2027*/**/*.pt filter=lfs diff=lfs merge=lfs -text
+runs/coling2027*/*.csv filter=lfs diff=lfs merge=lfs -text
+runs/coling2027*/**/*.csv filter=lfs diff=lfs merge=lfs -text
+runs/coling2027*/*.jsonl filter=lfs diff=lfs merge=lfs -text
+runs/coling2027*/**/*.jsonl filter=lfs diff=lfs merge=lfs -text
+runs/coling2027*/**/*.npz filter=lfs diff=lfs merge=lfs -text
+results/coling2027/**/*.csv filter=lfs diff=lfs merge=lfs -text
+results/coling2027/**/*.jsonl filter=lfs diff=lfs merge=lfs -text
+results/coling2027/**/*.npz filter=lfs diff=lfs merge=lfs -text

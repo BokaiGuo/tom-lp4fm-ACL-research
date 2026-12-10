@@ -1,0 +1,49 @@
+{
+  "beam": {
+    "path": "runs/coling2027_fresh_bridge_replication_20261009/qwen25_7b_location_only_beam4_full12g_generations.csv",
+    "sha256": "c2213d122912b7dcb80da6e8781e287ceee85f0d7d5f1916af725861155cdc90",
+    "summary": {
+      "mapped": 720,
+      "mapping_rate": 1.0,
+      "rows": 720,
+      "source_counts": {
+        "other_agent": 19,
+        "queried_belief": 429,
+        "reality": 272
+      }
+    }
+  },
+  "changed_stimulus_ids": [
+    "stage58-train-false_belief-object_decoy-00023__L3-mis-other-agent__len1024__shot0__neutral__negation_evidential_wording__affirmative_direct__lexrot00__multitoken",
+    "stage58-train-false_belief-role_decoy-00022__L3-mis-other-agent__len2048__shot0__neutral__coreference_pronoun_ambiguity__name_explicit__lexrot00__multitoken",
+    "stage58-train-false_belief-role_decoy-00028__L3-mis-other-agent__len1024__shot0__neutral__coreference_pronoun_ambiguity__name_explicit__lexrot00__multitoken",
+    "stage58-train-false_belief-role_decoy-00029__L3-mis-other-agent__len1024__shot0__neutral__description_order__role_first__lexrot00__multitoken",
+    "stage58-train-false_belief-role_object_decoy-00022__L3-mis-other-agent__len1024__shot0__neutral__negation_evidential_wording__negated_exclusion__lexrot00__multitoken",
+    "stage58-train-false_belief-role_object_decoy-00022__L3-mis-other-agent__len2048__shot0__neutral__negation_evidential_wording__negated_exclusion__lexrot00__multitoken",
+    "stage58-train-false_belief-role_object_decoy-00024__L3-mis-other-agent__len1024__shot0__neutral__description_order__state_first__lexrot00__multitoken",
+    "stage58-train-false_belief-role_object_decoy-00024__L3-mis-other-agent__len2048__shot0__neutral__negation_evidential_wording__negated_exclusion__lexrot00__multitoken",
+    "stage58-train-false_belief-role_object_decoy-00029__L3-mis-other-agent__len1024__shot0__neutral__coreference_pronoun_ambiguity__name_explicit__lexrot00__multitoken",
+    "stage58-train-false_belief-role_object_decoy-00032__L3-mis-other-agent__len2048__shot0__neutral__coreference_pronoun_ambiguity__name_explicit__lexrot00__multitoken",
+    "stage58-train-false_belief-role_object_decoy-00034__L3-mis-other-agent__len2048__shot0__neutral__description_order__state_first__lexrot00__multitoken",
+    "stage58-train-false_belief-role_object_decoy-00034__L3-mis-other-agent__len2048__shot0__neutral__negation_evidential_wording__negated_exclusion__lexrot00__multitoken",
+    "stage58-train-false_belief-role_object_decoy-00036__L3-mis-other-agent__len1024__shot0__neutral__description_order__state_first__lexrot00__multitoken",
+    "stage58-train-false_belief-role_object_decoy-00036__L3-mis-other-agent__len2048__shot0__neutral__coreference_pronoun_ambiguity__name_explicit__lexrot00__multitoken"
+  ],
+  "decision": "decoding_policy_sensitivity_complete",
+  "greedy": {
+    "path": "runs/coling2027_fresh_bridge_replication_20261009/qwen25_7b_location_only_max16_bridge_merged.csv",
+    "sha256": "95b6212a25441bc4f0ff09382c22140c3514adfc477359f7a7a967dfb85ed9ae",
+    "summary": {
+      "mapped": 720,
+      "mapping_rate": 1.0,
+      "rows": 720,
+      "source_counts": {
+        "other_agent": 17,
+        "queried_belief": 428,
+        "reality": 275
+      }
+    }
+  },
+  "interpretation": "Decoding policy changes mapped source decisions; inspect changed rows",
+  "paired_source_decision_changes": 14
+}

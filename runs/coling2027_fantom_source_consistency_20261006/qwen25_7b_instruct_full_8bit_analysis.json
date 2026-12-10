@@ -1,0 +1,361 @@
+{
+  "allowed_now": "Interpret only at the declared evidence tier and context coverage.",
+  "clean_sensitivity_pools": {
+    "accessible": {
+      "belief_accuracy": {
+        "ci_high": 0.95260663507109,
+        "ci_low": 0.8739130434782608,
+        "estimate": 0.915929203539823,
+        "n_bootstrap_valid": 10000,
+        "n_conversations": 147
+      },
+      "belief_correct_subset_error_decomposition": {
+        "n_accessibility_errors": 140,
+        "n_accessibility_questions_scored": 843,
+        "n_false_attribution_errors": 67,
+        "n_missed_access_errors": 73
+      },
+      "conditional_graph_error_given_1p5_odds_belief_margin": {
+        "ci_high": 0.5314042303172738,
+        "ci_low": 0.3784985778138968,
+        "estimate": 0.45410628019323673,
+        "n_bootstrap_valid": 10000,
+        "n_conversations": 147
+      },
+      "conditional_graph_error_given_belief_correct": {
+        "ci_high": 0.5327173964609326,
+        "ci_low": 0.37745098039215685,
+        "estimate": 0.45410628019323673,
+        "n_bootstrap_valid": 10000,
+        "n_conversations": 147
+      },
+      "n_accessibility_errors": 174,
+      "n_accessibility_questions_scored": 926,
+      "n_belief_both_rotations_correct_graph_strict_error_sets": 126,
+      "n_belief_both_rotations_correct_sets": 204,
+      "n_belief_correct_graph_error_sets": 94,
+      "n_belief_correct_sets": 207,
+      "n_belief_correct_target_character_error_sets": 53,
+      "n_false_attribution_errors": 76,
+      "n_high_margin_belief_correct_graph_error_sets": 94,
+      "n_high_margin_belief_correct_sets": 207,
+      "n_high_margin_belief_correct_target_character_error_sets": 53,
+      "n_missed_access_errors": 98,
+      "n_sets": 226,
+      "scored_graph_accuracy": {
+        "ci_high": 0.5836909871244635,
+        "ci_low": 0.43119062181447504,
+        "estimate": 0.5088495575221239,
+        "n_bootstrap_valid": 10000,
+        "n_conversations": 147
+      },
+      "strict_rotation_graph_error_given_belief_both_rotations_correct": {
+        "ci_high": 0.6956521739130435,
+        "ci_low": 0.5380952380952381,
+        "estimate": 0.6176470588235294,
+        "n_bootstrap_valid": 10000,
+        "n_conversations": 147
+      },
+      "strict_target_character_error_given_belief_both_rotations_correct": {
+        "ci_high": 0.4488985507246375,
+        "ci_low": 0.29949238578680204,
+        "estimate": 0.37254901960784315,
+        "n_bootstrap_valid": 10000,
+        "n_conversations": 147
+      },
+      "target_character_error_given_1p5_odds_belief_margin": {
+        "ci_high": 0.3247422680412371,
+        "ci_low": 0.18965312959633926,
+        "estimate": 0.2560386473429952,
+        "n_bootstrap_valid": 10000,
+        "n_conversations": 147
+      },
+      "target_character_error_given_belief_correct": {
+        "ci_high": 0.32620875010390393,
+        "ci_low": 0.19072164948453607,
+        "estimate": 0.2560386473429952,
+        "n_bootstrap_valid": 10000,
+        "n_conversations": 147
+      }
+    },
+    "inaccessible": {
+      "belief_accuracy": {
+        "ci_high": 0.1966205837173579,
+        "ci_low": 0.13728472668318498,
+        "estimate": 0.16666666666666666,
+        "n_bootstrap_valid": 10000,
+        "n_conversations": 237
+      },
+      "belief_correct_subset_error_decomposition": {
+        "n_accessibility_errors": 135,
+        "n_accessibility_questions_scored": 448,
+        "n_false_attribution_errors": 81,
+        "n_missed_access_errors": 54
+      },
+      "conditional_graph_error_given_1p5_odds_belief_margin": {
+        "ci_high": 0.883495145631068,
+        "ci_low": 0.7241379310344828,
+        "estimate": 0.8080808080808081,
+        "n_bootstrap_valid": 10000,
+        "n_conversations": 237
+      },
+      "conditional_graph_error_given_belief_correct": {
+        "ci_high": 0.8613861386138614,
+        "ci_low": 0.7040721844293273,
+        "estimate": 0.7850467289719626,
+        "n_bootstrap_valid": 10000,
+        "n_conversations": 237
+      },
+      "n_accessibility_errors": 618,
+      "n_accessibility_questions_scored": 2635,
+      "n_belief_both_rotations_correct_graph_strict_error_sets": 58,
+      "n_belief_both_rotations_correct_sets": 67,
+      "n_belief_correct_graph_error_sets": 84,
+      "n_belief_correct_sets": 107,
+      "n_belief_correct_target_character_error_sets": 41,
+      "n_false_attribution_errors": 445,
+      "n_high_margin_belief_correct_graph_error_sets": 80,
+      "n_high_margin_belief_correct_sets": 99,
+      "n_high_margin_belief_correct_target_character_error_sets": 40,
+      "n_missed_access_errors": 173,
+      "n_sets": 642,
+      "scored_graph_accuracy": {
+        "ci_high": 0.3510488485530697,
+        "ci_low": 0.2702691769439342,
+        "estimate": 0.3099688473520249,
+        "n_bootstrap_valid": 10000,
+        "n_conversations": 237
+      },
+      "strict_rotation_graph_error_given_belief_both_rotations_correct": {
+        "ci_high": 0.9428571428571428,
+        "ci_low": 0.7777777777777778,
+        "estimate": 0.8656716417910447,
+        "n_bootstrap_valid": 10000,
+        "n_conversations": 237
+      },
+      "strict_target_character_error_given_belief_both_rotations_correct": {
+        "ci_high": 0.5645161290322581,
+        "ci_low": 0.3333333333333333,
+        "estimate": 0.44776119402985076,
+        "n_bootstrap_valid": 10000,
+        "n_conversations": 237
+      },
+      "target_character_error_given_1p5_odds_belief_margin": {
+        "ci_high": 0.504950495049505,
+        "ci_low": 0.308411214953271,
+        "estimate": 0.40404040404040403,
+        "n_bootstrap_valid": 10000,
+        "n_conversations": 237
+      },
+      "target_character_error_given_belief_correct": {
+        "ci_high": 0.4787234042553192,
+        "ci_low": 0.29244488022047915,
+        "estimate": 0.38317757009345793,
+        "n_bootstrap_valid": 10000,
+        "n_conversations": 237
+      }
+    }
+  },
+  "context_type": "full",
+  "decision": "fantom_source_consistency_analysis_complete",
+  "evidence_tier": "partial",
+  "forbidden_now": "Do not infer internal causal source representations or model-family generality.",
+  "inaccessible_minus_accessible_contrasts": {
+    "conditional_graph_error_given_1p5_odds_belief_margin": {
+      "ci_high": 0.45556561546611996,
+      "ci_low": 0.24400315848475537,
+      "estimate": 0.35353535353535354,
+      "n_bootstrap_valid": 10000,
+      "n_conversations": 253
+    },
+    "conditional_graph_error_given_belief_correct": {
+      "ci_high": 0.4340513728013728,
+      "ci_low": 0.22364338188895314,
+      "estimate": 0.33050127442650806,
+      "n_bootstrap_valid": 10000,
+      "n_conversations": 253
+    },
+    "strict_rotation_graph_error_given_belief_both_rotations_correct": {
+      "ci_high": 0.3594071640133284,
+      "ci_low": 0.12943456864855174,
+      "estimate": 0.24916678742211273,
+      "n_bootstrap_valid": 10000,
+      "n_conversations": 253
+    },
+    "strict_target_character_error_given_belief_both_rotations_correct": {
+      "ci_high": 0.2235257485752833,
+      "ci_low": -0.06650403584433198,
+      "estimate": 0.0788291551948993,
+      "n_bootstrap_valid": 10000,
+      "n_conversations": 253
+    },
+    "target_character_error_given_belief_correct": {
+      "ci_high": 0.2470841421493791,
+      "ci_low": 0.009941072094534459,
+      "estimate": 0.12958905334704646,
+      "n_bootstrap_valid": 10000,
+      "n_conversations": 253
+    }
+  },
+  "independent_sampling_unit": "conv_id",
+  "n_paired_tasks": 4441,
+  "n_score_rows": 8882,
+  "n_sets": 870,
+  "pools": {
+    "accessible": {
+      "belief_accuracy": {
+        "ci_high": 0.9529914529914529,
+        "ci_low": 0.8749859865470853,
+        "estimate": 0.9166666666666666,
+        "n_bootstrap_valid": 10000,
+        "n_conversations": 148
+      },
+      "belief_correct_subset_error_decomposition": {
+        "n_accessibility_errors": 141,
+        "n_accessibility_questions_scored": 853,
+        "n_false_attribution_errors": 68,
+        "n_missed_access_errors": 73
+      },
+      "conditional_graph_error_given_1p5_odds_belief_margin": {
+        "ci_high": 0.5305188272492095,
+        "ci_low": 0.37850467289719625,
+        "estimate": 0.45454545454545453,
+        "n_bootstrap_valid": 10000,
+        "n_conversations": 148
+      },
+      "conditional_graph_error_given_belief_correct": {
+        "ci_high": 0.5317073170731708,
+        "ci_low": 0.3786373741039833,
+        "estimate": 0.45454545454545453,
+        "n_bootstrap_valid": 10000,
+        "n_conversations": 148
+      },
+      "n_accessibility_errors": 175,
+      "n_accessibility_questions_scored": 936,
+      "n_belief_both_rotations_correct_graph_strict_error_sets": 127,
+      "n_belief_both_rotations_correct_sets": 206,
+      "n_belief_correct_graph_error_sets": 95,
+      "n_belief_correct_sets": 209,
+      "n_belief_correct_target_character_error_sets": 53,
+      "n_false_attribution_errors": 77,
+      "n_high_margin_belief_correct_graph_error_sets": 95,
+      "n_high_margin_belief_correct_sets": 209,
+      "n_high_margin_belief_correct_target_character_error_sets": 53,
+      "n_missed_access_errors": 98,
+      "n_sets": 228,
+      "scored_graph_accuracy": {
+        "ci_high": 0.5840718302869904,
+        "ci_low": 0.4345991561181435,
+        "estimate": 0.5087719298245614,
+        "n_bootstrap_valid": 10000,
+        "n_conversations": 148
+      },
+      "strict_rotation_graph_error_given_belief_both_rotations_correct": {
+        "ci_high": 0.6915422885572139,
+        "ci_low": 0.5377358490566038,
+        "estimate": 0.616504854368932,
+        "n_bootstrap_valid": 10000,
+        "n_conversations": 148
+      },
+      "strict_target_character_error_given_belief_both_rotations_correct": {
+        "ci_high": 0.4449760765550239,
+        "ci_low": 0.29473684210526313,
+        "estimate": 0.36893203883495146,
+        "n_bootstrap_valid": 10000,
+        "n_conversations": 148
+      },
+      "target_character_error_given_1p5_odds_belief_margin": {
+        "ci_high": 0.3209302325581395,
+        "ci_low": 0.18931710837050644,
+        "estimate": 0.2535885167464115,
+        "n_bootstrap_valid": 10000,
+        "n_conversations": 148
+      },
+      "target_character_error_given_belief_correct": {
+        "ci_high": 0.3209302325581395,
+        "ci_low": 0.1890547263681592,
+        "estimate": 0.2535885167464115,
+        "n_bootstrap_valid": 10000,
+        "n_conversations": 148
+      }
+    },
+    "inaccessible": {
+      "belief_accuracy": {
+        "ci_high": 0.19740697609873206,
+        "ci_low": 0.1362179487179487,
+        "estimate": 0.16666666666666666,
+        "n_bootstrap_valid": 10000,
+        "n_conversations": 237
+      },
+      "belief_correct_subset_error_decomposition": {
+        "n_accessibility_errors": 135,
+        "n_accessibility_questions_scored": 448,
+        "n_false_attribution_errors": 81,
+        "n_missed_access_errors": 54
+      },
+      "conditional_graph_error_given_1p5_odds_belief_margin": {
+        "ci_high": 0.8817204301075269,
+        "ci_low": 0.7252747252747253,
+        "estimate": 0.8080808080808081,
+        "n_bootstrap_valid": 10000,
+        "n_conversations": 237
+      },
+      "conditional_graph_error_given_belief_correct": {
+        "ci_high": 0.8585858585858586,
+        "ci_low": 0.703695856873823,
+        "estimate": 0.7850467289719626,
+        "n_bootstrap_valid": 10000,
+        "n_conversations": 237
+      },
+      "n_accessibility_errors": 618,
+      "n_accessibility_questions_scored": 2635,
+      "n_belief_both_rotations_correct_graph_strict_error_sets": 58,
+      "n_belief_both_rotations_correct_sets": 67,
+      "n_belief_correct_graph_error_sets": 84,
+      "n_belief_correct_sets": 107,
+      "n_belief_correct_target_character_error_sets": 41,
+      "n_false_attribution_errors": 445,
+      "n_high_margin_belief_correct_graph_error_sets": 80,
+      "n_high_margin_belief_correct_sets": 99,
+      "n_high_margin_belief_correct_target_character_error_sets": 40,
+      "n_missed_access_errors": 173,
+      "n_sets": 642,
+      "scored_graph_accuracy": {
+        "ci_high": 0.3518232376592123,
+        "ci_low": 0.2693547138719664,
+        "estimate": 0.3099688473520249,
+        "n_bootstrap_valid": 10000,
+        "n_conversations": 237
+      },
+      "strict_rotation_graph_error_given_belief_both_rotations_correct": {
+        "ci_high": 0.9420289855072463,
+        "ci_low": 0.7761129696345856,
+        "estimate": 0.8656716417910447,
+        "n_bootstrap_valid": 10000,
+        "n_conversations": 237
+      },
+      "strict_target_character_error_given_belief_both_rotations_correct": {
+        "ci_high": 0.5666666666666667,
+        "ci_low": 0.32857142857142857,
+        "estimate": 0.44776119402985076,
+        "n_bootstrap_valid": 10000,
+        "n_conversations": 237
+      },
+      "target_character_error_given_1p5_odds_belief_margin": {
+        "ci_high": 0.5047619047619047,
+        "ci_low": 0.30526315789473685,
+        "estimate": 0.40404040404040403,
+        "n_bootstrap_valid": 10000,
+        "n_conversations": 237
+      },
+      "target_character_error_given_belief_correct": {
+        "ci_high": 0.47959183673469385,
+        "ci_low": 0.2903225806451613,
+        "estimate": 0.38317757009345793,
+        "n_bootstrap_valid": 10000,
+        "n_conversations": 237
+      }
+    }
+  },
+  "rotation_disagreement_rate": 0.1287998198603918
+}

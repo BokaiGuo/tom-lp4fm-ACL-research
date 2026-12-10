@@ -1,0 +1,38 @@
+{
+  "decision": "stage73_qwen25_3b_multitoken_measurement_gap_validated",
+  "complete": true,
+  "primary_gap_pass": true,
+  "model_id": "Qwen/Qwen2.5-3B-Instruct",
+  "structural_checks": {
+    "manifest_rows": 720,
+    "score_rows": 720,
+    "unique_manifest_ids": 720,
+    "unique_score_ids": 720,
+    "score_ids_match_manifest": true,
+    "n_worlds": 20,
+    "n_parent_groups": 120,
+    "finite_score_rows": 720,
+    "exact_prompt_match_rows": 720,
+    "exact_context_length_rows": 720,
+    "distinct_candidate_rows": 720,
+    "two_token_candidate_rows": 720,
+    "sequence_score_type_rows": 720,
+    "model_identity_rows": 720
+  },
+  "n_rows": 720,
+  "n_worlds": 20,
+  "n_parent_groups": 120,
+  "score_type": "summed_autoregressive_logprob",
+  "primary_inference": "95% world-bootstrap CI lower bound above zero",
+  "input_sha256": {
+    "results/coling2027/multitoken_robustness_20260930/manifest/multitoken_stimuli.jsonl": "9f84b36e66b167819fd8d8ed572d154cd559dec2bbbd39b6b09431ec2647baf4",
+    "results/coling2027/multitoken_robustness_20260930/manifest/multitoken_manifest_decision.json": "5769825edbdebf69618804020198afc74f1e393cd8d426f62e0fda619f2484d7",
+    "runs/stage73_qwen25_3b_multitoken_20261001/qwen25_3b_multitoken_scores.csv": "564c2e62845234bfb24fd83f9ee0d3987236d018207121ff36c7c4ba9acf841e"
+  },
+  "output_sha256": {
+    "stage73_source_summary.csv": "0c627def266ecbdb38ef35fcd3c0c5609600eedadba787cbf735029dd9246a7d",
+    "stage73_topology_diagnostic.csv": "ab916d1c6ac96d9b14c99fd22afa2a1f29085f594bc93427682f1bb89bdddbf6"
+  },
+  "allowed_now": "If the primary gate passes, report that typed wrong-source capture survives this fixed complete two-token interface in the named checkpoint.",
+  "forbidden_now": "Do not claim arbitrary-vocabulary invariance, natural-language prevalence, population-level model-family generality, internal causal source selection, or a causal effect of checkpoint differences, architecture, scale, or instruction tuning."
+}

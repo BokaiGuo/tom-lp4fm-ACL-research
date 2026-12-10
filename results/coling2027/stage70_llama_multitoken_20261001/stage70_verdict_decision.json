@@ -1,0 +1,96 @@
+{
+  "decision": "stage70_llama_complete_sequence_measurement_gap_replicated",
+  "complete": true,
+  "model": "Llama-3.2-3B-Instruct",
+  "n_rows": 720,
+  "n_worlds": 20,
+  "full_sequence_binary_correct_rate": 0.675,
+  "full_sequence_typed_correct_rate": 0.43194444444444446,
+  "full_sequence_hidden_wrong_source_rate": 0.24305555555555558,
+  "full_sequence_hidden_ci": [
+    0.1513888888888889,
+    0.3361458333333303
+  ],
+  "matched_single_hidden_wrong_source_rate": 0.2875,
+  "full_minus_single_hidden_rate": -0.044444444444444446,
+  "full_minus_single_hidden_ci": [
+    -0.13055555555555554,
+    0.04722222222222224
+  ],
+  "full_minus_single_two_sided_p": 0.35472645273547265,
+  "topology_diagnostic": {
+    "description_order": {
+      "full_sequence_gamma": 0.09731478634930682,
+      "full_sequence_ci": [
+        -0.3690709174861695,
+        0.5336432914942997
+      ],
+      "matched_single_gamma": 0.07080078721046448,
+      "matched_single_ci": [
+        -0.39387812167406083,
+        0.5308380354940888
+      ],
+      "full_minus_single_gamma": 0.026513999138842337,
+      "difference_ci": [
+        -0.5518361502220068,
+        0.6197021187078634
+      ]
+    },
+    "coreference_pronoun_ambiguity": {
+      "full_sequence_gamma": -0.4176145672041457,
+      "full_sequence_ci": [
+        -1.0733950285044556,
+        0.15890352662274282
+      ],
+      "matched_single_gamma": -0.24106449484825135,
+      "matched_single_ci": [
+        -0.5794433070719243,
+        0.13077017754316256
+      ],
+      "full_minus_single_gamma": -0.17655007235589437,
+      "difference_ci": [
+        -0.668600932525951,
+        0.2597469065128094
+      ]
+    },
+    "negation_evidential_wording": {
+      "full_sequence_gamma": 0.02758442853228189,
+      "full_sequence_ci": [
+        -0.33960848589893433,
+        0.4037779568653786
+      ],
+      "matched_single_gamma": -0.5660889089107514,
+      "matched_single_ci": [
+        -0.9900152242183685,
+        -0.06913519114255953
+      ],
+      "full_minus_single_gamma": 0.5936733374430332,
+      "difference_ci": [
+        0.07272526404733072,
+        1.0929432524433649
+      ]
+    }
+  },
+  "allowed_claim": "Typed wrong-source capture remains positive under a fixed equal-length two-token complete-sequence interface in the named Llama-3.2-3B-Instruct checkpoint.",
+  "topology_boundary": "All three full-sequence topology intervals include zero. Negation/evidence changes from a negative matched single-token interaction to a null full-sequence interaction; there is no cross-interface topology invariance claim.",
+  "forbidden_claims": [
+    "arbitrary-vocabulary invariance",
+    "natural-language prevalence",
+    "model-family generality",
+    "matched Base/Instruct effect in Llama",
+    "internal causal source selection"
+  ],
+  "input_sha256": {
+    "results/coling2027/stage70_llama_multitoken_20261001/audit/stage70_decision.json": "b620e0f26a7c9cf6826cca7266266a0f217a9d4afc26987b9b4bcbd7ef9d5f31",
+    "results/coling2027/stage70_llama_multitoken_20261001/audit/stage70_source_summary.csv": "50f78bb0cd3b231a4815a7e63749e77f59a759a0a6c83f602560de2d619bb494",
+    "results/coling2027/stage70_llama_multitoken_20261001/audit/stage70_topology_diagnostic.csv": "81a19b89ffc7e71712112aa959b5db530d95586b972de1cea819d0055672064a"
+  },
+  "figure_sha256": {
+    "results/coling2027/stage70_llama_multitoken_20261001/figures/stage70_source_gap_by_interface.pdf": "b35a26ba5d2ebb754d8c697ccb5ecef087f0b87e5b17a9d5ea6a4e8d9dcd2157",
+    "results/coling2027/stage70_llama_multitoken_20261001/figures/stage70_source_gap_by_interface.svg": "fb097002b3471100b9fb9dd45b98574df0db4a345945b5176989765799951a12",
+    "results/coling2027/stage70_llama_multitoken_20261001/figures/stage70_source_gap_by_interface.png": "0f4df574723ce557902357a74663eaee25e01b0f76d6a2f4125d43c7e5c5e1ad",
+    "results/coling2027/stage70_llama_multitoken_20261001/figures/stage70_topology_by_interface.pdf": "346a19227f0850795a04f19f16b0a10fdd98b325b491c4900cbff4810040677d",
+    "results/coling2027/stage70_llama_multitoken_20261001/figures/stage70_topology_by_interface.svg": "00e9263e21c94a7a00eaf9387a81f8dde8609554b37638cba18a430e8d394380",
+    "results/coling2027/stage70_llama_multitoken_20261001/figures/stage70_topology_by_interface.png": "ebe0ee17df5f951865f913b06d06cf7637356a4850e204f58b0b0ff3a1bf820a"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "accessibility_answerability_discrepancy_sets": [
+    "255-2-0"
+  ],
+  "allowed_now": "Run frozen A/B-rotation scoring and preserve source anomalies.",
+  "complete": true,
+  "dataset_sha256": "6a898e95df9fa48608232e45a8eb8f531e4d633aaf1a023a2b910991a6bc7c6e",
+  "decision": "fantom_source_consistency_manifest_ready",
+  "first_order_counts": {
+    "accessible": 228,
+    "inaccessible": 642
+  },
+  "forbidden_now": "Manifest validation is not model evidence; list labels must not silently override contradictory per-person binary labels.",
+  "independent_sampling_unit": "conv_id",
+  "list_binary_discrepancy_sets": [
+    "175-1-1",
+    "255-2-0"
+  ],
+  "manifest_sha256": "58f3db247e5436e1f3308c3cf6920ebc331e0d16702490b14c165a198a727955",
+  "n_accessibility_answerability_discrepancy_sets": 1,
+  "n_answerability_binary_questions": 3571,
+  "n_conversations": 253,
+  "n_info_binary_questions": 3571,
+  "n_list_binary_discrepancy_sets": 2,
+  "n_sets": 870,
+  "n_unique_sets": 870,
+  "official_archive_sha256": "1d08dfa0ea474c7f83b9bc7e3a7b466eab25194043489dd618b4c5223e1253a4",
+  "primary_label_surface": "per-person binary info-accessibility labels"
+}

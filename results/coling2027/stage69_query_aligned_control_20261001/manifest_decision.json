@@ -1,0 +1,19 @@
+{
+  "decision": "stage69_query_aligned_manifest_ready",
+  "complete": true,
+  "n_rows": 11520,
+  "n_worlds": 40,
+  "n_rotations": 8,
+  "n_exact_length_rows": 11520,
+  "ids_unique": true,
+  "alignment_pair_ids_unique": true,
+  "source_invariants_preserved": true,
+  "source_prompt_role_token_balance_exact": true,
+  "global_role_token_balance_exact": true,
+  "instruction_target_kind": "queried_belief",
+  "query_target_kind": "queried_belief",
+  "input_sha256": "df954c30dc6a9730180eb2b3c15ede2ee31fa5d66629101cb109b290a378ac1c",
+  "output_sha256": "afce76d68fad6ea341b64bd9909d3c7dc998dcfb6a6946a8828871efb888dd51",
+  "allowed_now": "Score the frozen query-aligned exact-balanced control manifest.",
+  "forbidden_now": "Manifest validity does not establish an aligned measurement gap or conflict amplification."
+}

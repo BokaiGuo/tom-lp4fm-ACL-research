@@ -1,0 +1,54 @@
+{
+  "agreement_ci": [
+    0.6652777777777777,
+    0.7819444444444444
+  ],
+  "agreement_gate_pass": true,
+  "agreement_rate": 0.7222222222222222,
+  "bootstrap_resamples": 20000,
+  "complete": true,
+  "decision": "stage77_greedy_generation_interface_agreement_only_validated",
+  "figure_review_complete": true,
+  "input_sha256": {
+    "docs/research/coling2027_stage77_greedy_generation_protocol_20261001.md": "5844af98af4afae69321738f831f3b8dbd740b32d6402926b2f2897a6f6c7691",
+    "runs/coling2027_multitoken_robustness_20260930/multitoken_sequence_scores.csv": "79dd37c023c5ac051d86b1430ec14b8ee03d48c461ee26db0c1c95f485dafeb7",
+    "runs/stage77_qwen25_greedy_generation_20261001/qwen25_greedy_generations.csv": "dbfa54d04c1775ec0885450489518e29ef107b8c66322a84e08dc2fdab9ca421"
+  },
+  "mapping_ci": [
+    1.0,
+    1.0
+  ],
+  "mapping_gate_pass": true,
+  "mapping_rate": 1.0,
+  "n_rows": 720,
+  "n_worlds": 20,
+  "output_sha256": {
+    "caption_candidate.md": "694419513d7ec3a6d5d91673ae09ebe28c4e3bd1e44a760fe15bd0dc45fa3623",
+    "docs/research/coling2027_stage77_greedy_generation_verdict_20261001.md": "02ef83c54092337f363d301830acd615c79d525eb564070a7fbe4c2ccdef644e",
+    "generated_source_distribution.csv": "96fb5ca444909fcb58de33b29ec6f335786936c20c521622cbc396d1a3352078",
+    "generation_topology.csv": "ebaf8adc472dea6c5c1105aa87783c78939e52dcfad85dfd3c9244da657b1873",
+    "greedy_generation_summary.pdf": "5a604d8ddf8133613b161eea707d69446fc32c1b19da1cf1d81dbcbd0d78be57",
+    "greedy_generation_summary.png": "bc4300b9d66042329d1b5459f0b9456aca4111c7c4c91dca0affdfe7bbffaa1a",
+    "greedy_generation_summary.svg": "d8ebb11586b9b58ee21cd24570a8f094e490f7f3d5ff689dd8abc72a90eaac2e",
+    "greedy_generation_summary_grayscale.png": "0b8cdec14af7b84118bbd32b664e1def07edacb12468fced840206ebfbe71c7d",
+    "mapping_and_agreement.csv": "e639aae9c4be4d9628bd86cbd7c25f928f4d6d5213940dc965615b693384ebe7",
+    "quality_report.json": "fe25a9d01b7d0cce50659ea9e4537ad31886779a268a634cb5e42b63b1fe62e0"
+  },
+  "paper_modified_or_inspected": false,
+  "positive_topology_gate_pass": false,
+  "research_complete": true,
+  "strong_interface_robustness_pass": false,
+  "structural": {
+    "four_token_limit_rows": 720,
+    "generation_rows": 720,
+    "greedy_rows": 720,
+    "id_sets_match": true,
+    "model_identity_rows": 720,
+    "n_worlds": 20,
+    "one_beam_rows": 720,
+    "source_rows": 720,
+    "unique_generation_ids": 720,
+    "unique_source_ids": 720
+  },
+  "submission_package_created_inspected_or_modified": false
+}

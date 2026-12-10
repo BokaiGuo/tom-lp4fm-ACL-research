@@ -1,0 +1,58 @@
+{
+  "script_report": {
+    "files": [
+      {
+        "path": "scripts/build_stage77_greedy_generation_audit.py",
+        "findings": [
+          {
+            "code": "figure_title",
+            "line": 158,
+            "message": "In-figure titles are often removed for manuscript figures.",
+            "snippet": ".set_title("
+          },
+          {
+            "code": "fonttype_missing",
+            "line": 12,
+            "message": "For matplotlib vector export, consider pdf.fonttype=42 and svg.fonttype='none'.",
+            "snippet": "matplotlib"
+          },
+          {
+            "code": "pdf_fonttype_not_set",
+            "line": null,
+            "message": "Matplotlib script does not visibly set pdf.fonttype=42; vector text may be less editable.",
+            "snippet": ""
+          }
+        ],
+        "finding_count": 3
+      }
+    ]
+  },
+  "figure_report": {
+    "files": [
+      {
+        "path": "results/coling2027/stage77_greedy_generation_20261001/greedy_generation_summary.png",
+        "exists": true,
+        "bytes": 157351,
+        "format": "png",
+        "width_px": 2893,
+        "height_px": 1011,
+        "mode": "RGBA",
+        "dpi": [
+          400.0,
+          400.0
+        ],
+        "width_in": 7.233,
+        "height_in": 2.528
+      }
+    ],
+    "has_vector": false,
+    "missing": []
+  },
+  "polish": {
+    "score": 7,
+    "penalties": [
+      "pdf_fonttype_not_set",
+      "no_vector_output"
+    ]
+  }
+}

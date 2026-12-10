@@ -1,0 +1,19 @@
+{
+  "complete": true,
+  "decision": "stage77_figure_quality_pass",
+  "grayscale_preview_created": true,
+  "manual_visual_review_checks": {
+    "axis_labels_complete_and_not_clipped": true,
+    "color_preview_legible": true,
+    "error_bars_and_reference_lines_distinguishable": true,
+    "grayscale_preview_legible": true,
+    "panel_titles_and_category_labels_legible": true,
+    "pdf_uses_embedded_truetype_or_cid_fonts": true
+  },
+  "manual_visual_review_status": "pass",
+  "raster_dpi": 400,
+  "vector_outputs": [
+    "pdf",
+    "svg"
+  ]
+}

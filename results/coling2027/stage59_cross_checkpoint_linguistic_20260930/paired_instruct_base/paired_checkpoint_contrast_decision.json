@@ -1,0 +1,11 @@
+{
+  "decision": "posthoc_paired_checkpoint_contrast_complete",
+  "n_paired_worlds": 30,
+  "holm_significant_axes": [
+    "description_order",
+    "coreference_pronoun_ambiguity",
+    "negation_evidential_wording"
+  ],
+  "allowed_now": "Report paired checkpoint differences as post-hoc descriptive evidence.",
+  "forbidden_now": "Do not attribute differences causally to instruction tuning or claim model-family generality."
+}

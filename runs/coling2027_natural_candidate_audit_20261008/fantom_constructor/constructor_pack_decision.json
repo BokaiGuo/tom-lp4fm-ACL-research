@@ -1,0 +1,14 @@
+{
+  "decision": "fantom_natural_candidate_constructor_pack_ready",
+  "dataset": "FANToM-v1",
+  "source": "external/fantom-main/data/fantom/fantom_v1.json",
+  "source_sha256": "6a898e95df9fa48608232e45a8eb8f531e4d633aaf1a023a2b910991a6bc7c6e",
+  "selection_seed": 20261008,
+  "n_source_sets": 870,
+  "n_selected_items": 237,
+  "n_independent_conversations": 237,
+  "selection_rule": "inaccessible first-order belief items only; one deterministic hash-ranked set per conversation",
+  "status": "candidate_construction_pending_human",
+  "allowed_now": "Use this sheet for human candidate construction and eligibility screening.",
+  "forbidden_now": "Do not score models, call the four-way intervention valid, or treat official wrong answers as reality without human evidence review."
+}

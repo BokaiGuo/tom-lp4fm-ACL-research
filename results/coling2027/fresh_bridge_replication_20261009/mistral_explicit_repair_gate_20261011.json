@@ -1,0 +1,15 @@
+{
+  "claim_boundary": "The explicit instruction plus adequate output budget repairs this matched Mistral probe; it does not replace the preregistered frozen result or establish a universal repair.",
+  "decision": "mistral_explicit_query_repair_passed",
+  "input": "/home/gbk/code/ToM/results/coling2027/fresh_bridge_replication_20261009/repair_probes_20261011/mistral_explicit_generations.csv",
+  "input_sha256": "54b3c72250caee655a026b1b01be6521c0dc787f925628782215b6a48e1d4629",
+  "instruction_variant": "query_source_explicit",
+  "mapping_status_counts": {
+    "mapped_unique": 4
+  },
+  "max_new_tokens": "16",
+  "pass": true,
+  "queried_belief_outputs": 4,
+  "rows": 4,
+  "scope": "matched exploratory 4-row probe; frozen max-4 bridge unchanged"
+}

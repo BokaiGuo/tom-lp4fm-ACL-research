@@ -1,0 +1,708 @@
+{
+  "captured_at_utc": "2026-10-11T06:13:55.577310+00:00",
+  "decision": "frozen_model_panel_modelscope_manifest_audit_complete",
+  "models": {
+    "llama32_3b_instruct": {
+      "all_modelscope_files_match": false,
+      "checked_file_count": 14,
+      "files": {
+        ".gitattributes": {
+          "local_present": false,
+          "local_sha256": null,
+          "local_size": null,
+          "matches": false,
+          "remote_revision": "e443548a5da3c59ed14484f4bf4a3c61cccd7cab",
+          "remote_sha256": "a064aaf95c0e90dfb935d9f5682bdf9912926220c9623b5e7f2a0a0acbce543f",
+          "remote_size": 1722
+        },
+        "LICENSE.txt": {
+          "local_present": false,
+          "local_sha256": null,
+          "local_size": null,
+          "matches": false,
+          "remote_revision": "e443548a5da3c59ed14484f4bf4a3c61cccd7cab",
+          "remote_sha256": "0b4284c1f87029e67654c7953afa16279961632cf73dcfe33374c4c2f298fa35",
+          "remote_size": 7712
+        },
+        "README.md": {
+          "local_present": false,
+          "local_sha256": null,
+          "local_size": null,
+          "matches": false,
+          "remote_revision": "4e7231b81c151c73632184994ac9a0149fcb22fd",
+          "remote_sha256": "8cea167f3aa4dbeea16d32caf6e446184e7e9aa9ebae7de6e3259ea049874570",
+          "remote_size": 41744
+        },
+        "USE_POLICY.md": {
+          "local_present": false,
+          "local_sha256": null,
+          "local_size": null,
+          "matches": false,
+          "remote_revision": "e443548a5da3c59ed14484f4bf4a3c61cccd7cab",
+          "remote_sha256": "40e2777d7faa6beaf98400654170f414d8ab29b921b5163ad4ea0a1d39894201",
+          "remote_size": 6021
+        },
+        "config.json": {
+          "local_present": true,
+          "local_sha256": "39fb36dc5416f445ebc4e71cb71fbcf6727e80a35836d8ba1a1474c318467b7a",
+          "local_size": 878,
+          "matches": true,
+          "remote_revision": "e443548a5da3c59ed14484f4bf4a3c61cccd7cab",
+          "remote_sha256": "39fb36dc5416f445ebc4e71cb71fbcf6727e80a35836d8ba1a1474c318467b7a",
+          "remote_size": 878
+        },
+        "configuration.json": {
+          "local_present": false,
+          "local_sha256": null,
+          "local_size": null,
+          "matches": false,
+          "remote_revision": "1de4f94e7a7b18502c026e838e0b417f2553f1cb",
+          "remote_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+          "remote_size": 2
+        },
+        "generation_config.json": {
+          "local_present": true,
+          "local_sha256": "88effbb63300dbbc7390143fbbdd9d9fa50587b37e8bfd16c8c90d4970a74a36",
+          "local_size": 189,
+          "matches": true,
+          "remote_revision": "e443548a5da3c59ed14484f4bf4a3c61cccd7cab",
+          "remote_sha256": "88effbb63300dbbc7390143fbbdd9d9fa50587b37e8bfd16c8c90d4970a74a36",
+          "remote_size": 189
+        },
+        "model-00001-of-00002.safetensors": {
+          "local_present": true,
+          "local_sha256": "13cbd6d16e927a0c5bad54102514e6e18b4a47b3a6eb911e39d678d328d19f55",
+          "local_size": 4965799096,
+          "matches": true,
+          "remote_revision": "e443548a5da3c59ed14484f4bf4a3c61cccd7cab",
+          "remote_sha256": "13cbd6d16e927a0c5bad54102514e6e18b4a47b3a6eb911e39d678d328d19f55",
+          "remote_size": 4965799096
+        },
+        "model-00002-of-00002.safetensors": {
+          "local_present": true,
+          "local_sha256": "7b770216613ac5c34d7c54bdff1fa616bc4e338a9d0b20af6303e48c295ee23c",
+          "local_size": 1459729952,
+          "matches": true,
+          "remote_revision": "e443548a5da3c59ed14484f4bf4a3c61cccd7cab",
+          "remote_sha256": "7b770216613ac5c34d7c54bdff1fa616bc4e338a9d0b20af6303e48c295ee23c",
+          "remote_size": 1459729952
+        },
+        "model.safetensors.index.json": {
+          "local_present": true,
+          "local_sha256": "0a57c30afc07c81610ae7fe013bea3b9d50365f9a8145ae98e8714220f3d7c7c",
+          "local_size": 20919,
+          "matches": true,
+          "remote_revision": "e443548a5da3c59ed14484f4bf4a3c61cccd7cab",
+          "remote_sha256": "0a57c30afc07c81610ae7fe013bea3b9d50365f9a8145ae98e8714220f3d7c7c",
+          "remote_size": 20919
+        },
+        "original": {
+          "local_present": false,
+          "local_sha256": null,
+          "local_size": null,
+          "matches": false,
+          "remote_revision": "e443548a5da3c59ed14484f4bf4a3c61cccd7cab",
+          "remote_sha256": "",
+          "remote_size": 0
+        },
+        "special_tokens_map.json": {
+          "local_present": true,
+          "local_sha256": "6f38c73729248f6c127296386e3cdde96e254636cc58b4169d3fd32328d9a8ec",
+          "local_size": 296,
+          "matches": true,
+          "remote_revision": "e443548a5da3c59ed14484f4bf4a3c61cccd7cab",
+          "remote_sha256": "6f38c73729248f6c127296386e3cdde96e254636cc58b4169d3fd32328d9a8ec",
+          "remote_size": 296
+        },
+        "tokenizer.json": {
+          "local_present": true,
+          "local_sha256": "79e3e522635f3171300913bb421464a87de6222182a0570b9b2ccba2a964b2b4",
+          "local_size": 9085657,
+          "matches": true,
+          "remote_revision": "e443548a5da3c59ed14484f4bf4a3c61cccd7cab",
+          "remote_sha256": "79e3e522635f3171300913bb421464a87de6222182a0570b9b2ccba2a964b2b4",
+          "remote_size": 9085657
+        },
+        "tokenizer_config.json": {
+          "local_present": true,
+          "local_sha256": "9823dcfdc1121869029da45192238e85cf44f0b232a6d9dc20e4fe6f4242a14e",
+          "local_size": 54528,
+          "matches": true,
+          "remote_revision": "e443548a5da3c59ed14484f4bf4a3c61cccd7cab",
+          "remote_sha256": "9823dcfdc1121869029da45192238e85cf44f0b232a6d9dc20e4fe6f4242a14e",
+          "remote_size": 54528
+        }
+      },
+      "local_extra_files": [
+        ".msc",
+        ".mv"
+      ],
+      "local_path": "/home/gbk/code/ToM/runs/stage65_llama32_3b_cross_family_20260930/model",
+      "local_path_exists": true,
+      "matched_file_count": 8,
+      "model_id": "LLM-Research/Llama-3.2-3B-Instruct",
+      "modelscope_file_revisions": [
+        "1de4f94e7a7b18502c026e838e0b417f2553f1cb",
+        "4e7231b81c151c73632184994ac9a0149fcb22fd",
+        "e443548a5da3c59ed14484f4bf4a3c61cccd7cab"
+      ],
+      "modelscope_manifest_file_count": 14,
+      "modelscope_manifest_sha256": "3cd307f6f7b970000aa43d767f1cab4de585aa9390bc640ab93e69f189f709f1",
+      "runtime_file_names": [
+        "config.json",
+        "model-00001-of-00002.safetensors",
+        "model-00002-of-00002.safetensors",
+        "model.safetensors.index.json",
+        "tokenizer.json"
+      ],
+      "runtime_files_match": true
+    },
+    "mistral7b_instruct_v03": {
+      "all_modelscope_files_match": false,
+      "checked_file_count": 14,
+      "files": {
+        ".gitattributes": {
+          "local_present": false,
+          "local_sha256": null,
+          "local_size": null,
+          "matches": false,
+          "remote_revision": "0072a8caf1282a42c8d823a0a5b40d69548a580a",
+          "remote_sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+          "remote_size": 1519
+        },
+        "README.md": {
+          "local_present": false,
+          "local_sha256": null,
+          "local_size": null,
+          "matches": false,
+          "remote_revision": "0072a8caf1282a42c8d823a0a5b40d69548a580a",
+          "remote_sha256": "29c6854b9574381b2bb374853085b12c989cb3e3108b1d0b6ec9b331f58cfe5b",
+          "remote_size": 3260
+        },
+        "config.json": {
+          "local_present": true,
+          "local_sha256": "9262d15f830e511429ccd175a71680e51c656ef3a4aa7460f3e9596508d32487",
+          "local_size": 724,
+          "matches": true,
+          "remote_revision": "f2dab2b66b262f0fdf9f5001fe4072ac3960ba69",
+          "remote_sha256": "9262d15f830e511429ccd175a71680e51c656ef3a4aa7460f3e9596508d32487",
+          "remote_size": 724
+        },
+        "configuration.json": {
+          "local_present": false,
+          "local_sha256": null,
+          "local_size": null,
+          "matches": false,
+          "remote_revision": "1636781052754611a9d5d96c5b8684dbcef260a2",
+          "remote_sha256": "f625873f5df26193fae3ff45d3054667f5a9e91d644156add3310f258c495383",
+          "remote_size": 38
+        },
+        "generation_config.json": {
+          "local_present": true,
+          "local_sha256": "1be59aba03aa1e31bef5bc190a3a2591ad1a754f96afcecc42bd342722447220",
+          "local_size": 157,
+          "matches": true,
+          "remote_revision": "f2dab2b66b262f0fdf9f5001fe4072ac3960ba69",
+          "remote_sha256": "1be59aba03aa1e31bef5bc190a3a2591ad1a754f96afcecc42bd342722447220",
+          "remote_size": 157
+        },
+        "model-00001-of-00003.safetensors": {
+          "local_present": true,
+          "local_sha256": "ce6fb6f6f4d0183f4813cbf4ece24109da629a08d4210da46f77e1d8b0bd5c19",
+          "local_size": 4949453792,
+          "matches": true,
+          "remote_revision": "1636781052754611a9d5d96c5b8684dbcef260a2",
+          "remote_sha256": "ce6fb6f6f4d0183f4813cbf4ece24109da629a08d4210da46f77e1d8b0bd5c19",
+          "remote_size": 4949453792
+        },
+        "model-00002-of-00003.safetensors": {
+          "local_present": true,
+          "local_sha256": "8c0e72f148366b6a3709e002a98706a33d31aec8515090c856c95b2044f92ae0",
+          "local_size": 4999819336,
+          "matches": true,
+          "remote_revision": "1636781052754611a9d5d96c5b8684dbcef260a2",
+          "remote_sha256": "8c0e72f148366b6a3709e002a98706a33d31aec8515090c856c95b2044f92ae0",
+          "remote_size": 4999819336
+        },
+        "model-00003-of-00003.safetensors": {
+          "local_present": true,
+          "local_sha256": "905dd405363e43d95779c1c1155a2dbfd36155914ae95dbd934e12e490cfb4ca",
+          "local_size": 4546807800,
+          "matches": true,
+          "remote_revision": "1636781052754611a9d5d96c5b8684dbcef260a2",
+          "remote_sha256": "905dd405363e43d95779c1c1155a2dbfd36155914ae95dbd934e12e490cfb4ca",
+          "remote_size": 4546807800
+        },
+        "model.safetensors.index.json": {
+          "local_present": true,
+          "local_sha256": "e489ba553b87cde188d921b1a8283c2e0b9d33d635b88147d96ff0fcd6250016",
+          "local_size": 23950,
+          "matches": true,
+          "remote_revision": "1636781052754611a9d5d96c5b8684dbcef260a2",
+          "remote_sha256": "e489ba553b87cde188d921b1a8283c2e0b9d33d635b88147d96ff0fcd6250016",
+          "remote_size": 23950
+        },
+        "special_tokens_map.json": {
+          "local_present": true,
+          "local_sha256": "63b489faa6ae280faead386b49f5b0de0fb72d7401dea2e3ce169f26a0b8bc2d",
+          "local_size": 446,
+          "matches": true,
+          "remote_revision": "0072a8caf1282a42c8d823a0a5b40d69548a580a",
+          "remote_sha256": "63b489faa6ae280faead386b49f5b0de0fb72d7401dea2e3ce169f26a0b8bc2d",
+          "remote_size": 446
+        },
+        "tokenizer.json": {
+          "local_present": true,
+          "local_sha256": "60b945759e27a63c3c5c0ca675881f5a73b4aa38b5d1d6818570308d4f1a3c59",
+          "local_size": 1961548,
+          "matches": true,
+          "remote_revision": "0072a8caf1282a42c8d823a0a5b40d69548a580a",
+          "remote_sha256": "60b945759e27a63c3c5c0ca675881f5a73b4aa38b5d1d6818570308d4f1a3c59",
+          "remote_size": 1961548
+        },
+        "tokenizer.model": {
+          "local_present": true,
+          "local_sha256": "37f00374dea48658ee8f5d0f21895b9bc55cb0103939607c8185bfd1c6ca1f89",
+          "local_size": 587404,
+          "matches": true,
+          "remote_revision": "1636781052754611a9d5d96c5b8684dbcef260a2",
+          "remote_sha256": "37f00374dea48658ee8f5d0f21895b9bc55cb0103939607c8185bfd1c6ca1f89",
+          "remote_size": 587404
+        },
+        "tokenizer.model.v3": {
+          "local_present": true,
+          "local_sha256": "37f00374dea48658ee8f5d0f21895b9bc55cb0103939607c8185bfd1c6ca1f89",
+          "local_size": 587404,
+          "matches": true,
+          "remote_revision": "c8cfccbcfd71d4e3479498c30b2823bab19c4687",
+          "remote_sha256": "37f00374dea48658ee8f5d0f21895b9bc55cb0103939607c8185bfd1c6ca1f89",
+          "remote_size": 587404
+        },
+        "tokenizer_config.json": {
+          "local_present": true,
+          "local_sha256": "b0c776216a54c6d031866d1dff0b31715bd73f5ba87f8a30eb35e8c603dff95d",
+          "local_size": 140911,
+          "matches": true,
+          "remote_revision": "f2dab2b66b262f0fdf9f5001fe4072ac3960ba69",
+          "remote_sha256": "b0c776216a54c6d031866d1dff0b31715bd73f5ba87f8a30eb35e8c603dff95d",
+          "remote_size": 140911
+        }
+      },
+      "local_extra_files": [
+        ".msc",
+        ".mv"
+      ],
+      "local_path": "/home/gbk/code/ToM/runs/stage64_mistral7b_independent_topology_20260930/model",
+      "local_path_exists": true,
+      "matched_file_count": 11,
+      "model_id": "LLM-Research/Mistral-7B-Instruct-v0.3",
+      "modelscope_file_revisions": [
+        "0072a8caf1282a42c8d823a0a5b40d69548a580a",
+        "1636781052754611a9d5d96c5b8684dbcef260a2",
+        "c8cfccbcfd71d4e3479498c30b2823bab19c4687",
+        "f2dab2b66b262f0fdf9f5001fe4072ac3960ba69"
+      ],
+      "modelscope_manifest_file_count": 14,
+      "modelscope_manifest_sha256": "d066b9cb35f18ef18532304a44dab3662a5c01bea6bb391f617f2bdf6e4ac521",
+      "runtime_file_names": [
+        "config.json",
+        "model-00001-of-00003.safetensors",
+        "model-00002-of-00003.safetensors",
+        "model-00003-of-00003.safetensors",
+        "model.safetensors.index.json",
+        "tokenizer.json",
+        "tokenizer.model",
+        "tokenizer.model.v3"
+      ],
+      "runtime_files_match": true
+    },
+    "phi35_mini_instruct": {
+      "all_modelscope_files_match": false,
+      "checked_file_count": 21,
+      "files": {
+        ".gitattributes": {
+          "local_present": true,
+          "local_sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+          "local_size": 1519,
+          "matches": false,
+          "remote_revision": "587caa7dcc3598f0660243d04c17d8c24bbb1e0e",
+          "remote_sha256": "c797d44f97868b5c4adc630e543e8cdcb5ac2c430f2fbad471b4394f81760d6c",
+          "remote_size": 1588
+        },
+        "CODE_OF_CONDUCT.md": {
+          "local_present": true,
+          "local_sha256": "539b1bfc810aa62738af95866bfe584d568b0dca71aebed0bd81db0bdaebade3",
+          "local_size": 453,
+          "matches": true,
+          "remote_revision": "587caa7dcc3598f0660243d04c17d8c24bbb1e0e",
+          "remote_sha256": "539b1bfc810aa62738af95866bfe584d568b0dca71aebed0bd81db0bdaebade3",
+          "remote_size": 453
+        },
+        "LICENSE": {
+          "local_present": true,
+          "local_sha256": "fa8235e5b48faca34e3ca98cf4f694ef08bd216d28b58071a1f85b1d50cb814d",
+          "local_size": 1084,
+          "matches": true,
+          "remote_revision": "587caa7dcc3598f0660243d04c17d8c24bbb1e0e",
+          "remote_sha256": "fa8235e5b48faca34e3ca98cf4f694ef08bd216d28b58071a1f85b1d50cb814d",
+          "remote_size": 1084
+        },
+        "NOTICE.md": {
+          "local_present": true,
+          "local_sha256": "a3386cc7125ec75ed34d4f0a340c47782982095e251d322e01d8ecab22d87ba4",
+          "local_size": 1809,
+          "matches": true,
+          "remote_revision": "587caa7dcc3598f0660243d04c17d8c24bbb1e0e",
+          "remote_sha256": "a3386cc7125ec75ed34d4f0a340c47782982095e251d322e01d8ecab22d87ba4",
+          "remote_size": 1809
+        },
+        "README.md": {
+          "local_present": true,
+          "local_sha256": "cab9d7e23368cf9e8ba469e6c9facf2535f4d32eb9381a604d6d6757f9915b94",
+          "local_size": 48686,
+          "matches": true,
+          "remote_revision": "08756d77eca83b8d0971729012b44a38e74adc99",
+          "remote_sha256": "cab9d7e23368cf9e8ba469e6c9facf2535f4d32eb9381a604d6d6757f9915b94",
+          "remote_size": 48686
+        },
+        "SECURITY.md": {
+          "local_present": true,
+          "local_sha256": "7b6976eec43edfa68b79a459dd089c56b7a395916dbf1a01bd11e6d86e12128f",
+          "local_size": 2656,
+          "matches": true,
+          "remote_revision": "587caa7dcc3598f0660243d04c17d8c24bbb1e0e",
+          "remote_sha256": "7b6976eec43edfa68b79a459dd089c56b7a395916dbf1a01bd11e6d86e12128f",
+          "remote_size": 2656
+        },
+        "added_tokens.json": {
+          "local_present": true,
+          "local_sha256": "f8e5a880c6c563a126d9efacb654e105fc4b66f21e5a540f04436e9487a955fb",
+          "local_size": 306,
+          "matches": true,
+          "remote_revision": "587caa7dcc3598f0660243d04c17d8c24bbb1e0e",
+          "remote_sha256": "f8e5a880c6c563a126d9efacb654e105fc4b66f21e5a540f04436e9487a955fb",
+          "remote_size": 306
+        },
+        "config.json": {
+          "local_present": true,
+          "local_sha256": "224de4f6a15b9d2a89695ec04b7f7ab2dd93a008a506979925e5a88cb5804974",
+          "local_size": 3451,
+          "matches": true,
+          "remote_revision": "587caa7dcc3598f0660243d04c17d8c24bbb1e0e",
+          "remote_sha256": "224de4f6a15b9d2a89695ec04b7f7ab2dd93a008a506979925e5a88cb5804974",
+          "remote_size": 3451
+        },
+        "configuration.json": {
+          "local_present": true,
+          "local_sha256": "f888421726665e8a84b738eed42a64875aed79de8be7daade851ac8bf4c0cef9",
+          "local_size": 73,
+          "matches": true,
+          "remote_revision": "587caa7dcc3598f0660243d04c17d8c24bbb1e0e",
+          "remote_sha256": "f888421726665e8a84b738eed42a64875aed79de8be7daade851ac8bf4c0cef9",
+          "remote_size": 73
+        },
+        "configuration_phi3.py": {
+          "local_present": true,
+          "local_sha256": "d25f57c0823fcb9753880a25e79ab562b039d6187102ac13e4ff26dd11e9a81c",
+          "local_size": 11153,
+          "matches": true,
+          "remote_revision": "587caa7dcc3598f0660243d04c17d8c24bbb1e0e",
+          "remote_sha256": "d25f57c0823fcb9753880a25e79ab562b039d6187102ac13e4ff26dd11e9a81c",
+          "remote_size": 11153
+        },
+        "data_summary_card.md": {
+          "local_present": true,
+          "local_sha256": "f53f1f3f9742a3092b3f518de539b886272d85cc90d05f071224deee0ceb1318",
+          "local_size": 4088,
+          "matches": true,
+          "remote_revision": "08756d77eca83b8d0971729012b44a38e74adc99",
+          "remote_sha256": "f53f1f3f9742a3092b3f518de539b886272d85cc90d05f071224deee0ceb1318",
+          "remote_size": 4088
+        },
+        "generation_config.json": {
+          "local_present": true,
+          "local_sha256": "71ff75d883319b53e16cbb8c7b61363a5138e3d342fc79dd96c2b1cb208d8ff8",
+          "local_size": 195,
+          "matches": true,
+          "remote_revision": "587caa7dcc3598f0660243d04c17d8c24bbb1e0e",
+          "remote_sha256": "71ff75d883319b53e16cbb8c7b61363a5138e3d342fc79dd96c2b1cb208d8ff8",
+          "remote_size": 195
+        },
+        "model-00001-of-00002.safetensors": {
+          "local_present": true,
+          "local_sha256": "c5214cdb995ed3dd716add8d9efbfe016b76bb2f1c4c1e6c1c6a95497d7a8837",
+          "local_size": 4972489328,
+          "matches": true,
+          "remote_revision": "587caa7dcc3598f0660243d04c17d8c24bbb1e0e",
+          "remote_sha256": "c5214cdb995ed3dd716add8d9efbfe016b76bb2f1c4c1e6c1c6a95497d7a8837",
+          "remote_size": 4972489328
+        },
+        "model-00002-of-00002.safetensors": {
+          "local_present": true,
+          "local_sha256": "41246eed2b75b66526339c5d32d6f7acdefe0bd24180f97c74303f4656877344",
+          "local_size": 2669692552,
+          "matches": true,
+          "remote_revision": "587caa7dcc3598f0660243d04c17d8c24bbb1e0e",
+          "remote_sha256": "41246eed2b75b66526339c5d32d6f7acdefe0bd24180f97c74303f4656877344",
+          "remote_size": 2669692552
+        },
+        "model.safetensors.index.json": {
+          "local_present": true,
+          "local_sha256": "6eec78ee2a442445d9d342a7cd9a763da40a49bd91d8611b7db5e9a29c90a428",
+          "local_size": 16331,
+          "matches": true,
+          "remote_revision": "587caa7dcc3598f0660243d04c17d8c24bbb1e0e",
+          "remote_sha256": "6eec78ee2a442445d9d342a7cd9a763da40a49bd91d8611b7db5e9a29c90a428",
+          "remote_size": 16331
+        },
+        "modeling_phi3.py": {
+          "local_present": true,
+          "local_sha256": "e737b46584be3ee907165eab54d8b18a18214acca4392a3ac9cbf37dbf9d3302",
+          "local_size": 73814,
+          "matches": true,
+          "remote_revision": "587caa7dcc3598f0660243d04c17d8c24bbb1e0e",
+          "remote_sha256": "e737b46584be3ee907165eab54d8b18a18214acca4392a3ac9cbf37dbf9d3302",
+          "remote_size": 73814
+        },
+        "sample_finetune.py": {
+          "local_present": true,
+          "local_sha256": "efb628083228e5248b7dff300e038964ea98b5c170c7544befa63b2675ae8491",
+          "local_size": 6131,
+          "matches": true,
+          "remote_revision": "587caa7dcc3598f0660243d04c17d8c24bbb1e0e",
+          "remote_sha256": "efb628083228e5248b7dff300e038964ea98b5c170c7544befa63b2675ae8491",
+          "remote_size": 6131
+        },
+        "special_tokens_map.json": {
+          "local_present": true,
+          "local_sha256": "4e87d5e13d218af26da10a072490ebc08ccadddaef10ab0ec52b33204a49e918",
+          "local_size": 665,
+          "matches": true,
+          "remote_revision": "587caa7dcc3598f0660243d04c17d8c24bbb1e0e",
+          "remote_sha256": "4e87d5e13d218af26da10a072490ebc08ccadddaef10ab0ec52b33204a49e918",
+          "remote_size": 665
+        },
+        "tokenizer.json": {
+          "local_present": true,
+          "local_sha256": "9e2ae3d66819f163cdcfedba5078f3a3af8118c2712491ed60912f77886bda6f",
+          "local_size": 1844408,
+          "matches": true,
+          "remote_revision": "587caa7dcc3598f0660243d04c17d8c24bbb1e0e",
+          "remote_sha256": "9e2ae3d66819f163cdcfedba5078f3a3af8118c2712491ed60912f77886bda6f",
+          "remote_size": 1844408
+        },
+        "tokenizer.model": {
+          "local_present": true,
+          "local_sha256": "9e556afd44213b6bd1be2b850ebbbd98f5481437a8021afaf58ee7fb1818d347",
+          "local_size": 499723,
+          "matches": true,
+          "remote_revision": "587caa7dcc3598f0660243d04c17d8c24bbb1e0e",
+          "remote_sha256": "9e556afd44213b6bd1be2b850ebbbd98f5481437a8021afaf58ee7fb1818d347",
+          "remote_size": 499723
+        },
+        "tokenizer_config.json": {
+          "local_present": true,
+          "local_sha256": "92a6e3f894075fda19f47d8755c6ce65b2a974716307d13ae5d79196011ebb44",
+          "local_size": 3984,
+          "matches": true,
+          "remote_revision": "587caa7dcc3598f0660243d04c17d8c24bbb1e0e",
+          "remote_sha256": "92a6e3f894075fda19f47d8755c6ce65b2a974716307d13ae5d79196011ebb44",
+          "remote_size": 3984
+        }
+      },
+      "local_extra_files": [
+        ".msc",
+        ".mv"
+      ],
+      "local_path": "/home/gbk/code/ToM/runs/coling2027_frozen_model_panel_20261008/phi35_model",
+      "local_path_exists": true,
+      "matched_file_count": 20,
+      "model_id": "LLM-Research/Phi-3.5-mini-instruct",
+      "modelscope_file_revisions": [
+        "08756d77eca83b8d0971729012b44a38e74adc99",
+        "587caa7dcc3598f0660243d04c17d8c24bbb1e0e"
+      ],
+      "modelscope_manifest_file_count": 21,
+      "modelscope_manifest_sha256": "470d4bb11c7bb7b32c8e4e26f682df9cf07835d5464b06eb52ef1943bf694142",
+      "runtime_file_names": [
+        "config.json",
+        "model-00001-of-00002.safetensors",
+        "model-00002-of-00002.safetensors",
+        "model.safetensors.index.json",
+        "tokenizer.json",
+        "tokenizer.model"
+      ],
+      "runtime_files_match": true
+    },
+    "qwen25_7b_instruct": {
+      "all_modelscope_files_match": false,
+      "checked_file_count": 15,
+      "files": {
+        ".gitattributes": {
+          "local_present": false,
+          "local_sha256": null,
+          "local_size": null,
+          "matches": false,
+          "remote_revision": "fdfde8125c6a7603b89aeac1cca5c2005dff9dfe",
+          "remote_sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+          "remote_size": 1519
+        },
+        "LICENSE": {
+          "local_present": false,
+          "local_sha256": null,
+          "local_size": null,
+          "matches": false,
+          "remote_revision": "fa95f80e2d05cc354e0ff58e517fa8800a8a9261",
+          "remote_sha256": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e",
+          "remote_size": 11343
+        },
+        "README.md": {
+          "local_present": false,
+          "local_sha256": null,
+          "local_size": null,
+          "matches": false,
+          "remote_revision": "16c174980d8a1492910551634b4969e69cdc2444",
+          "remote_sha256": "f366f33bbf6bcadbb7d87f0a21a7b65584a56b8d58b0743c77c88bee625b93a6",
+          "remote_size": 6240
+        },
+        "config.json": {
+          "local_present": true,
+          "local_sha256": "7463bb0ea78315365e6c6b74de4e73bbcc8359dfb0c5a737584e077d42c0b03c",
+          "local_size": 663,
+          "matches": true,
+          "remote_revision": "3fe289ea2828843e2d3f4f7449848eae7b1d8e7e",
+          "remote_sha256": "7463bb0ea78315365e6c6b74de4e73bbcc8359dfb0c5a737584e077d42c0b03c",
+          "remote_size": 663
+        },
+        "configuration.json": {
+          "local_present": false,
+          "local_sha256": null,
+          "local_size": null,
+          "matches": false,
+          "remote_revision": "9e90f9935d9f66837a549f7bae15b25ec6ea5649",
+          "remote_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+          "remote_size": 2
+        },
+        "generation_config.json": {
+          "local_present": true,
+          "local_sha256": "3a8f9087e486054c8a4a08dae2e5a3ba62e23da212b5b8c08bc42cb983c3459f",
+          "local_size": 243,
+          "matches": true,
+          "remote_revision": "077a6aff06a7d75066ecc3abe12ce0d673873603",
+          "remote_sha256": "3a8f9087e486054c8a4a08dae2e5a3ba62e23da212b5b8c08bc42cb983c3459f",
+          "remote_size": 243
+        },
+        "merges.txt": {
+          "local_present": true,
+          "local_sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+          "local_size": 1671839,
+          "matches": true,
+          "remote_revision": "077a6aff06a7d75066ecc3abe12ce0d673873603",
+          "remote_sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+          "remote_size": 1671839
+        },
+        "model-00001-of-00004.safetensors": {
+          "local_present": true,
+          "local_sha256": "a1333e6293854747c481288ea83b348226af178dd565c49b6f9495ba1966aba7",
+          "local_size": 3945441440,
+          "matches": true,
+          "remote_revision": "077a6aff06a7d75066ecc3abe12ce0d673873603",
+          "remote_sha256": "a1333e6293854747c481288ea83b348226af178dd565c49b6f9495ba1966aba7",
+          "remote_size": 3945441440
+        },
+        "model-00002-of-00004.safetensors": {
+          "local_present": true,
+          "local_sha256": "f5d25a2772cb825164a2a2c0fb6d51a87e282abf21e4dd75bc5cfb3cd0ea6185",
+          "local_size": 3864726352,
+          "matches": true,
+          "remote_revision": "077a6aff06a7d75066ecc3abe12ce0d673873603",
+          "remote_sha256": "f5d25a2772cb825164a2a2c0fb6d51a87e282abf21e4dd75bc5cfb3cd0ea6185",
+          "remote_size": 3864726352
+        },
+        "model-00003-of-00004.safetensors": {
+          "local_present": true,
+          "local_sha256": "8efdec4c1bc12317ae1a38dc42b595ce777738a64deea3fcb8a0a91381bcdfd5",
+          "local_size": 3864726424,
+          "matches": true,
+          "remote_revision": "077a6aff06a7d75066ecc3abe12ce0d673873603",
+          "remote_sha256": "8efdec4c1bc12317ae1a38dc42b595ce777738a64deea3fcb8a0a91381bcdfd5",
+          "remote_size": 3864726424
+        },
+        "model-00004-of-00004.safetensors": {
+          "local_present": true,
+          "local_sha256": "1a72d403cdf0c1ec3cb7f289f17b394a01e64394c2e9b3c0f94dbce3faf879bd",
+          "local_size": 3556377672,
+          "matches": true,
+          "remote_revision": "077a6aff06a7d75066ecc3abe12ce0d673873603",
+          "remote_sha256": "1a72d403cdf0c1ec3cb7f289f17b394a01e64394c2e9b3c0f94dbce3faf879bd",
+          "remote_size": 3556377672
+        },
+        "model.safetensors.index.json": {
+          "local_present": true,
+          "local_sha256": "624bf7c47cd12468fdc16e38a47cf4f19e0415b859a223ba3c027eed2f0e1028",
+          "local_size": 27752,
+          "matches": true,
+          "remote_revision": "077a6aff06a7d75066ecc3abe12ce0d673873603",
+          "remote_sha256": "624bf7c47cd12468fdc16e38a47cf4f19e0415b859a223ba3c027eed2f0e1028",
+          "remote_size": 27752
+        },
+        "tokenizer.json": {
+          "local_present": true,
+          "local_sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+          "local_size": 7031645,
+          "matches": true,
+          "remote_revision": "077a6aff06a7d75066ecc3abe12ce0d673873603",
+          "remote_sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+          "remote_size": 7031645
+        },
+        "tokenizer_config.json": {
+          "local_present": true,
+          "local_sha256": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+          "local_size": 7305,
+          "matches": true,
+          "remote_revision": "4d49b02f20440ba06b7f232b4d6b3efc4393cec4",
+          "remote_sha256": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+          "remote_size": 7305
+        },
+        "vocab.json": {
+          "local_present": true,
+          "local_sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+          "local_size": 2776833,
+          "matches": true,
+          "remote_revision": "077a6aff06a7d75066ecc3abe12ce0d673873603",
+          "remote_sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+          "remote_size": 2776833
+        }
+      },
+      "local_extra_files": [
+        "mirror_download_manifest.json"
+      ],
+      "local_path": "/home/gbk/code/ToM/runs/stage44_linguistic_smoke_20260801/model_slot/hf/hub/models--Qwen--Qwen2.5-7B-Instruct/snapshots/a09a35458c702b33eeacc393d103063234e8bc28",
+      "local_path_exists": true,
+      "matched_file_count": 11,
+      "model_id": "Qwen/Qwen2.5-7B-Instruct",
+      "modelscope_file_revisions": [
+        "077a6aff06a7d75066ecc3abe12ce0d673873603",
+        "16c174980d8a1492910551634b4969e69cdc2444",
+        "3fe289ea2828843e2d3f4f7449848eae7b1d8e7e",
+        "4d49b02f20440ba06b7f232b4d6b3efc4393cec4",
+        "9e90f9935d9f66837a549f7bae15b25ec6ea5649",
+        "fa95f80e2d05cc354e0ff58e517fa8800a8a9261",
+        "fdfde8125c6a7603b89aeac1cca5c2005dff9dfe"
+      ],
+      "modelscope_manifest_file_count": 15,
+      "modelscope_manifest_sha256": "01c956d7b51706e5f8dc26467baa9fb3719fabb7c2186948eb76299028b92974",
+      "runtime_file_names": [
+        "config.json",
+        "model-00001-of-00004.safetensors",
+        "model-00002-of-00004.safetensors",
+        "model-00003-of-00004.safetensors",
+        "model-00004-of-00004.safetensors",
+        "model.safetensors.index.json",
+        "tokenizer.json"
+      ],
+      "runtime_files_match": true
+    }
+  },
+  "source": "ModelScope repository file manifests at Revision=master; no weights downloaded"
+}

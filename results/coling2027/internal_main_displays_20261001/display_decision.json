@@ -1,0 +1,33 @@
+{
+  "complete": true,
+  "decision": "coling_internal_main_displays_validated",
+  "deepseek_independent_architecture": false,
+  "input_sha256": {
+    "results/coling2027/internal_rewrite_spec_20261001/rewrite_spec.json": "00bd691a6404612eaa3e69d2f176316432a66c5dfadaf8ffc5fc85adb9bb07a4",
+    "results/coling2027/numeric_trace_registry_20261001/numeric_trace_registry.csv": "21a9b1730ecf3175931c3b7dd12cbbfed5ca1be964c71c195c1cfbcfc7454eb3"
+  },
+  "measurement_all_ci_lower_bounds_positive": true,
+  "measurement_gap_has_independent_architecture_replication": true,
+  "measurement_rows": 10,
+  "mistral_gap_magnitude_vocabulary_sensitive": true,
+  "mistral_independent_architecture": true,
+  "mistral_profile_b_minus_a_hidden_rate": 0.07777777777777778,
+  "mistral_second_vocabulary_replication": true,
+  "output_sha256": {
+    "caption_candidates.md": "bd3565babbec50c277df950e1638cd3b0ea62846d8a4ae5b4a17292ef6d7a0ec",
+    "complete_sequence_topology_boundary.pdf": "8550c9238f115cfbd7f8ebf931cf83c950ed7b87107ecee3c983ac25e1dc7586",
+    "complete_sequence_topology_boundary.png": "3154ced9d80944da252876a3651c9ce1cf41e57bf3698661768fc6a29b152f72",
+    "complete_sequence_topology_boundary.svg": "0dc149e7d152459620206ff6cbaa398cda283964888cae425c1cc9c3c5975221",
+    "complete_sequence_topology_boundary_data.csv": "cdc610579a8ab4ed58d55f17ab2b5a851c42fa86563cdc83c9debc26862dbc69",
+    "measurement_gap_robustness.pdf": "91b17f1b80f7a200ac1a3c1416b19fb3e89afc1d5c05d71d6060139ea74cc846",
+    "measurement_gap_robustness.png": "c066e694713972fbb4aadc1ff047acadade3aa6456494e91b6a4f245ee52f6d0",
+    "measurement_gap_robustness.svg": "c11d70da4db6c5023b4a5c7970c11776807f73df6c6aa13cc438387c5cce2e50",
+    "measurement_gap_robustness_data.csv": "db22cfadec63c9645954f0521003c0993a1236657e49fb6607eaac5829246357"
+  },
+  "paper_modified": false,
+  "research_only": true,
+  "submission_package_created_inspected_or_modified": false,
+  "topology_complete_sequence_interface_only": true,
+  "topology_invariant_across_named_checkpoints": false,
+  "topology_rows": 18
+}

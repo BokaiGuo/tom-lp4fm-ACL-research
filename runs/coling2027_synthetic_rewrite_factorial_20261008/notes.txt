@@ -1,0 +1,74 @@
+Experiment: prospective synthetic candidate-set rewrite factorial
+Date: 2026-10-08
+
+Purpose
+Measure whether pairwise-correct ToM choices fail in the complete candidate set,
+and whether full-set vulnerability changes under description order and reference
+form. Provenance is descriptive because the earlier frozen Qwen-positive
+prediction was independently falsified.
+
+Final frozen manifest
+- SHA-256: bdb6676b080e1bf70f8d1db391349f7b4a958cbfd3fee64737b123d626f3d584
+- 144 independent worlds
+- 6,912 rows/model; 48 rows/world
+- 3 new schemas, 12 lexical packs, 3 provenance conditions, 2 orders,
+  2 reference forms, and 4 display rotations
+- candidates are two tokens under both model tokenizers and have zero exact
+  overlap with the prior synthetic candidate pools
+
+Confirmatory directions
+- event-first minus belief-first vulnerability: positive
+- controlled-pronoun minus explicit-name vulnerability: negative
+- Holm correction across these two tests within model
+- 20,000 world-cluster bootstrap resamples
+
+Execution recipe
+- Qwen2.5-7B-Instruct: local pinned snapshot, 8-bit, batch 16, partial precision evidence
+- Llama-3.2-3B-Instruct: local pinned model, float16, batch 16, final precision evidence
+- summed two-token autoregressive sequence log-probability
+
+Pre-analysis corrections
+Discarded design drafts and unanalysed score fragments are preserved in
+invalid_* subdirectories. The full reasons and severity/validity consequences
+are recorded in docs/research/coling2027_synthetic_rewrite_factorial_design_audit_log_20261008.md.
+
+Status
+Qwen scoring completed with 6,912/6,912 unique rows under one batch-16 recipe;
+the score-table SHA-256 is
+0dbe2b5d876968a7c6826c5b7ed0b0b42798ffa6e7872e99053e50d252266b2b.
+Llama scoring completed with 6,912/6,912 unique rows under one batch-16
+float16 recipe; the score-table SHA-256 is
+af33d0c5d4eb685a3de0f389fa16c49b9c1ead8f363c3390fd3d1614fa1b2d03.
+Both complete score tables passed coverage and manifest-hash validation.
+
+Frozen analysis verdict
+- decision: candidate_set_gap_and_language_axis_confirmed
+- 20,000 world-cluster bootstrap resamples; n=144 independent worlds/model
+- Llama pairwise accuracy: 0.382 [0.328, 0.440]
+- Llama full-set accuracy: 0.174 [0.142, 0.206]
+- Llama joint hidden-failure prevalence: 0.209 [0.177, 0.241]
+- Qwen pairwise accuracy: 0.324 [0.281, 0.367]
+- Qwen full-set accuracy: 0.310 [0.269, 0.353]
+- Qwen joint hidden-failure prevalence: 0.014 [0.009, 0.019]
+
+Frozen language-axis tests
+- Llama event-first minus belief-first: -0.779 [-0.886, -0.677]; the
+  preregistered positive direction failed.
+- Llama controlled-pronoun minus explicit-name: -0.261 [-0.305, -0.218]; the
+  preregistered negative direction passed.
+- Qwen event-first minus belief-first: -2.920 [-3.337, -2.494]; the
+  preregistered positive direction failed.
+- Qwen controlled-pronoun minus explicit-name: +2.114 [1.818, 2.411]; the
+  preregistered negative direction failed.
+- Holm-adjusted two-sided bootstrap p=0 for all four primary contrasts at the
+  20,000-resample resolution.
+
+Claim boundary
+Both named models exhibit pairwise-correct/full-set-wrong decisions, but the
+size is strongly model-dependent. At least one frozen language axis is
+confirmed in Llama only. Neither model supports a promotable composition claim
+because lexical-pack directions are not uniform. The new Qwen structures do
+not confirm the earlier Qwen-positive provenance direction; provenance remains
+descriptive and cannot be presented as an internal routing mechanism or a
+cross-model law. Qwen results remain partial evidence because this run used
+8-bit weights; Llama results are final float16 evidence.

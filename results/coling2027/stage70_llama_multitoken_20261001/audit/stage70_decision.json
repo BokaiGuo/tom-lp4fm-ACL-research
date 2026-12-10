@@ -1,0 +1,41 @@
+{
+  "decision": "stage70_llama_multitoken_measurement_gap_validated",
+  "complete": true,
+  "primary_gap_pass": true,
+  "structural_checks": {
+    "manifest_rows": 720,
+    "score_rows": 720,
+    "unique_manifest_ids": 720,
+    "unique_score_ids": 720,
+    "score_ids_match_manifest": true,
+    "matched_single_rows": 720,
+    "matched_single_ids_complete": true,
+    "n_worlds": 20,
+    "n_parent_groups": 120,
+    "finite_score_rows": 720,
+    "exact_prompt_match_rows": 720,
+    "exact_context_length_rows": 720,
+    "distinct_candidate_rows": 720,
+    "two_token_candidate_rows": 720,
+    "sequence_score_type_rows": 720,
+    "model_identity_rows": 720
+  },
+  "n_rows": 720,
+  "n_worlds": 20,
+  "n_parent_groups": 120,
+  "score_type": "summed_autoregressive_logprob",
+  "primary_inference": "95% world-bootstrap CI lower bound above zero",
+  "secondary_interface_shift_inference": "two-sided world sign-flip diagnostic",
+  "input_sha256": {
+    "runs/stage70_llama_multitoken_20261001/manifest.jsonl": "c39c96ed6312daec24c2884952aa23b2b6bfdd1f9a91baad1625452da051cc73",
+    "results/coling2027/stage70_llama_multitoken_20261001/manifest_decision.json": "5769825edbdebf69618804020198afc74f1e393cd8d426f62e0fda619f2484d7",
+    "runs/stage70_llama_multitoken_20261001/llama32_3b_multitoken_scores.csv": "ae17da677aa5ad9b711fe9a0c3aa5ea92b793b8bc379812e0839453226176e37",
+    "runs/stage65_llama32_3b_cross_family_20260930/llama32_3b_stage58_scores.csv": "3c88c3497e2fca82f00ca9c9ad0dc8d82a331d4d9887572ed56871aa79f19280"
+  },
+  "output_sha256": {
+    "stage70_source_summary.csv": "50f78bb0cd3b231a4815a7e63749e77f59a759a0a6c83f602560de2d619bb494",
+    "stage70_topology_diagnostic.csv": "81a19b89ffc7e71712112aa959b5db530d95586b972de1cea819d0055672064a"
+  },
+  "allowed_now": "If the primary gate passes, report that typed wrong-source capture survives this fixed complete two-token interface in the named Llama checkpoint.",
+  "forbidden_now": "Do not claim arbitrary-vocabulary invariance, natural-language prevalence, model-family generality, a matched Base/Instruct effect, or internal causal source selection."
+}

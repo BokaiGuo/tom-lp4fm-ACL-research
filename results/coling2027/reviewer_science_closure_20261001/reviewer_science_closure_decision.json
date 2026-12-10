@@ -1,0 +1,50 @@
+{
+  "complete": true,
+  "decision": "coling_reviewer_science_closed_for_bounded_claim_tier",
+  "human_annotation_consequence": "The claim remains at controlled construction-package level; manipulation-purity and primitive-level psycholinguistic claims remain blocked.",
+  "human_linguistic_annotation_complete": false,
+  "input_sha256": {
+    "results/coling2027/claim_evidence_matrix_20260930/claim_evidence_decision.json": "f2a62d1e41f5b2ab9ec45a2f4d9d3d8e47432fcb53c5dbaec8942109eaa41b40",
+    "results/coling2027/internal_source_identifiability_schematic_20261001/schematic_decision.json": "4fa38e927d42e290080b64332d14d118b881012149896c0cb15959fffd331a34",
+    "results/coling2027/research_stop_audit_20261001/research_stop_decision.json": "4b597e121e0b8ed0d9d19c0d3af2bdfaa3dae511dd1107fb57d4e92ed5bde27c",
+    "results/coling2027/source_identifiability_figure_20260930/figure_decision.json": "db2fb94f7c356da423c76157fd1a1b35d1a1a1e27c95d25dda5af8fa72dd69fd",
+    "results/coling2027/source_identifiability_figure_20260930/matched_examples.md": "7e78ee180649dafde0dca91c27b90339488990b9cf381938309028c9205e32ee",
+    "results/coling2027/stage75_wrong_source_margin_20261001/stage75_decision.json": "7db4d9fbfb840732c14eb1953ebf2983f63a9c6c62d6a0f8d77b5b3d19642b8d",
+    "results/coling2027/stage76_world_concentration_20261001/stage76_decision.json": "a094297fea2f76088d088bd354e9f25a374c95da5994e94a6c8143e88f07ccc6",
+    "results/coling2027/stage77_greedy_generation_20261001/stage77_decision.json": "5ae1994f9f7f40613ae04ff76843bb3b2b869032235ccd0e40905eaf56f65f8e",
+    "results/coling2027/strict_stimulus_audit_20260930/strict_stimulus_decision.json": "715e0fea8bf03a55169a1448a70a4d8a27c4440df6d8400cb33ec09712de87ea",
+    "results/oral_readiness_pack_20260707/linguistic_validity_annotation_20260804/audit/linguistic_validity_decision.json": "002c2c2b3ddbc2728e8901586670dd6077c3874a6d72c3d2be0029b2ac9fb91a",
+    "results/oral_readiness_pack_20260707/linguistic_validity_annotation_20260804/independent_agent_review_20260820/independent_lva_audit.json": "b4d4719b8488f9bd827e5fb61497af8096d158be053c1f0a4e9a5795e1c3810f"
+  },
+  "n_concerns": 7,
+  "new_gpu_inference_authorized": false,
+  "output_sha256": {
+    "docs/research/coling2027_reviewer_science_closure_20261001.md": "e8898456efec0ebcb3569f204e7ba85dc6323bd598375369384302bb9e9dd03e",
+    "reviewer_concern_matrix.csv": "9d6bd7141d863e444dfcea07c1cb86a99eef952a720eed367e413367eb222d46"
+  },
+  "paper_modified_or_inspected": false,
+  "prerequisite_checks": {
+    "agent_lva_boundary": true,
+    "claim_spine": true,
+    "generation_boundary": true,
+    "human_annotation_not_started": true,
+    "reader_assets": true,
+    "research_stop": true,
+    "task_invariance": true,
+    "world_robustness": true,
+    "wrong_source_margin": true
+  },
+  "remaining_nonresearch_work": [
+    "manuscript framing and terminology",
+    "worked-example and figure integration",
+    "reader-facing compression",
+    "submission and reproducibility packaging"
+  ],
+  "remaining_scientific_blocker": null,
+  "reviewers": [
+    "nrQt",
+    "Lic7",
+    "dMgQ"
+  ],
+  "submission_package_created_inspected_or_modified": false
+}

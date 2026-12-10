@@ -1,0 +1,1 @@
+Stage 76 research-only audit. Reused hash-locked Stage 75 complete-sequence scores; no new model inference. Primary threshold and single-world leave-one-out gate were frozen in the protocol before inspecting concentration results.

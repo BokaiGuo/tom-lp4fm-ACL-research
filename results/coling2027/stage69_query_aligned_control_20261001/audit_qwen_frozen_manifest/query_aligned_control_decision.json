@@ -1,0 +1,30 @@
+{
+  "decision": "stage69_aligned_gap_replication_both_checkpoints",
+  "complete": true,
+  "scope_decision": "aligned_gap_replication_both_checkpoints",
+  "qwen_aligned_gap_pass": true,
+  "llama_aligned_gap_pass": true,
+  "qwen_conflict_amplification_pass": true,
+  "llama_conflict_amplification_pass": false,
+  "n_rows_per_model": 11520,
+  "n_worlds": 40,
+  "multiplicity_control": "Holm correction over two directional conflict-amplification sign-flip tests",
+  "manifest_sha256": "69fd31ca0c3e48cb672c0f4d7815d505ad9e225c77c01cdc7d0243c87ed9bc7e",
+  "input_sha256": {
+    "runs/stage69_query_aligned_control_20261001/manifest_qwen_frozen.jsonl": "69fd31ca0c3e48cb672c0f4d7815d505ad9e225c77c01cdc7d0243c87ed9bc7e",
+    "results/coling2027/stage69_query_aligned_control_20261001/manifest_qwen_frozen_decision.json": "9cf6a6279acefdc36c6167bf739c9bf7f8f7f0ee1643f5a3ad293b8d7570504d",
+    "runs/stage69_query_aligned_control_20261001/qwen25_7b_query_aligned_scores.csv": "256408e3bba3df4022a01dda205914aef959c9c63a93f0ebb93a9e5e33ae0030",
+    "runs/stage66_balanced_answer_labels_20260930/qwen25_7b_balanced_answer_label_scores.csv": "c6de98ee991fcb905107dda3a693fe661cf00a6975af2b53e57a85c2ff406bc7",
+    "runs/stage69_query_aligned_control_20261001/llama32_3b_query_aligned_qwen_manifest_scores.csv": "15d1a3d3dadc19c663e83fc3b40694e3217f46930fa32ab5c5ac80eb454272fc",
+    "runs/stage67_llama32_balanced_answer_labels_20261001/llama32_3b_balanced_answer_label_scores.csv": "efd974f4f40cdc7855611fdbf4975e4c6472f29221afec1addcd2c9680f0394f"
+  },
+  "output_sha256": {
+    "query_aligned_source_summary.csv": "8fd48bfa4229bafd7250d1c554429e090b3337ea9b4ac8d846b4107910eb262b",
+    "query_aligned_source_strata.csv": "c334e4feb83a7ab539ed16608598fbfc33160e05c8a15da916b7863f5b527eb6",
+    "query_aligned_vs_conflict.pdf": "022667eaa6bc35caa4e0585f8ecf97994beae30fe4998021d5e4450cc505ef5b",
+    "query_aligned_vs_conflict.svg": "2fedb83b51e4d66248eb32fbc95beb24f449c9a6b5db720054e2c2c169e19228",
+    "query_aligned_vs_conflict.png": "ea23780c7d1359f0fcae4ef17032bafb55ec29e10d1a0637518888a8a94961e4"
+  },
+  "allowed_now": "Scope the binary-versus-typed measurement claim according to the prespecified query-aligned control decision.",
+  "forbidden_now": "Do not claim internal causal source selection, arbitrary-vocabulary invariance, natural-language prevalence, or universal model-family generality."
+}

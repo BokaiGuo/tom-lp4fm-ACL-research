@@ -1,0 +1,45 @@
+{
+  "date": "2026-09-30",
+  "decision": "bounded_novelty_differentiation_supported",
+  "scope": "arXiv cs.CL/cs.AI search plus full-method inspection of the four closest 2026 papers",
+  "queries": [
+    "false belief AND (large language models OR language models)",
+    "theory of mind AND large language models AND (belief OR language)",
+    "belief AND (linguistic form OR discourse OR pragmatics) AND language models",
+    "belief expression AND (language models OR LLM)",
+    "author Du AND (belief OR mental state) AND language models",
+    "knowledge conflict AND (source attribution OR source preference OR information source) AND language model",
+    "(context knowledge OR prior knowledge) AND conflict AND large language models",
+    "title: What evidence do language models find convincing"
+  ],
+  "date_range": ["2023-01-01", "2026-09-30"],
+  "closest_paper_ids": [
+    "2601.03746",
+    "2607.18232",
+    "2602.16085",
+    "2603.04161"
+  ],
+  "full_method_inspected": [
+    "2601.03746",
+    "2607.18232",
+    "2602.16085",
+    "2603.04161"
+  ],
+  "local_distinction": {
+    "estimand": "query-specified queried-belief log probability minus the strongest typed competitor",
+    "candidate_taxonomy": [
+      "queried_belief",
+      "reality",
+      "other_agent",
+      "object_distractor"
+    ],
+    "design_features": [
+      "binary-correct but typed-wrong source-identifiability analysis",
+      "same-world role/object/joint conflict topology",
+      "controlled construction contrasts under fixed event semantics",
+      "world-cluster inference and single-world omission audit"
+    ]
+  },
+  "allowed_now": "Claim a search-bounded distinction for four-way epistemic-role answer-source identifiability and topology under fixed event semantics.",
+  "forbidden_now": "Do not claim invention of source preference, linguistic effects on belief behavior, false-belief evaluation, evidence conflict, or causal source selection. Do not claim exhaustive priority from this search."
+}

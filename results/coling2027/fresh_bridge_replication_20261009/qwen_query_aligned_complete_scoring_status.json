@@ -1,0 +1,15 @@
+{
+  "decision": "complete_sequence_query_aligned_scoring_complete_environment_workaround",
+  "input_manifest": "runs/coling2027_fresh_bridge_replication_20261009/qwen25_7b_query_aligned_stage69_20world_manifest.jsonl",
+  "expected_input_sha256": "2acd5eae2fdbb9e056450c30d0bba0a51642bad79bd153f9bef7a0a8b797dc6b",
+  "rows_validated": 720,
+  "rows_required": 720,
+  "dtype": "bfloat16",
+  "model": "Qwen2.5-7B-Instruct",
+  "error": "",
+  "environment": "host NVML still reports driver/library mismatch; no-cache allocator plus 12GiB GPU/CPU-offload workaround completed the replay",
+  "allowed_use": "complete 720-row research asset; retain earlier 100-row partial file as engineering trace only",
+  "output": "runs/coling2027_fresh_bridge_replication_20261009/qwen25_7b_query_aligned_stage69_20world_complete_scores.csv",
+  "merged_output": "runs/coling2027_fresh_bridge_replication_20261009/qwen25_7b_query_aligned_stage69_20world_complete_merged.csv",
+  "complete_scientific_repair": true
+}

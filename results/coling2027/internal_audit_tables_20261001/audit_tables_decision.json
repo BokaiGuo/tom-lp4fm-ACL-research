@@ -1,0 +1,41 @@
+{
+  "complete": true,
+  "decision": "coling_internal_audit_tables_validated",
+  "display_ids": [
+    "D4",
+    "D5"
+  ],
+  "input_sha256": {
+    "results/coling2027/numeric_trace_registry_20261001/numeric_trace_registry.csv": "21a9b1730ecf3175931c3b7dd12cbbfed5ca1be964c71c195c1cfbcfc7454eb3",
+    "results/coling2027/small_n_outlier_sensitivity_20260930/small_n_sensitivity_decision.json": "aff947b6fa98324a38ca2ccca01e7da647872627e199582fb2b58b586968272b",
+    "results/coling2027/stage60_qwen25_base_independent_topology_20260930/audit/stage60_independent_checkpoint_decision.json": "6d58a21a03d3c701261aed64789c445a648c0f53b5717ac24eb078383c1ac1f2",
+    "results/coling2027/stage60_qwen25_base_independent_topology_20260930/audit/stage60_paired_checkpoint_contrast.csv": "00bb485fa311ce03cfd404b57589731318388a5165626fbcc772c1e868301e7f",
+    "results/coling2027/stage61_qwen25_base_multitoken_20260930/audit/stage61_multitoken_checkpoint_decision.json": "b6a0f2368c777e328ed71ad6e1dc43be6861b1c570737a73ace3b4f9e724d730",
+    "results/coling2027/stage61_qwen25_base_multitoken_20260930/audit/stage61_multitoken_paired_checkpoint_contrast.csv": "f6c301781de56493d3ee50d017eb453a01a2c4642843f7d422349e21061f31a6",
+    "results/coling2027/strict_stimulus_audit_20260930/strict_stimulus_decision.json": "715e0fea8bf03a55169a1448a70a4d8a27c4440df6d8400cb33ec09712de87ea"
+  },
+  "output_sha256": {
+    "caption_candidates.md": "5baba707f3e94c895e8bc9f4a59a3750700a5329801cc8c903348dcc3b1e4193",
+    "construction_integrity_source.csv": "c4bd86d5f0ed4900a57741c3562ea2ef5e8f314708d57dc0b72cb83ce004b642",
+    "construction_sensitivity_audit_grayscale.png": "01d6e659cd6417f873b723543645a09f0b622ca8840dd87a3863fb8c9ffd44f1",
+    "construction_sensitivity_audit_table.pdf": "ca5bd92b8999310dfe84553433533b512207a16f84b9cc7abf56e2a57c26a2e4",
+    "construction_sensitivity_audit_table.png": "552af169c6c0b5a8de4169f9d0ae78f4b84b796da2361479ac9ae457851b82b7",
+    "construction_sensitivity_audit_table.svg": "3eba08d1bb3f89884ee1c8b9e04563db376480e09ab247e52a01b4218eb3e744",
+    "matched_checkpoint_comparison_grayscale.png": "5a28939a730e845e83ab58a21ca3fa81238a60dfcdfbedad17d53c2403bb299b",
+    "matched_checkpoint_comparison_source.csv": "54c3ff05541e9ff8eb320bacdeef79dc5b4d57553b7eb060dca27262819ada05",
+    "matched_checkpoint_comparison_table.pdf": "da6891c7ee1c52e154901260bfb385d51495451d2ddbc9af1611ea33d2658487",
+    "matched_checkpoint_comparison_table.png": "b329f9310297b5aa0f263c13aed60be0b4ada7ad1d74e817c17e982ae0d007ab",
+    "matched_checkpoint_comparison_table.svg": "165e652ca7c95779cdf3be95a81b07e268f97c31ee115289fd4096bdd502e987",
+    "quality_report.json": "2d6e72a976fd5a0c02b73ea620dc2be5b5125e85ea9fedbf9f3ae86ec4ac5dc5",
+    "world_sensitivity_source.csv": "fdba6a7bbedc9f833e8ae5b669283ac9a0c59cc85040645e8babea9a3866fc72"
+  },
+  "paper_modified": false,
+  "research_only": true,
+  "submission_package_created_inspected_or_modified": false,
+  "trace_ids": [
+    "T12",
+    "T13",
+    "T16",
+    "T17"
+  ]
+}

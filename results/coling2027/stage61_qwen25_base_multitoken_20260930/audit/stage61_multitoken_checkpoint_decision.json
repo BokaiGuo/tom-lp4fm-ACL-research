@@ -1,0 +1,35 @@
+{
+  "decision": "stage61_base_failed_paired_validated",
+  "complete": true,
+  "n_rows_per_checkpoint": 720,
+  "n_independent_worlds": 20,
+  "base_confirmatory_axes_passed": 0,
+  "base_confirmatory_axes_required": 1,
+  "paired_axes_passed": 2,
+  "paired_axes_required": 2,
+  "base_frozen_directions": {
+    "description_order": 1
+  },
+  "paired_frozen_directions": {
+    "description_order": 1,
+    "negation_evidential_wording": 1
+  },
+  "instruct_validity": {
+    "nonfinite_rows": 0,
+    "nonunique_candidate_rows": 0,
+    "non_two_token_rows": 0,
+    "wrong_score_type_rows": 0
+  },
+  "base_validity": {
+    "nonfinite_rows": 0,
+    "nonunique_candidate_rows": 0,
+    "non_two_token_rows": 0,
+    "wrong_score_type_rows": 0
+  },
+  "input_sha256": {
+    "instruct": "79dd37c023c5ac051d86b1430ec14b8ee03d48c461ee26db0c1c95f485dafeb7",
+    "base": "0b5066e3087121a5157a5abd95dd4427bacc25b77a7efe201444ff641a88c364"
+  },
+  "allowed_now": "Report only the multi-token Base effect and paired checkpoint differences that pass.",
+  "forbidden_now": "Do not infer a causal effect of instruction tuning, model-family transfer, or robustness of axes that were designated descriptive."
+}

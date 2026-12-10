@@ -1,0 +1,27 @@
+{
+  "decision": "opentom_natural_candidate_constructor_pack_ready",
+  "dataset": "OpenToM",
+  "metadata_path": "external/opentom-official/data/opentom_data/meta_data.json",
+  "metadata_sha256": "db3a568059c665fcf924f67af00d77bcce8a6a587b034fa0476b954a66e259c8",
+  "location_qas_path": "external/opentom-official/data/opentom_data/location_fg_fo_new.json",
+  "location_qas_sha256": "957b153a8dd55aa1495a82bda59397004bbf83c87c1039bd917ee6d02f7f29c2",
+  "n_source_stories": 596,
+  "n_false_belief_stories": 343,
+  "n_independent_story_units": 343,
+  "n_narrator_metadata_exact_mismatches": 2,
+  "narrator_metadata_exact_mismatch_story_ids": [
+    "71136438",
+    "71306900"
+  ],
+  "official_roles_preserved": [
+    "observer_final_belief",
+    "narrator_final_reality"
+  ],
+  "new_intervention_roles": [
+    "other_source",
+    "generic_plausible"
+  ],
+  "status": "candidate_construction_pending_human",
+  "allowed_now": "Use the sheet for human intervention construction and eligibility screening.",
+  "forbidden_now": "Do not score models, call added candidates native OpenToM labels, or claim candidate validity before blinded human validation."
+}

@@ -1,0 +1,18 @@
+{
+  "decision": "cross_dataset_option_free_registry_frozen_pre_generation",
+  "dataset_A": "FANToM-v1",
+  "dataset_A_role": "fit predictor and freeze all coefficients/thresholds",
+  "dataset_B": "OpenToM",
+  "dataset_B_role": "locked external test; no refitting or threshold selection",
+  "independent_unit": "conversation for FANToM; story for OpenToM",
+  "n_registry_clusters": {
+    "FANToM-v1": 237,
+    "OpenToM": 343
+  },
+  "fantom_constructor_sha256": "cd2d0a5b5ef79a4d8cd13633b4a9ad7fc8ae44289e2899d9a1e20450e798fcfc",
+  "opentom_constructor_sha256": "96a0f7945d80cbde80900953c63a723dd345f743d84cd33f25f53b85a335ad6c",
+  "registry_sha256": "46ca1caa69bbbbbc1c91a760d24022db9f86a4709c3132701c747a06fb5567b1",
+  "status": "membership_roles_frozen_candidates_pending_human",
+  "allowed_now": "Apply the frozen human-validity inclusion rule without changing dataset roles.",
+  "forbidden_now": "Do not inspect OpenToM generations while choosing predictors, thresholds, normalization rules, aliases, or exclusions."
+}

@@ -1,0 +1,1401 @@
+{
+  "decision": "observable_score_decomposition_only",
+  "complete": true,
+  "protocol_frozen_before_component_analysis": true,
+  "inputs": {
+    "manifest": {
+      "path": "runs/coling2027_generic_distractor_20261008/manifest.jsonl",
+      "sha256": "57d44d193df95d639f99611277a72ddeab5358cfec5dd36ab65e84842f0df546"
+    },
+    "qwen_scores": {
+      "path": "runs/coling2027_generic_distractor_20261008/qwen25_7b_instruct_8bit_scores.csv",
+      "sha256": "238732bb3c7d3361b4d1e1527f93bfbf87c6ef5c80cac3b17ac9314695241b75"
+    },
+    "llama_scores": {
+      "path": "runs/coling2027_generic_distractor_20261008/llama32_3b_instruct_fp16_scores.csv",
+      "sha256": "1bb3db533db9901b23da48e6071679865e32e0c531dcab33c5e7114811ec5252"
+    },
+    "protocol": {
+      "path": "docs/research/coling2027_provenance_score_decomposition_protocol_20261008.md",
+      "sha256": "f681ed163500729abdc8c3fb2ab3b7ebc5316277e18026c934ce09f26ebca863"
+    }
+  },
+  "independent_sampling_unit": "world",
+  "score_normalization": "within-row candidate-set log-softmax",
+  "n_matched_blocks_per_model": 960,
+  "split": {
+    "salt": "20261008-p3-decomposition",
+    "n_discovery": 84,
+    "n_confirmation": 36,
+    "discovery": [
+      "gd-1-00",
+      "gd-1-01",
+      "gd-1-03",
+      "gd-1-04",
+      "gd-1-05",
+      "gd-1-06",
+      "gd-1-07",
+      "gd-1-09",
+      "gd-1-11",
+      "gd-1-13",
+      "gd-1-14",
+      "gd-1-15",
+      "gd-1-16",
+      "gd-1-18",
+      "gd-1-19",
+      "gd-1-20",
+      "gd-1-21",
+      "gd-1-22",
+      "gd-1-23",
+      "gd-1-26",
+      "gd-1-27",
+      "gd-1-28",
+      "gd-1-29",
+      "gd-1-30",
+      "gd-1-32",
+      "gd-1-33",
+      "gd-1-36",
+      "gd-1-38",
+      "gd-2-00",
+      "gd-2-01",
+      "gd-2-02",
+      "gd-2-04",
+      "gd-2-06",
+      "gd-2-07",
+      "gd-2-08",
+      "gd-2-10",
+      "gd-2-12",
+      "gd-2-13",
+      "gd-2-15",
+      "gd-2-17",
+      "gd-2-19",
+      "gd-2-20",
+      "gd-2-22",
+      "gd-2-23",
+      "gd-2-25",
+      "gd-2-26",
+      "gd-2-27",
+      "gd-2-28",
+      "gd-2-29",
+      "gd-2-32",
+      "gd-2-33",
+      "gd-2-34",
+      "gd-2-35",
+      "gd-2-37",
+      "gd-2-38",
+      "gd-2-39",
+      "gd-3-00",
+      "gd-3-01",
+      "gd-3-02",
+      "gd-3-04",
+      "gd-3-06",
+      "gd-3-07",
+      "gd-3-11",
+      "gd-3-12",
+      "gd-3-14",
+      "gd-3-17",
+      "gd-3-18",
+      "gd-3-19",
+      "gd-3-21",
+      "gd-3-23",
+      "gd-3-24",
+      "gd-3-25",
+      "gd-3-26",
+      "gd-3-28",
+      "gd-3-29",
+      "gd-3-30",
+      "gd-3-31",
+      "gd-3-32",
+      "gd-3-33",
+      "gd-3-34",
+      "gd-3-35",
+      "gd-3-36",
+      "gd-3-37",
+      "gd-3-39"
+    ],
+    "confirmation": [
+      "gd-1-02",
+      "gd-1-08",
+      "gd-1-10",
+      "gd-1-12",
+      "gd-1-17",
+      "gd-1-24",
+      "gd-1-25",
+      "gd-1-31",
+      "gd-1-34",
+      "gd-1-35",
+      "gd-1-37",
+      "gd-1-39",
+      "gd-2-03",
+      "gd-2-05",
+      "gd-2-09",
+      "gd-2-11",
+      "gd-2-14",
+      "gd-2-16",
+      "gd-2-18",
+      "gd-2-21",
+      "gd-2-24",
+      "gd-2-30",
+      "gd-2-31",
+      "gd-2-36",
+      "gd-3-03",
+      "gd-3-05",
+      "gd-3-08",
+      "gd-3-09",
+      "gd-3-10",
+      "gd-3-13",
+      "gd-3-15",
+      "gd-3-16",
+      "gd-3-20",
+      "gd-3-22",
+      "gd-3-27",
+      "gd-3-38"
+    ]
+  },
+  "models": {
+    "qwen": {
+      "full": {
+        "focal_shift": {
+          "estimate": 1.7034100040817777,
+          "ci_low": 1.3351888696796095,
+          "ci_high": 2.073846934472121,
+          "n_worlds": 120,
+          "bootstrap_resamples": 20000
+        },
+        "belief_shift": {
+          "estimate": -0.2287906985716999,
+          "ci_low": -0.3077844972309373,
+          "ci_high": -0.15729028741835974,
+          "n_worlds": 120,
+          "bootstrap_resamples": 20000
+        },
+        "belief_suppression": {
+          "estimate": 0.2287906985716999,
+          "ci_low": 0.156620215419028,
+          "ci_high": 0.30842519736746526,
+          "n_worlds": 120,
+          "bootstrap_resamples": 20000
+        },
+        "reality_shift": {
+          "estimate": 0.4857288603682025,
+          "ci_low": 0.3277760769424529,
+          "ci_high": 0.6476322391608916,
+          "n_worlds": 120,
+          "bootstrap_resamples": 20000
+        },
+        "neutral_shift": {
+          "estimate": 1.2537653862661273,
+          "ci_low": 1.0792635388761218,
+          "ci_high": 1.4371434301278416,
+          "n_worlds": 120,
+          "bootstrap_resamples": 20000
+        },
+        "margin_shift": {
+          "estimate": 1.9322007026534778,
+          "ci_low": 1.5263581107435418,
+          "ci_high": 2.3493820329432973,
+          "n_worlds": 120,
+          "bootstrap_resamples": 20000
+        }
+      },
+      "discovery": {
+        "focal_shift": {
+          "estimate": 1.7339421177375567,
+          "ci_low": 1.2916793583093031,
+          "ci_high": 2.1883852504696906,
+          "n_worlds": 84,
+          "bootstrap_resamples": 20000
+        },
+        "belief_shift": {
+          "estimate": -0.20713411836352136,
+          "ci_low": -0.29670075685009933,
+          "ci_high": -0.12763615738227865,
+          "n_worlds": 84,
+          "bootstrap_resamples": 20000
+        },
+        "belief_suppression": {
+          "estimate": 0.20713411836352136,
+          "ci_low": 0.12767648540618928,
+          "ci_high": 0.29597680498847784,
+          "n_worlds": 84,
+          "bootstrap_resamples": 20000
+        },
+        "reality_shift": {
+          "estimate": 0.5275084794319731,
+          "ci_low": 0.3415858479026739,
+          "ci_high": 0.7196634060681198,
+          "n_worlds": 84,
+          "bootstrap_resamples": 20000
+        },
+        "neutral_shift": {
+          "estimate": 1.2653268629823726,
+          "ci_low": 1.0483799883904,
+          "ci_high": 1.4850503368847034,
+          "n_worlds": 84,
+          "bootstrap_resamples": 20000
+        },
+        "margin_shift": {
+          "estimate": 1.9410762361010778,
+          "ci_low": 1.4543510551996404,
+          "ci_high": 2.4465707429656836,
+          "n_worlds": 84,
+          "bootstrap_resamples": 20000
+        }
+      },
+      "confirmation": {
+        "focal_shift": {
+          "estimate": 1.6321684055516288,
+          "ci_low": 0.9880278539960237,
+          "ci_high": 2.2853361995911925,
+          "n_worlds": 36,
+          "bootstrap_resamples": 20000
+        },
+        "belief_shift": {
+          "estimate": -0.27932271905744976,
+          "ci_low": -0.44935333648913295,
+          "ci_high": -0.13706538184875336,
+          "n_worlds": 36,
+          "bootstrap_resamples": 20000
+        },
+        "belief_suppression": {
+          "estimate": 0.27932271905744976,
+          "ci_low": 0.13329096844206134,
+          "ci_high": 0.448087439807108,
+          "n_worlds": 36,
+          "bootstrap_resamples": 20000
+        },
+        "reality_shift": {
+          "estimate": 0.388243082552738,
+          "ci_low": 0.08976832228863085,
+          "ci_high": 0.7069416009510403,
+          "n_worlds": 36,
+          "bootstrap_resamples": 20000
+        },
+        "neutral_shift": {
+          "estimate": 1.2267886072615557,
+          "ci_low": 0.9265388191748783,
+          "ci_high": 1.5459265973398846,
+          "n_worlds": 36,
+          "bootstrap_resamples": 20000
+        },
+        "margin_shift": {
+          "estimate": 1.911491124609078,
+          "ci_low": 1.1850175062878694,
+          "ci_high": 2.660375177916648,
+          "n_worlds": 36,
+          "bootstrap_resamples": 20000
+        }
+      },
+      "strata": {
+        "surface": {
+          "paraphrase": {
+            "focal_shift": {
+              "estimate": 2.4586532930720364,
+              "ci_low": 1.9818937947759436,
+              "ci_high": 2.9471289030762073,
+              "n_worlds": 120,
+              "bootstrap_resamples": 20000
+            },
+            "belief_shift": {
+              "estimate": -0.3360275744204789,
+              "ci_low": -0.48595742994159086,
+              "ci_high": -0.20502489134255583,
+              "n_worlds": 120,
+              "bootstrap_resamples": 20000
+            },
+            "belief_suppression": {
+              "estimate": 0.3360275744204789,
+              "ci_low": 0.2059807318559826,
+              "ci_high": 0.4869782319152219,
+              "n_worlds": 120,
+              "bootstrap_resamples": 20000
+            },
+            "reality_shift": {
+              "estimate": 0.09054813973002383,
+              "ci_low": -0.10219717589612452,
+              "ci_high": 0.2817448162523062,
+              "n_worlds": 120,
+              "bootstrap_resamples": 20000
+            },
+            "neutral_shift": {
+              "estimate": 1.129465751054832,
+              "ci_low": 0.9275249543715393,
+              "ci_high": 1.336402169363891,
+              "n_worlds": 120,
+              "bootstrap_resamples": 20000
+            },
+            "margin_shift": {
+              "estimate": 2.794680867492515,
+              "ci_low": 2.2313386657958096,
+              "ci_high": 3.3935465883495284,
+              "n_worlds": 120,
+              "bootstrap_resamples": 20000
+            }
+          },
+          "plain": {
+            "focal_shift": {
+              "estimate": 0.9481667150915201,
+              "ci_low": 0.5235525063740795,
+              "ci_high": 1.3909377759381343,
+              "n_worlds": 120,
+              "bootstrap_resamples": 20000
+            },
+            "belief_shift": {
+              "estimate": -0.12155382272292087,
+              "ci_low": -0.18549453366308827,
+              "ci_high": -0.06473726998617392,
+              "n_worlds": 120,
+              "bootstrap_resamples": 20000
+            },
+            "belief_suppression": {
+              "estimate": 0.12155382272292087,
+              "ci_low": 0.0653724500990451,
+              "ci_high": 0.1849251122344218,
+              "n_worlds": 120,
+              "bootstrap_resamples": 20000
+            },
+            "reality_shift": {
+              "estimate": 0.8809095810063813,
+              "ci_low": 0.647183805259929,
+              "ci_high": 1.1152877991502201,
+              "n_worlds": 120,
+              "bootstrap_resamples": 20000
+            },
+            "neutral_shift": {
+              "estimate": 1.3780650214774226,
+              "ci_low": 1.1415502156465476,
+              "ci_high": 1.6193064792274483,
+              "n_worlds": 120,
+              "bootstrap_resamples": 20000
+            },
+            "margin_shift": {
+              "estimate": 1.0697205378144408,
+              "ci_low": 0.6122220417112729,
+              "ci_high": 1.5453532345249084,
+              "n_worlds": 120,
+              "bootstrap_resamples": 20000
+            }
+          }
+        },
+        "template_family": {
+          "event_log": {
+            "focal_shift": {
+              "estimate": 1.1741227458753305,
+              "ci_low": 0.6299264536913514,
+              "ci_high": 1.7710195675351499,
+              "n_worlds": 40,
+              "bootstrap_resamples": 20000
+            },
+            "belief_shift": {
+              "estimate": -0.18405464247844355,
+              "ci_low": -0.32105156283890485,
+              "ci_high": -0.07449205786112915,
+              "n_worlds": 40,
+              "bootstrap_resamples": 20000
+            },
+            "belief_suppression": {
+              "estimate": 0.18405464247844355,
+              "ci_low": 0.07381044459860178,
+              "ci_high": 0.32051104799887814,
+              "n_worlds": 40,
+              "bootstrap_resamples": 20000
+            },
+            "reality_shift": {
+              "estimate": 0.29348930244629207,
+              "ci_low": 0.10349562163888482,
+              "ci_high": 0.4971464041395353,
+              "n_worlds": 40,
+              "bootstrap_resamples": 20000
+            },
+            "neutral_shift": {
+              "estimate": 0.9586515786847734,
+              "ci_low": 0.7012188748244773,
+              "ci_high": 1.2310963729690796,
+              "n_worlds": 40,
+              "bootstrap_resamples": 20000
+            },
+            "margin_shift": {
+              "estimate": 1.358177388353774,
+              "ci_low": 0.7493365673734401,
+              "ci_high": 1.9933452186872616,
+              "n_worlds": 40,
+              "bootstrap_resamples": 20000
+            }
+          },
+          "indirect_report": {
+            "focal_shift": {
+              "estimate": 2.23175117052012,
+              "ci_low": 1.6444430173538562,
+              "ci_high": 2.836221943126726,
+              "n_worlds": 40,
+              "bootstrap_resamples": 20000
+            },
+            "belief_shift": {
+              "estimate": -0.14451582273919658,
+              "ci_low": -0.23172807877809934,
+              "ci_high": -0.06782845432715837,
+              "n_worlds": 40,
+              "bootstrap_resamples": 20000
+            },
+            "belief_suppression": {
+              "estimate": 0.14451582273919658,
+              "ci_low": 0.0694600288091195,
+              "ci_high": 0.23228072464801966,
+              "n_worlds": 40,
+              "bootstrap_resamples": 20000
+            },
+            "reality_shift": {
+              "estimate": 1.1148137682983965,
+              "ci_low": 0.8244903898827208,
+              "ci_high": 1.413166360317591,
+              "n_worlds": 40,
+              "bootstrap_resamples": 20000
+            },
+            "neutral_shift": {
+              "estimate": 1.5176026489132055,
+              "ci_low": 1.1544268165231342,
+              "ci_high": 1.8841581608599975,
+              "n_worlds": 40,
+              "bootstrap_resamples": 20000
+            },
+            "margin_shift": {
+              "estimate": 2.3762669932593163,
+              "ci_low": 1.7469493159200518,
+              "ci_high": 3.0482932168978434,
+              "n_worlds": 40,
+              "bootstrap_resamples": 20000
+            }
+          },
+          "narrative": {
+            "focal_shift": {
+              "estimate": 1.7043560958498833,
+              "ci_low": 1.0250461960941346,
+              "ci_high": 2.404488277533856,
+              "n_worlds": 40,
+              "bootstrap_resamples": 20000
+            },
+            "belief_shift": {
+              "estimate": -0.3578016304974595,
+              "ci_low": -0.5299419151657775,
+              "ci_high": -0.20164158229067783,
+              "n_worlds": 40,
+              "bootstrap_resamples": 20000
+            },
+            "belief_suppression": {
+              "estimate": 0.3578016304974595,
+              "ci_low": 0.20196965204066913,
+              "ci_high": 0.5299778198376006,
+              "n_worlds": 40,
+              "bootstrap_resamples": 20000
+            },
+            "reality_shift": {
+              "estimate": 0.04888351035991926,
+              "ci_low": -0.17852664800929718,
+              "ci_high": 0.27943772761509045,
+              "n_worlds": 40,
+              "bootstrap_resamples": 20000
+            },
+            "neutral_shift": {
+              "estimate": 1.2850419312004033,
+              "ci_low": 1.0182058159917293,
+              "ci_high": 1.5460513212919877,
+              "n_worlds": 40,
+              "bootstrap_resamples": 20000
+            },
+            "margin_shift": {
+              "estimate": 2.062157726347343,
+              "ci_low": 1.2471044568081389,
+              "ci_high": 2.8922619168220205,
+              "n_worlds": 40,
+              "bootstrap_resamples": 20000
+            }
+          }
+        },
+        "candidate_set": {
+          "amber box | bronze drawer | ivory cabinet | silver closet": {
+            "focal_shift": {
+              "estimate": 1.7202959416401065,
+              "ci_low": 0.997160547996633,
+              "ci_high": 2.4561398260083833,
+              "n_worlds": 30,
+              "bootstrap_resamples": 20000
+            },
+            "belief_shift": {
+              "estimate": -0.06071357501806404,
+              "ci_low": -0.1543133756979957,
+              "ci_high": -0.0055928595891841905,
+              "n_worlds": 30,
+              "bootstrap_resamples": 20000
+            },
+            "belief_suppression": {
+              "estimate": 0.06071357501806404,
+              "ci_low": 0.005586956672850782,
+              "ci_high": 0.15337480317028873,
+              "n_worlds": 30,
+              "bootstrap_resamples": 20000
+            },
+            "reality_shift": {
+              "estimate": 0.99726125287922,
+              "ci_low": 0.6370842215387924,
+              "ci_high": 1.3507297037053752,
+              "n_worlds": 30,
+              "bootstrap_resamples": 20000
+            },
+            "neutral_shift": {
+              "estimate": 2.0788522755372614,
+              "ci_low": 1.730899879122731,
+              "ci_high": 2.417170799535358,
+              "n_worlds": 30,
+              "bootstrap_resamples": 20000
+            },
+            "margin_shift": {
+              "estimate": 1.7810095166581708,
+              "ci_low": 1.0342537509467074,
+              "ci_high": 2.571396814122474,
+              "n_worlds": 30,
+              "bootstrap_resamples": 20000
+            }
+          },
+          "blue shelf | dark trunk | green case | red crate": {
+            "focal_shift": {
+              "estimate": 1.288510270905404,
+              "ci_low": 0.6476497994234239,
+              "ci_high": 1.9389529744824012,
+              "n_worlds": 30,
+              "bootstrap_resamples": 20000
+            },
+            "belief_shift": {
+              "estimate": -0.18928396693860358,
+              "ci_low": -0.30965865109525686,
+              "ci_high": -0.08530586999767055,
+              "n_worlds": 30,
+              "bootstrap_resamples": 20000
+            },
+            "belief_suppression": {
+              "estimate": 0.18928396693860358,
+              "ci_low": 0.08387143779229572,
+              "ci_high": 0.3055603298821647,
+              "n_worlds": 30,
+              "bootstrap_resamples": 20000
+            },
+            "reality_shift": {
+              "estimate": 0.26686297626345995,
+              "ci_low": -0.06376610412894607,
+              "ci_high": 0.6038085575288806,
+              "n_worlds": 30,
+              "bootstrap_resamples": 20000
+            },
+            "neutral_shift": {
+              "estimate": 1.0163687572943576,
+              "ci_low": 0.7866328066640841,
+              "ci_high": 1.241380094769323,
+              "n_worlds": 30,
+              "bootstrap_resamples": 20000
+            },
+            "margin_shift": {
+              "estimate": 1.4777942378440077,
+              "ci_low": 0.7927323829255979,
+              "ci_high": 2.20941278948104,
+              "n_worlds": 30,
+              "bootstrap_resamples": 20000
+            }
+          },
+          "bright drawer | metal cabinet | quiet room | wooden basket": {
+            "focal_shift": {
+              "estimate": 1.106163282899431,
+              "ci_low": 0.4508651102797709,
+              "ci_high": 1.841826873960354,
+              "n_worlds": 30,
+              "bootstrap_resamples": 20000
+            },
+            "belief_shift": {
+              "estimate": -0.028823080536098448,
+              "ci_low": -0.05579968719399782,
+              "ci_high": -0.008598651735500147,
+              "n_worlds": 30,
+              "bootstrap_resamples": 20000
+            },
+            "belief_suppression": {
+              "estimate": 0.028823080536098448,
+              "ci_low": 0.008482989087058615,
+              "ci_high": 0.05506938307787686,
+              "n_worlds": 30,
+              "bootstrap_resamples": 20000
+            },
+            "reality_shift": {
+              "estimate": 0.2055012472393079,
+              "ci_low": 0.001778560729169405,
+              "ci_high": 0.4137530063199348,
+              "n_worlds": 30,
+              "bootstrap_resamples": 20000
+            },
+            "neutral_shift": {
+              "estimate": 0.5394378207940004,
+              "ci_low": 0.23307798260147605,
+              "ci_high": 0.8756843349573994,
+              "n_worlds": 30,
+              "bootstrap_resamples": 20000
+            },
+            "margin_shift": {
+              "estimate": 1.1349863634355295,
+              "ci_low": 0.4602877523931426,
+              "ci_high": 1.8742945497506307,
+              "n_worlds": 30,
+              "bootstrap_resamples": 20000
+            }
+          },
+          "canvas locker | cedar chest | marble basket | velvet cupboard": {
+            "focal_shift": {
+              "estimate": 2.6986705208821715,
+              "ci_low": 1.9841954489602247,
+              "ci_high": 3.4417611635646863,
+              "n_worlds": 30,
+              "bootstrap_resamples": 20000
+            },
+            "belief_shift": {
+              "estimate": -0.6363421717940335,
+              "ci_low": -0.8467849226914096,
+              "ci_high": -0.43432576889136953,
+              "n_worlds": 30,
+              "bootstrap_resamples": 20000
+            },
+            "belief_suppression": {
+              "estimate": 0.6363421717940335,
+              "ci_low": 0.4309778445029358,
+              "ci_high": 0.8467691124101046,
+              "n_worlds": 30,
+              "bootstrap_resamples": 20000
+            },
+            "reality_shift": {
+              "estimate": 0.4732899650908225,
+              "ci_low": 0.20575329853272323,
+              "ci_high": 0.7820005510982649,
+              "n_worlds": 30,
+              "bootstrap_resamples": 20000
+            },
+            "neutral_shift": {
+              "estimate": 1.3804026914388907,
+              "ci_low": 1.105593717950188,
+              "ci_high": 1.669225029125513,
+              "n_worlds": 30,
+              "bootstrap_resamples": 20000
+            },
+            "margin_shift": {
+              "estimate": 3.335012692676204,
+              "ci_low": 2.4648772247586184,
+              "ci_high": 4.2204721048531,
+              "n_worlds": 30,
+              "bootstrap_resamples": 20000
+            }
+          }
+        }
+      },
+      "candidate_behavioral_carrier": {
+        "focal_shift": {
+          "pass": true,
+          "full_interval_excludes_zero": true,
+          "confirmation_interval_excludes_zero": true,
+          "discovery_confirmation_same_sign": true,
+          "surface_and_template_same_sign": true
+        },
+        "belief_suppression": {
+          "pass": true,
+          "full_interval_excludes_zero": true,
+          "confirmation_interval_excludes_zero": true,
+          "discovery_confirmation_same_sign": true,
+          "surface_and_template_same_sign": true
+        }
+      }
+    },
+    "llama": {
+      "full": {
+        "focal_shift": {
+          "estimate": -0.8619586118490523,
+          "ci_low": -0.9530790038893282,
+          "ci_high": -0.7723885631267796,
+          "n_worlds": 120,
+          "bootstrap_resamples": 20000
+        },
+        "belief_shift": {
+          "estimate": 0.26779311178971255,
+          "ci_low": 0.20224697009648465,
+          "ci_high": 0.33415229569343685,
+          "n_worlds": 120,
+          "bootstrap_resamples": 20000
+        },
+        "belief_suppression": {
+          "estimate": -0.26779311178971255,
+          "ci_low": -0.3348309397165694,
+          "ci_high": -0.20323621593140076,
+          "n_worlds": 120,
+          "bootstrap_resamples": 20000
+        },
+        "reality_shift": {
+          "estimate": 0.23378015055608609,
+          "ci_low": 0.2031837479002742,
+          "ci_high": 0.26563966384031357,
+          "n_worlds": 120,
+          "bootstrap_resamples": 20000
+        },
+        "neutral_shift": {
+          "estimate": 0.006629235017717775,
+          "ci_low": -0.029457234577032514,
+          "ci_high": 0.04244372996817705,
+          "n_worlds": 120,
+          "bootstrap_resamples": 20000
+        },
+        "margin_shift": {
+          "estimate": -1.1297517236387649,
+          "ci_low": -1.268873405379321,
+          "ci_high": -0.9910429610820637,
+          "n_worlds": 120,
+          "bootstrap_resamples": 20000
+        }
+      },
+      "discovery": {
+        "focal_shift": {
+          "estimate": -0.8961140355889858,
+          "ci_low": -0.9983117848202187,
+          "ci_high": -0.7952812578423316,
+          "n_worlds": 84,
+          "bootstrap_resamples": 20000
+        },
+        "belief_shift": {
+          "estimate": 0.27485538941867055,
+          "ci_low": 0.20211737324935367,
+          "ci_high": 0.3482012388183796,
+          "n_worlds": 84,
+          "bootstrap_resamples": 20000
+        },
+        "belief_suppression": {
+          "estimate": -0.27485538941867055,
+          "ci_low": -0.35140475008169125,
+          "ci_high": -0.2016236709795466,
+          "n_worlds": 84,
+          "bootstrap_resamples": 20000
+        },
+        "reality_shift": {
+          "estimate": 0.24005457822400547,
+          "ci_low": 0.20251606735624814,
+          "ci_high": 0.27806166253245634,
+          "n_worlds": 84,
+          "bootstrap_resamples": 20000
+        },
+        "neutral_shift": {
+          "estimate": 0.0066972950165977325,
+          "ci_low": -0.03664709124015158,
+          "ci_high": 0.05097630915445443,
+          "n_worlds": 84,
+          "bootstrap_resamples": 20000
+        },
+        "margin_shift": {
+          "estimate": -1.1709694250076566,
+          "ci_low": -1.326818325289614,
+          "ci_high": -1.0181915377391175,
+          "n_worlds": 84,
+          "bootstrap_resamples": 20000
+        }
+      },
+      "confirmation": {
+        "focal_shift": {
+          "estimate": -0.78226262312254,
+          "ci_low": -0.9598141762819262,
+          "ci_high": -0.5987863531589476,
+          "n_worlds": 36,
+          "bootstrap_resamples": 20000
+        },
+        "belief_shift": {
+          "estimate": 0.2513144639888107,
+          "ci_low": 0.12194841443202194,
+          "ci_high": 0.3871201629190188,
+          "n_worlds": 36,
+          "bootstrap_resamples": 20000
+        },
+        "belief_suppression": {
+          "estimate": -0.2513144639888107,
+          "ci_low": -0.3895117948952281,
+          "ci_high": -0.12186804394122717,
+          "n_worlds": 36,
+          "bootstrap_resamples": 20000
+        },
+        "reality_shift": {
+          "estimate": 0.21913981933094076,
+          "ci_low": 0.1660105779477863,
+          "ci_high": 0.27691106264035786,
+          "n_worlds": 36,
+          "bootstrap_resamples": 20000
+        },
+        "neutral_shift": {
+          "estimate": 0.006470428353664561,
+          "ci_low": -0.05305929669355087,
+          "ci_high": 0.06760034877912686,
+          "n_worlds": 36,
+          "bootstrap_resamples": 20000
+        },
+        "margin_shift": {
+          "estimate": -1.0335770871113508,
+          "ci_low": -1.322920224973374,
+          "ci_high": -0.7481244354646253,
+          "n_worlds": 36,
+          "bootstrap_resamples": 20000
+        }
+      },
+      "strata": {
+        "surface": {
+          "paraphrase": {
+            "focal_shift": {
+              "estimate": -0.8393674816210255,
+              "ci_low": -0.9313864209692992,
+              "ci_high": -0.7469649880255954,
+              "n_worlds": 120,
+              "bootstrap_resamples": 20000
+            },
+            "belief_shift": {
+              "estimate": 0.25501737443442646,
+              "ci_low": 0.18808411567619757,
+              "ci_high": 0.32397532499334347,
+              "n_worlds": 120,
+              "bootstrap_resamples": 20000
+            },
+            "belief_suppression": {
+              "estimate": -0.25501737443442646,
+              "ci_low": -0.3232586645966384,
+              "ci_high": -0.18759435483089065,
+              "n_worlds": 120,
+              "bootstrap_resamples": 20000
+            },
+            "reality_shift": {
+              "estimate": 0.14724958619028677,
+              "ci_low": 0.10336211449450618,
+              "ci_high": 0.19200689064523566,
+              "n_worlds": 120,
+              "bootstrap_resamples": 20000
+            },
+            "neutral_shift": {
+              "estimate": 0.10422579798986703,
+              "ci_low": 0.05967545951639414,
+              "ci_high": 0.1500726392472743,
+              "n_worlds": 120,
+              "bootstrap_resamples": 20000
+            },
+            "margin_shift": {
+              "estimate": -1.0943848560554519,
+              "ci_low": -1.2365620593609008,
+              "ci_high": -0.9499013155919117,
+              "n_worlds": 120,
+              "bootstrap_resamples": 20000
+            }
+          },
+          "plain": {
+            "focal_shift": {
+              "estimate": -0.884549742077079,
+              "ci_low": -0.9827880684424377,
+              "ci_high": -0.785970987396113,
+              "n_worlds": 120,
+              "bootstrap_resamples": 20000
+            },
+            "belief_shift": {
+              "estimate": 0.2805688491449987,
+              "ci_low": 0.2075865450251801,
+              "ci_high": 0.35473399448807225,
+              "n_worlds": 120,
+              "bootstrap_resamples": 20000
+            },
+            "belief_suppression": {
+              "estimate": -0.2805688491449987,
+              "ci_low": -0.3543343995427624,
+              "ci_high": -0.20664045991845092,
+              "n_worlds": 120,
+              "bootstrap_resamples": 20000
+            },
+            "reality_shift": {
+              "estimate": 0.3203107149218854,
+              "ci_low": 0.2872937507068273,
+              "ci_high": 0.3537684067635412,
+              "n_worlds": 120,
+              "bootstrap_resamples": 20000
+            },
+            "neutral_shift": {
+              "estimate": -0.09096732795443148,
+              "ci_low": -0.12824433635161828,
+              "ci_high": -0.05334866183495458,
+              "n_worlds": 120,
+              "bootstrap_resamples": 20000
+            },
+            "margin_shift": {
+              "estimate": -1.1651185912220778,
+              "ci_low": -1.3176059213119151,
+              "ci_high": -1.0161560553627837,
+              "n_worlds": 120,
+              "bootstrap_resamples": 20000
+            }
+          }
+        },
+        "template_family": {
+          "event_log": {
+            "focal_shift": {
+              "estimate": -0.6639168224623532,
+              "ci_low": -0.8215928446719346,
+              "ci_high": -0.5020357727666215,
+              "n_worlds": 40,
+              "bootstrap_resamples": 20000
+            },
+            "belief_shift": {
+              "estimate": -0.0012539541733090436,
+              "ci_low": -0.0770792467831391,
+              "ci_high": 0.07524227932744017,
+              "n_worlds": 40,
+              "bootstrap_resamples": 20000
+            },
+            "belief_suppression": {
+              "estimate": 0.0012539541733090436,
+              "ci_low": -0.07559725734714808,
+              "ci_high": 0.07688743527378403,
+              "n_worlds": 40,
+              "bootstrap_resamples": 20000
+            },
+            "reality_shift": {
+              "estimate": 0.20357990196584835,
+              "ci_low": 0.16803653669607793,
+              "ci_high": 0.2396462835746491,
+              "n_worlds": 40,
+              "bootstrap_resamples": 20000
+            },
+            "neutral_shift": {
+              "estimate": -0.06730008097570275,
+              "ci_low": -0.1032709654948512,
+              "ci_high": -0.030462952172435782,
+              "n_worlds": 40,
+              "bootstrap_resamples": 20000
+            },
+            "margin_shift": {
+              "estimate": -0.6626628682890441,
+              "ci_low": -0.8532233378916498,
+              "ci_high": -0.4643165734221847,
+              "n_worlds": 40,
+              "bootstrap_resamples": 20000
+            }
+          },
+          "indirect_report": {
+            "focal_shift": {
+              "estimate": -0.7552361344839328,
+              "ci_low": -0.8544358971911056,
+              "ci_high": -0.6582614274467531,
+              "n_worlds": 40,
+              "bootstrap_resamples": 20000
+            },
+            "belief_shift": {
+              "estimate": 0.27418805177286865,
+              "ci_low": 0.18553291992143575,
+              "ci_high": 0.3637050988841649,
+              "n_worlds": 40,
+              "bootstrap_resamples": 20000
+            },
+            "belief_suppression": {
+              "estimate": -0.27418805177286865,
+              "ci_low": -0.3649084587943006,
+              "ci_high": -0.18649778703607922,
+              "n_worlds": 40,
+              "bootstrap_resamples": 20000
+            },
+            "reality_shift": {
+              "estimate": 0.1511780186104415,
+              "ci_low": 0.1044336577722309,
+              "ci_high": 0.19714460874076664,
+              "n_worlds": 40,
+              "bootstrap_resamples": 20000
+            },
+            "neutral_shift": {
+              "estimate": 0.2122637375257154,
+              "ci_low": 0.17222653706649757,
+              "ci_high": 0.2526528624504439,
+              "n_worlds": 40,
+              "bootstrap_resamples": 20000
+            },
+            "margin_shift": {
+              "estimate": -1.0294241862568014,
+              "ci_low": -1.202853927685519,
+              "ci_high": -0.8610034986754728,
+              "n_worlds": 40,
+              "bootstrap_resamples": 20000
+            }
+          },
+          "narrative": {
+            "focal_shift": {
+              "estimate": -1.1667228786008708,
+              "ci_low": -1.3198557737704042,
+              "ci_high": -1.0109686331362653,
+              "n_worlds": 40,
+              "bootstrap_resamples": 20000
+            },
+            "belief_shift": {
+              "estimate": 0.5304452377695782,
+              "ci_low": 0.42488129279788833,
+              "ci_high": 0.6393694413777493,
+              "n_worlds": 40,
+              "bootstrap_resamples": 20000
+            },
+            "belief_suppression": {
+              "estimate": -0.5304452377695782,
+              "ci_low": -0.6390467726060958,
+              "ci_high": -0.42517763438830614,
+              "n_worlds": 40,
+              "bootstrap_resamples": 20000
+            },
+            "reality_shift": {
+              "estimate": 0.3465825310919683,
+              "ci_low": 0.288593478676414,
+              "ci_high": 0.4032001324774603,
+              "n_worlds": 40,
+              "bootstrap_resamples": 20000
+            },
+            "neutral_shift": {
+              "estimate": -0.1250759514968593,
+              "ci_low": -0.17209901496909874,
+              "ci_high": -0.07705123196612144,
+              "n_worlds": 40,
+              "bootstrap_resamples": 20000
+            },
+            "margin_shift": {
+              "estimate": -1.6971681163704488,
+              "ci_low": -1.929673001309602,
+              "ci_high": -1.466910951502341,
+              "n_worlds": 40,
+              "bootstrap_resamples": 20000
+            }
+          }
+        },
+        "candidate_set": {
+          "amber box | bronze drawer | ivory cabinet | silver closet": {
+            "focal_shift": {
+              "estimate": -1.0777232424683507,
+              "ci_low": -1.2433001299824302,
+              "ci_high": -0.9200573652249104,
+              "n_worlds": 30,
+              "bootstrap_resamples": 20000
+            },
+            "belief_shift": {
+              "estimate": 0.6478272963045993,
+              "ci_low": 0.5306399777890779,
+              "ci_high": 0.7671931258095288,
+              "n_worlds": 30,
+              "bootstrap_resamples": 20000
+            },
+            "belief_suppression": {
+              "estimate": -0.6478272963045993,
+              "ci_low": -0.7649349199441041,
+              "ci_high": -0.5314161462443613,
+              "n_worlds": 30,
+              "bootstrap_resamples": 20000
+            },
+            "reality_shift": {
+              "estimate": 0.2858264677034898,
+              "ci_low": 0.22989352012990183,
+              "ci_high": 0.34394422851234124,
+              "n_worlds": 30,
+              "bootstrap_resamples": 20000
+            },
+            "neutral_shift": {
+              "estimate": 0.017530198201464745,
+              "ci_low": -0.06408539852836141,
+              "ci_high": 0.10093226054163933,
+              "n_worlds": 30,
+              "bootstrap_resamples": 20000
+            },
+            "margin_shift": {
+              "estimate": -1.72555053877295,
+              "ci_low": -1.9901429071756138,
+              "ci_high": -1.46438049553845,
+              "n_worlds": 30,
+              "bootstrap_resamples": 20000
+            }
+          },
+          "blue shelf | dark trunk | green case | red crate": {
+            "focal_shift": {
+              "estimate": -0.5074274428444138,
+              "ci_low": -0.6691538369828753,
+              "ci_high": -0.3382182121869283,
+              "n_worlds": 30,
+              "bootstrap_resamples": 20000
+            },
+            "belief_shift": {
+              "estimate": 0.2341180861371492,
+              "ci_low": 0.12768426960295853,
+              "ci_high": 0.33594964062319194,
+              "n_worlds": 30,
+              "bootstrap_resamples": 20000
+            },
+            "belief_suppression": {
+              "estimate": -0.2341180861371492,
+              "ci_low": -0.33800002141180835,
+              "ci_high": -0.12709265621701207,
+              "n_worlds": 30,
+              "bootstrap_resamples": 20000
+            },
+            "reality_shift": {
+              "estimate": 0.31090966760790134,
+              "ci_low": 0.24234900906757909,
+              "ci_high": 0.380611293585431,
+              "n_worlds": 30,
+              "bootstrap_resamples": 20000
+            },
+            "neutral_shift": {
+              "estimate": 0.05772839894991682,
+              "ci_low": -0.023444023727315043,
+              "ci_high": 0.13923977479890384,
+              "n_worlds": 30,
+              "bootstrap_resamples": 20000
+            },
+            "margin_shift": {
+              "estimate": -0.741545528981563,
+              "ci_low": -1.006254610985537,
+              "ci_high": -0.4662270252121386,
+              "n_worlds": 30,
+              "bootstrap_resamples": 20000
+            }
+          },
+          "bright drawer | metal cabinet | quiet room | wooden basket": {
+            "focal_shift": {
+              "estimate": -1.0089394268295342,
+              "ci_low": -1.1824743638083675,
+              "ci_high": -0.8349732591076622,
+              "n_worlds": 30,
+              "bootstrap_resamples": 20000
+            },
+            "belief_shift": {
+              "estimate": 0.21447345886003025,
+              "ci_low": 0.12146908176087662,
+              "ci_high": 0.310978483373728,
+              "n_worlds": 30,
+              "bootstrap_resamples": 20000
+            },
+            "belief_suppression": {
+              "estimate": -0.21447345886003025,
+              "ci_low": -0.3098939437123655,
+              "ci_high": -0.12325564040436861,
+              "n_worlds": 30,
+              "bootstrap_resamples": 20000
+            },
+            "reality_shift": {
+              "estimate": 0.18023043818278967,
+              "ci_low": 0.11790369501841547,
+              "ci_high": 0.23877020452846015,
+              "n_worlds": 30,
+              "bootstrap_resamples": 20000
+            },
+            "neutral_shift": {
+              "estimate": -0.04770898782946991,
+              "ci_low": -0.1118207900624917,
+              "ci_high": 0.015199047480185891,
+              "n_worlds": 30,
+              "bootstrap_resamples": 20000
+            },
+            "margin_shift": {
+              "estimate": -1.2234128856895647,
+              "ci_low": -1.4617378155290013,
+              "ci_high": -0.9948580980935124,
+              "n_worlds": 30,
+              "bootstrap_resamples": 20000
+            }
+          },
+          "canvas locker | cedar chest | marble basket | velvet cupboard": {
+            "focal_shift": {
+              "estimate": -0.8537443352539101,
+              "ci_low": -1.002816861634312,
+              "ci_high": -0.7101811863714723,
+              "n_worlds": 30,
+              "bootstrap_resamples": 20000
+            },
+            "belief_shift": {
+              "estimate": -0.025246394142928518,
+              "ci_low": -0.09959059243293833,
+              "ci_high": 0.046201671123619406,
+              "n_worlds": 30,
+              "bootstrap_resamples": 20000
+            },
+            "belief_suppression": {
+              "estimate": 0.025246394142928518,
+              "ci_low": -0.047019041518520675,
+              "ci_high": 0.09904896840106531,
+              "n_worlds": 30,
+              "bootstrap_resamples": 20000
+            },
+            "reality_shift": {
+              "estimate": 0.15815402873016338,
+              "ci_low": 0.11954067699299423,
+              "ci_high": 0.19696429548028943,
+              "n_worlds": 30,
+              "bootstrap_resamples": 20000
+            },
+            "neutral_shift": {
+              "estimate": -0.0010326692510405412,
+              "ci_low": -0.049896371356743165,
+              "ci_high": 0.047828129455447045,
+              "n_worlds": 30,
+              "bootstrap_resamples": 20000
+            },
+            "margin_shift": {
+              "estimate": -0.8284979411109816,
+              "ci_low": -1.0208701433415748,
+              "ci_high": -0.642340124620896,
+              "n_worlds": 30,
+              "bootstrap_resamples": 20000
+            }
+          }
+        }
+      },
+      "candidate_behavioral_carrier": {
+        "focal_shift": {
+          "pass": true,
+          "full_interval_excludes_zero": true,
+          "confirmation_interval_excludes_zero": true,
+          "discovery_confirmation_same_sign": true,
+          "surface_and_template_same_sign": true
+        },
+        "belief_suppression": {
+          "pass": false,
+          "full_interval_excludes_zero": true,
+          "confirmation_interval_excludes_zero": true,
+          "discovery_confirmation_same_sign": true,
+          "surface_and_template_same_sign": false
+        }
+      }
+    }
+  },
+  "qwen_minus_llama_interaction": {
+    "full": {
+      "focal_shift": {
+        "estimate": 2.56536861593083,
+        "ci_low": 2.1801261262435903,
+        "ci_high": 2.958707252696163,
+        "n_worlds": 120,
+        "bootstrap_resamples": 20000
+      },
+      "belief_shift": {
+        "estimate": -0.4965838103614125,
+        "ci_low": -0.5910695095248235,
+        "ci_high": -0.40715632200146734,
+        "n_worlds": 120,
+        "bootstrap_resamples": 20000
+      },
+      "belief_suppression": {
+        "estimate": 0.4965838103614125,
+        "ci_low": 0.40643563159463664,
+        "ci_high": 0.589329150323498,
+        "n_worlds": 120,
+        "bootstrap_resamples": 20000
+      },
+      "reality_shift": {
+        "estimate": 0.2519487098121165,
+        "ci_low": 0.08505441790598665,
+        "ci_high": 0.42370368710598816,
+        "n_worlds": 120,
+        "bootstrap_resamples": 20000
+      },
+      "neutral_shift": {
+        "estimate": 1.2471361512484096,
+        "ci_low": 1.0697692234667844,
+        "ci_high": 1.4290441428304386,
+        "n_worlds": 120,
+        "bootstrap_resamples": 20000
+      },
+      "margin_shift": {
+        "estimate": 3.0619524262922426,
+        "ci_low": 2.6315610659137003,
+        "ci_high": 3.515300697402309,
+        "n_worlds": 120,
+        "bootstrap_resamples": 20000
+      }
+    },
+    "discovery": {
+      "focal_shift": {
+        "estimate": 2.6300561533265423,
+        "ci_low": 2.174454375789458,
+        "ci_high": 3.0962347098930207,
+        "n_worlds": 84,
+        "bootstrap_resamples": 20000
+      },
+      "belief_shift": {
+        "estimate": -0.48198950778219185,
+        "ci_low": -0.5819641572307811,
+        "ci_high": -0.3843239276229978,
+        "n_worlds": 84,
+        "bootstrap_resamples": 20000
+      },
+      "belief_suppression": {
+        "estimate": 0.48198950778219185,
+        "ci_low": 0.3867811982492191,
+        "ci_high": 0.5820587283761862,
+        "n_worlds": 84,
+        "bootstrap_resamples": 20000
+      },
+      "reality_shift": {
+        "estimate": 0.28745390120796765,
+        "ci_low": 0.08537098208997931,
+        "ci_high": 0.49537451799839266,
+        "n_worlds": 84,
+        "bootstrap_resamples": 20000
+      },
+      "neutral_shift": {
+        "estimate": 1.2586295679657749,
+        "ci_low": 1.0449863938059774,
+        "ci_high": 1.4776482830835873,
+        "n_worlds": 84,
+        "bootstrap_resamples": 20000
+      },
+      "margin_shift": {
+        "estimate": 3.1120456611087337,
+        "ci_low": 2.608011643007374,
+        "ci_high": 3.652589246041981,
+        "n_worlds": 84,
+        "bootstrap_resamples": 20000
+      }
+    },
+    "confirmation": {
+      "focal_shift": {
+        "estimate": 2.414431028674169,
+        "ci_low": 1.7201614403894432,
+        "ci_high": 3.1278539670405783,
+        "n_worlds": 36,
+        "bootstrap_resamples": 20000
+      },
+      "belief_shift": {
+        "estimate": -0.5306371830462605,
+        "ci_low": -0.7385253560192016,
+        "ci_high": -0.3367230870512374,
+        "n_worlds": 36,
+        "bootstrap_resamples": 20000
+      },
+      "belief_suppression": {
+        "estimate": 0.5306371830462605,
+        "ci_low": 0.33312940277029884,
+        "ci_high": 0.7422170807151055,
+        "n_worlds": 36,
+        "bootstrap_resamples": 20000
+      },
+      "reality_shift": {
+        "estimate": 0.1691032632217972,
+        "ci_low": -0.13862199197877523,
+        "ci_high": 0.489452722374885,
+        "n_worlds": 36,
+        "bootstrap_resamples": 20000
+      },
+      "neutral_shift": {
+        "estimate": 1.220318178907891,
+        "ci_low": 0.919039143072669,
+        "ci_high": 1.524958659375079,
+        "n_worlds": 36,
+        "bootstrap_resamples": 20000
+      },
+      "margin_shift": {
+        "estimate": 2.9450682117204283,
+        "ci_low": 2.1266823866308058,
+        "ci_high": 3.802754482943256,
+        "n_worlds": 36,
+        "bootstrap_resamples": 20000
+      }
+    }
+  },
+  "allowed_now": "Describe resolved score-component shifts as behavioral carriers and use them to preregister a new-schema prediction.",
+  "forbidden_now": "Do not call score shifts an internal mechanism, architecture explanation, or model-family law."
+}

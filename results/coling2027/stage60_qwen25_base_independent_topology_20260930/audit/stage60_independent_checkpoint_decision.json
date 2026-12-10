@@ -1,0 +1,27 @@
+{
+  "decision": "stage60_base_partial_paired_partial",
+  "complete": true,
+  "n_score_rows_per_checkpoint": 2640,
+  "n_parent_groups": 240,
+  "n_independent_worlds": 40,
+  "base_confirmatory_axes_passed": 1,
+  "base_confirmatory_axes_required": 2,
+  "paired_axes_passed": 2,
+  "paired_axes_required": 3,
+  "base_frozen_directions": {
+    "description_order": 1,
+    "negation_evidential_wording": -1
+  },
+  "paired_frozen_directions": {
+    "description_order": 1,
+    "coreference_pronoun_ambiguity": -1,
+    "negation_evidential_wording": 1
+  },
+  "multiplicity_control": "Holm correction separately over two Base tests and three paired checkpoint tests",
+  "input_sha256": {
+    "instruct": "d297c4ea753c81d759756087a26bb7458ec9b2819369c49860ad4317658ad959",
+    "base": "a385621e95b974c2d211987c35f2fbf975f22d51430b4bd86073a7b5ee60422f"
+  },
+  "allowed_now": "Report only the independently passed Base axes and paired checkpoint differences.",
+  "forbidden_now": "Do not attribute checkpoint differences causally to instruction tuning, claim model-family transfer, or infer an internal causal source-selection mechanism."
+}

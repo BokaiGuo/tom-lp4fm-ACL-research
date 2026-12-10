@@ -1,0 +1,784 @@
+{
+  "bootstrap_resamples": 10000,
+  "decision": "fantom_joint_contingency_complete",
+  "evidence_tier": "final",
+  "forbidden_now": "Do not interpret conditioning on belief correctness as identification of a serial reasoning stage or causal mechanism.",
+  "independent_sampling_unit": "conv_id",
+  "interpretation": "Conditional mismatch must be read alongside unconditional target error and joint belief-correct/target-wrong incidence.",
+  "n_belief_score_rows": 6960,
+  "n_semantic_score_rows": 10440,
+  "pools": {
+    "accessible": {
+      "access": {
+        "all": {
+          "metrics": {
+            "belief_accuracy": {
+              "ci_high": 0.9491534036103073,
+              "ci_low": 0.9,
+              "estimate": 0.9254385964912281,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 148
+            },
+            "joint_belief_correct_target_wrong": {
+              "ci_high": 0.1795481601731601,
+              "ci_low": 0.1081618863761721,
+              "estimate": 0.1425438596491228,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 148
+            },
+            "target_error_given_belief_correct": {
+              "ci_high": 0.19392698733029717,
+              "ci_low": 0.1168823872756457,
+              "estimate": 0.15402843601895735,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 148
+            },
+            "target_error_given_belief_wrong": {
+              "ci_high": 0.7368421052631579,
+              "ci_low": 0.38461538461538464,
+              "estimate": 0.5588235294117647,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 148
+            },
+            "target_error_unconditional": {
+              "ci_high": 0.2242798353909465,
+              "ci_low": 0.14601769911504425,
+              "estimate": 0.18421052631578946,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 148
+            }
+          },
+          "n_conversations": 148,
+          "n_probe_pairs": 456,
+          "n_sets": 228
+        },
+        "false": {
+          "metrics": {
+            "belief_accuracy": {
+              "ci_high": 1.0,
+              "ci_low": 0.9862385321100917,
+              "estimate": 0.9956140350877193,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 148
+            },
+            "joint_belief_correct_target_wrong": {
+              "ci_high": 0.1469387755102041,
+              "ci_low": 0.06696428571428571,
+              "estimate": 0.10526315789473684,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 148
+            },
+            "target_error_given_belief_correct": {
+              "ci_high": 0.14798206278026907,
+              "ci_low": 0.06722085963572032,
+              "estimate": 0.10572687224669604,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 148
+            },
+            "target_error_given_belief_wrong": {
+              "ci_high": 0.0,
+              "ci_low": 0.0,
+              "estimate": 0.0,
+              "n_bootstrap_valid": 6258,
+              "n_conversations": 148
+            },
+            "target_error_unconditional": {
+              "ci_high": 0.1469387755102041,
+              "ci_low": 0.06696428571428571,
+              "estimate": 0.10526315789473684,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 148
+            }
+          },
+          "n_conversations": 148,
+          "n_probe_pairs": 228,
+          "n_sets": 228
+        },
+        "true": {
+          "metrics": {
+            "belief_accuracy": {
+              "ci_high": 0.9009506755182854,
+              "ci_low": 0.8053097345132744,
+              "estimate": 0.8552631578947368,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 148
+            },
+            "joint_belief_correct_target_wrong": {
+              "ci_high": 0.23076923076923078,
+              "ci_low": 0.13215651234311362,
+              "estimate": 0.17982456140350878,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 148
+            },
+            "target_error_given_belief_correct": {
+              "ci_high": 0.26865836018147143,
+              "ci_low": 0.15508021390374332,
+              "estimate": 0.21025641025641026,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 148
+            },
+            "target_error_given_belief_wrong": {
+              "ci_high": 0.75,
+              "ci_low": 0.4,
+              "estimate": 0.5757575757575758,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 148
+            },
+            "target_error_unconditional": {
+              "ci_high": 0.32407407407407407,
+              "ci_low": 0.2062780269058296,
+              "estimate": 0.2631578947368421,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 148
+            }
+          },
+          "n_conversations": 148,
+          "n_probe_pairs": 228,
+          "n_sets": 228
+        }
+      },
+      "answerability": {
+        "all": {
+          "metrics": {
+            "belief_accuracy": {
+              "ci_high": 0.9491525423728814,
+              "ci_low": 0.8991596638655462,
+              "estimate": 0.9254385964912281,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 148
+            },
+            "joint_belief_correct_target_wrong": {
+              "ci_high": 0.6830357142857143,
+              "ci_low": 0.6013215859030837,
+              "estimate": 0.6425438596491229,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 148
+            },
+            "target_error_given_belief_correct": {
+              "ci_high": 0.7349412650602409,
+              "ci_low": 0.6538439635535307,
+              "estimate": 0.6943127962085308,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 148
+            },
+            "target_error_given_belief_wrong": {
+              "ci_high": 1.0,
+              "ci_low": 0.8,
+              "estimate": 0.9117647058823529,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 148
+            },
+            "target_error_unconditional": {
+              "ci_high": 0.7488891336270191,
+              "ci_low": 0.6719457013574661,
+              "estimate": 0.7105263157894737,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 148
+            }
+          },
+          "n_conversations": 148,
+          "n_probe_pairs": 456,
+          "n_sets": 228
+        },
+        "false": {
+          "metrics": {
+            "belief_accuracy": {
+              "ci_high": 1.0,
+              "ci_low": 0.9861751152073732,
+              "estimate": 0.9956140350877193,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 148
+            },
+            "joint_belief_correct_target_wrong": {
+              "ci_high": 0.6865079365079365,
+              "ci_low": 0.5580357142857143,
+              "estimate": 0.6228070175438597,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 148
+            },
+            "target_error_given_belief_correct": {
+              "ci_high": 0.689795918367347,
+              "ci_low": 0.5596330275229358,
+              "estimate": 0.6255506607929515,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 148
+            },
+            "target_error_given_belief_wrong": {
+              "ci_high": 1.0,
+              "ci_low": 1.0,
+              "estimate": 1.0,
+              "n_bootstrap_valid": 6254,
+              "n_conversations": 148
+            },
+            "target_error_unconditional": {
+              "ci_high": 0.6913637937002421,
+              "ci_low": 0.5614035087719298,
+              "estimate": 0.6271929824561403,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 148
+            }
+          },
+          "n_conversations": 148,
+          "n_probe_pairs": 228,
+          "n_sets": 228
+        },
+        "true": {
+          "metrics": {
+            "belief_accuracy": {
+              "ci_high": 0.9004618376276129,
+              "ci_low": 0.8036529680365296,
+              "estimate": 0.8552631578947368,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 148
+            },
+            "joint_belief_correct_target_wrong": {
+              "ci_high": 0.720728453775664,
+              "ci_low": 0.6016417314398146,
+              "estimate": 0.6622807017543859,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 148
+            },
+            "target_error_given_belief_correct": {
+              "ci_high": 0.8306878306878307,
+              "ci_low": 0.7164179104477612,
+              "estimate": 0.7743589743589744,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 148
+            },
+            "target_error_given_belief_wrong": {
+              "ci_high": 1.0,
+              "ci_low": 0.7931034482758621,
+              "estimate": 0.9090909090909091,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 148
+            },
+            "target_error_unconditional": {
+              "ci_high": 0.8447508266414737,
+              "ci_low": 0.7407407407407407,
+              "estimate": 0.793859649122807,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 148
+            }
+          },
+          "n_conversations": 148,
+          "n_probe_pairs": 228,
+          "n_sets": 228
+        }
+      },
+      "fact": {
+        "all": {
+          "metrics": {
+            "belief_accuracy": {
+              "ci_high": 0.9490750983284169,
+              "ci_low": 0.8995324308008764,
+              "estimate": 0.9254385964912281,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 148
+            },
+            "joint_belief_correct_target_wrong": {
+              "ci_high": 0.4686192468619247,
+              "ci_low": 0.4244430894308943,
+              "estimate": 0.4473684210526316,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 148
+            },
+            "target_error_given_belief_correct": {
+              "ci_high": 0.5024390243902439,
+              "ci_low": 0.46359223300970875,
+              "estimate": 0.4834123222748815,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 148
+            },
+            "target_error_given_belief_wrong": {
+              "ci_high": 0.5714285714285714,
+              "ci_low": 0.2564102564102564,
+              "estimate": 0.4117647058823529,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 148
+            },
+            "target_error_unconditional": {
+              "ci_high": 0.4956896551724138,
+              "ci_low": 0.4597457627118644,
+              "estimate": 0.4780701754385965,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 148
+            }
+          },
+          "n_conversations": 148,
+          "n_probe_pairs": 456,
+          "n_sets": 228
+        },
+        "false": {
+          "metrics": {
+            "belief_accuracy": {
+              "ci_high": 1.0,
+              "ci_low": 0.9862997989191906,
+              "estimate": 0.9956140350877193,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 148
+            },
+            "joint_belief_correct_target_wrong": {
+              "ci_high": 0.8781512605042017,
+              "ci_low": 0.7767846760797342,
+              "estimate": 0.8289473684210527,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 148
+            },
+            "target_error_given_belief_correct": {
+              "ci_high": 0.8820960698689956,
+              "ci_low": 0.7801657111037783,
+              "estimate": 0.8325991189427313,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 148
+            },
+            "target_error_given_belief_wrong": {
+              "ci_high": 1.0,
+              "ci_low": 1.0,
+              "estimate": 1.0,
+              "n_bootstrap_valid": 6395,
+              "n_conversations": 148
+            },
+            "target_error_unconditional": {
+              "ci_high": 0.8826086956521739,
+              "ci_low": 0.7808219178082192,
+              "estimate": 0.8333333333333334,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 148
+            }
+          },
+          "n_conversations": 148,
+          "n_probe_pairs": 228,
+          "n_sets": 228
+        },
+        "true": {
+          "metrics": {
+            "belief_accuracy": {
+              "ci_high": 0.9009009009009009,
+              "ci_low": 0.8059041217700597,
+              "estimate": 0.8552631578947368,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 148
+            },
+            "joint_belief_correct_target_wrong": {
+              "ci_high": 0.10177196001311044,
+              "ci_low": 0.03433109570448626,
+              "estimate": 0.06578947368421052,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 148
+            },
+            "target_error_given_belief_correct": {
+              "ci_high": 0.12041884816753927,
+              "ci_low": 0.03980099502487562,
+              "estimate": 0.07692307692307693,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 148
+            },
+            "target_error_given_belief_wrong": {
+              "ci_high": 0.5588235294117647,
+              "ci_low": 0.23333333333333334,
+              "estimate": 0.3939393939393939,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 148
+            },
+            "target_error_unconditional": {
+              "ci_high": 0.17117429929929925,
+              "ci_low": 0.0787037037037037,
+              "estimate": 0.12280701754385964,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 148
+            }
+          },
+          "n_conversations": 148,
+          "n_probe_pairs": 228,
+          "n_sets": 228
+        }
+      }
+    },
+    "inaccessible": {
+      "access": {
+        "all": {
+          "metrics": {
+            "belief_accuracy": {
+              "ci_high": 0.3267782321361668,
+              "ci_low": 0.2775156292317415,
+              "estimate": 0.30218068535825543,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            },
+            "joint_belief_correct_target_wrong": {
+              "ci_high": 0.12574850299401197,
+              "ci_low": 0.09161461049736855,
+              "estimate": 0.10825545171339564,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            },
+            "target_error_given_belief_correct": {
+              "ci_high": 0.4083769633507853,
+              "ci_low": 0.3095222871757399,
+              "estimate": 0.3582474226804124,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            },
+            "target_error_given_belief_wrong": {
+              "ci_high": 0.6245575659076337,
+              "ci_low": 0.5510198425268111,
+              "estimate": 0.5870535714285714,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            },
+            "target_error_unconditional": {
+              "ci_high": 0.5506445603483303,
+              "ci_low": 0.48678405532984836,
+              "estimate": 0.5179127725856698,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            }
+          },
+          "n_conversations": 237,
+          "n_probe_pairs": 1284,
+          "n_sets": 642
+        },
+        "false": {
+          "metrics": {
+            "belief_accuracy": {
+              "ci_high": 0.42610195936139333,
+              "ci_low": 0.34087384149801403,
+              "estimate": 0.38317757009345793,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            },
+            "joint_belief_correct_target_wrong": {
+              "ci_high": 0.06269125133013143,
+              "ci_low": 0.029585798816568046,
+              "estimate": 0.045171339563862926,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            },
+            "target_error_given_belief_correct": {
+              "ci_high": 0.16071428571428573,
+              "ci_low": 0.07860262008733625,
+              "estimate": 0.11788617886178862,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            },
+            "target_error_given_belief_wrong": {
+              "ci_high": 0.4934725848563969,
+              "ci_low": 0.38082605665290237,
+              "estimate": 0.43686868686868685,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            },
+            "target_error_unconditional": {
+              "ci_high": 0.35575597087310395,
+              "ci_low": 0.27406140199523155,
+              "estimate": 0.3146417445482866,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            }
+          },
+          "n_conversations": 237,
+          "n_probe_pairs": 642,
+          "n_sets": 642
+        },
+        "true": {
+          "metrics": {
+            "belief_accuracy": {
+              "ci_high": 0.25308689901081205,
+              "ci_low": 0.18858791665584163,
+              "estimate": 0.22118380062305296,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            },
+            "joint_belief_correct_target_wrong": {
+              "ci_high": 0.20030360704340283,
+              "ci_low": 0.14219456385239568,
+              "estimate": 0.17133956386292834,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            },
+            "target_error_given_belief_correct": {
+              "ci_high": 0.84,
+              "ci_low": 0.7071394449499545,
+              "estimate": 0.7746478873239436,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            },
+            "target_error_given_belief_wrong": {
+              "ci_high": 0.7494910391046861,
+              "ci_low": 0.6612843803056027,
+              "estimate": 0.706,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            },
+            "target_error_unconditional": {
+              "ci_high": 0.7599379968203497,
+              "ci_low": 0.6823157046159966,
+              "estimate": 0.721183800623053,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            }
+          },
+          "n_conversations": 237,
+          "n_probe_pairs": 642,
+          "n_sets": 642
+        }
+      },
+      "answerability": {
+        "all": {
+          "metrics": {
+            "belief_accuracy": {
+              "ci_high": 0.32701421800947866,
+              "ci_low": 0.2776141384388807,
+              "estimate": 0.30218068535825543,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            },
+            "joint_belief_correct_target_wrong": {
+              "ci_high": 0.05564784053156146,
+              "ci_low": 0.032679328012612086,
+              "estimate": 0.04361370716510903,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            },
+            "target_error_given_belief_correct": {
+              "ci_high": 0.18181818181818182,
+              "ci_low": 0.10933333333333334,
+              "estimate": 0.14432989690721648,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            },
+            "target_error_given_belief_wrong": {
+              "ci_high": 0.3293091106277689,
+              "ci_low": 0.2654581172268764,
+              "estimate": 0.296875,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            },
+            "target_error_unconditional": {
+              "ci_high": 0.2738491024730253,
+              "ci_low": 0.22720588235294117,
+              "estimate": 0.2507788161993769,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            }
+          },
+          "n_conversations": 237,
+          "n_probe_pairs": 1284,
+          "n_sets": 642
+        },
+        "false": {
+          "metrics": {
+            "belief_accuracy": {
+              "ci_high": 0.4258689683374226,
+              "ci_low": 0.33914217264263075,
+              "estimate": 0.38317757009345793,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            },
+            "joint_belief_correct_target_wrong": {
+              "ci_high": 0.0167427701674277,
+              "ci_low": 0.0015220700152207,
+              "estimate": 0.00778816199376947,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            },
+            "target_error_given_belief_correct": {
+              "ci_high": 0.043668122270742356,
+              "ci_low": 0.0038910505836575876,
+              "estimate": 0.02032520325203252,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            },
+            "target_error_given_belief_wrong": {
+              "ci_high": 0.12990441176470585,
+              "ci_low": 0.06476683937823834,
+              "estimate": 0.09595959595959595,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            },
+            "target_error_unconditional": {
+              "ci_high": 0.09105444533779067,
+              "ci_low": 0.04512345273664511,
+              "estimate": 0.06697819314641744,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            }
+          },
+          "n_conversations": 237,
+          "n_probe_pairs": 642,
+          "n_sets": 642
+        },
+        "true": {
+          "metrics": {
+            "belief_accuracy": {
+              "ci_high": 0.2532681522390616,
+              "ci_low": 0.1901078830285762,
+              "estimate": 0.22118380062305296,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            },
+            "joint_belief_correct_target_wrong": {
+              "ci_high": 0.10060975609756098,
+              "ci_low": 0.05917159763313609,
+              "estimate": 0.0794392523364486,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            },
+            "target_error_given_belief_correct": {
+              "ci_high": 0.4413793103448276,
+              "ci_low": 0.28125,
+              "estimate": 0.3591549295774648,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            },
+            "target_error_given_belief_wrong": {
+              "ci_high": 0.5048553189063896,
+              "ci_low": 0.4076429923515719,
+              "estimate": 0.456,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            },
+            "target_error_unconditional": {
+              "ci_high": 0.4780564263322884,
+              "ci_low": 0.39090873412301985,
+              "estimate": 0.43457943925233644,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            }
+          },
+          "n_conversations": 237,
+          "n_probe_pairs": 642,
+          "n_sets": 642
+        }
+      },
+      "fact": {
+        "all": {
+          "metrics": {
+            "belief_accuracy": {
+              "ci_high": 0.32675496655784697,
+              "ci_low": 0.27687182435752605,
+              "estimate": 0.30218068535825543,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            },
+            "joint_belief_correct_target_wrong": {
+              "ci_high": 0.06597774244833068,
+              "ci_low": 0.03926205133555927,
+              "estimate": 0.05218068535825545,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            },
+            "target_error_given_belief_correct": {
+              "ci_high": 0.2123456790123457,
+              "ci_low": 0.13385826771653545,
+              "estimate": 0.17268041237113402,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            },
+            "target_error_given_belief_wrong": {
+              "ci_high": 0.26728165590664626,
+              "ci_low": 0.2067891467416784,
+              "estimate": 0.23660714285714285,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            },
+            "target_error_unconditional": {
+              "ci_high": 0.24105788991335259,
+              "ci_low": 0.19384572784810125,
+              "estimate": 0.21728971962616822,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            }
+          },
+          "n_conversations": 237,
+          "n_probe_pairs": 1284,
+          "n_sets": 642
+        },
+        "false": {
+          "metrics": {
+            "belief_accuracy": {
+              "ci_high": 0.4257289043074175,
+              "ci_low": 0.3394189441849725,
+              "estimate": 0.38317757009345793,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            },
+            "joint_belief_correct_target_wrong": {
+              "ci_high": 0.10443037974683544,
+              "ci_low": 0.0589171974522293,
+              "estimate": 0.08099688473520249,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            },
+            "target_error_given_belief_correct": {
+              "ci_high": 0.2669491525423729,
+              "ci_low": 0.15853150406504066,
+              "estimate": 0.21138211382113822,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            },
+            "target_error_given_belief_wrong": {
+              "ci_high": 0.38461538461538464,
+              "ci_low": 0.2903225806451613,
+              "estimate": 0.33585858585858586,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            },
+            "target_error_unconditional": {
+              "ci_high": 0.32719172036060085,
+              "ci_low": 0.2515622573757764,
+              "estimate": 0.2881619937694704,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            }
+          },
+          "n_conversations": 237,
+          "n_probe_pairs": 642,
+          "n_sets": 642
+        },
+        "true": {
+          "metrics": {
+            "belief_accuracy": {
+              "ci_high": 0.25382262996941896,
+              "ci_low": 0.18914728682170542,
+              "estimate": 0.22118380062305296,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            },
+            "joint_belief_correct_target_wrong": {
+              "ci_high": 0.0355566343042071,
+              "ci_low": 0.012637732294765799,
+              "estimate": 0.02336448598130841,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            },
+            "target_error_given_belief_correct": {
+              "ci_high": 0.1590909090909091,
+              "ci_low": 0.0580621785881253,
+              "estimate": 0.1056338028169014,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            },
+            "target_error_given_belief_wrong": {
+              "ci_high": 0.19047619047619047,
+              "ci_low": 0.12719112399643176,
+              "estimate": 0.158,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            },
+            "target_error_unconditional": {
+              "ci_high": 0.17320325768102515,
+              "ci_low": 0.12031220629699249,
+              "estimate": 0.14641744548286603,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            }
+          },
+          "n_conversations": 237,
+          "n_probe_pairs": 642,
+          "n_sets": 642
+        }
+      }
+    }
+  }
+}

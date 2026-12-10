@@ -1,0 +1,8 @@
+{
+  "phase": "complete",
+  "detail": "Stage 74 second Mistral lexical profile and paired audit completed.",
+  "updated_at": "2026-10-01T03:30:53.841542+00:00",
+  "model_id": "LLM-Research/Mistral-7B-Instruct-v0.3",
+  "protocol": "stage74_mistral_second_lexical_profile",
+  "scientific_result_available": true
+}

@@ -1,0 +1,42 @@
+{
+  "assertion_counts": {
+    "direct": 3072,
+    "reportative": 3072
+  },
+  "candidate_exact_overlap_with_prior_pool": 0,
+  "candidate_mentions_exactly_two": true,
+  "candidate_token_lengths_two_both_models": true,
+  "complete": true,
+  "decision": "provenance_factorial_replication_manifest_ready",
+  "event_schema_counts": {
+    "calendar_revision": 2048,
+    "forwarding_failure": 2048,
+    "stale_badge": 2048
+  },
+  "frozen_primary_prediction": {
+    "llama_relevant_direct_belief_suppression": "negative",
+    "llama_relevant_direct_focal_shift": "negative",
+    "llama_relevant_direct_margin_shift": "negative",
+    "qwen_minus_llama_each_component": "positive",
+    "qwen_relevant_direct_belief_suppression": "positive",
+    "qwen_relevant_direct_focal_shift": "positive",
+    "qwen_relevant_direct_margin_shift": "positive"
+  },
+  "independent_sampling_unit": "world_id",
+  "manifest_sha256": "69c82b8a4c2d410456c2eac72ea39b9834282c5c95c3c283592edc381e2998ca",
+  "matched_provenance_blocks": true,
+  "n_rows": 6144,
+  "n_worlds": 96,
+  "provenance_counts": {
+    "generic_mention": 3072,
+    "other_agent": 3072
+  },
+  "relevance_counts": {
+    "irrelevant": 3072,
+    "relevant": 3072
+  },
+  "rows_per_world": [
+    64
+  ],
+  "status": "design_validated_unscored"
+}

@@ -1,0 +1,17 @@
+{
+  "decision": "stage58_independent_typed_arbitration_replication_partial",
+  "complete": true,
+  "n_score_rows": 2640,
+  "n_parent_groups": 240,
+  "n_independent_worlds": 40,
+  "confirmatory_axes_passed": 2,
+  "confirmatory_axes_required": 3,
+  "preregistered_directions": {
+    "description_order": 1,
+    "coreference_pronoun_ambiguity": -1,
+    "negation_evidential_wording": 1
+  },
+  "multiplicity_control": "Holm correction over three directional sign-flip tests",
+  "allowed_now": "Report the per-axis outcome and narrow the central claim to the independently replicated axes.",
+  "forbidden_now": "Do not claim human psycholinguistic universality, hidden-state causality, or model-family transfer."
+}

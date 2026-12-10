@@ -1,0 +1,46 @@
+{
+  "complete": true,
+  "decision": "paper_quantitative_figures_polished_and_validated",
+  "scope": {
+    "figure_1_modified": false,
+    "gpu_experiments_run": false,
+    "submission_package_touched": false,
+    "quantitative_figures_polished": 3
+  },
+  "scientific_integrity": {
+    "values_changed": false,
+    "confidence_intervals_changed": false,
+    "profile_order_changed": false,
+    "denominators_changed": false,
+    "claim_boundaries_changed": false
+  },
+  "visual_validation": {
+    "visual_target": "nature-clean",
+    "pdf_doctor_score": 9,
+    "png_preview_dpi": 400,
+    "grayscale_generation_preview_checked": true,
+    "paper_scale_pages_checked": [6, 7, 8],
+    "clipping_or_overlap_found": false,
+    "vector_fonts_embedded": true
+  },
+  "data_sha256": {
+    "measurement_gap_robustness_data.csv": "db22cfadec63c9645954f0521003c0993a1236657e49fb6607eaac5829246357",
+    "complete_sequence_topology_boundary_data.csv": "cdc610579a8ab4ed58d55f17ab2b5a851c42fa86563cdc83c9debc26862dbc69",
+    "mapping_and_agreement.csv": "e639aae9c4be4d9628bd86cbd7c25f928f4d6d5213940dc965615b693384ebe7",
+    "generation_topology.csv": "ebaf8adc472dea6c5c1105aa87783c78939e52dcfad85dfd3c9244da657b1873"
+  },
+  "figure_sha256": {
+    "measurement_gap_robustness.pdf": "91b17f1b80f7a200ac1a3c1416b19fb3e89afc1d5c05d71d6060139ea74cc846",
+    "complete_sequence_topology_boundary.pdf": "8550c9238f115cfbd7f8ebf931cf83c950ed7b87107ecee3c983ac25e1dc7586",
+    "greedy_generation_summary.pdf": "5a604d8ddf8133613b161eea707d69446fc32c1b19da1cf1d81dbcbd0d78be57"
+  },
+  "paper_validation": {
+    "pages": 20,
+    "overfull_boxes": 0,
+    "undefined_citations_or_references": 0,
+    "canonical_reader_pdf_byte_identical": true,
+    "canonical_mirror_pdf_byte_identical": true,
+    "paper_pdf_sha256": "efc52e8218bef0d6495327ff9214233d7734c18a87e59d144539127fdca6b60a",
+    "paperspine_final_audit": "pass"
+  }
+}

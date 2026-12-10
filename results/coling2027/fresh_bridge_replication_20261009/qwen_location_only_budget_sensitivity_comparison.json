@@ -1,0 +1,23 @@
+{
+  "decision": "qwen_negative_risk_persists_after_output_budget_repair",
+  "model": "Qwen2.5-7B-Instruct",
+  "rows": 720,
+  "max4": {
+    "mapping_rate": 1.0,
+    "risk_difference": -0.1653930131004367,
+    "risk_ci": [-0.2247966992114476, -0.10135579710144932]
+  },
+  "max16": {
+    "mapping_rate": 1.0,
+    "risk_difference": -0.1653930131004367,
+    "risk_ci": [-0.2264367816091954, -0.10131956153079609],
+    "analysis": "results/coling2027/fresh_bridge_replication_20261009/qwen_location_only_max16_analysis.json"
+  },
+  "paired_generation": {
+    "mapped_source_kind_identical_rows": 720,
+    "source_error_count_max4": 292,
+    "source_error_count_max16": 292,
+    "text_identical_rows": 0
+  },
+  "interpretation": "Increasing the output budget changes continuation text but not the mapped source decision or the negative risk estimate. Qwen's negative direction is not a truncation artifact."
+}

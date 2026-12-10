@@ -1,0 +1,405 @@
+{
+  "allowed_now": "Report proposition-family and truth-polarity boundaries for the two named checkpoints; promote a unified semantic-demand claim only when its frozen gate passes.",
+  "complete": true,
+  "decision": "aggregate_access_difference_not_polarity_robust",
+  "forbidden_now": "Do not claim a new phenomenon beyond FANToM illusory ToM, a causal state-tracking mechanism, human-like ToM, or unrestricted model-family generality.",
+  "frozen_gates": {
+    "epistemic_family_equivalence": false,
+    "generic_verification_rival_weakened": false
+  },
+  "model_gate_results": [
+    {
+      "access_minus_fact_above_5pp_in_each_truth_stratum": false,
+      "access_minus_fact_above_5pp_overall": true,
+      "epistemic_family_equivalence": false,
+      "generic_verification_rival_weakened": false,
+      "model": "Qwen2.5-7B-Instruct (8-bit)"
+    },
+    {
+      "access_minus_fact_above_5pp_in_each_truth_stratum": true,
+      "access_minus_fact_above_5pp_overall": true,
+      "epistemic_family_equivalence": false,
+      "generic_verification_rival_weakened": true,
+      "model": "Llama-3.2-3B-Instruct (float16)"
+    }
+  ],
+  "models": [
+    {
+      "analysis": "runs/coling2027_fantom_semantic_demand_20261008/qwen25_7b_instruct_full_8bit_analysis.json",
+      "analysis_sha256": "dd8ff30ab812e559bf54dddfab90d71ac8bd49ee2f320df8131af48c2db13110",
+      "evidence_tier": "partial",
+      "inaccessible": {
+        "families": {
+          "access": {
+            "by_claim_truth": {
+              "false": {
+                "ci_high": 0.16049382716049382,
+                "ci_low": 0.07883817427385892,
+                "estimate": 0.11788617886178862,
+                "n_bootstrap_valid": 10000,
+                "n_conversations": 237
+              },
+              "true": {
+                "ci_high": 0.8405797101449275,
+                "ci_low": 0.7054794520547946,
+                "estimate": 0.7746478873239436,
+                "n_bootstrap_valid": 10000,
+                "n_conversations": 237
+              }
+            },
+            "error_given_belief_correct": {
+              "ci_high": 0.4092071611253197,
+              "ci_low": 0.3089005235602095,
+              "estimate": 0.3582474226804124,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            },
+            "n_belief_correct": 388,
+            "n_error_given_belief_correct": 139,
+            "strict_error_given_belief_both_rotations_correct": {
+              "ci_high": 0.5153374233128835,
+              "ci_low": 0.3937672627478754,
+              "estimate": 0.4528301886792453,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            }
+          },
+          "answerability": {
+            "by_claim_truth": {
+              "false": {
+                "ci_high": 0.04365079365079365,
+                "ci_low": 0.003816793893129771,
+                "estimate": 0.02032520325203252,
+                "n_bootstrap_valid": 10000,
+                "n_conversations": 237
+              },
+              "true": {
+                "ci_high": 0.4393939393939394,
+                "ci_low": 0.2814814814814815,
+                "estimate": 0.3591549295774648,
+                "n_bootstrap_valid": 10000,
+                "n_conversations": 237
+              }
+            },
+            "error_given_belief_correct": {
+              "ci_high": 0.18206521739130435,
+              "ci_low": 0.11025590551181103,
+              "estimate": 0.14432989690721648,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            },
+            "n_belief_correct": 388,
+            "n_error_given_belief_correct": 56,
+            "strict_error_given_belief_both_rotations_correct": {
+              "ci_high": 0.39057510589768646,
+              "ci_low": 0.2861088628085795,
+              "estimate": 0.33647798742138363,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            }
+          },
+          "fact": {
+            "by_claim_truth": {
+              "false": {
+                "ci_high": 0.2669688749286122,
+                "ci_low": 0.1581196581196581,
+                "estimate": 0.21138211382113822,
+                "n_bootstrap_valid": 10000,
+                "n_conversations": 237
+              },
+              "true": {
+                "ci_high": 0.16058394160583941,
+                "ci_low": 0.057971014492753624,
+                "estimate": 0.1056338028169014,
+                "n_bootstrap_valid": 10000,
+                "n_conversations": 237
+              }
+            },
+            "error_given_belief_correct": {
+              "ci_high": 0.2109191338930623,
+              "ci_low": 0.13383838383838384,
+              "estimate": 0.17268041237113402,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            },
+            "n_belief_correct": 388,
+            "n_error_given_belief_correct": 67,
+            "strict_error_given_belief_both_rotations_correct": {
+              "ci_high": 0.5758513931888545,
+              "ci_low": 0.46153225806451614,
+              "estimate": 0.5188679245283019,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            }
+          }
+        },
+        "n_probe_pairs": 1284,
+        "n_sets": 642,
+        "paired_contrasts": {
+          "access_minus_answerability": {
+            "ci_high": 0.2644628099173554,
+            "ci_low": 0.1646474008682893,
+            "estimate": 0.2139175257731959,
+            "n_bootstrap_valid": 10000,
+            "n_conversations": 237
+          },
+          "access_minus_fact": {
+            "ci_high": 0.25064616349909935,
+            "ci_low": 0.12082138022676751,
+            "estimate": 0.18556701030927836,
+            "n_bootstrap_valid": 10000,
+            "n_conversations": 237
+          },
+          "answerability_minus_fact": {
+            "ci_high": 0.03047091412742381,
+            "ci_low": -0.0837696335078534,
+            "estimate": -0.028350515463917536,
+            "n_bootstrap_valid": 10000,
+            "n_conversations": 237
+          }
+        },
+        "paired_contrasts_by_claim_truth": {
+          "false": {
+            "access_minus_answerability": {
+              "ci_high": 0.13658799789436737,
+              "ci_low": 0.05982905982905983,
+              "estimate": 0.0975609756097561,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            },
+            "access_minus_fact": {
+              "ci_high": -0.02611019473448222,
+              "ci_low": -0.1610169491525424,
+              "estimate": -0.0934959349593496,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            },
+            "answerability_minus_fact": {
+              "ci_high": -0.13108409793435066,
+              "ci_low": -0.25213675213675213,
+              "estimate": -0.1910569105691057,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            }
+          },
+          "true": {
+            "access_minus_answerability": {
+              "ci_high": 0.5170126671358198,
+              "ci_low": 0.3093489681938659,
+              "estimate": 0.4154929577464788,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            },
+            "access_minus_fact": {
+              "ci_high": 0.7518811563793203,
+              "ci_low": 0.580833494301719,
+              "estimate": 0.6690140845070423,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            },
+            "answerability_minus_fact": {
+              "ci_high": 0.345327011118378,
+              "ci_low": 0.16025641025641027,
+              "estimate": 0.2535211267605634,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            }
+          }
+        }
+      },
+      "model": "Qwen2.5-7B-Instruct (8-bit)",
+      "n_semantic_score_rows": 10440,
+      "n_sets": 870
+    },
+    {
+      "analysis": "runs/coling2027_fantom_semantic_demand_20261008/llama32_3b_instruct_full_fp16_analysis.json",
+      "analysis_sha256": "b23e0e453d526a7db1475536e7889c3cdc896f3075b0a7a654e7fa65e188417a",
+      "evidence_tier": "final",
+      "inaccessible": {
+        "families": {
+          "access": {
+            "by_claim_truth": {
+              "false": {
+                "ci_high": 0.3067226890756303,
+                "ci_low": 0.18828451882845187,
+                "estimate": 0.24489795918367346,
+                "n_bootstrap_valid": 10000,
+                "n_conversations": 237
+              },
+              "true": {
+                "ci_high": 1.0,
+                "ci_low": 0.9702970297029703,
+                "estimate": 0.9910714285714286,
+                "n_bootstrap_valid": 10000,
+                "n_conversations": 237
+              }
+            },
+            "error_given_belief_correct": {
+              "ci_high": 0.5393258426966292,
+              "ci_low": 0.4186651162790698,
+              "estimate": 0.4789915966386555,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            },
+            "n_belief_correct": 357,
+            "n_error_given_belief_correct": 171,
+            "strict_error_given_belief_both_rotations_correct": {
+              "ci_high": 0.8577410366469485,
+              "ci_low": 0.7467248908296943,
+              "estimate": 0.803347280334728,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            }
+          },
+          "answerability": {
+            "by_claim_truth": {
+              "false": {
+                "ci_high": 0.0625,
+                "ci_low": 0.015384615384615385,
+                "estimate": 0.036734693877551024,
+                "n_bootstrap_valid": 10000,
+                "n_conversations": 237
+              },
+              "true": {
+                "ci_high": 1.0,
+                "ci_low": 1.0,
+                "estimate": 1.0,
+                "n_bootstrap_valid": 10000,
+                "n_conversations": 237
+              }
+            },
+            "error_given_belief_correct": {
+              "ci_high": 0.39420289855072466,
+              "ci_low": 0.2871536523929471,
+              "estimate": 0.3389355742296919,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            },
+            "n_belief_correct": 357,
+            "n_error_given_belief_correct": 121,
+            "strict_error_given_belief_both_rotations_correct": {
+              "ci_high": 0.6024121590966377,
+              "ci_low": 0.4618111888111888,
+              "estimate": 0.5313807531380753,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            }
+          },
+          "fact": {
+            "by_claim_truth": {
+              "false": {
+                "ci_high": 0.08695652173913043,
+                "ci_low": 0.03056768558951965,
+                "estimate": 0.05714285714285714,
+                "n_bootstrap_valid": 10000,
+                "n_conversations": 237
+              },
+              "true": {
+                "ci_high": 0.3247863247863248,
+                "ci_low": 0.1619047619047619,
+                "estimate": 0.24107142857142858,
+                "n_bootstrap_valid": 10000,
+                "n_conversations": 237
+              }
+            },
+            "error_given_belief_correct": {
+              "ci_high": 0.14903878726287262,
+              "ci_low": 0.0819196649816632,
+              "estimate": 0.11484593837535013,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            },
+            "n_belief_correct": 357,
+            "n_error_given_belief_correct": 41,
+            "strict_error_given_belief_both_rotations_correct": {
+              "ci_high": 0.38766744583295876,
+              "ci_low": 0.26406753246753245,
+              "estimate": 0.3263598326359833,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            }
+          }
+        },
+        "n_probe_pairs": 1284,
+        "n_sets": 642,
+        "paired_contrasts": {
+          "access_minus_answerability": {
+            "ci_high": 0.18043032517546848,
+            "ci_low": 0.10081743869209808,
+            "estimate": 0.1400560224089636,
+            "n_bootstrap_valid": 10000,
+            "n_conversations": 237
+          },
+          "access_minus_fact": {
+            "ci_high": 0.4261871426477056,
+            "ci_low": 0.3052610067402839,
+            "estimate": 0.36414565826330536,
+            "n_bootstrap_valid": 10000,
+            "n_conversations": 237
+          },
+          "answerability_minus_fact": {
+            "ci_high": 0.2804541214675603,
+            "ci_low": 0.17026883266244966,
+            "estimate": 0.22408963585434177,
+            "n_bootstrap_valid": 10000,
+            "n_conversations": 237
+          }
+        },
+        "paired_contrasts_by_claim_truth": {
+          "false": {
+            "access_minus_answerability": {
+              "ci_high": 0.26666666666666666,
+              "ci_low": 0.15261044176706826,
+              "estimate": 0.20816326530612245,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            },
+            "access_minus_fact": {
+              "ci_high": 0.2479674796747967,
+              "ci_low": 0.12820512820512822,
+              "estimate": 0.18775510204081633,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            },
+            "answerability_minus_fact": {
+              "ci_high": 0.015874596850692445,
+              "ci_low": -0.05603448275862069,
+              "estimate": -0.020408163265306117,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            }
+          },
+          "true": {
+            "access_minus_answerability": {
+              "ci_high": 0.0,
+              "ci_low": -0.029417211328976036,
+              "estimate": -0.008928571428571397,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            },
+            "access_minus_fact": {
+              "ci_high": 0.8285714285714285,
+              "ci_low": 0.6666666666666666,
+              "estimate": 0.75,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            },
+            "answerability_minus_fact": {
+              "ci_high": 0.8392941374663072,
+              "ci_low": 0.6759259259259259,
+              "estimate": 0.7589285714285714,
+              "n_bootstrap_valid": 10000,
+              "n_conversations": 237
+            }
+          }
+        }
+      },
+      "model": "Llama-3.2-3B-Instruct (float16)",
+      "n_semantic_score_rows": 10440,
+      "n_sets": 870
+    }
+  ],
+  "post_hoc_reviewer_gate": {
+    "access_minus_fact_above_5pp_in_each_truth_stratum_both_models": false
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "decision": "oral_candidate_set_audit_pack_complete_research_only",
+  "landscape": "results/coling2027/fresh_bridge_replication_20261009/model_conditional_landscape.json",
+  "landscape_sha256": "5515763b467d90081bcbcced1fba727324033c39093abfcc26a32390f9c656d3",
+  "outputs": {
+    "candidate_set_audit_landscape.png": "06066ab589dcf07e8106d1db5b08cc628fba2d4ff4c0e37141b1d08f37378640",
+    "candidate_set_audit_landscape.pdf": "5b4fd609366b29d5336b9b8ffde83623dba306aa95c6b943f295b9709e111828",
+    "candidate_set_audit_landscape.svg": "4e663b7a4a50b37ad22eef305089463f32543c98c35a760889ee1c583727d3a7",
+    "candidate_set_audit_landscape_data.csv": "ef2cd01fe331b16b83e680eb5e183f27001019654493259b2245cbdbbb756886",
+    "controlled_triage_utility.json": "9c0290dad9277e95cff5b43b1a1f32e1b160f230e1250842aad32c2134595122"
+  },
+  "natural_human_validation": "blocked_external_observation",
+  "benchmark_reversal": false,
+  "claim_boundary": "Displays and utility diagnostics are controlled-bridge evidence only; they do not substitute for human-validated natural items or held-out prediction."
+}

@@ -1,0 +1,221 @@
+{
+  "allowed_now": "Retain the general pairwise-versus-top-1 evaluation blind spot; report any single-model source contrast only as model-conditional.",
+  "complete": true,
+  "cross_model_source_specific_gate_pass": false,
+  "decision": "general_pairwise_top1_blind_spot_only",
+  "expansion_allowed_by_frozen_sequence": false,
+  "failure_action_applied": true,
+  "forbidden_now": "Do not add checkpoints to rescue portability after a failed frozen gate; do not claim internal source representations, causal routing, human-like ToM, or a universal model-family law.",
+  "models": [
+    {
+      "analysis": "runs/coling2027_generic_distractor_20261008/qwen25_7b_instruct_8bit_analysis.json",
+      "analysis_sha256": "14715c2a1d65dd959dba583d595066522fc93166a53331ba8994529ebc0a4046",
+      "evidence_tier": "partial",
+      "gate_checks": {
+        "all_candidate_sets_positive": true,
+        "all_leave_one_world_out_positive": true,
+        "all_template_families_positive": true,
+        "both_surfaces_positive": true,
+        "primary_ci_lower_above_5pp": false
+      },
+      "leave_one_world_out": {
+        "all_positive": true,
+        "max_estimate": 0.05777310924369748,
+        "min_estimate": 0.053571428571428575,
+        "n_estimates": 120
+      },
+      "model": "Qwen2.5-7B-Instruct (8-bit)",
+      "primary": {
+        "ci_high": 0.075,
+        "ci_low": 0.03854166666666667,
+        "estimate": 0.05625000000000001,
+        "n_bootstrap_valid": 20000,
+        "n_worlds": 120
+      },
+      "secondary_object": {
+        "ci_high": 0.08229166666666667,
+        "ci_low": 0.04583333333333333,
+        "estimate": 0.06354166666666668,
+        "n_bootstrap_valid": 20000,
+        "n_worlds": 120
+      },
+      "source_specific_gate_pass": false,
+      "strata": {
+        "candidate_set": {
+          "amber box | bronze drawer | ivory cabinet | silver closet": {
+            "ci_high": 0.03333333333333333,
+            "ci_low": 0.0,
+            "estimate": 0.0125,
+            "n_bootstrap_valid": 20000,
+            "n_worlds": 30
+          },
+          "blue shelf | dark trunk | green case | red crate": {
+            "ci_high": 0.10416666666666667,
+            "ci_low": 0.029166666666666667,
+            "estimate": 0.06666666666666667,
+            "n_bootstrap_valid": 20000,
+            "n_worlds": 30
+          },
+          "bright drawer | metal cabinet | quiet room | wooden basket": {
+            "ci_high": 0.029166666666666667,
+            "ci_low": 0.0,
+            "estimate": 0.0125,
+            "n_bootstrap_valid": 20000,
+            "n_worlds": 30
+          },
+          "canvas locker | cedar chest | marble basket | velvet cupboard": {
+            "ci_high": 0.17500000000000002,
+            "ci_low": 0.09166666666666667,
+            "estimate": 0.13333333333333333,
+            "n_bootstrap_valid": 20000,
+            "n_worlds": 30
+          }
+        },
+        "surface_realization": {
+          "paraphrase": {
+            "ci_high": 0.10625,
+            "ci_low": 0.052083333333333336,
+            "estimate": 0.07708333333333332,
+            "n_bootstrap_valid": 20000,
+            "n_worlds": 120
+          },
+          "plain": {
+            "ci_high": 0.05625,
+            "ci_low": 0.014583333333333335,
+            "estimate": 0.035416666666666666,
+            "n_bootstrap_valid": 20000,
+            "n_worlds": 120
+          }
+        },
+        "template_family": {
+          "event_log": {
+            "ci_high": 0.06562499999999999,
+            "ci_low": 0.015625,
+            "estimate": 0.0375,
+            "n_bootstrap_valid": 20000,
+            "n_worlds": 40
+          },
+          "indirect_report": {
+            "ci_high": 0.07187500000000001,
+            "ci_low": 0.015625000000000003,
+            "estimate": 0.04375,
+            "n_bootstrap_valid": 20000,
+            "n_worlds": 40
+          },
+          "narrative": {
+            "ci_high": 0.125,
+            "ci_low": 0.053125,
+            "estimate": 0.08750000000000001,
+            "n_bootstrap_valid": 20000,
+            "n_worlds": 40
+          }
+        }
+      }
+    },
+    {
+      "analysis": "runs/coling2027_generic_distractor_20261008/llama32_3b_instruct_fp16_analysis.json",
+      "analysis_sha256": "6fb619185d7904cb3fccf16192c7555080a1fe066dd3787b918c82a256b90745",
+      "evidence_tier": "final",
+      "gate_checks": {
+        "all_candidate_sets_positive": false,
+        "all_leave_one_world_out_positive": false,
+        "all_template_families_positive": false,
+        "both_surfaces_positive": false,
+        "primary_ci_lower_above_5pp": false
+      },
+      "leave_one_world_out": {
+        "all_positive": false,
+        "max_estimate": -0.19222689075630253,
+        "min_estimate": -0.2027310924369748,
+        "n_estimates": 120
+      },
+      "model": "Llama-3.2-3B-Instruct (float16)",
+      "primary": {
+        "ci_high": -0.1572916666666667,
+        "ci_low": -0.23958333333333334,
+        "estimate": -0.19791666666666669,
+        "n_bootstrap_valid": 20000,
+        "n_worlds": 120
+      },
+      "secondary_object": {
+        "ci_high": 0.04375000000000001,
+        "ci_low": -0.0072916666666666685,
+        "estimate": 0.017708333333333326,
+        "n_bootstrap_valid": 20000,
+        "n_worlds": 120
+      },
+      "source_specific_gate_pass": false,
+      "strata": {
+        "candidate_set": {
+          "amber box | bronze drawer | ivory cabinet | silver closet": {
+            "ci_high": -0.33333333333333337,
+            "ci_low": -0.5125,
+            "estimate": -0.42500000000000004,
+            "n_bootstrap_valid": 20000,
+            "n_worlds": 30
+          },
+          "blue shelf | dark trunk | green case | red crate": {
+            "ci_high": -0.00833333333333336,
+            "ci_low": -0.14166666666666666,
+            "estimate": -0.07499999999999996,
+            "n_bootstrap_valid": 20000,
+            "n_worlds": 30
+          },
+          "bright drawer | metal cabinet | quiet room | wooden basket": {
+            "ci_high": -0.05833333333333332,
+            "ci_low": -0.14166666666666666,
+            "estimate": -0.09999999999999999,
+            "n_bootstrap_valid": 20000,
+            "n_worlds": 30
+          },
+          "canvas locker | cedar chest | marble basket | velvet cupboard": {
+            "ci_high": -0.1375,
+            "ci_low": -0.24583333333333335,
+            "estimate": -0.19166666666666668,
+            "n_bootstrap_valid": 20000,
+            "n_worlds": 30
+          }
+        },
+        "surface_realization": {
+          "paraphrase": {
+            "ci_high": -0.15625,
+            "ci_low": -0.25,
+            "estimate": -0.20208333333333334,
+            "n_bootstrap_valid": 20000,
+            "n_worlds": 120
+          },
+          "plain": {
+            "ci_high": -0.15,
+            "ci_low": -0.23958333333333334,
+            "estimate": -0.19375,
+            "n_bootstrap_valid": 20000,
+            "n_worlds": 120
+          }
+        },
+        "template_family": {
+          "event_log": {
+            "ci_high": -0.025000000000000022,
+            "ci_low": -0.12187499999999998,
+            "estimate": -0.07500000000000001,
+            "n_bootstrap_valid": 20000,
+            "n_worlds": 40
+          },
+          "indirect_report": {
+            "ci_high": -0.16249999999999998,
+            "ci_low": -0.296875,
+            "estimate": -0.228125,
+            "n_bootstrap_valid": 20000,
+            "n_worlds": 40
+          },
+          "narrative": {
+            "ci_high": -0.21250000000000002,
+            "ci_low": -0.36875,
+            "estimate": -0.290625,
+            "n_bootstrap_valid": 20000,
+            "n_worlds": 40
+          }
+        }
+      }
+    }
+  ]
+}

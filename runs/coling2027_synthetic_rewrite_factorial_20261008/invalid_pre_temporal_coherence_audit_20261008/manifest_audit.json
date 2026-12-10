@@ -1,0 +1,54 @@
+{
+  "candidate_exact_overlap_with_prior_pool": 0,
+  "candidate_mentions_exactly_two": true,
+  "candidate_token_lengths_two_both_models": true,
+  "complete": true,
+  "decision": "synthetic_rewrite_factorial_manifest_ready",
+  "event_schema_counts": {
+    "clinic_room_change": 2304,
+    "parcel_redirect": 2304,
+    "rehearsal_relocation": 2304
+  },
+  "frozen_confirmatory_hypotheses": {
+    "controlled_pronoun_minus_explicit_name_vulnerability": "negative",
+    "event_first_minus_belief_first_vulnerability": "positive"
+  },
+  "frozen_provenance_status": "descriptive_model_heterogeneity_only_after_prior_qwen_positive_falsification",
+  "independent_sampling_unit": "world_id",
+  "lexical_pack_counts": {
+    "clinic_room_change-p1": 576,
+    "clinic_room_change-p2": 576,
+    "clinic_room_change-p3": 576,
+    "clinic_room_change-p4": 576,
+    "parcel_redirect-p1": 576,
+    "parcel_redirect-p2": 576,
+    "parcel_redirect-p3": 576,
+    "parcel_redirect-p4": 576,
+    "rehearsal_relocation-p1": 576,
+    "rehearsal_relocation-p2": 576,
+    "rehearsal_relocation-p3": 576,
+    "rehearsal_relocation-p4": 576
+  },
+  "manifest_sha256": "ec215eb5f7456370adcd68542da0e167a94826847f7ad0463f959e40cecd538e",
+  "matched_rewrite_blocks": true,
+  "n_rows": 6912,
+  "n_worlds": 144,
+  "order_counts": {
+    "belief_first": 3456,
+    "event_first": 3456
+  },
+  "provenance_counts": {
+    "generic": 2304,
+    "irrelevant_object": 2304,
+    "other_agent": 2304
+  },
+  "reference_counts": {
+    "controlled_pronoun": 3456,
+    "explicit_name": 3456
+  },
+  "reference_mention_balance_across_orders": true,
+  "rows_per_world": [
+    48
+  ],
+  "status": "design_validated_unscored"
+}
