@@ -1,11 +1,22 @@
-# Current Research Designs
+# Current Research Designs and Evidence
 
-This directory contains the active next-study protocol, its literature audit, and precursor designs.
+This directory contains active protocols, preregistrations, evidence-state
+snapshots, result interpretations, and precursor designs.
 
 Canonical current documents:
 
-1. `frozen_oral_research_design_20260912_zh.md`
-2. `frozen_oral_research_design_20260912.yaml`
-3. `literature_evidence_map_new_study_20260912_zh.md`
+1. `acl2027_progress_update_20261211.md`
+2. `acl2027_evidence_state_20261209.md`
+3. `acl2027_behavioral_mainline_protocol_20261122.md`
+4. `acl2027_mainline_gate_a_and_mask_results_20261209.md`
+5. `acl2027_mainline_gate_b_results_20261209.md`
+6. `acl2027_paper_path_decision_20261209.md`
+7. `acl2027_results_section_20261208.md`
 
-Older `best_paper_*`, `new_source_policy_*`, `oral_shape_*`, ACG and relation-preservation documents are retained as design provenance. They do not override the frozen protocol.
+The September frozen design remains important provenance, but later documents
+record the executed inference-only mainline and its failed as well as passed
+gates. Older `best_paper_*`, `new_source_policy_*`, `oral_shape_*`, ACG, and
+relation-preservation documents do not override the latest evidence state.
+
+All exploratory files must retain their evidence label. A result becoming
+visible in this repository does not make it claim-eligible.

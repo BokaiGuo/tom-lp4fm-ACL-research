@@ -6,3 +6,16 @@
 *.fdb_latexmk
 .pytest_cache/
 __pycache__/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.npy
+*.npz
+*.arrow
+*.parquet
+model_slot/
+offload/
+runs/
+results/

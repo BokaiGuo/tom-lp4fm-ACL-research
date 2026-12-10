@@ -1,0 +1,178 @@
+{
+  "B1": {
+    "discriminating_rows": 80,
+    "E_B": {
+      "estimate": 0.3875,
+      "ci95": [
+        0.2911392405063291,
+        0.4935064935064935
+      ],
+      "worlds": 60,
+      "excludes_zero_above": true
+    },
+    "E_B_minus_rival_agreement": {
+      "majority_mention": {
+        "estimate": 0.17500000000000002,
+        "ci95": [
+          0.0136986301369863,
+          0.33766233766233766
+        ],
+        "worlds": 60,
+        "excludes_zero_above": true
+      },
+      "last_mentioned": {
+        "estimate": 0.17500000000000002,
+        "ci95": [
+          0.0136986301369863,
+          0.33766233766233766
+        ],
+        "worlds": 60,
+        "excludes_zero_above": true
+      },
+      "first_mentioned": {
+        "estimate": 0.23750000000000002,
+        "ci95": [
+          0.10227272727272729,
+          0.3783783783783784
+        ],
+        "worlds": 60,
+        "excludes_zero_above": true
+      },
+      "first_demo_source": {
+        "estimate": -0.024999999999999967,
+        "ci95": [
+          -0.18518518518518517,
+          0.15584415584415584
+        ],
+        "worlds": 60,
+        "excludes_zero_above": false
+      },
+      "last_demo_source": {
+        "estimate": -0.024999999999999967,
+        "ci95": [
+          -0.18518518518518517,
+          0.15584415584415584
+        ],
+        "worlds": 60,
+        "excludes_zero_above": false
+      },
+      "queried_belief_prior": {
+        "estimate": -0.09999999999999998,
+        "ci95": [
+          -0.2857142857142857,
+          0.09756097560975607
+        ],
+        "worlds": 60,
+        "excludes_zero_above": false
+      }
+    },
+    "pass": false
+  },
+  "residual": {
+    "scales": {
+      "score": {
+        "estimate": -0.3345670850892315,
+        "ci95": [
+          -1.182067159472611,
+          0.5115204231227308
+        ],
+        "worlds": 60,
+        "excludes_zero_above": false,
+        "excludes_zero_below": false
+      },
+      "probability": {
+        "estimate": 0.10711145408218996,
+        "ci95": [
+          -0.05603468899700909,
+          0.2609331167286756
+        ],
+        "worlds": 60,
+        "excludes_zero_above": false,
+        "excludes_zero_below": false
+      },
+      "rank": {
+        "estimate": 0.2125,
+        "ci95": [
+          -0.07142857142857142,
+          0.4878048780487805
+        ],
+        "worlds": 60,
+        "excludes_zero_above": false,
+        "excludes_zero_below": false
+      },
+      "top1": {
+        "estimate": 0.125,
+        "ci95": [
+          -0.012048192771084338,
+          0.25
+        ],
+        "worlds": 60,
+        "excludes_zero_above": false,
+        "excludes_zero_below": false
+      }
+    },
+    "groups": 80,
+    "reading": "no_direction"
+  },
+  "diagnostics": {
+    "heldout_binary_A": {
+      "estimate": 0.6083333333333333,
+      "ci95": [
+        0.5416666666666666,
+        0.6708333333333333
+      ],
+      "worlds": 60,
+      "excludes_zero_above": true
+    },
+    "heldout_binary_B": {
+      "estimate": 0.6125,
+      "ci95": [
+        0.5625,
+        0.6666666666666666
+      ],
+      "worlds": 60,
+      "excludes_zero_above": true
+    },
+    "explicit_rule": {
+      "estimate": 0.05,
+      "ci95": [
+        0.011904761904761904,
+        0.10666666666666667
+      ],
+      "worlds": 60,
+      "excludes_zero_above": true
+    },
+    "AB": {
+      "estimate": 0.3875,
+      "ci95": [
+        0.2911392405063291,
+        0.4935064935064935
+      ],
+      "worlds": 60,
+      "excludes_zero_above": true
+    },
+    "zero": {
+      "estimate": 0.0375,
+      "ci95": [
+        0.0,
+        0.0875
+      ],
+      "worlds": 60,
+      "excludes_zero_above": false
+    }
+  },
+  "C1": {
+    "evaluated": false,
+    "reason": "B1 did not pass on the fitting families"
+  },
+  "experiment": "B",
+  "evaluation_split": "validation",
+  "rows_joined": 12960,
+  "bootstrap": {
+    "resamples": 2000,
+    "unit": "world",
+    "seed": 20261123
+  },
+  "claim_eligible": false,
+  "note": "claim eligibility comes from the scoring run, not this script"
+}

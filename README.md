@@ -1,13 +1,13 @@
 # ToM–LP4FM Research Program
 
-Private collaboration repository for the submitted LP4FM study and its long-term research program on language, representation, source arbitration, rule updating, and behavioral control.
+Research collaboration repository for the submitted LP4FM study and its long-term research program on language, representation, source arbitration, rule updating, and behavioral control.
 
 ## Current Position
 
 - **Submitted foundation**: LP4FM studies typed source arbitration under linguistic pressure.
-- **Next flagship**: `context-conditioned rule updating` under `rule-change without fact-change`.
-- **Design status**: `oral_shaped` and frozen.
-- **Evidence status**: `not_evaluated`; the next-study design is not an interpretation of old results.
+- **Current flagship**: licensed-candidate competition and relation-conditioned source weighting.
+- **Design status**: inference-only mainline frozen locally; external timestamp still pending.
+- **Evidence status**: substantial exploratory evidence, including passed and failed gates; not yet claim-eligible.
 - **Program hypothesis**: reasoning depends not only on what a representation entails, but on what it constructs as recoverable, identifiable, accessible, and behaviorally controlling.
 
 ## Start Here
@@ -20,6 +20,9 @@ Private collaboration repository for the submitted LP4FM study and its long-term
 6. [LP4FM evidence report](evidence/PROJECT_REPORT_zh.md)
 7. [Evidence ledger](evidence/EVIDENCE_LEDGER.md)
 8. [ACL 2027 progress update (2026-11-22)](research/acl2027_progress_update_20261122.md)
+9. [ACL 2027 progress update (2026-12-11)](research/acl2027_progress_update_20261211.md)
+10. [Current evidence state](research/acl2027_evidence_state_20261209.md)
+11. [Compact machine-readable evidence](evidence/acl2027_20261211/README.md)
 
 ## Repository Structure
 
