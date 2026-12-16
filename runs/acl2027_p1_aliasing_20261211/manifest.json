@@ -1,0 +1,18 @@
+{
+  "rows": 720,
+  "worlds": 120,
+  "conditions": 6,
+  "evidence": [
+    "direct",
+    "testimony"
+  ],
+  "events": [
+    "none",
+    "retract",
+    "confirm"
+  ],
+  "evidence_class": "real_data_exploratory_pilot",
+  "claim_eligible": false,
+  "prereg": "docs/research/acl2027_p1_aliasing_prereg_20261211.md",
+  "probe_sha256": "400eeee587379be8d48d42b6f279461f5c959be5cfb583f7730a1aa5826bc65f"
+}

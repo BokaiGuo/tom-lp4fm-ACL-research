@@ -1,0 +1,41 @@
+{
+  "rows": 1440,
+  "worlds": 120,
+  "conditions": 12,
+  "competitors": [
+    "none",
+    "report",
+    "directory"
+  ],
+  "phrasings": [
+    "think",
+    "would_say",
+    "believe",
+    "take_to_be"
+  ],
+  "questions": {
+    "think": "Where does {q} think the {x} is?",
+    "would_say": "Where would {q} say the {x} is?",
+    "believe": "What location does {q} believe the {x} is in?",
+    "take_to_be": "Where does {q} take the {x} to be?"
+  },
+  "mean_tokens": {
+    "none|think": 79.3,
+    "none|would_say": 79.3,
+    "none|believe": 81.3,
+    "none|take_to_be": 80.3,
+    "report|think": 107.0,
+    "report|would_say": 107.0,
+    "report|believe": 109.0,
+    "report|take_to_be": 108.0,
+    "directory|think": 105.2,
+    "directory|would_say": 105.2,
+    "directory|believe": 107.2,
+    "directory|take_to_be": 106.2
+  },
+  "note": "licence contrast (report vs directory) measured under four interrogatives; observed direction only",
+  "evidence_class": "real_data_exploratory_pilot",
+  "claim_eligible": false,
+  "prereg": "docs/research/acl2027_p15_licence_phrasing_prereg_20261216.md",
+  "probe_sha256": "aec31b93a0b500ccbe1672e24eda4e55cb48431fab879bbdf62551955f1d5782"
+}

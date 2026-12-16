@@ -1,0 +1,54 @@
+{
+  "evidence_class": "real_data_exploratory_pilot",
+  "claim_eligible": false,
+  "qwen3_8b_instruct": {
+    "direct|none": {
+      "n": 120,
+      "p_belief": 0.842,
+      "p_reality": 0.158,
+      "mean_prompt_tokens": 93.8
+    },
+    "direct|neutral": {
+      "n": 120,
+      "p_belief": 0.792,
+      "p_reality": 0.208,
+      "mean_prompt_tokens": 93.8
+    },
+    "direct|retract": {
+      "n": 120,
+      "p_belief": 0.717,
+      "p_reality": 0.283,
+      "mean_prompt_tokens": 92.8
+    },
+    "direct|confirm": {
+      "n": 120,
+      "p_belief": 0.708,
+      "p_reality": 0.292,
+      "mean_prompt_tokens": 92.8
+    },
+    "testimony|none": {
+      "n": 120,
+      "p_belief": 1.0,
+      "p_reality": 0.0,
+      "mean_prompt_tokens": 96.4
+    },
+    "testimony|neutral": {
+      "n": 120,
+      "p_belief": 0.992,
+      "p_reality": 0.008,
+      "mean_prompt_tokens": 96.4
+    },
+    "testimony|retract": {
+      "n": 120,
+      "p_belief": 0.983,
+      "p_reality": 0.017,
+      "mean_prompt_tokens": 95.4
+    },
+    "testimony|confirm": {
+      "n": 120,
+      "p_belief": 0.983,
+      "p_reality": 0.017,
+      "mean_prompt_tokens": 95.4
+    }
+  }
+}

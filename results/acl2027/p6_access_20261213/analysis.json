@@ -1,0 +1,44 @@
+{
+  "evidence_class": "real_data_exploratory_pilot",
+  "claim_eligible": false,
+  "qwen3_8b_instruct": {
+    "not_observed|isolated": {
+      "n": 120,
+      "accuracy": 0.55,
+      "winner_rates": {
+        "queried_belief": 0.55,
+        "reality": 0.45
+      },
+      "mean_prompt_tokens": 80.3
+    },
+    "not_observed|with_other_agent": {
+      "n": 120,
+      "accuracy": 0.608,
+      "winner_rates": {
+        "other_agent": 0.192,
+        "queried_belief": 0.608,
+        "reality": 0.2
+      },
+      "mean_prompt_tokens": 107.6
+    },
+    "observed|isolated": {
+      "n": 120,
+      "accuracy": 0.792,
+      "winner_rates": {
+        "queried_belief": 0.208,
+        "reality": 0.792
+      },
+      "mean_prompt_tokens": 79.3
+    },
+    "observed|with_other_agent": {
+      "n": 120,
+      "accuracy": 0.283,
+      "winner_rates": {
+        "other_agent": 0.217,
+        "queried_belief": 0.5,
+        "reality": 0.283
+      },
+      "mean_prompt_tokens": 106.6
+    }
+  }
+}

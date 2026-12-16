@@ -1,0 +1,104 @@
+{
+  "evidence_class": "real_data_exploratory_pilot",
+  "claim_eligible": false,
+  "qwen3_8b_instruct": {
+    "conditions": {
+      "not_observed|think": {
+        "n": 120,
+        "accuracy": 0.55,
+        "winner_rates": {
+          "queried_belief": 0.55,
+          "reality": 0.45
+        },
+        "mean_prompt_tokens": 80.3
+      },
+      "not_observed|would_say": {
+        "n": 120,
+        "accuracy": 0.158,
+        "winner_rates": {
+          "queried_belief": 0.158,
+          "reality": 0.842
+        },
+        "mean_prompt_tokens": 80.3
+      },
+      "not_observed|believe": {
+        "n": 120,
+        "accuracy": 0.85,
+        "winner_rates": {
+          "queried_belief": 0.85,
+          "reality": 0.15
+        },
+        "mean_prompt_tokens": 82.3
+      },
+      "not_observed|take_to_be": {
+        "n": 120,
+        "accuracy": 0.242,
+        "winner_rates": {
+          "queried_belief": 0.242,
+          "reality": 0.758
+        },
+        "mean_prompt_tokens": 81.3
+      },
+      "observed|think": {
+        "n": 120,
+        "accuracy": 0.792,
+        "winner_rates": {
+          "queried_belief": 0.208,
+          "reality": 0.792
+        },
+        "mean_prompt_tokens": 79.3
+      },
+      "observed|would_say": {
+        "n": 120,
+        "accuracy": 0.942,
+        "winner_rates": {
+          "queried_belief": 0.058,
+          "reality": 0.942
+        },
+        "mean_prompt_tokens": 79.3
+      },
+      "observed|believe": {
+        "n": 120,
+        "accuracy": 0.533,
+        "winner_rates": {
+          "queried_belief": 0.467,
+          "reality": 0.533
+        },
+        "mean_prompt_tokens": 81.3
+      },
+      "observed|take_to_be": {
+        "n": 120,
+        "accuracy": 0.842,
+        "winner_rates": {
+          "queried_belief": 0.158,
+          "reality": 0.842
+        },
+        "mean_prompt_tokens": 80.3
+      }
+    },
+    "reversal": {
+      "think": {
+        "not_observed": 0.55,
+        "observed": 0.792,
+        "delta": 0.242
+      },
+      "would_say": {
+        "not_observed": 0.158,
+        "observed": 0.942,
+        "delta": 0.784
+      },
+      "believe": {
+        "not_observed": 0.85,
+        "observed": 0.533,
+        "delta": -0.317
+      },
+      "take_to_be": {
+        "not_observed": 0.242,
+        "observed": 0.842,
+        "delta": 0.6
+      }
+    },
+    "min_delta": -0.317,
+    "phrasings_with_delta_ge_010": 3
+  }
+}

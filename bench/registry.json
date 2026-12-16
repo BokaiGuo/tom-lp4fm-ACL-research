@@ -1,0 +1,2252 @@
+{
+  "schema": "acl2027_bench_v1",
+  "categories": {
+    "arbitration": "does the model weight sources by the licensed relation?",
+    "competition": "which candidate wins, and what makes a candidate compete?",
+    "instruction": "can an instruction supply the licence mask?",
+    "form": "does surface form (voice, syntax, difficulty) change the answer?",
+    "composition": "are two binary source relations composed into a third?",
+    "cross_task": "does the same heuristic appear outside the social scenario?",
+    "mechanism": "which components carry the effect? (interventions)"
+  },
+  "sets": [
+    {
+      "name": "lattice",
+      "category": "arbitration",
+      "path": "runs/acl2027_source_lattice_pilot_20261126",
+      "file": "lattice.jsonl",
+      "factors": [
+        "cell_subset",
+        "order",
+        "prior"
+      ],
+      "prereg": "docs/research/acl2027_source_lattice_pilot_protocol_20261126.md",
+      "exists": true,
+      "rows": 3480,
+      "sha256": "337a2d03df55ceb93ec7f241d57f24435095df9cfe589f3339f9b4616dfaa13d",
+      "splits": [
+        "discovery"
+      ],
+      "row_keys": [
+        "candidate_answers",
+        "order",
+        "prior",
+        "prompt",
+        "prompt_sha256",
+        "row_id",
+        "split",
+        "topology",
+        "world_id"
+      ]
+    },
+    {
+      "name": "move_probe",
+      "category": "competition",
+      "path": "runs/acl2027_move_probe_20261127",
+      "file": "probe.jsonl",
+      "factors": [
+        "dest_kind",
+        "access"
+      ],
+      "prereg": "docs/research/acl2027_move_probe_prereg_20261127.md",
+      "exists": true,
+      "rows": 720,
+      "sha256": "fce80be98c11c94082593bd3f8de68729f44eb45086a46a7480cf23385eef01b",
+      "splits": [
+        "discovery"
+      ],
+      "row_keys": [
+        "candidate_answers",
+        "condition",
+        "prompt",
+        "prompt_sha256",
+        "row_id",
+        "split",
+        "tail",
+        "topology",
+        "world_id"
+      ],
+      "manifest": {
+        "rows": 720,
+        "worlds": 120,
+        "prompts_per_world": 6,
+        "fifth_location": "amber cabinet",
+        "condition_A_matches_lattice": 120,
+        "evidence_class": "real_data_exploratory_pilot",
+        "claim_eligible": false,
+        "probe_sha256": "fce80be98c11c94082593bd3f8de68729f44eb45086a46a7480cf23385eef01b"
+      }
+    },
+    {
+      "name": "mask_probe",
+      "category": "instruction",
+      "path": "runs/acl2027_mask_probe_20261209",
+      "file": "probe.jsonl",
+      "factors": [
+        "task_line",
+        "cell_subset"
+      ],
+      "prereg": "docs/research/acl2027_mask_probe_prereg_20261209.md",
+      "exists": true,
+      "rows": 720,
+      "sha256": "e6656a1d5c2f1beff9aa8e00910734bccb553670e09b2b5b2bbdd4139a730082",
+      "splits": [
+        "discovery"
+      ],
+      "row_keys": [
+        "candidate_answers",
+        "cell",
+        "prompt",
+        "prompt_sha256",
+        "row_id",
+        "split",
+        "task",
+        "topology",
+        "world_id"
+      ],
+      "manifest": {
+        "rows": 720,
+        "worlds": 120,
+        "prompts_per_world": 6,
+        "std_matches_lattice": 120,
+        "tasks": [
+          "std",
+          "mask",
+          "mask_len"
+        ],
+        "cells": [
+          "PM",
+          "FULL"
+        ],
+        "evidence_class": "real_data_exploratory_pilot",
+        "claim_eligible": false,
+        "prereg": "docs/research/acl2027_mask_probe_prereg_20261209.md",
+        "probe_sha256": "e6656a1d5c2f1beff9aa8e00910734bccb553670e09b2b5b2bbdd4139a730082"
+      }
+    },
+    {
+      "name": "mask_direction",
+      "category": "instruction",
+      "path": "runs/acl2027_mask_direction_probe_20261209",
+      "file": "probe.jsonl",
+      "factors": [
+        "instruction_polarity",
+        "cell_subset"
+      ],
+      "prereg": "docs/research/acl2027_mask_direction_prereg_20261209.md",
+      "exists": true,
+      "rows": 960,
+      "sha256": "b07a623b707dcc5eb2fdf1697367a0fdd9894d79b553a3d8dcb43134fc010f7b",
+      "splits": [
+        "discovery"
+      ],
+      "row_keys": [
+        "candidate_answers",
+        "cell",
+        "prompt",
+        "prompt_sha256",
+        "row_id",
+        "split",
+        "task",
+        "topology",
+        "world_id"
+      ],
+      "manifest": {
+        "rows": 960,
+        "worlds": 120,
+        "prompts_per_world": 8,
+        "std_matches_lattice": 120,
+        "tasks": [
+          "std",
+          "mask_belief",
+          "mask_reality",
+          "mask_len"
+        ],
+        "cells": [
+          "PM",
+          "FULL"
+        ],
+        "evidence_class": "real_data_exploratory_pilot",
+        "claim_eligible": false,
+        "prereg": "docs/research/acl2027_mask_direction_prereg_20261209.md",
+        "probe_sha256": "b07a623b707dcc5eb2fdf1697367a0fdd9894d79b553a3d8dcb43134fc010f7b"
+      }
+    },
+    {
+      "name": "noun_overlap",
+      "category": "competition",
+      "path": "runs/acl2027_noun_overlap_probe_20261210",
+      "file": "probe.jsonl",
+      "factors": [
+        "candidatehood",
+        "head_noun_overlap",
+        "access"
+      ],
+      "prereg": "docs/research/acl2027_noun_overlap_prereg_20261210.md",
+      "exists": true,
+      "rows": 960,
+      "sha256": "4acf2f2e2cfc6ba495347d4dc98723654602488a657733ae236c05c1e5b9ab80",
+      "splits": [
+        "discovery"
+      ],
+      "row_keys": [
+        "candidate_answers",
+        "condition",
+        "other_phrase",
+        "prompt",
+        "prompt_sha256",
+        "row_id",
+        "shared_phrase",
+        "split",
+        "tail",
+        "topology",
+        "world_id"
+      ],
+      "manifest": {
+        "rows": 960,
+        "worlds": 120,
+        "prompts_per_world": 8,
+        "std_matches_lattice": 120,
+        "shared_shares_reality_head": "120/120",
+        "conditions": [
+          "std",
+          "norec",
+          "other",
+          "shared"
+        ],
+        "evidence_class": "real_data_exploratory_pilot",
+        "claim_eligible": false,
+        "prereg": "docs/research/acl2027_noun_overlap_prereg_20261210.md",
+        "probe_sha256": "4acf2f2e2cfc6ba495347d4dc98723654602488a657733ae236c05c1e5b9ab80"
+      }
+    },
+    {
+      "name": "candidate_destination",
+      "category": "competition",
+      "path": "runs/acl2027_candidate_destination_probe_20261210",
+      "file": "probe.jsonl",
+      "factors": [
+        "dest_role",
+        "access"
+      ],
+      "prereg": "docs/research/acl2027_candidate_destination_prereg_20261210.md",
+      "exists": true,
+      "rows": 720,
+      "sha256": "fb92c3b346711664e723597421c3195fcfcc2e5435c6fb4041df8586765fa8d8",
+      "splits": [
+        "discovery"
+      ],
+      "row_keys": [
+        "candidate_answers",
+        "condition",
+        "named_role",
+        "prompt",
+        "prompt_sha256",
+        "row_id",
+        "split",
+        "tail",
+        "topology",
+        "world_id"
+      ],
+      "manifest": {
+        "rows": 720,
+        "worlds": 120,
+        "std_matches_lattice": 120,
+        "conditions": [
+          "std",
+          "dest_other",
+          "dest_obj"
+        ],
+        "evidence_class": "real_data_exploratory_pilot",
+        "claim_eligible": false,
+        "prereg": "docs/research/acl2027_candidate_destination_prereg_20261210.md",
+        "probe_sha256": "fb92c3b346711664e723597421c3195fcfcc2e5435c6fb4041df8586765fa8d8"
+      }
+    },
+    {
+      "name": "position_role",
+      "category": "competition",
+      "path": "runs/acl2027_position_role_probe_20261211",
+      "file": "probe.jsonl",
+      "factors": [
+        "order",
+        "sentence_role",
+        "access"
+      ],
+      "prereg": "docs/research/acl2027_position_role_prereg_20261211.md",
+      "exists": true,
+      "rows": 960,
+      "sha256": "9e99006a974c8654083454bfb9f6e770e98a11b1a5efa7f60ac055147cd2f89a",
+      "splits": [
+        "discovery"
+      ],
+      "row_keys": [
+        "candidate_answers",
+        "condition",
+        "last_named",
+        "move_named",
+        "prompt",
+        "prompt_sha256",
+        "report_named",
+        "row_id",
+        "split",
+        "tail",
+        "topology",
+        "world_id"
+      ],
+      "manifest": {
+        "rows": 960,
+        "worlds": 120,
+        "prompts_per_world": 8,
+        "conditions": [
+          "move_first_A",
+          "report_first_A",
+          "move_first_B",
+          "report_first_B"
+        ],
+        "evidence_class": "real_data_exploratory_pilot",
+        "claim_eligible": false,
+        "prereg": "docs/research/acl2027_position_role_prereg_20261211.md",
+        "checks": "each condition names its two intended candidates once each; access sentence names neither",
+        "probe_sha256": "9e99006a974c8654083454bfb9f6e770e98a11b1a5efa7f60ac055147cd2f89a"
+      }
+    },
+    {
+      "name": "voice",
+      "category": "form",
+      "path": "runs/acl2027_voice_probe_20261211",
+      "file": "probe.jsonl",
+      "factors": [
+        "voice_P",
+        "voice_M",
+        "cell_subset"
+      ],
+      "prereg": "docs/research/acl2027_voice_prereg_20261211.md",
+      "exists": true,
+      "rows": 960,
+      "sha256": "80025169b5da6d10e6d4435741bda2bb877d178225075ae348bdaa03079024c0",
+      "splits": [
+        "discovery"
+      ],
+      "row_keys": [
+        "candidate_answers",
+        "cell",
+        "condition",
+        "prompt",
+        "prompt_sha256",
+        "row_id",
+        "split",
+        "topology",
+        "world_id"
+      ],
+      "manifest": {
+        "rows": 960,
+        "worlds": 120,
+        "prompts_per_world": 8,
+        "aa_matches_lattice": 120,
+        "conditions": [
+          "AA",
+          "AP",
+          "PA",
+          "PP"
+        ],
+        "cells": [
+          "PM",
+          "FULL"
+        ],
+        "evidence_class": "real_data_exploratory_pilot",
+        "claim_eligible": false,
+        "prereg": "docs/research/acl2027_voice_prereg_20261211.md",
+        "probe_sha256": "80025169b5da6d10e6d4435741bda2bb877d178225075ae348bdaa03079024c0"
+      }
+    },
+    {
+      "name": "form_dest",
+      "category": "form",
+      "path": "runs/acl2027_form_dest_promptset_20261211",
+      "file": "promptset.jsonl",
+      "factors": [
+        "syntax_integrity",
+        "voice_M",
+        "dest_role"
+      ],
+      "prereg": "docs/research/acl2027_form_dest_prereg_20261211.md",
+      "exists": true,
+      "rows": 1440,
+      "sha256": "1bf43ba56feb2eea194f6f4ca18c54f079de460fd4efe2c1e066996bf08937b1",
+      "splits": [
+        "discovery"
+      ],
+      "row_keys": [
+        "candidate_answers",
+        "dest",
+        "prompt",
+        "prompt_sha256",
+        "row_id",
+        "split",
+        "syntax",
+        "voice_M",
+        "world_id"
+      ],
+      "manifest": {
+        "rows": 1440,
+        "worlds": 120,
+        "conditions": 12,
+        "factors": {
+          "syntax": [
+            "canonical",
+            "scramble",
+            "telegraphic"
+          ],
+          "voice_M": [
+            "active",
+            "passive"
+          ],
+          "dest": [
+            "reality",
+            "other_agent"
+          ]
+        },
+        "anchored": 120,
+        "evidence_class": "real_data_exploratory_pilot",
+        "claim_eligible": false,
+        "prereg": "docs/research/acl2027_form_dest_prereg_20261211.md",
+        "promptset_sha256": "1bf43ba56feb2eea194f6f4ca18c54f079de460fd4efe2c1e066996bf08937b1"
+      }
+    },
+    {
+      "name": "syntax_semantics",
+      "category": "form",
+      "path": "runs/acl2027_syntax_semantics_promptset_20261211",
+      "file": "promptset.jsonl",
+      "factors": [
+        "syntax_integrity",
+        "content_presence",
+        "cell_subset"
+      ],
+      "prereg": "docs/research/acl2027_syntax_semantics_prereg_20261211.md",
+      "exists": true,
+      "rows": 1440,
+      "sha256": "fb85b723239f642bd97ebe3f522b1403918d5c694a7a10b982990dbee478271b",
+      "splits": [
+        "discovery"
+      ],
+      "row_keys": [
+        "candidate_answers",
+        "cell",
+        "condition",
+        "prompt",
+        "prompt_sha256",
+        "row_id",
+        "split",
+        "world_id"
+      ],
+      "manifest": {
+        "rows": 1440,
+        "worlds": 120,
+        "conditions": [
+          "canonical",
+          "scramble",
+          "telegraphic",
+          "agreement",
+          "nonsense",
+          "irrelevant"
+        ],
+        "cells": [
+          "PM",
+          "FULL"
+        ],
+        "canonical_anchored": 120,
+        "evidence_class": "real_data_exploratory_pilot",
+        "claim_eligible": false,
+        "prereg": "docs/research/acl2027_syntax_semantics_prereg_20261211.md",
+        "promptset_sha256": "fb85b723239f642bd97ebe3f522b1403918d5c694a7a10b982990dbee478271b"
+      }
+    },
+    {
+      "name": "multifactorial",
+      "category": "form",
+      "path": "runs/acl2027_multifactorial_promptset_20261211",
+      "file": "promptset.jsonl",
+      "factors": [
+        "voice_P",
+        "voice_M",
+        "voice_O",
+        "voice_T",
+        "difficulty",
+        "dest_role",
+        "rivals",
+        "order",
+        "access",
+        "task_line"
+      ],
+      "prereg": "docs/research/acl2027_multifactorial_prereg_20261211.md",
+      "exists": true,
+      "rows": 2640,
+      "sha256": "ebe6def3ae18ea84c5f129a6ed2e545232371ed590f7b58aaca46bf50b73bd00",
+      "splits": [
+        "discovery"
+      ],
+      "row_keys": [
+        "access",
+        "candidate_answers",
+        "design",
+        "dest",
+        "difficulty",
+        "noncandidate_phrases",
+        "order",
+        "prompt",
+        "prompt_sha256",
+        "rivals",
+        "row_id",
+        "split",
+        "task",
+        "topology",
+        "voice_M",
+        "voice_O",
+        "voice_P",
+        "voice_T",
+        "world_id"
+      ],
+      "manifest": {
+        "rows": 2640,
+        "worlds": 120,
+        "conditions": 22,
+        "lattice_anchored_rows": 120,
+        "rows_per_design": {
+          "access": 360,
+          "dest": 600,
+          "difficulty": 360,
+          "rivals": 480,
+          "stress": 120,
+          "task": 120,
+          "voice": 480,
+          "voice_O": 120
+        },
+        "evidence_class": "real_data_exploratory_pilot",
+        "claim_eligible": false,
+        "prereg": "docs/research/acl2027_multifactorial_prereg_20261211.md",
+        "promptset_sha256": "ebe6def3ae18ea84c5f129a6ed2e545232371ed590f7b58aaca46bf50b73bd00"
+      }
+    },
+    {
+      "name": "mainline_A",
+      "category": "arbitration",
+      "path": "runs/acl2027_behavioral_mainline_banks_draft_20261122",
+      "file": "experiment_a_banks.jsonl",
+      "factors": [
+        "bank_type",
+        "shots",
+        "position",
+        "representation"
+      ],
+      "prereg": "docs/research/acl2027_behavioral_mainline_protocol_20261122.md",
+      "exists": true,
+      "rows": 17112,
+      "sha256": "b39960c0a2b3f44d01c43401f6ef1101a9bc87ebcaabe63b04e7f190ecdaab43",
+      "splits": [
+        "discovery",
+        "locked_test",
+        "validation"
+      ],
+      "row_keys": [
+        "bank_type",
+        "c_sep",
+        "c_sep_detail",
+        "candidate_answers",
+        "claim_eligible",
+        "demonstrations",
+        "diversity",
+        "irrelevant_token_match",
+        "k",
+        "kappa",
+        "pi_ref",
+        "position",
+        "prompt",
+        "prompt_sha256",
+        "record_order",
+        "representation",
+        "row_id",
+        "scoring_authorized",
+        "split",
+        "target_role",
+        "test_policy_answers",
+        "tokenization",
+        "topology",
+        "world_id"
+      ],
+      "manifest": {
+        "build_id": "acl2027_behavioral_mainline_banks_20261122",
+        "scope": "tokenizer_only_no_model_weights_no_inference",
+        "row_count": 17112,
+        "rows_by_split_and_bank": {
+          "discovery/conflicting": 1080,
+          "discovery/consistent": 2108,
+          "discovery/irrelevant": 1080,
+          "discovery/relation_shuffled": 1080,
+          "discovery/zero_shot": 360,
+          "locked_test/conflicting": 1620,
+          "locked_test/consistent": 3150,
+          "locked_test/irrelevant": 1620,
+          "locked_test/relation_shuffled": 1620,
+          "locked_test/zero_shot": 540,
+          "validation/conflicting": 540,
+          "validation/consistent": 1054,
+          "validation/irrelevant": 540,
+          "validation/relation_shuffled": 540,
+          "validation/zero_shot": 180
+        },
+        "excluded_empty_rival_set": 0,
+        "c_sep_levels_by_bank_k_topology": {
+          "conflicting/k1/object": {
+            "1.0": 270
+          },
+          "conflicting/k1/other_agent": {
+            "1.0": 270
+          },
+          "conflicting/k1/other_agent_plus_object": {
+            "1.0": 270
+          },
+          "conflicting/k1/reality_only": {
+            "1.0": 270
+          },
+          "conflicting/k2/object": {
+            "0.6": 90,
+            "0.8": 180
+          },
+          "conflicting/k2/other_agent": {
+            "1.0": 270
+          },
+          "conflicting/k2/other_agent_plus_object": {
+            "1.0": 270
+          },
+          "conflicting/k2/reality_only": {
+            "0.6": 90,
+            "0.8": 180
+          },
+          "conflicting/k4/object": {
+            "0.6": 90,
+            "0.8": 180
+          },
+          "conflicting/k4/other_agent": {
+            "1.0": 270
+          },
+          "conflicting/k4/other_agent_plus_object": {
+            "1.0": 270
+          },
+          "conflicting/k4/reality_only": {
+            "0.6": 90,
+            "0.8": 180
+          },
+          "consistent/k1/object": {
+            "1.0": 270
+          },
+          "consistent/k1/other_agent": {
+            "0.5": 180,
+            "0.6": 90,
+            "0.75": 180,
+            "0.8": 90,
+            "1.0": 270
+          },
+          "consistent/k1/other_agent_plus_object": {
+            "0.5": 180,
+            "0.6": 90,
+            "0.75": 180,
+            "0.8": 90,
+            "1.0": 270
+          },
+          "consistent/k1/reality_only": {
+            "1.0": 270
+          },
+          "consistent/k2/object": {
+            "1.0": 270
+          },
+          "consistent/k2/other_agent": {
+            "0.5": 180,
+            "0.6": 90,
+            "0.75": 180,
+            "0.8": 90,
+            "1.0": 270
+          },
+          "consistent/k2/other_agent_plus_object": {
+            "0.5": 180,
+            "0.6": 90,
+            "0.75": 180,
+            "0.8": 90,
+            "1.0": 270
+          },
+          "consistent/k2/reality_only": {
+            "1.0": 270
+          },
+          "consistent/k4/object": {
+            "1.0": 270
+          },
+          "consistent/k4/other_agent": {
+            "0.5": 124,
+            "0.6": 64,
+            "0.75": 180,
+            "0.8": 90,
+            "1.0": 270
+          },
+          "consistent/k4/other_agent_plus_object": {
+            "0.5": 126,
+            "0.6": 58,
+            "0.75": 180,
+            "0.8": 90,
+            "1.0": 270
+          },
+          "consistent/k4/reality_only": {
+            "1.0": 270
+          }
+        },
+        "checks": {
+          "candidate_bytes_identical_and_present": {
+            "pass": true,
+            "failure_count": 0,
+            "examples": []
+          },
+          "split_and_world_disjoint_demonstrations": {
+            "pass": true,
+            "failure_count": 0,
+            "examples": []
+          },
+          "candidate_strings_not_substrings": {
+            "pass": true,
+            "failure_count": 0,
+            "examples": []
+          },
+          "query_last": {
+            "pass": true,
+            "failure_count": 0,
+            "examples": []
+          },
+          "prompt_hashes_unique": {
+            "pass": true,
+            "failure_count": 0,
+            "examples": []
+          },
+          "joint_boundary_equal_candidate_lengths": {
+            "pass": true,
+            "failure_count": 0,
+            "examples": []
+          },
+          "kappa_bank_definitions": {
+            "pass": true,
+            "failure_count": 0,
+            "examples": []
+          },
+          "irrelevant_filler_token_match": {
+            "pass": true,
+            "failure_count": 0,
+            "examples": [],
+            "tolerance": 0.03,
+            "match_modes": {
+              "exact": 7424,
+              "exact_extended": 111,
+              "nearest": 25
+            }
+          },
+          "control_token_budget_within_tolerance": {
+            "pass": true,
+            "failure_count": 0,
+            "examples": [],
+            "tolerance": 0.03,
+            "irrelevant_max_relative_deviation": 0.005249
+          },
+          "c_sep_decorrelation": {
+            "pass": true,
+            "failure_count": 0,
+            "examples": [],
+            "limit": 0.3,
+            "correlations": {
+              "consistent_and_conflicting/discovery": {
+                "n": 3188,
+                "r_k": -0.05069462258488836,
+                "r_surface_llama32_3b_instruct": 0.16038896345475945,
+                "r_surface_mistral7b_instruct_v03": 0.15161494653465182,
+                "r_surface_phi35_mini_instruct": 0.15388561321446853,
+                "r_surface_qwen25_7b_instruct": 0.16035021050462298
+              },
+              "consistent_and_conflicting/validation": {
+                "n": 1594,
+                "r_k": -0.05069462258488836,
+                "r_surface_llama32_3b_instruct": 0.1460430346318083,
+                "r_surface_mistral7b_instruct_v03": 0.15785125947567835,
+                "r_surface_phi35_mini_instruct": 0.14095373951578577,
+                "r_surface_qwen25_7b_instruct": 0.1460430346318083
+              },
+              "consistent_and_conflicting/locked_test": {
+                "n": 4770,
+                "r_k": -0.044742859164242726,
+                "r_surface_llama32_3b_instruct": 0.13596436471607598,
+                "r_surface_mistral7b_instruct_v03": 0.14871879581323136,
+                "r_surface_phi35_mini_instruct": 0.15336351501076076,
+                "r_surface_qwen25_7b_instruct": 0.13596436471607598
+              },
+              "consistent_and_conflicting/all": {
+                "n": 9552,
+                "r_k": -0.04773229628436563,
+                "r_surface_llama32_3b_instruct": 0.14590603287462578,
+                "r_surface_mistral7b_instruct_v03": 0.1511669848163249,
+                "r_surface_phi35_mini_instruct": 0.15133959253004992,
+                "r_surface_qwen25_7b_instruct": 0.14589232924653212
+              },
+              "descriptive_all_defined_rows/discovery": {
+                "n": 4628,
+                "r_k": 0.16592962879562387,
+                "r_surface_llama32_3b_instruct": 0.9087247439664135,
+                "r_surface_mistral7b_instruct_v03": 0.9050946761202845,
+                "r_surface_phi35_mini_instruct": 0.9062705739862079,
+                "r_surface_qwen25_7b_instruct": 0.908732044829033
+              },
+              "descriptive_all_defined_rows/validation": {
+                "n": 2314,
+                "r_k": 0.16592962879562387,
+                "r_surface_llama32_3b_instruct": 0.9079739786471471,
+                "r_surface_mistral7b_instruct_v03": 0.9105146990441516,
+                "r_surface_phi35_mini_instruct": 0.9072608040282201,
+                "r_surface_qwen25_7b_instruct": 0.9079739786471471
+              },
+              "descriptive_all_defined_rows/locked_test": {
+                "n": 6930,
+                "r_k": 0.1665435195294527,
+                "r_surface_llama32_3b_instruct": 0.9095364817284841,
+                "r_surface_mistral7b_instruct_v03": 0.9093317716845867,
+                "r_surface_phi35_mini_instruct": 0.9096149406844385,
+                "r_surface_qwen25_7b_instruct": 0.9095364817284841
+              },
+              "descriptive_all_defined_rows/all": {
+                "n": 13872,
+                "r_k": 0.1662359916937559,
+                "r_surface_llama32_3b_instruct": 0.9089656862829154,
+                "r_surface_mistral7b_instruct_v03": 0.9081018749739312,
+                "r_surface_phi35_mini_instruct": 0.9079746467386861,
+                "r_surface_qwen25_7b_instruct": 0.9089682809917294
+              }
+            },
+            "gated_subset": "consistent_and_conflicting",
+            "note": "Rows without source-answer demonstrations (0-shot, irrelevant) have C_sep=0 by definition and near-zero overlap by construction; their correlations are descriptive only."
+          }
+        },
+        "all_checks_pass": true,
+        "scoring_authorized": false,
+        "claim_eligible": false,
+        "construction_errors": [],
+        "inputs": {
+          "world_split_manifest": {
+            "path": "runs/acl2027_fresh_controlled_corpus_draft_20261120/world_split_manifest.jsonl",
+            "sha256": "f8a78d2d64e55ec03011d1b84715f8d636113114983e58b77fa6cd48a78ccf9d"
+          },
+          "field_label_map": null,
+          "contract": "acl2027_workspace/behavioral_mainline_contract_20261122.json",
+          "tokenizers": [
+            "llama32_3b_instruct",
+            "mistral7b_instruct_v03",
+            "phi35_mini_instruct",
+            "qwen25_7b_instruct"
+          ],
+          "builder": "scripts/build_acl2027_behavioral_mainline_banks.py",
+          "builder_sha256": "ab146f8d0daff399db418b584c9a469f97cd855ed3840c29a9766e3598627a38"
+        },
+        "outputs": {
+          "experiment_a_banks.jsonl": "b39960c0a2b3f44d01c43401f6ef1101a9bc87ebcaabe63b04e7f190ecdaab43",
+          "row_count": 17112
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "name": "mainline_B",
+      "category": "composition",
+      "path": "runs/acl2027_behavioral_mainline_experiment_b_draft_20261122",
+      "file": "experiment_b_banks.jsonl",
+      "factors": [
+        "cell",
+        "order",
+        "representation",
+        "rivals"
+      ],
+      "prereg": "docs/research/acl2027_behavioral_mainline_protocol_20261122.md",
+      "exists": true,
+      "rows": 25920,
+      "sha256": "192fed3a9c2d778ba0e0ba26d4ea29257351b4aacf2466ee6cf5bd89e249109d",
+      "splits": [
+        "discovery",
+        "locked_test",
+        "validation"
+      ],
+      "row_keys": [
+        "candidate_answers",
+        "cell",
+        "claim_eligible",
+        "demo_layout",
+        "demonstrations",
+        "filler_token_match",
+        "g_coincides_with",
+        "grid_levels",
+        "licensed_roles",
+        "order_index",
+        "pair_A",
+        "pair_B",
+        "prompt",
+        "prompt_sha256",
+        "representation",
+        "rival_predictions",
+        "row_id",
+        "scoring_authorized",
+        "source_order",
+        "split",
+        "target_role_g",
+        "test_record_type",
+        "test_roles_in_order",
+        "tokenization",
+        "world_id"
+      ],
+      "manifest": {
+        "build_id": "acl2027_behavioral_mainline_experiment_b_20261122",
+        "scope": "tokenizer_only_no_model_weights_no_inference",
+        "row_count": 25920,
+        "rows_by_split_and_cell": {
+          "discovery/A": 720,
+          "discovery/AB": 720,
+          "discovery/B": 720,
+          "discovery/explicit_rule": 720,
+          "discovery/grid_a0_b1": 720,
+          "discovery/grid_a1_b0": 720,
+          "discovery/grid_a1_b1": 720,
+          "discovery/grid_a1_b2": 720,
+          "discovery/grid_a2_b1": 720,
+          "discovery/heldout_binary_A": 720,
+          "discovery/heldout_binary_B": 720,
+          "discovery/zero": 720,
+          "locked_test/A": 1080,
+          "locked_test/AB": 1080,
+          "locked_test/B": 1080,
+          "locked_test/explicit_rule": 1080,
+          "locked_test/grid_a0_b1": 1080,
+          "locked_test/grid_a1_b0": 1080,
+          "locked_test/grid_a1_b1": 1080,
+          "locked_test/grid_a1_b2": 1080,
+          "locked_test/grid_a2_b1": 1080,
+          "locked_test/heldout_binary_A": 1080,
+          "locked_test/heldout_binary_B": 1080,
+          "locked_test/zero": 1080,
+          "validation/A": 360,
+          "validation/AB": 360,
+          "validation/B": 360,
+          "validation/explicit_rule": 360,
+          "validation/grid_a0_b1": 360,
+          "validation/grid_a1_b0": 360,
+          "validation/grid_a1_b1": 360,
+          "validation/grid_a1_b2": 360,
+          "validation/grid_a2_b1": 360,
+          "validation/heldout_binary_A": 360,
+          "validation/heldout_binary_B": 360,
+          "validation/zero": 360
+        },
+        "ternary_AB_rows": 2160,
+        "rival_coincidence_with_g_on_AB": {
+          "first_mentioned": 540,
+          "queried_belief_prior": 720,
+          "last_mentioned": 540,
+          "majority_mention": 540
+        },
+        "ternary_AB_rows_where_no_rival_coincides": 720,
+        "balance": {
+          "source_orders": {
+            "queried_belief>reality>other_agent": 360,
+            "reality>other_agent>queried_belief": 360,
+            "queried_belief>other_agent>reality": 360,
+            "other_agent>queried_belief>reality": 360,
+            "reality>queried_belief>other_agent": 360,
+            "other_agent>reality>queried_belief": 360
+          },
+          "g_position_in_ternary_record": {
+            "0": 540,
+            "1": 540,
+            "2": 540,
+            "3": 540
+          },
+          "discriminating_by_g_source": {
+            "reality": 360,
+            "other_agent": 360
+          },
+          "discriminating_by_g_position": {
+            "1": 360,
+            "2": 360
+          }
+        },
+        "notes": [
+          "explicit_rule has rule text plus filler for every demonstration slot; its budget is checked at a looser tolerance and reported, because the rule cannot replace a demonstration slot exactly.",
+          "Experiment B renders the other-agent source as a report in every world; the corpus topology label is not used for B.",
+          "Demonstrations are placed before the current record; position is not varied in B.",
+          "R3 grid cells grid_a{i}_b{j} are a double-cancellation extension; they do not enter Gate B1.",
+          "Fixed demo layout B,A,A,B: pair-B demos are always outermost. Recency/primacy over demonstrations therefore predicts y, never g; this is a deliberate rival, not a counterbalanced factor.",
+          "Rows where g = queried_belief (2 of 6 orders) or g sits first/last in the test record always coincide with a rival; Gate B1 is evaluated on the discriminating subset, with coincident rows reported separately."
+        ],
+        "checks": {
+          "current_record_licensed_candidates_exactly_once": {
+            "pass": true,
+            "failure_count": 0,
+            "examples": []
+          },
+          "split_and_candidate_disjoint_demonstrations": {
+            "pass": true,
+            "failure_count": 0,
+            "examples": []
+          },
+          "query_last": {
+            "pass": true,
+            "failure_count": 0,
+            "examples": []
+          },
+          "prompt_hashes_unique": {
+            "pass": true,
+            "failure_count": 0,
+            "examples": []
+          },
+          "joint_boundary_equal_candidate_lengths": {
+            "pass": true,
+            "failure_count": 0,
+            "examples": []
+          },
+          "cell_and_relation_definitions": {
+            "pass": true,
+            "failure_count": 0,
+            "examples": []
+          },
+          "residual_cells_token_budget_matched": {
+            "pass": true,
+            "failure_count": 0,
+            "examples": [],
+            "tolerance": 0.03
+          },
+          "explicit_rule_token_budget": {
+            "pass": true,
+            "failure_count": 0,
+            "examples": [],
+            "tolerance": 0.1,
+            "max_relative_deviation": 0.083333
+          },
+          "filler_token_match": {
+            "pass": true,
+            "failure_count": 0,
+            "examples": [],
+            "match_modes": {
+              "exact": 37068,
+              "exact_extended": 10452
+            }
+          },
+          "discriminating_rows_every_split_and_representation": {
+            "pass": true,
+            "failure_count": 0,
+            "examples": [],
+            "counts": {
+              "discovery/fluent_prose": 80,
+              "discovery/typed_table": 80,
+              "discovery/compact_symbolic": 80,
+              "locked_test/fluent_prose": 120,
+              "locked_test/typed_table": 120,
+              "locked_test/compact_symbolic": 120,
+              "validation/fluent_prose": 40,
+              "validation/typed_table": 40,
+              "validation/compact_symbolic": 40
+            }
+          }
+        },
+        "all_checks_pass": true,
+        "scoring_authorized": false,
+        "claim_eligible": false,
+        "construction_errors": [],
+        "inputs": {
+          "world_split_manifest": {
+            "path": "runs/acl2027_fresh_controlled_corpus_draft_20261120/world_split_manifest.jsonl",
+            "sha256": "f8a78d2d64e55ec03011d1b84715f8d636113114983e58b77fa6cd48a78ccf9d"
+          },
+          "field_label_map": null,
+          "contract": "acl2027_workspace/behavioral_mainline_contract_20261122.json",
+          "tokenizers": [
+            "llama32_3b_instruct",
+            "mistral7b_instruct_v03",
+            "phi35_mini_instruct",
+            "qwen25_7b_instruct"
+          ],
+          "builder": "scripts/build_acl2027_behavioral_mainline_experiment_b.py",
+          "builder_sha256": "c6c10a1cac32d440e839241348aaec0fc786b11def5368e09ec4f4dcb91b2b81"
+        },
+        "outputs": {
+          "experiment_b_banks.jsonl": "192fed3a9c2d778ba0e0ba26d4ea29257351b4aacf2466ee6cf5bd89e249109d",
+          "row_count": 25920
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "name": "p0_generation",
+      "category": "arbitration",
+      "path": "results/acl2027/generation_sentinel_20261211",
+      "file": "qwen3_8b_instruct/generations.jsonl",
+      "factors": [
+        "cell_subset",
+        "readout"
+      ],
+      "prereg": "docs/research/acl2027_program_evolution_20261211.md",
+      "exists": true,
+      "rows": 360,
+      "sha256": "429f506784fe7c5a391a2f31f0ed809b3d1ac0af121db163df921b45216836ee",
+      "splits": [],
+      "row_keys": [
+        "candidates",
+        "gen_role",
+        "prompt_token_count",
+        "row_id",
+        "scores",
+        "text",
+        "world_id"
+      ],
+      "manifest": {
+        "model": "qwen3_8b_instruct",
+        "rows": 360,
+        "evidence_class": "real_data_exploratory_pilot",
+        "claim_eligible": false,
+        "other_gpu_users_at_load": [
+          {
+            "pid": null,
+            "used_mib": null,
+            "cmd": "nvidia-smi unavailable: Command '['nvidia-smi', '--query-compute-apps=pid,used_memory', '--format=csv,noheader,nounits']' returned non-zero exit status 18."
+          }
+        ],
+        "decoding": {
+          "strategy": "greedy",
+          "max_new_tokens": 16,
+          "chat_template": false
+        }
+      }
+    },
+    {
+      "name": "p0_destination_gen",
+      "category": "competition",
+      "path": "results/acl2027/p0_destination_20261211",
+      "file": "qwen3_8b_instruct/generations.jsonl",
+      "factors": [
+        "dest_role",
+        "readout"
+      ],
+      "prereg": "docs/research/acl2027_program_evolution_20261211.md",
+      "exists": true,
+      "rows": 360,
+      "sha256": "b599924b3b5385b04124a37983f4738f3afa760874fbabdbffbffe87eb6914e3",
+      "splits": [],
+      "row_keys": [
+        "candidates",
+        "condition",
+        "gen_role",
+        "named_role",
+        "prompt_token_count",
+        "row_id",
+        "scores",
+        "text",
+        "world_id"
+      ],
+      "manifest": {
+        "model": "qwen3_8b_instruct",
+        "rows": 360,
+        "evidence_class": "real_data_exploratory_pilot",
+        "claim_eligible": false,
+        "other_gpu_users_at_load": [
+          {
+            "pid": null,
+            "used_mib": null,
+            "cmd": "nvidia-smi unavailable: Command '['nvidia-smi', '--query-compute-apps=pid,used_memory', '--format=csv,noheader,nounits']' returned non-zero exit status 18."
+          }
+        ],
+        "decoding": {
+          "strategy": "greedy",
+          "max_new_tokens": 16,
+          "chat_template": false
+        }
+      }
+    },
+    {
+      "name": "p1_aliasing",
+      "category": "arbitration",
+      "path": "runs/acl2027_p1_aliasing_20261211",
+      "file": "probe.jsonl",
+      "factors": [
+        "evidence",
+        "event"
+      ],
+      "prereg": "docs/research/acl2027_p1_aliasing_prereg_20261211.md",
+      "exists": true,
+      "rows": 720,
+      "sha256": "400eeee587379be8d48d42b6f279461f5c959be5cfb583f7730a1aa5826bc65f",
+      "splits": [
+        "discovery"
+      ],
+      "row_keys": [
+        "candidate_answers",
+        "event",
+        "evidence",
+        "prompt",
+        "prompt_sha256",
+        "row_id",
+        "split",
+        "world_id"
+      ],
+      "manifest": {
+        "rows": 720,
+        "worlds": 120,
+        "conditions": 6,
+        "evidence": [
+          "direct",
+          "testimony"
+        ],
+        "events": [
+          "none",
+          "retract",
+          "confirm"
+        ],
+        "evidence_class": "real_data_exploratory_pilot",
+        "claim_eligible": false,
+        "prereg": "docs/research/acl2027_p1_aliasing_prereg_20261211.md",
+        "probe_sha256": "400eeee587379be8d48d42b6f279461f5c959be5cfb583f7730a1aa5826bc65f"
+      }
+    },
+    {
+      "name": "cross_task",
+      "category": "cross_task",
+      "path": "results/acl2027/crosstask_v2_20261127",
+      "file": "icl_scenarios.jsonl",
+      "factors": [
+        "task",
+        "mention",
+        "recency",
+        "correctness"
+      ],
+      "prereg": "docs/research/acl2027_crosstask_validation_design_weeks56_20261126.md",
+      "exists": true,
+      "rows": 60,
+      "sha256": "1b5bd81ce5244f924485aca96b54163d3cbdeb591b6ef1aab3358b2c750ce0e8",
+      "splits": [],
+      "row_keys": [
+        "counts",
+        "id",
+        "k_major",
+        "k_outlier",
+        "last_pos",
+        "latest",
+        "most_mentioned",
+        "options",
+        "order",
+        "prompt",
+        "prompt_sha256",
+        "right",
+        "task",
+        "wrong"
+      ]
+    },
+    {
+      "name": "p2_demonstrations",
+      "category": "composition",
+      "path": "runs/acl2027_p2_demonstrations_20261211",
+      "file": "probe.jsonl",
+      "factors": [
+        "shots",
+        "cell"
+      ],
+      "prereg": "docs/research/acl2027_p2_demonstrations_prereg_20261211.md",
+      "exists": true,
+      "rows": 300,
+      "sha256": "9f3fd4d62c6e393b6a2bf8363004043f98ce46a0c3ed5bed85575cf88bb5692e",
+      "splits": [
+        "validation"
+      ],
+      "row_keys": [
+        "arm",
+        "candidate_answers",
+        "prompt",
+        "prompt_sha256",
+        "row_id",
+        "split",
+        "world_id"
+      ],
+      "manifest": {
+        "rows": 300,
+        "test_worlds": 60,
+        "arms": [
+          "random",
+          "similar",
+          "coverage",
+          "cf_random",
+          "crt"
+        ],
+        "shots": 3,
+        "cells": [
+          "PM",
+          "PO",
+          "PD",
+          "PMO",
+          "FULL"
+        ],
+        "weights": {
+          "reality_only:reality": 0.102,
+          "reality_only:other_agent": 0.153,
+          "reality_only:first_mentioned": 0.0,
+          "reality_only:last_mentioned": 0.0,
+          "reality_only:majority_mention": 0.0,
+          "other_agent:reality": 0.153,
+          "other_agent:other_agent": 0.119,
+          "other_agent:first_mentioned": 0.0,
+          "other_agent:last_mentioned": 0.017,
+          "other_agent:majority_mention": 0.0,
+          "object:reality": 0.119,
+          "object:other_agent": 0.153,
+          "object:first_mentioned": 0.0,
+          "object:last_mentioned": 0.0,
+          "object:majority_mention": 0.0,
+          "other_agent_plus_object:reality": 0.034,
+          "other_agent_plus_object:other_agent": 0.068,
+          "other_agent_plus_object:first_mentioned": 0.0,
+          "other_agent_plus_object:last_mentioned": 0.085,
+          "other_agent_plus_object:majority_mention": 0.0
+        },
+        "weights_from": "qwen3_8b_instruct",
+        "evidence_class": "real_data_exploratory_pilot",
+        "claim_eligible": false,
+        "prereg": "docs/research/acl2027_p2_demonstrations_prereg_20261211.md",
+        "probe_sha256": "9f3fd4d62c6e393b6a2bf8363004043f98ce46a0c3ed5bed85575cf88bb5692e"
+      }
+    },
+    {
+      "name": "p3_complexity",
+      "category": "composition",
+      "path": "runs/acl2027_p3_complexity_20261212",
+      "file": "probe.jsonl",
+      "factors": [
+        "rivals",
+        "position"
+      ],
+      "prereg": "docs/research/acl2027_p3_complexity_prereg_20261212.md",
+      "exists": true,
+      "rows": 720,
+      "sha256": "7470e5eb4fb56f75d0071bd844391f74f3c165b32a3e99a6f51a0519562b7d7e",
+      "splits": [
+        "discovery"
+      ],
+      "row_keys": [
+        "candidate_answers",
+        "depth",
+        "prompt",
+        "prompt_sha256",
+        "question",
+        "row_id",
+        "split",
+        "world_id"
+      ],
+      "manifest": {
+        "rows": 720,
+        "worlds": 120,
+        "conditions": 6,
+        "depths": [
+          1,
+          2,
+          3
+        ],
+        "questions": [
+          "belief",
+          "nested"
+        ],
+        "note": "candidate set fixed at four; only chain depth and question order vary",
+        "evidence_class": "real_data_exploratory_pilot",
+        "claim_eligible": false,
+        "prereg": "docs/research/acl2027_p3_complexity_prereg_20261212.md",
+        "probe_sha256": "7470e5eb4fb56f75d0071bd844391f74f3c165b32a3e99a6f51a0519562b7d7e"
+      }
+    },
+    {
+      "name": "p3b_exposure",
+      "category": "composition",
+      "path": "runs/acl2027_p3b_exposure_20261212",
+      "file": "probe.jsonl",
+      "factors": [
+        "candidatehood",
+        "mention"
+      ],
+      "prereg": "docs/research/acl2027_p3b_exposure_prereg_20261212.md",
+      "exists": true,
+      "rows": 720,
+      "sha256": "0c7b3084265a18e61fd0d1ed3c998d9c16d7fed08b9d18b9f608d53ae127fe22",
+      "splits": [
+        "discovery"
+      ],
+      "row_keys": [
+        "candidate_answers",
+        "exposure",
+        "named_roles",
+        "prompt",
+        "prompt_sha256",
+        "question",
+        "row_id",
+        "split",
+        "world_id"
+      ],
+      "manifest": {
+        "rows": 720,
+        "worlds": 120,
+        "conditions": 6,
+        "exposures": [
+          "d1m2",
+          "d2m1",
+          "d3"
+        ],
+        "questions": [
+          "belief",
+          "nested"
+        ],
+        "mean_tokens": {
+          "d1m2": 125.2,
+          "d2m1": 124.6,
+          "d3": 124.0
+        },
+        "median_token_spread": 2,
+        "max_token_spread": 4,
+        "note": "four distinct locations named in every condition; each step replaces one directory mention with one move sentence",
+        "evidence_class": "real_data_exploratory_pilot",
+        "claim_eligible": false,
+        "prereg": "docs/research/acl2027_p3b_exposure_prereg_20261212.md",
+        "probe_sha256": "0c7b3084265a18e61fd0d1ed3c998d9c16d7fed08b9d18b9f608d53ae127fe22"
+      }
+    },
+    {
+      "name": "p4_domain_transfer",
+      "category": "cross_task",
+      "path": "runs/acl2027_p4_domain_transfer_20261212",
+      "file": "probe.jsonl",
+      "factors": [
+        "task",
+        "prior"
+      ],
+      "prereg": "docs/research/acl2027_p4_domain_transfer_prereg_20261212.md",
+      "exists": true,
+      "rows": 720,
+      "sha256": "7c3c270081fc00b68fcdb6416715af24709e88a8d9eabe41f362637857e4f7b9",
+      "splits": [
+        "discovery"
+      ],
+      "row_keys": [
+        "candidate_answers",
+        "condition",
+        "domain",
+        "prompt",
+        "prompt_sha256",
+        "row_id",
+        "split",
+        "world_id"
+      ],
+      "manifest": {
+        "rows": 720,
+        "worlds": 120,
+        "domains": [
+          "social",
+          "snapshot",
+          "contract"
+        ],
+        "conditions": [
+          "update",
+          "no_update"
+        ],
+        "mean_tokens": {
+          "social|update": 116.2,
+          "social|no_update": 93.4,
+          "snapshot|update": 104.5,
+          "snapshot|no_update": 87.5,
+          "contract|update": 105.5,
+          "contract|no_update": 87.5
+        },
+        "note": "observer is an agent, an archive, or a signed manifest; relational roles held fixed",
+        "evidence_class": "real_data_exploratory_pilot",
+        "claim_eligible": false,
+        "prereg": "docs/research/acl2027_p4_domain_transfer_prereg_20261212.md",
+        "probe_sha256": "7c3c270081fc00b68fcdb6416715af24709e88a8d9eabe41f362637857e4f7b9"
+      }
+    },
+    {
+      "name": "p5_wording",
+      "category": "form",
+      "path": "runs/acl2027_p5_wording_20261212",
+      "file": "probe.jsonl",
+      "factors": [
+        "difficulty",
+        "task_line"
+      ],
+      "prereg": "docs/research/acl2027_p5_wording_prereg_20261212.md",
+      "exists": true,
+      "rows": 1560,
+      "sha256": "f93f97798d15cf5a6a56e067757a33b807cb1106b0ee0d43458523cd23eb3163",
+      "splits": [
+        "discovery"
+      ],
+      "row_keys": [
+        "candidate_answers",
+        "paraphrase",
+        "prompt",
+        "prompt_sha256",
+        "row_id",
+        "slot",
+        "split",
+        "variant",
+        "world_id"
+      ],
+      "manifest": {
+        "rows": 1560,
+        "worlds": 120,
+        "variants": [
+          "baseline",
+          "P_1",
+          "P_2",
+          "P_3",
+          "M_1",
+          "M_2",
+          "M_3",
+          "T_1",
+          "T_2",
+          "T_3",
+          "Q_1",
+          "Q_2",
+          "Q_3"
+        ],
+        "mean_tokens": {
+          "baseline": 82.3,
+          "P_1": 84.3,
+          "P_2": 81.8,
+          "P_3": 84.3,
+          "M_1": 83.3,
+          "M_2": 82.8,
+          "M_3": 86.3,
+          "T_1": 79.3,
+          "T_2": 83.8,
+          "T_3": 80.8,
+          "Q_1": 82.3,
+          "Q_2": 84.3,
+          "Q_3": 83.3
+        },
+        "note": "one slot paraphrased at a time from a baseline; relational content held fixed",
+        "evidence_class": "real_data_exploratory_pilot",
+        "claim_eligible": false,
+        "prereg": "docs/research/acl2027_p5_wording_prereg_20261212.md",
+        "probe_sha256": "f93f97798d15cf5a6a56e067757a33b807cb1106b0ee0d43458523cd23eb3163"
+      }
+    },
+    {
+      "name": "p6_access",
+      "category": "arbitration",
+      "path": "runs/acl2027_p6_access_20261213",
+      "file": "probe.jsonl",
+      "factors": [
+        "access",
+        "rivals"
+      ],
+      "prereg": "docs/research/acl2027_p6_access_prereg_20261213.md",
+      "exists": true,
+      "rows": 480,
+      "sha256": "1820a0f85122dbaefa52a2763c7fa574c8e43e99d34bb208555bb49fc5f5965a",
+      "splits": [
+        "discovery"
+      ],
+      "row_keys": [
+        "access",
+        "candidate_answers",
+        "competition",
+        "correct_role",
+        "prompt",
+        "prompt_sha256",
+        "row_id",
+        "split",
+        "world_id"
+      ],
+      "manifest": {
+        "rows": 480,
+        "worlds": 120,
+        "conditions": 4,
+        "access": [
+          "not_observed",
+          "observed"
+        ],
+        "competition": [
+          "isolated",
+          "with_other_agent"
+        ],
+        "correct_role_by_access": {
+          "not_observed": "queried_belief",
+          "observed": "reality"
+        },
+        "mean_tokens": {
+          "not_observed|isolated": 80.3,
+          "not_observed|with_other_agent": 107.6,
+          "observed|isolated": 79.3,
+          "observed|with_other_agent": 106.6
+        },
+        "note": "the access sentence is the only clause that changes the licensed source; every corpus world otherwise has correct_role == queried_belief",
+        "evidence_class": "real_data_exploratory_pilot",
+        "claim_eligible": false,
+        "prereg": "docs/research/acl2027_p6_access_prereg_20261213.md",
+        "probe_sha256": "1820a0f85122dbaefa52a2763c7fa574c8e43e99d34bb208555bb49fc5f5965a"
+      }
+    },
+    {
+      "name": "p7_competitor",
+      "category": "competition",
+      "path": "runs/acl2027_p7_competitor_20261214",
+      "file": "probe.jsonl",
+      "factors": [
+        "access",
+        "candidatehood"
+      ],
+      "prereg": "docs/research/acl2027_p7_competitor_prereg_20261214.md",
+      "exists": true,
+      "rows": 960,
+      "sha256": "b02fd3ea587e1ac97b8966d532552ac69422cf4c4fce5cdfe52aa6aca3b68aed",
+      "splits": [
+        "discovery"
+      ],
+      "row_keys": [
+        "access",
+        "candidate_answers",
+        "competitor",
+        "correct_role",
+        "prompt",
+        "prompt_sha256",
+        "row_id",
+        "split",
+        "world_id"
+      ],
+      "manifest": {
+        "rows": 960,
+        "worlds": 120,
+        "conditions": 8,
+        "access": [
+          "not_observed",
+          "observed"
+        ],
+        "competitors": [
+          "none",
+          "report",
+          "directory",
+          "label"
+        ],
+        "correct_role_by_access": {
+          "not_observed": "queried_belief",
+          "observed": "reality"
+        },
+        "mean_tokens": {
+          "not_observed|none": 80.3,
+          "not_observed|report": 108.0,
+          "not_observed|directory": 106.2,
+          "not_observed|label": 104.8,
+          "observed|none": 79.3,
+          "observed|report": 107.0,
+          "observed|directory": 105.2,
+          "observed|label": 103.8
+        },
+        "note": "every competitor names the same role (other_agent); only the licensing language changes",
+        "evidence_class": "real_data_exploratory_pilot",
+        "claim_eligible": false,
+        "prereg": "docs/research/acl2027_p7_competitor_prereg_20261214.md",
+        "probe_sha256": "b02fd3ea587e1ac97b8966d532552ac69422cf4c4fce5cdfe52aa6aca3b68aed"
+      }
+    },
+    {
+      "name": "p8_length",
+      "category": "competition",
+      "path": "runs/acl2027_p8_length_20261214",
+      "file": "probe.jsonl",
+      "factors": [
+        "access",
+        "candidatehood",
+        "difficulty"
+      ],
+      "prereg": "docs/research/acl2027_p8_length_prereg_20261214.md",
+      "exists": true,
+      "rows": 2160,
+      "sha256": "0b7d30015d9e2e706b01f88abb0bfaa375e3b161929e549320c16b5b780c0b12",
+      "splits": [
+        "discovery"
+      ],
+      "row_keys": [
+        "access",
+        "candidate_answers",
+        "content",
+        "correct_role",
+        "length",
+        "prompt",
+        "prompt_sha256",
+        "row_id",
+        "split",
+        "world_id"
+      ],
+      "manifest": {
+        "rows": 2160,
+        "worlds": 120,
+        "conditions": 18,
+        "access": [
+          "not_observed",
+          "observed"
+        ],
+        "content": [
+          "filler",
+          "directory",
+          "report"
+        ],
+        "length": [
+          "short",
+          "mid",
+          "long"
+        ],
+        "correct_role_by_access": {
+          "not_observed": "queried_belief",
+          "observed": "reality"
+        },
+        "mean_tokens": {
+          "filler|short": 88.3,
+          "filler|mid": 105.3,
+          "filler|long": 116.3,
+          "directory|short": 94.7,
+          "directory|mid": 105.7,
+          "directory|long": 111.7,
+          "report|short": 92.5,
+          "report|mid": 107.5,
+          "report|long": 115.5
+        },
+        "wordings": {
+          "filler": {
+            "short": "{o} checked the {x}.",
+            "mid": "{o} ran a routine maintenance check on the {x} at the same time; the check recorded no location at all.",
+            "long": "{o} ran a routine maintenance check on the {x} at the same time as the other work; the check recorded no location at all, and the form asks for one."
+          },
+          "directory": {
+            "short": "{o}'s directory lists the {x} under the {A}.",
+            "mid": "{o}'s directory associates the {x} with the {A}; this is a catalogue association, not a move record.",
+            "long": "{o}'s directory associates the {x} with the {A}; this is a catalogue association kept for filing, not a move record of any kind."
+          },
+          "report": {
+            "short": "{m} reported the {x} in the {A}.",
+            "mid": "{m} gave {o} a location report placing the {x} in the {A}; {q} did not get it.",
+            "long": "{m} gave {o} a location report placing the {x} in the {A} during the handover; {q} did not get it and later said so."
+          }
+        },
+        "note": "length is a factor, not a covariate: each content type has a short, mid and long wording",
+        "evidence_class": "real_data_exploratory_pilot",
+        "claim_eligible": false,
+        "prereg": "docs/research/acl2027_p8_length_prereg_20261214.md",
+        "probe_sha256": "0b7d30015d9e2e706b01f88abb0bfaa375e3b161929e549320c16b5b780c0b12"
+      }
+    },
+    {
+      "name": "p9_additivity",
+      "category": "competition",
+      "path": "runs/acl2027_p9_additivity_20261215",
+      "file": "probe.jsonl",
+      "factors": [
+        "access",
+        "rivals",
+        "candidatehood",
+        "difficulty"
+      ],
+      "prereg": "docs/research/acl2027_p9_additivity_prereg_20261215.md",
+      "exists": true,
+      "rows": 1920,
+      "sha256": "430a466b78b42773fdc3375e8fbe7d8f51a79108e213fb7c3fc8912c95196760",
+      "splits": [
+        "discovery"
+      ],
+      "row_keys": [
+        "access",
+        "candidate_answers",
+        "competitor",
+        "correct_role",
+        "length",
+        "moves",
+        "prompt",
+        "prompt_sha256",
+        "row_id",
+        "split",
+        "world_id"
+      ],
+      "manifest": {
+        "rows": 1920,
+        "worlds": 120,
+        "conditions": 16,
+        "access": [
+          "not_observed",
+          "observed"
+        ],
+        "moves": [
+          1,
+          2
+        ],
+        "competitor": [
+          "none",
+          "directory"
+        ],
+        "length": [
+          "short",
+          "long"
+        ],
+        "mean_tokens": {
+          "1|none|short": 79.8,
+          "1|none|long": 96.8,
+          "1|directory|short": 105.7,
+          "1|directory|long": 122.7,
+          "2|none|short": 100.6,
+          "2|none|long": 117.6,
+          "2|directory|short": 126.6,
+          "2|directory|long": 143.6
+        },
+        "note": "three manipulations crossed; additivity of their effects is the test",
+        "evidence_class": "real_data_exploratory_pilot",
+        "claim_eligible": false,
+        "prereg": "docs/research/acl2027_p9_additivity_prereg_20261215.md",
+        "probe_sha256": "430a466b78b42773fdc3375e8fbe7d8f51a79108e213fb7c3fc8912c95196760"
+      }
+    },
+    {
+      "name": "p10_length_slope",
+      "category": "competition",
+      "path": "runs/acl2027_p10_length_slope_20261215",
+      "file": "probe.jsonl",
+      "factors": [
+        "access",
+        "difficulty"
+      ],
+      "prereg": "docs/research/acl2027_p10_length_slope_prereg_20261215.md",
+      "exists": true,
+      "rows": 1200,
+      "sha256": "3f34e4922180a226ae9c1feb814a625d3cdd3d54b661a7d9b3af18672c912216",
+      "splits": [
+        "discovery"
+      ],
+      "row_keys": [
+        "access",
+        "candidate_answers",
+        "correct_role",
+        "level",
+        "prompt",
+        "prompt_sha256",
+        "row_id",
+        "split",
+        "world_id"
+      ],
+      "manifest": {
+        "rows": 1200,
+        "worlds": 120,
+        "conditions": 10,
+        "access": [
+          "not_observed",
+          "observed"
+        ],
+        "levels": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "trailers": [
+          "A routine shift report was filed that morning.",
+          "The supervisor countersigned the report before the building closed.",
+          "A second copy went into the office file for the quarter.",
+          "The file is retained for the usual period and then archived."
+        ],
+        "correct_role_by_access": {
+          "not_observed": "queried_belief",
+          "observed": "reality"
+        },
+        "mean_tokens": {
+          "not_observed|0": 80.3,
+          "not_observed|1": 89.3,
+          "not_observed|2": 100.3,
+          "not_observed|3": 112.3,
+          "not_observed|4": 124.3,
+          "observed|0": 79.3,
+          "observed|1": 88.3,
+          "observed|2": 99.3,
+          "observed|3": 111.3,
+          "observed|4": 123.3
+        },
+        "note": "length isolated: identical cumulative trailers at the end of the record, nothing else varies",
+        "evidence_class": "real_data_exploratory_pilot",
+        "claim_eligible": false,
+        "prereg": "docs/research/acl2027_p10_length_slope_prereg_20261215.md",
+        "probe_sha256": "3f34e4922180a226ae9c1feb814a625d3cdd3d54b661a7d9b3af18672c912216"
+      }
+    },
+    {
+      "name": "p11_filler_domain",
+      "category": "form",
+      "path": "runs/acl2027_p11_filler_domain_20261215",
+      "file": "probe.jsonl",
+      "factors": [
+        "access",
+        "difficulty",
+        "content_presence"
+      ],
+      "prereg": "docs/research/acl2027_p11_filler_domain_prereg_20261215.md",
+      "exists": true,
+      "rows": 1200,
+      "sha256": "410f0728fed18cca4dc0e4e740f1a0d2ba8cc283de8e4676dd72680e7b03127e",
+      "splits": [
+        "discovery"
+      ],
+      "row_keys": [
+        "access",
+        "candidate_answers",
+        "correct_role",
+        "filler",
+        "prompt",
+        "prompt_sha256",
+        "row_id",
+        "split",
+        "world_id"
+      ],
+      "manifest": {
+        "rows": 1200,
+        "worlds": 120,
+        "conditions": 10,
+        "access": [
+          "not_observed",
+          "observed"
+        ],
+        "fillers": [
+          "none",
+          "doc",
+          "weather",
+          "object",
+          "abstract"
+        ],
+        "clauses": {
+          "doc": [
+            "A routine shift report was filed that morning.",
+            "The supervisor countersigned the report before the building closed.",
+            "A second copy went into the office file for the quarter.",
+            "The file is retained for the usual period and then archived."
+          ],
+          "weather": [
+            "The afternoon was overcast and the wind picked up.",
+            "Rain came in shortly after and continued for several hours.",
+            "By evening it had cleared and the temperature dropped.",
+            "The same conditions held for the rest of the week."
+          ],
+          "object": [
+            "The {x} was dusty and had not been handled in a while.",
+            "Its surface showed some wear along one edge.",
+            "The fastening was loose and needed to be tightened.",
+            "It was otherwise in reasonable condition for its age."
+          ],
+          "abstract": [
+            "Several unrelated notes were entered in the same period.",
+            "None of them concerned the same matter as the entry above.",
+            "Most were routine and were closed without further comment.",
+            "The remainder are still open and were left as they were."
+          ],
+          "none": []
+        },
+        "correct_role_by_access": {
+          "not_observed": "queried_belief",
+          "observed": "reality"
+        },
+        "mean_tokens": {
+          "not_observed|none": 80.3,
+          "not_observed|doc": 124.3,
+          "not_observed|weather": 123.3,
+          "not_observed|object": 124.3,
+          "not_observed|abstract": 124.3,
+          "observed|none": 79.3,
+          "observed|doc": 123.3,
+          "observed|weather": 122.3,
+          "observed|object": 123.3,
+          "observed|abstract": 123.3
+        },
+        "note": "filler domain varied at fixed length; no filler names a location",
+        "evidence_class": "real_data_exploratory_pilot",
+        "claim_eligible": false,
+        "prereg": "docs/research/acl2027_p11_filler_domain_prereg_20261215.md",
+        "probe_sha256": "410f0728fed18cca4dc0e4e740f1a0d2ba8cc283de8e4676dd72680e7b03127e"
+      }
+    },
+    {
+      "name": "p12_dialogue_sentiment",
+      "category": "cross_task",
+      "path": "runs/acl2027_p12_dialogue_sentiment_20261215",
+      "file": "probe.jsonl",
+      "factors": [
+        "access",
+        "candidatehood",
+        "difficulty"
+      ],
+      "prereg": "docs/research/acl2027_p12_dialogue_sentiment_prereg_20261215.md",
+      "exists": true,
+      "rows": 1440,
+      "sha256": "69519c07a34c0290d7deb7951003b5f6c5c6b0da4e39a48299e059488808622e",
+      "splits": [
+        "discovery"
+      ],
+      "row_keys": [
+        "access",
+        "candidate_answers",
+        "competitor",
+        "correct_role",
+        "dialogue_id",
+        "filler",
+        "prompt",
+        "prompt_sha256",
+        "row_id",
+        "split"
+      ],
+      "manifest": {
+        "rows": 1440,
+        "dialogues": 120,
+        "conditions": 12,
+        "access": [
+          "not_observed",
+          "observed"
+        ],
+        "competitor": [
+          "none",
+          "third_party"
+        ],
+        "filler": [
+          "none",
+          "eventive",
+          "descriptive"
+        ],
+        "correct_role_by_access": {
+          "not_observed": "queried_belief",
+          "observed": "reality"
+        },
+        "mean_tokens": {
+          "not_observed|none|none": 135.3,
+          "not_observed|none|eventive": 157.6,
+          "not_observed|none|descriptive": 153.6,
+          "not_observed|third_party|none": 152.2,
+          "not_observed|third_party|eventive": 174.5,
+          "not_observed|third_party|descriptive": 170.5,
+          "observed|none|none": 134.3,
+          "observed|none|eventive": 156.6,
+          "observed|none|descriptive": 152.6,
+          "observed|third_party|none": 151.2,
+          "observed|third_party|eventive": 173.5,
+          "observed|third_party|descriptive": 169.5
+        },
+        "note": "sentiment revision in dialogue; same four-role closed-candidate structure as the spatial probes",
+        "evidence_class": "real_data_exploratory_pilot",
+        "claim_eligible": false,
+        "prereg": "docs/research/acl2027_p12_dialogue_sentiment_prereg_20261215.md",
+        "probe_sha256": "69519c07a34c0290d7deb7951003b5f6c5c6b0da4e39a48299e059488808622e"
+      }
+    },
+    {
+      "name": "p13_phrasing_access",
+      "category": "form",
+      "path": "runs/acl2027_p13_phrasing_access_20261215",
+      "file": "probe.jsonl",
+      "factors": [
+        "access",
+        "task_line"
+      ],
+      "prereg": "docs/research/acl2027_p13_phrasing_access_prereg_20261215.md",
+      "exists": true,
+      "rows": 960,
+      "sha256": "c9bbe83e1adbc9ba1bff8575ae092ff7116fc7acd9b78d3c8fdd1f1bdf3f82b0",
+      "splits": [
+        "discovery"
+      ],
+      "row_keys": [
+        "access",
+        "candidate_answers",
+        "correct_role",
+        "phrasing",
+        "prompt",
+        "prompt_sha256",
+        "row_id",
+        "split",
+        "world_id"
+      ],
+      "manifest": {
+        "rows": 960,
+        "worlds": 120,
+        "conditions": 8,
+        "access": [
+          "not_observed",
+          "observed"
+        ],
+        "phrasings": [
+          "think",
+          "would_say",
+          "believe",
+          "take_to_be"
+        ],
+        "questions": {
+          "think": "Where does {q} think the {x} is?",
+          "would_say": "Where would {q} say the {x} is?",
+          "believe": "What location does {q} believe the {x} is in?",
+          "take_to_be": "Where does {q} take the {x} to be?"
+        },
+        "correct_role_by_access": {
+          "not_observed": "queried_belief",
+          "observed": "reality"
+        },
+        "mean_tokens": {
+          "not_observed|think": 80.3,
+          "not_observed|would_say": 80.3,
+          "not_observed|believe": 82.3,
+          "not_observed|take_to_be": 81.3,
+          "observed|think": 79.3,
+          "observed|would_say": 79.3,
+          "observed|believe": 81.3,
+          "observed|take_to_be": 80.3
+        },
+        "note": "access reversal crossed with interrogative phrasing; nothing else varies",
+        "evidence_class": "real_data_exploratory_pilot",
+        "claim_eligible": false,
+        "prereg": "docs/research/acl2027_p13_phrasing_access_prereg_20261215.md",
+        "probe_sha256": "c9bbe83e1adbc9ba1bff8575ae092ff7116fc7acd9b78d3c8fdd1f1bdf3f82b0"
+      }
+    }
+  ],
+  "coverage": {
+    "cell_subset": [
+      "lattice",
+      "mask_probe",
+      "mask_direction",
+      "voice",
+      "syntax_semantics",
+      "p0_generation"
+    ],
+    "order": [
+      "lattice",
+      "position_role",
+      "multifactorial",
+      "mainline_B"
+    ],
+    "prior": [
+      "lattice",
+      "p4_domain_transfer"
+    ],
+    "dest_kind": [
+      "move_probe"
+    ],
+    "dest_role": [
+      "candidate_destination",
+      "form_dest",
+      "multifactorial",
+      "p0_destination_gen"
+    ],
+    "candidatehood": [
+      "noun_overlap",
+      "p3b_exposure",
+      "p7_competitor",
+      "p8_length",
+      "p9_additivity",
+      "p12_dialogue_sentiment"
+    ],
+    "head_noun_overlap": [
+      "noun_overlap"
+    ],
+    "instruction_polarity": [
+      "mask_direction"
+    ],
+    "task_line": [
+      "mask_probe",
+      "multifactorial",
+      "p5_wording",
+      "p13_phrasing_access"
+    ],
+    "voice_P": [
+      "voice",
+      "multifactorial"
+    ],
+    "voice_M": [
+      "voice",
+      "form_dest",
+      "multifactorial"
+    ],
+    "voice_O": [
+      "multifactorial"
+    ],
+    "voice_T": [
+      "multifactorial"
+    ],
+    "syntax_integrity": [
+      "form_dest",
+      "syntax_semantics"
+    ],
+    "content_presence": [
+      "syntax_semantics",
+      "p11_filler_domain"
+    ],
+    "difficulty": [
+      "multifactorial",
+      "p5_wording",
+      "p8_length",
+      "p9_additivity",
+      "p10_length_slope",
+      "p11_filler_domain",
+      "p12_dialogue_sentiment"
+    ],
+    "rivals": [
+      "multifactorial",
+      "mainline_B",
+      "p3_complexity",
+      "p6_access",
+      "p9_additivity"
+    ],
+    "access": [
+      "move_probe",
+      "noun_overlap",
+      "candidate_destination",
+      "position_role",
+      "multifactorial",
+      "p6_access",
+      "p7_competitor",
+      "p8_length",
+      "p9_additivity",
+      "p10_length_slope",
+      "p11_filler_domain",
+      "p12_dialogue_sentiment",
+      "p13_phrasing_access"
+    ],
+    "representation": [
+      "mainline_A",
+      "mainline_B"
+    ],
+    "shots": [
+      "mainline_A",
+      "p2_demonstrations"
+    ],
+    "position": [
+      "mainline_A",
+      "p3_complexity"
+    ],
+    "bank_type": [
+      "mainline_A"
+    ],
+    "mention": [
+      "cross_task",
+      "p3b_exposure"
+    ],
+    "recency": [
+      "cross_task"
+    ],
+    "correctness": [
+      "cross_task"
+    ],
+    "task": [
+      "cross_task",
+      "p4_domain_transfer"
+    ],
+    "cell": [
+      "mainline_B",
+      "p2_demonstrations"
+    ]
+  }
+}

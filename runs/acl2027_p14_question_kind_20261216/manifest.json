@@ -1,0 +1,58 @@
+{
+  "rows": 1440,
+  "worlds": 120,
+  "conditions": 12,
+  "access": [
+    "not_observed",
+    "observed"
+  ],
+  "phrasings": {
+    "assume": {
+      "kind": "mental",
+      "template": "Where does {q} assume the {x} is?"
+    },
+    "suppose": {
+      "kind": "mental",
+      "template": "Where does {q} suppose the {x} is?"
+    },
+    "expect": {
+      "kind": "mental",
+      "template": "Where does {q} expect the {x} to be?"
+    },
+    "indicate": {
+      "kind": "behavioural",
+      "template": "Where would {q} indicate the {x} is?"
+    },
+    "report": {
+      "kind": "behavioural",
+      "template": "Where would {q} report the {x} to be?"
+    },
+    "name": {
+      "kind": "behavioural",
+      "template": "Which location would {q} name for the {x}?"
+    }
+  },
+  "correct_role_by_access": {
+    "not_observed": "queried_belief",
+    "observed": "reality"
+  },
+  "mean_tokens": {
+    "not_observed|assume": 80.3,
+    "not_observed|suppose": 80.3,
+    "not_observed|expect": 81.3,
+    "not_observed|indicate": 80.3,
+    "not_observed|report": 81.3,
+    "not_observed|name": 81.3,
+    "observed|assume": 79.3,
+    "observed|suppose": 79.3,
+    "observed|expect": 80.3,
+    "observed|indicate": 79.3,
+    "observed|report": 80.3,
+    "observed|name": 80.3
+  },
+  "note": "six fresh interrogatives, three mental-state and three behavioural, crossed with access",
+  "evidence_class": "real_data_exploratory_pilot",
+  "claim_eligible": false,
+  "prereg": "docs/research/acl2027_p14_question_kind_prereg_20261216.md",
+  "probe_sha256": "9c4959fc7cc5c689d4c76585a2137bb5270cdc84d13a40da5e0c89dc81714209"
+}

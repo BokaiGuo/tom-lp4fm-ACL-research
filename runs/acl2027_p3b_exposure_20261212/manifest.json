@@ -1,0 +1,26 @@
+{
+  "rows": 720,
+  "worlds": 120,
+  "conditions": 6,
+  "exposures": [
+    "d1m2",
+    "d2m1",
+    "d3"
+  ],
+  "questions": [
+    "belief",
+    "nested"
+  ],
+  "mean_tokens": {
+    "d1m2": 125.2,
+    "d2m1": 124.6,
+    "d3": 124.0
+  },
+  "median_token_spread": 2,
+  "max_token_spread": 4,
+  "note": "four distinct locations named in every condition; each step replaces one directory mention with one move sentence",
+  "evidence_class": "real_data_exploratory_pilot",
+  "claim_eligible": false,
+  "prereg": "docs/research/acl2027_p3b_exposure_prereg_20261212.md",
+  "probe_sha256": "0c7b3084265a18e61fd0d1ed3c998d9c16d7fed08b9d18b9f608d53ae127fe22"
+}

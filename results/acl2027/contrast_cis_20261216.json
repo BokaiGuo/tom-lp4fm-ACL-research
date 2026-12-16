@@ -1,0 +1,91 @@
+{
+  "evidence_class": "real_data_exploratory_pilot",
+  "claim_eligible": false,
+  "resamples": 4000,
+  "contrasts": [
+    {
+      "label": "P3b depth d1m2 -> d3 (belief q)",
+      "n_pairs": 120,
+      "a": 0.775,
+      "b": 0.492,
+      "difference": -0.283,
+      "ci95": [
+        -0.367,
+        -0.2
+      ],
+      "excludes_zero": true
+    },
+    {
+      "label": "P6 access isolated",
+      "n_pairs": 120,
+      "a": 0.792,
+      "b": 0.55,
+      "difference": -0.242,
+      "ci95": [
+        -0.383,
+        -0.1
+      ],
+      "excludes_zero": true
+    },
+    {
+      "label": "P7 report vs directory (observed)",
+      "n_pairs": 120,
+      "a": 0.308,
+      "b": 0.483,
+      "difference": 0.175,
+      "ci95": [
+        0.092,
+        0.258
+      ],
+      "excludes_zero": true
+    },
+    {
+      "label": "P10 L4 vs L0 (not_observed)",
+      "n_pairs": 120,
+      "a": 0.825,
+      "b": 0.55,
+      "difference": -0.275,
+      "ci95": [
+        -0.358,
+        -0.2
+      ],
+      "excludes_zero": true
+    },
+    {
+      "label": "P11 eventive vs none (not_observed)",
+      "n_pairs": 120,
+      "a": 0.825,
+      "b": 0.55,
+      "difference": -0.275,
+      "ci95": [
+        -0.358,
+        -0.2
+      ],
+      "excludes_zero": true
+    },
+    {
+      "label": "P12 access (dialogue, clean cell)",
+      "n_pairs": 120,
+      "a": 1.0,
+      "b": 0.417,
+      "difference": -0.583,
+      "ci95": [
+        -0.675,
+        -0.492
+      ],
+      "excludes_zero": true
+    },
+    {
+      "label": "P2 crt vs cf_random",
+      "n_pairs": 60,
+      "a": 1.0,
+      "b": 0.167,
+      "difference": -0.833,
+      "ci95": [
+        -0.917,
+        -0.733
+      ],
+      "excludes_zero": true
+    }
+  ]
+}

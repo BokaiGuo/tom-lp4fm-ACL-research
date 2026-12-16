@@ -1,0 +1,43 @@
+{
+  "rows": 1200,
+  "worlds": 120,
+  "conditions": 10,
+  "access": [
+    "not_observed",
+    "observed"
+  ],
+  "levels": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "trailers": [
+    "A routine shift report was filed that morning.",
+    "The supervisor countersigned the report before the building closed.",
+    "A second copy went into the office file for the quarter.",
+    "The file is retained for the usual period and then archived."
+  ],
+  "correct_role_by_access": {
+    "not_observed": "queried_belief",
+    "observed": "reality"
+  },
+  "mean_tokens": {
+    "not_observed|0": 80.3,
+    "not_observed|1": 89.3,
+    "not_observed|2": 100.3,
+    "not_observed|3": 112.3,
+    "not_observed|4": 124.3,
+    "observed|0": 79.3,
+    "observed|1": 88.3,
+    "observed|2": 99.3,
+    "observed|3": 111.3,
+    "observed|4": 123.3
+  },
+  "note": "length isolated: identical cumulative trailers at the end of the record, nothing else varies",
+  "evidence_class": "real_data_exploratory_pilot",
+  "claim_eligible": false,
+  "prereg": "docs/research/acl2027_p10_length_slope_prereg_20261215.md",
+  "probe_sha256": "3f34e4922180a226ae9c1feb814a625d3cdd3d54b661a7d9b3af18672c912216"
+}

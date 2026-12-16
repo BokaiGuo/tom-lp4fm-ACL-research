@@ -1,0 +1,41 @@
+{
+  "evidence_class": "real_data_exploratory_pilot",
+  "claim_eligible": false,
+  "agreement_threshold": 0.8,
+  "note": "R4: below 0.80 agreement the suffix-scored results are logit-readout-specific",
+  "qwen3_8b_instruct": {
+    "placement_only": {
+      "rows": 120,
+      "generation_accuracy": 1.0,
+      "logprob_accuracy": 1.0,
+      "agreement": 1.0,
+      "output_classes": {
+        "option": 120
+      },
+      "echo_rate": 0.0,
+      "gibberish_rate": 0.0
+    },
+    "plus_move": {
+      "rows": 120,
+      "generation_accuracy": 0.308,
+      "logprob_accuracy": 0.508,
+      "agreement": 0.733,
+      "output_classes": {
+        "option": 120
+      },
+      "echo_rate": 0.0,
+      "gibberish_rate": 0.0
+    },
+    "full_record": {
+      "rows": 120,
+      "generation_accuracy": 0.367,
+      "logprob_accuracy": 0.608,
+      "agreement": 0.575,
+      "output_classes": {
+        "option": 120
+      },
+      "echo_rate": 0.0,
+      "gibberish_rate": 0.0
+    }
+  }
+}

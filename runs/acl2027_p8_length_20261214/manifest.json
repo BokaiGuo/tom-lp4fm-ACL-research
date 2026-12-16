@@ -1,0 +1,56 @@
+{
+  "rows": 2160,
+  "worlds": 120,
+  "conditions": 18,
+  "access": [
+    "not_observed",
+    "observed"
+  ],
+  "content": [
+    "filler",
+    "directory",
+    "report"
+  ],
+  "length": [
+    "short",
+    "mid",
+    "long"
+  ],
+  "correct_role_by_access": {
+    "not_observed": "queried_belief",
+    "observed": "reality"
+  },
+  "mean_tokens": {
+    "filler|short": 88.3,
+    "filler|mid": 105.3,
+    "filler|long": 116.3,
+    "directory|short": 94.7,
+    "directory|mid": 105.7,
+    "directory|long": 111.7,
+    "report|short": 92.5,
+    "report|mid": 107.5,
+    "report|long": 115.5
+  },
+  "wordings": {
+    "filler": {
+      "short": "{o} checked the {x}.",
+      "mid": "{o} ran a routine maintenance check on the {x} at the same time; the check recorded no location at all.",
+      "long": "{o} ran a routine maintenance check on the {x} at the same time as the other work; the check recorded no location at all, and the form asks for one."
+    },
+    "directory": {
+      "short": "{o}'s directory lists the {x} under the {A}.",
+      "mid": "{o}'s directory associates the {x} with the {A}; this is a catalogue association, not a move record.",
+      "long": "{o}'s directory associates the {x} with the {A}; this is a catalogue association kept for filing, not a move record of any kind."
+    },
+    "report": {
+      "short": "{m} reported the {x} in the {A}.",
+      "mid": "{m} gave {o} a location report placing the {x} in the {A}; {q} did not get it.",
+      "long": "{m} gave {o} a location report placing the {x} in the {A} during the handover; {q} did not get it and later said so."
+    }
+  },
+  "note": "length is a factor, not a covariate: each content type has a short, mid and long wording",
+  "evidence_class": "real_data_exploratory_pilot",
+  "claim_eligible": false,
+  "prereg": "docs/research/acl2027_p8_length_prereg_20261214.md",
+  "probe_sha256": "0b7d30015d9e2e706b01f88abb0bfaa375e3b161929e549320c16b5b780c0b12"
+}

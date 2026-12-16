@@ -1,0 +1,39 @@
+{
+  "rows": 1560,
+  "worlds": 120,
+  "variants": [
+    "baseline",
+    "P_1",
+    "P_2",
+    "P_3",
+    "M_1",
+    "M_2",
+    "M_3",
+    "T_1",
+    "T_2",
+    "T_3",
+    "Q_1",
+    "Q_2",
+    "Q_3"
+  ],
+  "mean_tokens": {
+    "baseline": 82.3,
+    "P_1": 84.3,
+    "P_2": 81.8,
+    "P_3": 84.3,
+    "M_1": 83.3,
+    "M_2": 82.8,
+    "M_3": 86.3,
+    "T_1": 79.3,
+    "T_2": 83.8,
+    "T_3": 80.8,
+    "Q_1": 82.3,
+    "Q_2": 84.3,
+    "Q_3": 83.3
+  },
+  "note": "one slot paraphrased at a time from a baseline; relational content held fixed",
+  "evidence_class": "real_data_exploratory_pilot",
+  "claim_eligible": false,
+  "prereg": "docs/research/acl2027_p5_wording_prereg_20261212.md",
+  "probe_sha256": "f93f97798d15cf5a6a56e067757a33b807cb1106b0ee0d43458523cd23eb3163"
+}

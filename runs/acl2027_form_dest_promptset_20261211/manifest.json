@@ -1,0 +1,25 @@
+{
+  "rows": 1440,
+  "worlds": 120,
+  "conditions": 12,
+  "factors": {
+    "syntax": [
+      "canonical",
+      "scramble",
+      "telegraphic"
+    ],
+    "voice_M": [
+      "active",
+      "passive"
+    ],
+    "dest": [
+      "reality",
+      "other_agent"
+    ]
+  },
+  "anchored": 120,
+  "evidence_class": "real_data_exploratory_pilot",
+  "claim_eligible": false,
+  "prereg": "docs/research/acl2027_form_dest_prereg_20261211.md",
+  "promptset_sha256": "1bf43ba56feb2eea194f6f4ca18c54f079de460fd4efe2c1e066996bf08937b1"
+}

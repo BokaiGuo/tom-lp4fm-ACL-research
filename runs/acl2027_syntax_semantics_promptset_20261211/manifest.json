@@ -1,0 +1,21 @@
+{
+  "rows": 1440,
+  "worlds": 120,
+  "conditions": [
+    "canonical",
+    "scramble",
+    "telegraphic",
+    "agreement",
+    "nonsense",
+    "irrelevant"
+  ],
+  "cells": [
+    "PM",
+    "FULL"
+  ],
+  "canonical_anchored": 120,
+  "evidence_class": "real_data_exploratory_pilot",
+  "claim_eligible": false,
+  "prereg": "docs/research/acl2027_syntax_semantics_prereg_20261211.md",
+  "promptset_sha256": "fb85b723239f642bd97ebe3f522b1403918d5c694a7a10b982990dbee478271b"
+}

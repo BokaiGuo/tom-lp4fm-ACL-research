@@ -1,0 +1,31 @@
+{
+  "evidence_class": "real_data_exploratory_pilot",
+  "claim_eligible": false,
+  "qwen3_8b_instruct": {
+    "random": {
+      "n": 60,
+      "accuracy": 1.0,
+      "mean_prompt_tokens": 312.1
+    },
+    "similar": {
+      "n": 60,
+      "accuracy": 1.0,
+      "mean_prompt_tokens": 310.8
+    },
+    "coverage": {
+      "n": 60,
+      "accuracy": 1.0,
+      "mean_prompt_tokens": 392.1
+    },
+    "cf_random": {
+      "n": 60,
+      "accuracy": 0.167,
+      "mean_prompt_tokens": 312.1
+    },
+    "crt": {
+      "n": 60,
+      "accuracy": 1.0,
+      "mean_prompt_tokens": 392.1
+    }
+  }
+}

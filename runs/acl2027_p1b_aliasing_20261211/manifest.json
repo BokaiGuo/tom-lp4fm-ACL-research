@@ -1,0 +1,19 @@
+{
+  "rows": 720,
+  "worlds": 120,
+  "conditions": 6,
+  "evidence": [
+    "direct",
+    "testimony"
+  ],
+  "events": [
+    "none",
+    "retract",
+    "confirm"
+  ],
+  "note": "competitor present in every condition; belief answer is not trivial",
+  "evidence_class": "real_data_exploratory_pilot",
+  "claim_eligible": false,
+  "prereg": "docs/research/acl2027_p1_aliasing_prereg_20261211.md",
+  "probe_sha256": "ae556a302ad3c2ff9aee3f94f43eac8b5b0bb01cc05395c50b6126613bc9a36c"
+}

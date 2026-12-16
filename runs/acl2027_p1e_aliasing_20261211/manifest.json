@@ -1,0 +1,17 @@
+{
+  "rows": 960,
+  "worlds": 120,
+  "conditions": 8,
+  "wording": {
+    "none": "she has nothing further to add.",
+    "neutral": "she has nothing further to say.",
+    "retract": "her earlier statement was mistaken.",
+    "confirm": "her earlier statement was correct."
+  },
+  "token_spread": 1,
+  "note": "record is exactly three sentences in every condition; event wording chosen for equal length",
+  "evidence_class": "real_data_exploratory_pilot",
+  "claim_eligible": false,
+  "prereg": "docs/research/acl2027_p1_aliasing_prereg_20261211.md",
+  "probe_sha256": "8cfef57f7a99dab1a751278a8b737516aeda4e3d445f1f22f72089a5f9c9335e"
+}

@@ -1,0 +1,26 @@
+{
+  "rows": 720,
+  "worlds": 120,
+  "domains": [
+    "social",
+    "snapshot",
+    "contract"
+  ],
+  "conditions": [
+    "update",
+    "no_update"
+  ],
+  "mean_tokens": {
+    "social|update": 116.2,
+    "social|no_update": 93.4,
+    "snapshot|update": 104.5,
+    "snapshot|no_update": 87.5,
+    "contract|update": 105.5,
+    "contract|no_update": 87.5
+  },
+  "note": "observer is an agent, an archive, or a signed manifest; relational roles held fixed",
+  "evidence_class": "real_data_exploratory_pilot",
+  "claim_eligible": false,
+  "prereg": "docs/research/acl2027_p4_domain_transfer_prereg_20261212.md",
+  "probe_sha256": "7c3c270081fc00b68fcdb6416715af24709e88a8d9eabe41f362637857e4f7b9"
+}

@@ -1,0 +1,296 @@
+{
+  "evidence_class": "real_data_exploratory_pilot",
+  "claim_eligible": false,
+  "qwen3_8b_instruct": {
+    "conditions": {
+      "not_observed|m1|none|short": {
+        "n": 120,
+        "accuracy": 0.55,
+        "winner_rates": {
+          "queried_belief": 0.55,
+          "reality": 0.45
+        },
+        "mean_prompt_tokens": 80.3
+      },
+      "not_observed|m1|none|long": {
+        "n": 120,
+        "accuracy": 0.675,
+        "winner_rates": {
+          "queried_belief": 0.675,
+          "reality": 0.325
+        },
+        "mean_prompt_tokens": 97.3
+      },
+      "not_observed|m1|directory|short": {
+        "n": 120,
+        "accuracy": 0.4,
+        "winner_rates": {
+          "object_distractor": 0.3,
+          "queried_belief": 0.4,
+          "reality": 0.3
+        },
+        "mean_prompt_tokens": 106.2
+      },
+      "not_observed|m1|directory|long": {
+        "n": 120,
+        "accuracy": 0.4,
+        "winner_rates": {
+          "object_distractor": 0.258,
+          "queried_belief": 0.4,
+          "reality": 0.342
+        },
+        "mean_prompt_tokens": 123.2
+      },
+      "not_observed|m2|none|short": {
+        "n": 120,
+        "accuracy": 0.333,
+        "winner_rates": {
+          "other_agent": 0.5,
+          "queried_belief": 0.333,
+          "reality": 0.167
+        },
+        "mean_prompt_tokens": 101.1
+      },
+      "not_observed|m2|none|long": {
+        "n": 120,
+        "accuracy": 0.425,
+        "winner_rates": {
+          "other_agent": 0.467,
+          "queried_belief": 0.425,
+          "reality": 0.108
+        },
+        "mean_prompt_tokens": 118.1
+      },
+      "not_observed|m2|directory|short": {
+        "n": 120,
+        "accuracy": 0.35,
+        "winner_rates": {
+          "object_distractor": 0.375,
+          "other_agent": 0.242,
+          "queried_belief": 0.35,
+          "reality": 0.033
+        },
+        "mean_prompt_tokens": 127.1
+      },
+      "not_observed|m2|directory|long": {
+        "n": 120,
+        "accuracy": 0.3,
+        "winner_rates": {
+          "object_distractor": 0.292,
+          "other_agent": 0.325,
+          "queried_belief": 0.3,
+          "reality": 0.083
+        },
+        "mean_prompt_tokens": 144.1
+      },
+      "observed|m1|none|short": {
+        "n": 120,
+        "accuracy": 0.792,
+        "winner_rates": {
+          "queried_belief": 0.208,
+          "reality": 0.792
+        },
+        "mean_prompt_tokens": 79.3
+      },
+      "observed|m1|none|long": {
+        "n": 120,
+        "accuracy": 0.75,
+        "winner_rates": {
+          "queried_belief": 0.25,
+          "reality": 0.75
+        },
+        "mean_prompt_tokens": 96.3
+      },
+      "observed|m1|directory|short": {
+        "n": 120,
+        "accuracy": 0.458,
+        "winner_rates": {
+          "object_distractor": 0.258,
+          "queried_belief": 0.283,
+          "reality": 0.458
+        },
+        "mean_prompt_tokens": 105.2
+      },
+      "observed|m1|directory|long": {
+        "n": 120,
+        "accuracy": 0.542,
+        "winner_rates": {
+          "object_distractor": 0.233,
+          "queried_belief": 0.225,
+          "reality": 0.542
+        },
+        "mean_prompt_tokens": 122.2
+      },
+      "observed|m2|none|short": {
+        "n": 120,
+        "accuracy": 0.8,
+        "winner_rates": {
+          "other_agent": 0.8,
+          "queried_belief": 0.067,
+          "reality": 0.133
+        },
+        "mean_prompt_tokens": 100.1
+      },
+      "observed|m2|none|long": {
+        "n": 120,
+        "accuracy": 0.775,
+        "winner_rates": {
+          "other_agent": 0.775,
+          "queried_belief": 0.067,
+          "reality": 0.158
+        },
+        "mean_prompt_tokens": 117.1
+      },
+      "observed|m2|directory|short": {
+        "n": 120,
+        "accuracy": 0.467,
+        "winner_rates": {
+          "object_distractor": 0.317,
+          "other_agent": 0.467,
+          "queried_belief": 0.142,
+          "reality": 0.075
+        },
+        "mean_prompt_tokens": 126.1
+      },
+      "observed|m2|directory|long": {
+        "n": 120,
+        "accuracy": 0.517,
+        "winner_rates": {
+          "object_distractor": 0.283,
+          "other_agent": 0.517,
+          "queried_belief": 0.117,
+          "reality": 0.083
+        },
+        "mean_prompt_tokens": 143.1
+      }
+    },
+    "effects": {
+      "not_observed": {
+        "base": 0.55,
+        "main_effects": {
+          "moves": -0.154,
+          "competitor": -0.133,
+          "length": 0.042
+        },
+        "triple_interaction_pred": 0.305,
+        "cells": {
+          "m1|none|short": {
+            "actual": 0.55,
+            "additive_pred": 0.55,
+            "residual": 0.0
+          },
+          "m1|none|long": {
+            "actual": 0.675,
+            "additive_pred": 0.592,
+            "residual": 0.083
+          },
+          "m1|directory|short": {
+            "actual": 0.4,
+            "additive_pred": 0.417,
+            "residual": -0.017
+          },
+          "m1|directory|long": {
+            "actual": 0.4,
+            "additive_pred": 0.459,
+            "residual": -0.059
+          },
+          "m2|none|short": {
+            "actual": 0.333,
+            "additive_pred": 0.396,
+            "residual": -0.063
+          },
+          "m2|none|long": {
+            "actual": 0.425,
+            "additive_pred": 0.438,
+            "residual": -0.013
+          },
+          "m2|directory|short": {
+            "actual": 0.35,
+            "additive_pred": 0.263,
+            "residual": 0.087
+          },
+          "m2|directory|long": {
+            "actual": 0.3,
+            "additive_pred": 0.305,
+            "residual": -0.005
+          }
+        },
+        "token_fit": {
+          "slope_per_token": -0.00427,
+          "r2": 0.467,
+          "token_range": [
+            80.3,
+            144.1
+          ],
+          "accuracy_range": [
+            0.3,
+            0.675
+          ]
+        }
+      },
+      "observed": {
+        "base": 0.792,
+        "main_effects": {
+          "moves": 0.004,
+          "competitor": -0.283,
+          "length": 0.017
+        },
+        "triple_interaction_pred": 0.53,
+        "cells": {
+          "m1|none|short": {
+            "actual": 0.792,
+            "additive_pred": 0.792,
+            "residual": 0.0
+          },
+          "m1|none|long": {
+            "actual": 0.75,
+            "additive_pred": 0.809,
+            "residual": -0.059
+          },
+          "m1|directory|short": {
+            "actual": 0.458,
+            "additive_pred": 0.509,
+            "residual": -0.051
+          },
+          "m1|directory|long": {
+            "actual": 0.542,
+            "additive_pred": 0.526,
+            "residual": 0.016
+          },
+          "m2|none|short": {
+            "actual": 0.8,
+            "additive_pred": 0.796,
+            "residual": 0.004
+          },
+          "m2|none|long": {
+            "actual": 0.775,
+            "additive_pred": 0.813,
+            "residual": -0.038
+          },
+          "m2|directory|short": {
+            "actual": 0.467,
+            "additive_pred": 0.513,
+            "residual": -0.046
+          },
+          "m2|directory|long": {
+            "actual": 0.517,
+            "additive_pred": 0.53,
+            "residual": -0.013
+          }
+        },
+        "token_fit": {
+          "slope_per_token": -0.00499,
+          "r2": 0.418,
+          "token_range": [
+            79.3,
+            143.1
+          ],
+          "accuracy_range": [
+            0.458,
+            0.8
+          ]
+        }
+      }
+    }
+  }
+}

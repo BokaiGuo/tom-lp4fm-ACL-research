@@ -1,0 +1,46 @@
+{
+  "rows": 300,
+  "test_worlds": 60,
+  "arms": [
+    "random",
+    "similar",
+    "coverage",
+    "cf_random",
+    "crt"
+  ],
+  "shots": 3,
+  "cells": [
+    "PM",
+    "PO",
+    "PD",
+    "PMO",
+    "FULL"
+  ],
+  "weights": {
+    "reality_only:reality": 0.102,
+    "reality_only:other_agent": 0.153,
+    "reality_only:first_mentioned": 0.0,
+    "reality_only:last_mentioned": 0.0,
+    "reality_only:majority_mention": 0.0,
+    "other_agent:reality": 0.153,
+    "other_agent:other_agent": 0.119,
+    "other_agent:first_mentioned": 0.0,
+    "other_agent:last_mentioned": 0.017,
+    "other_agent:majority_mention": 0.0,
+    "object:reality": 0.119,
+    "object:other_agent": 0.153,
+    "object:first_mentioned": 0.0,
+    "object:last_mentioned": 0.0,
+    "object:majority_mention": 0.0,
+    "other_agent_plus_object:reality": 0.034,
+    "other_agent_plus_object:other_agent": 0.068,
+    "other_agent_plus_object:first_mentioned": 0.0,
+    "other_agent_plus_object:last_mentioned": 0.085,
+    "other_agent_plus_object:majority_mention": 0.0
+  },
+  "weights_from": "qwen3_8b_instruct",
+  "evidence_class": "real_data_exploratory_pilot",
+  "claim_eligible": false,
+  "prereg": "docs/research/acl2027_p2_demonstrations_prereg_20261211.md",
+  "probe_sha256": "9f3fd4d62c6e393b6a2bf8363004043f98ce46a0c3ed5bed85575cf88bb5692e"
+}

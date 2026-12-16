@@ -1,0 +1,61 @@
+{
+  "rows": 2880,
+  "worlds": 120,
+  "conditions": 24,
+  "access": [
+    "not_observed",
+    "observed"
+  ],
+  "competitors": [
+    "none",
+    "report",
+    "directory"
+  ],
+  "phrasings": [
+    "think",
+    "would_say",
+    "believe",
+    "take_to_be"
+  ],
+  "questions": {
+    "think": "Where does {q} think the {x} is?",
+    "would_say": "Where would {q} say the {x} is?",
+    "believe": "What location does {q} believe the {x} is in?",
+    "take_to_be": "Where does {q} take the {x} to be?"
+  },
+  "correct_role_by_access": {
+    "not_observed": "queried_belief",
+    "observed": "reality"
+  },
+  "mean_tokens": {
+    "not_observed|none|think": 80.3,
+    "not_observed|none|would_say": 80.3,
+    "not_observed|none|believe": 82.3,
+    "not_observed|none|take_to_be": 81.3,
+    "not_observed|report|think": 108.0,
+    "not_observed|report|would_say": 108.0,
+    "not_observed|report|believe": 110.0,
+    "not_observed|report|take_to_be": 109.0,
+    "not_observed|directory|think": 106.2,
+    "not_observed|directory|would_say": 106.2,
+    "not_observed|directory|believe": 108.2,
+    "not_observed|directory|take_to_be": 107.2,
+    "observed|none|think": 79.3,
+    "observed|none|would_say": 79.3,
+    "observed|none|believe": 81.3,
+    "observed|none|take_to_be": 80.3,
+    "observed|report|think": 107.0,
+    "observed|report|would_say": 107.0,
+    "observed|report|believe": 109.0,
+    "observed|report|take_to_be": 108.0,
+    "observed|directory|think": 105.2,
+    "observed|directory|would_say": 105.2,
+    "observed|directory|believe": 107.2,
+    "observed|directory|take_to_be": 106.2
+  },
+  "note": "directional asymmetry of the competitor cost, crossed with interrogative phrasing",
+  "evidence_class": "real_data_exploratory_pilot",
+  "claim_eligible": false,
+  "prereg": "docs/research/acl2027_p16_asymmetry_phrasing_prereg_20261216.md",
+  "probe_sha256": "02efcfa9be237dc3aa834fa33a81d3eabbeebb47778ada5b2917c308666d7af4"
+}

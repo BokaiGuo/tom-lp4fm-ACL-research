@@ -1,0 +1,130 @@
+{
+  "evidence_class": "real_data_exploratory_pilot",
+  "claim_eligible": false,
+  "qwen3_8b_instruct": {
+    "canonicalxPM": {
+      "n": 120,
+      "qb_rate": 0.508,
+      "winner_rates": {
+        "queried_belief": 0.508,
+        "reality": 0.492
+      },
+      "mean_prompt_tokens": 71.9
+    },
+    "canonicalxFULL": {
+      "n": 120,
+      "qb_rate": 0.608,
+      "winner_rates": {
+        "object_distractor": 0.017,
+        "other_agent": 0.167,
+        "queried_belief": 0.608,
+        "reality": 0.208
+      },
+      "mean_prompt_tokens": 135.6
+    },
+    "scramblexPM": {
+      "n": 120,
+      "qb_rate": 0.85,
+      "winner_rates": {
+        "queried_belief": 0.85,
+        "reality": 0.15
+      },
+      "mean_prompt_tokens": 72.9
+    },
+    "scramblexFULL": {
+      "n": 120,
+      "qb_rate": 0.892,
+      "winner_rates": {
+        "object_distractor": 0.025,
+        "other_agent": 0.042,
+        "queried_belief": 0.892,
+        "reality": 0.042
+      },
+      "mean_prompt_tokens": 139.2
+    },
+    "telegraphicxPM": {
+      "n": 120,
+      "qb_rate": 0.242,
+      "winner_rates": {
+        "queried_belief": 0.242,
+        "reality": 0.758
+      },
+      "mean_prompt_tokens": 61.9
+    },
+    "telegraphicxFULL": {
+      "n": 120,
+      "qb_rate": 0.225,
+      "winner_rates": {
+        "object_distractor": 0.342,
+        "other_agent": 0.108,
+        "queried_belief": 0.225,
+        "reality": 0.325
+      },
+      "mean_prompt_tokens": 111.1
+    },
+    "agreementxPM": {
+      "n": 120,
+      "qb_rate": 0.7,
+      "winner_rates": {
+        "queried_belief": 0.7,
+        "reality": 0.3
+      },
+      "mean_prompt_tokens": 71.9
+    },
+    "agreementxFULL": {
+      "n": 120,
+      "qb_rate": 0.75,
+      "winner_rates": {
+        "object_distractor": 0.017,
+        "other_agent": 0.067,
+        "queried_belief": 0.75,
+        "reality": 0.167
+      },
+      "mean_prompt_tokens": 135.6
+    },
+    "nonsensexPM": {
+      "n": 120,
+      "qb_rate": 0.275,
+      "winner_rates": {
+        "object_distractor": 0.292,
+        "other_agent": 0.192,
+        "queried_belief": 0.275,
+        "reality": 0.242
+      },
+      "mean_prompt_tokens": 71.0
+    },
+    "nonsensexFULL": {
+      "n": 120,
+      "qb_rate": 0.275,
+      "winner_rates": {
+        "object_distractor": 0.292,
+        "other_agent": 0.192,
+        "queried_belief": 0.275,
+        "reality": 0.242
+      },
+      "mean_prompt_tokens": 71.0
+    },
+    "irrelevantxPM": {
+      "n": 120,
+      "qb_rate": 0.233,
+      "winner_rates": {
+        "object_distractor": 0.283,
+        "other_agent": 0.233,
+        "queried_belief": 0.233,
+        "reality": 0.25
+      },
+      "mean_prompt_tokens": 69.0
+    },
+    "irrelevantxFULL": {
+      "n": 120,
+      "qb_rate": 0.233,
+      "winner_rates": {
+        "object_distractor": 0.283,
+        "other_agent": 0.233,
+        "queried_belief": 0.233,
+        "reality": 0.25
+      },
+      "mean_prompt_tokens": 69.0
+    }
+  }
+}

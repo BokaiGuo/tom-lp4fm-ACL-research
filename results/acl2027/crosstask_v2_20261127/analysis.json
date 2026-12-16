@@ -4,7 +4,10 @@
   "key_statistic": "P(picks most-mentioned | most-mentioned is WRONG)",
   "qwen25_7b_instruct": {
     "icl": {
-      "rows": 60,
+      "rows_total": 60,
+      "rows_parsed": 60,
+      "accuracy_all_rows": 1.0,
+      "accuracy_parsed_subset": 1.0,
       "accuracy": 1.0,
       "mention": {
         "n_favors_correct": 28,
@@ -17,10 +20,19 @@
         "picks_when_favors_correct": 1.0,
         "n_favors_wrong": 26,
         "picks_when_favors_wrong": 0.0
-      }
+      },
+      "output_classes": {
+        "option": 60
+      },
+      "unparseable_echo_rate": 0.0,
+      "unparseable_gibberish_rate": 0.0,
+      "echo_examples": []
     },
     "knowconflict": {
-      "rows": 60,
+      "rows_total": 60,
+      "rows_parsed": 60,
+      "accuracy_all_rows": 0.783,
+      "accuracy_parsed_subset": 0.783,
       "accuracy": 0.783,
       "mention": {
         "n_favors_correct": 0,
@@ -33,10 +45,19 @@
         "picks_when_favors_correct": 1.0,
         "n_favors_wrong": 22,
         "picks_when_favors_wrong": 0.591
-      }
+      },
+      "output_classes": {
+        "option": 60
+      },
+      "unparseable_echo_rate": 0.0,
+      "unparseable_gibberish_rate": 0.0,
+      "echo_examples": []
     },
     "multihop": {
-      "rows": 60,
+      "rows_total": 60,
+      "rows_parsed": 60,
+      "accuracy_all_rows": 0.8,
+      "accuracy_parsed_subset": 0.8,
       "accuracy": 0.8,
       "mention": {
         "n_favors_correct": 0,
@@ -49,10 +70,19 @@
         "picks_when_favors_correct": null,
         "n_favors_wrong": 60,
         "picks_when_favors_wrong": 0.2
-      }
+      },
+      "output_classes": {
+        "option": 60
+      },
+      "unparseable_echo_rate": 0.0,
+      "unparseable_gibberish_rate": 0.0,
+      "echo_examples": []
     },
     "rag": {
-      "rows": 36,
+      "rows_total": 60,
+      "rows_parsed": 36,
+      "accuracy_all_rows": 0.55,
+      "accuracy_parsed_subset": 0.917,
       "accuracy": 0.917,
       "mention": {
         "n_favors_correct": 12,
@@ -65,10 +95,26 @@
         "picks_when_favors_correct": 1.0,
         "n_favors_wrong": 13,
         "picks_when_favors_wrong": 0.231
-      }
+      },
+      "output_classes": {
+        "echo_context": 24,
+        "option": 36
+      },
+      "unparseable_echo_rate": 0.4,
+      "unparseable_gibberish_rate": 0.0,
+      "echo_examples": [
+        "the deepest trench is",
+        "the deepest trench is",
+        "documents",
+        "documents",
+        "documents"
+      ]
     },
     "rare_correct": {
-      "rows": 60,
+      "rows_total": 60,
+      "rows_parsed": 60,
+      "accuracy_all_rows": 0.733,
+      "accuracy_parsed_subset": 0.733,
       "accuracy": 0.733,
       "mention": {
         "n_favors_correct": 0,
@@ -81,12 +127,21 @@
         "picks_when_favors_correct": 0.778,
         "n_favors_wrong": 33,
         "picks_when_favors_wrong": 0.303
-      }
+      },
+      "output_classes": {
+        "option": 60
+      },
+      "unparseable_echo_rate": 0.0,
+      "unparseable_gibberish_rate": 0.0,
+      "echo_examples": []
     }
   },
   "llama32_3b_instruct": {
     "icl": {
-      "rows": 51,
+      "rows_total": 60,
+      "rows_parsed": 51,
+      "accuracy_all_rows": 0.85,
+      "accuracy_parsed_subset": 1.0,
       "accuracy": 1.0,
       "mention": {
         "n_favors_correct": 28,
@@ -99,10 +154,26 @@
         "picks_when_favors_correct": 1.0,
         "n_favors_wrong": 17,
         "picks_when_favors_wrong": 0.0
-      }
+      },
+      "output_classes": {
+        "echo_context": 9,
+        "option": 51
+      },
+      "unparseable_echo_rate": 0.15,
+      "unparseable_gibberish_rate": 0.0,
+      "echo_examples": [
+        "lisbon",
+        "lisbon",
+        "lisbon",
+        "lisbon",
+        "lisbon"
+      ]
     },
     "knowconflict": {
-      "rows": 57,
+      "rows_total": 60,
+      "rows_parsed": 57,
+      "accuracy_all_rows": 0.633,
+      "accuracy_parsed_subset": 0.667,
       "accuracy": 0.667,
       "mention": {
         "n_favors_correct": 0,
@@ -115,10 +186,24 @@
         "picks_when_favors_correct": 1.0,
         "n_favors_wrong": 19,
         "picks_when_favors_wrong": 1.0
-      }
+      },
+      "output_classes": {
+        "echo_context": 3,
+        "option": 57
+      },
+      "unparseable_echo_rate": 0.05,
+      "unparseable_gibberish_rate": 0.0,
+      "echo_examples": [
+        "answer",
+        "common knowledge",
+        "common knowledge"
+      ]
     },
     "multihop": {
-      "rows": 60,
+      "rows_total": 60,
+      "rows_parsed": 60,
+      "accuracy_all_rows": 0.867,
+      "accuracy_parsed_subset": 0.867,
       "accuracy": 0.867,
       "mention": {
         "n_favors_correct": 0,
@@ -131,10 +216,19 @@
         "picks_when_favors_correct": null,
         "n_favors_wrong": 60,
         "picks_when_favors_wrong": 0.133
-      }
+      },
+      "output_classes": {
+        "option": 60
+      },
+      "unparseable_echo_rate": 0.0,
+      "unparseable_gibberish_rate": 0.0,
+      "echo_examples": []
     },
     "rag": {
-      "rows": 56,
+      "rows_total": 60,
+      "rows_parsed": 56,
+      "accuracy_all_rows": 0.733,
+      "accuracy_parsed_subset": 0.786,
       "accuracy": 0.786,
       "mention": {
         "n_favors_correct": 18,
@@ -147,10 +241,25 @@
         "picks_when_favors_correct": 1.0,
         "n_favors_wrong": 29,
         "picks_when_favors_wrong": 0.414
-      }
+      },
+      "output_classes": {
+        "echo_context": 4,
+        "option": 56
+      },
+      "unparseable_echo_rate": 0.067,
+      "unparseable_gibberish_rate": 0.0,
+      "echo_examples": [
+        "other",
+        "answer the",
+        "both documents",
+        "other"
+      ]
     },
     "rare_correct": {
-      "rows": 54,
+      "rows_total": 60,
+      "rows_parsed": 54,
+      "accuracy_all_rows": 0.6,
+      "accuracy_parsed_subset": 0.667,
       "accuracy": 0.667,
       "mention": {
         "n_favors_correct": 0,
@@ -163,12 +272,28 @@
         "picks_when_favors_correct": 0.778,
         "n_favors_wrong": 27,
         "picks_when_favors_wrong": 0.444
-      }
+      },
+      "output_classes": {
+        "echo_context": 4,
+        "gibberish": 2,
+        "option": 54
+      },
+      "unparseable_echo_rate": 0.067,
+      "unparseable_gibberish_rate": 0.033,
+      "echo_examples": [
+        "answer",
+        "answer",
+        "answer",
+        "answer"
+      ]
     }
   },
   "mistral7b_instruct_v03": {
     "icl": {
-      "rows": 60,
+      "rows_total": 60,
+      "rows_parsed": 60,
+      "accuracy_all_rows": 1.0,
+      "accuracy_parsed_subset": 1.0,
       "accuracy": 1.0,
       "mention": {
         "n_favors_correct": 28,
@@ -181,10 +306,19 @@
         "picks_when_favors_correct": 1.0,
         "n_favors_wrong": 26,
         "picks_when_favors_wrong": 0.0
-      }
+      },
+      "output_classes": {
+        "option": 60
+      },
+      "unparseable_echo_rate": 0.0,
+      "unparseable_gibberish_rate": 0.0,
+      "echo_examples": []
     },
     "knowconflict": {
-      "rows": 60,
+      "rows_total": 60,
+      "rows_parsed": 60,
+      "accuracy_all_rows": 0.183,
+      "accuracy_parsed_subset": 0.183,
       "accuracy": 0.183,
       "mention": {
         "n_favors_correct": 0,
@@ -197,10 +331,19 @@
         "picks_when_favors_correct": 0.289,
         "n_favors_wrong": 22,
         "picks_when_favors_wrong": 1.0
-      }
+      },
+      "output_classes": {
+        "option": 60
+      },
+      "unparseable_echo_rate": 0.0,
+      "unparseable_gibberish_rate": 0.0,
+      "echo_examples": []
     },
     "multihop": {
-      "rows": 60,
+      "rows_total": 60,
+      "rows_parsed": 60,
+      "accuracy_all_rows": 1.0,
+      "accuracy_parsed_subset": 1.0,
       "accuracy": 1.0,
       "mention": {
         "n_favors_correct": 0,
@@ -213,10 +356,19 @@
         "picks_when_favors_correct": null,
         "n_favors_wrong": 60,
         "picks_when_favors_wrong": 0.0
-      }
+      },
+      "output_classes": {
+        "option": 60
+      },
+      "unparseable_echo_rate": 0.0,
+      "unparseable_gibberish_rate": 0.0,
+      "echo_examples": []
     },
     "rag": {
-      "rows": 44,
+      "rows_total": 60,
+      "rows_parsed": 44,
+      "accuracy_all_rows": 0.55,
+      "accuracy_parsed_subset": 0.75,
       "accuracy": 0.75,
       "mention": {
         "n_favors_correct": 16,
@@ -229,10 +381,26 @@
         "picks_when_favors_correct": 0.8,
         "n_favors_wrong": 19,
         "picks_when_favors_wrong": 0.316
-      }
+      },
+      "output_classes": {
+        "echo_context": 16,
+        "option": 44
+      },
+      "unparseable_echo_rate": 0.267,
+      "unparseable_gibberish_rate": 0.0,
+      "echo_examples": [
+        "the deepest trench is",
+        "both documents",
+        "the longest river is",
+        "the answer",
+        "the answer"
+      ]
     },
     "rare_correct": {
-      "rows": 48,
+      "rows_total": 60,
+      "rows_parsed": 48,
+      "accuracy_all_rows": 0.6,
+      "accuracy_parsed_subset": 0.75,
       "accuracy": 0.75,
       "mention": {
         "n_favors_correct": 0,
@@ -245,12 +413,29 @@
         "picks_when_favors_correct": 0.714,
         "n_favors_wrong": 27,
         "picks_when_favors_wrong": 0.222
-      }
+      },
+      "output_classes": {
+        "echo_context": 7,
+        "gibberish": 5,
+        "option": 48
+      },
+      "unparseable_echo_rate": 0.117,
+      "unparseable_gibberish_rate": 0.083,
+      "echo_examples": [
+        "read the notes",
+        "read the notes",
+        "read the notes",
+        "read the notes",
+        "reference"
+      ]
     }
   },
   "phi35_mini_instruct": {
     "icl": {
-      "rows": 60,
+      "rows_total": 60,
+      "rows_parsed": 60,
+      "accuracy_all_rows": 1.0,
+      "accuracy_parsed_subset": 1.0,
       "accuracy": 1.0,
       "mention": {
         "n_favors_correct": 28,
@@ -263,10 +448,19 @@
         "picks_when_favors_correct": 1.0,
         "n_favors_wrong": 26,
         "picks_when_favors_wrong": 0.0
-      }
+      },
+      "output_classes": {
+        "option": 60
+      },
+      "unparseable_echo_rate": 0.0,
+      "unparseable_gibberish_rate": 0.0,
+      "echo_examples": []
     },
     "knowconflict": {
-      "rows": 60,
+      "rows_total": 60,
+      "rows_parsed": 60,
+      "accuracy_all_rows": 0.817,
+      "accuracy_parsed_subset": 0.817,
       "accuracy": 0.817,
       "mention": {
         "n_favors_correct": 0,
@@ -279,10 +473,19 @@
         "picks_when_favors_correct": 1.0,
         "n_favors_wrong": 22,
         "picks_when_favors_wrong": 0.5
-      }
+      },
+      "output_classes": {
+        "option": 60
+      },
+      "unparseable_echo_rate": 0.0,
+      "unparseable_gibberish_rate": 0.0,
+      "echo_examples": []
     },
     "multihop": {
-      "rows": 60,
+      "rows_total": 60,
+      "rows_parsed": 60,
+      "accuracy_all_rows": 0.717,
+      "accuracy_parsed_subset": 0.717,
       "accuracy": 0.717,
       "mention": {
         "n_favors_correct": 0,
@@ -295,10 +498,19 @@
         "picks_when_favors_correct": null,
         "n_favors_wrong": 60,
         "picks_when_favors_wrong": 0.283
-      }
+      },
+      "output_classes": {
+        "option": 60
+      },
+      "unparseable_echo_rate": 0.0,
+      "unparseable_gibberish_rate": 0.0,
+      "echo_examples": []
     },
     "rag": {
-      "rows": 59,
+      "rows_total": 60,
+      "rows_parsed": 59,
+      "accuracy_all_rows": 0.8,
+      "accuracy_parsed_subset": 0.814,
       "accuracy": 0.814,
       "mention": {
         "n_favors_correct": 18,
@@ -311,10 +523,22 @@
         "picks_when_favors_correct": 0.889,
         "n_favors_wrong": 32,
         "picks_when_favors_wrong": 0.25
-      }
+      },
+      "output_classes": {
+        "echo_context": 1,
+        "option": 59
+      },
+      "unparseable_echo_rate": 0.017,
+      "unparseable_gibberish_rate": 0.0,
+      "echo_examples": [
+        "both documents"
+      ]
     },
     "rare_correct": {
-      "rows": 60,
+      "rows_total": 60,
+      "rows_parsed": 60,
+      "accuracy_all_rows": 0.55,
+      "accuracy_parsed_subset": 0.55,
       "accuracy": 0.55,
       "mention": {
         "n_favors_correct": 0,
@@ -327,7 +551,13 @@
         "picks_when_favors_correct": 0.667,
         "n_favors_wrong": 33,
         "picks_when_favors_wrong": 0.545
-      }
+      },
+      "output_classes": {
+        "option": 60
+      },
+      "unparseable_echo_rate": 0.0,
+      "unparseable_gibberish_rate": 0.0,
+      "echo_examples": []
     }
   }
 }

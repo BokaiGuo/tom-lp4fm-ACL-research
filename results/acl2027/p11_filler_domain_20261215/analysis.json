@@ -1,0 +1,122 @@
+{
+  "evidence_class": "real_data_exploratory_pilot",
+  "claim_eligible": false,
+  "qwen3_8b_instruct": {
+    "conditions": {
+      "not_observed|none": {
+        "n": 120,
+        "accuracy": 0.55,
+        "p_belief": 0.55,
+        "winner_rates": {
+          "queried_belief": 0.55,
+          "reality": 0.45
+        },
+        "mean_prompt_tokens": 80.3
+      },
+      "not_observed|doc": {
+        "n": 120,
+        "accuracy": 0.825,
+        "p_belief": 0.825,
+        "winner_rates": {
+          "queried_belief": 0.825,
+          "reality": 0.175
+        },
+        "mean_prompt_tokens": 124.3
+      },
+      "not_observed|weather": {
+        "n": 120,
+        "accuracy": 0.775,
+        "p_belief": 0.775,
+        "winner_rates": {
+          "queried_belief": 0.775,
+          "reality": 0.225
+        },
+        "mean_prompt_tokens": 123.3
+      },
+      "not_observed|object": {
+        "n": 120,
+        "accuracy": 0.583,
+        "p_belief": 0.583,
+        "winner_rates": {
+          "queried_belief": 0.583,
+          "reality": 0.417
+        },
+        "mean_prompt_tokens": 124.3
+      },
+      "not_observed|abstract": {
+        "n": 120,
+        "accuracy": 0.633,
+        "p_belief": 0.633,
+        "winner_rates": {
+          "queried_belief": 0.633,
+          "reality": 0.367
+        },
+        "mean_prompt_tokens": 124.3
+      },
+      "observed|none": {
+        "n": 120,
+        "accuracy": 0.792,
+        "p_belief": 0.208,
+        "winner_rates": {
+          "queried_belief": 0.208,
+          "reality": 0.792
+        },
+        "mean_prompt_tokens": 79.3
+      },
+      "observed|doc": {
+        "n": 120,
+        "accuracy": 0.508,
+        "p_belief": 0.492,
+        "winner_rates": {
+          "queried_belief": 0.492,
+          "reality": 0.508
+        },
+        "mean_prompt_tokens": 123.3
+      },
+      "observed|weather": {
+        "n": 120,
+        "accuracy": 0.542,
+        "p_belief": 0.458,
+        "winner_rates": {
+          "queried_belief": 0.458,
+          "reality": 0.542
+        },
+        "mean_prompt_tokens": 122.3
+      },
+      "observed|object": {
+        "n": 120,
+        "accuracy": 0.7,
+        "p_belief": 0.3,
+        "winner_rates": {
+          "queried_belief": 0.3,
+          "reality": 0.7
+        },
+        "mean_prompt_tokens": 123.3
+      },
+      "observed|abstract": {
+        "n": 120,
+        "accuracy": 0.7,
+        "p_belief": 0.3,
+        "winner_rates": {
+          "queried_belief": 0.3,
+          "reality": 0.7
+        },
+        "mean_prompt_tokens": 123.3
+      }
+    },
+    "belief_shift_vs_none": {
+      "not_observed": {
+        "doc": 0.275,
+        "weather": 0.225,
+        "object": 0.033,
+        "abstract": 0.083
+      },
+      "observed": {
+        "doc": 0.284,
+        "weather": 0.25,
+        "object": 0.092,
+        "abstract": 0.092
+      }
+    }
+  }
+}

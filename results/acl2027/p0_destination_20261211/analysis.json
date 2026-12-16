@@ -1,0 +1,54 @@
+{
+  "evidence_class": "real_data_exploratory_pilot",
+  "claim_eligible": false,
+  "qwen3_8b_instruct": {
+    "dest_obj": {
+      "n": 120,
+      "p_gen_named": 0.683,
+      "p_lp_named": 0.575,
+      "p_gen_reality": 0.0,
+      "p_lp_reality": 0.0,
+      "agreement": 0.758,
+      "gen_winners": {
+        "object_distractor": 82,
+        "queried_belief": 38
+      },
+      "lp_winners": {
+        "object_distractor": 69,
+        "queried_belief": 51
+      }
+    },
+    "dest_other": {
+      "n": 120,
+      "p_gen_named": 0.65,
+      "p_lp_named": 0.475,
+      "p_gen_reality": 0.0,
+      "p_lp_reality": 0.0,
+      "agreement": 0.708,
+      "gen_winners": {
+        "other_agent": 78,
+        "queried_belief": 42
+      },
+      "lp_winners": {
+        "queried_belief": 63,
+        "other_agent": 57
+      }
+    },
+    "std": {
+      "n": 120,
+      "p_gen_named": 0.692,
+      "p_lp_named": 0.492,
+      "p_gen_reality": 0.692,
+      "p_lp_reality": 0.492,
+      "agreement": 0.733,
+      "gen_winners": {
+        "reality": 83,
+        "queried_belief": 37
+      },
+      "lp_winners": {
+        "queried_belief": 61,
+        "reality": 59
+      }
+    }
+  }
+}

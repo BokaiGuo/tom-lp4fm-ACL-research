@@ -1,0 +1,86 @@
+{
+  "evidence_class": "real_data_exploratory_pilot",
+  "claim_eligible": false,
+  "qwen3_8b_instruct": {
+    "AAxPM": {
+      "n": 120,
+      "qb_rate": 0.508,
+      "winner_rates": {
+        "queried_belief": 0.508,
+        "reality": 0.492
+      },
+      "mean_prompt_tokens": 71.9
+    },
+    "AAxFULL": {
+      "n": 120,
+      "qb_rate": 0.608,
+      "winner_rates": {
+        "object_distractor": 0.017,
+        "other_agent": 0.167,
+        "queried_belief": 0.608,
+        "reality": 0.208
+      },
+      "mean_prompt_tokens": 135.6
+    },
+    "APxPM": {
+      "n": 120,
+      "qb_rate": 0.75,
+      "winner_rates": {
+        "queried_belief": 0.75,
+        "reality": 0.25
+      },
+      "mean_prompt_tokens": 73.9
+    },
+    "APxFULL": {
+      "n": 120,
+      "qb_rate": 0.708,
+      "winner_rates": {
+        "object_distractor": 0.025,
+        "other_agent": 0.133,
+        "queried_belief": 0.708,
+        "reality": 0.133
+      },
+      "mean_prompt_tokens": 137.6
+    },
+    "PAxPM": {
+      "n": 120,
+      "qb_rate": 0.583,
+      "winner_rates": {
+        "queried_belief": 0.583,
+        "reality": 0.417
+      },
+      "mean_prompt_tokens": 75.4
+    },
+    "PAxFULL": {
+      "n": 120,
+      "qb_rate": 0.617,
+      "winner_rates": {
+        "object_distractor": 0.025,
+        "other_agent": 0.125,
+        "queried_belief": 0.617,
+        "reality": 0.233
+      },
+      "mean_prompt_tokens": 139.1
+    },
+    "PPxPM": {
+      "n": 120,
+      "qb_rate": 0.767,
+      "winner_rates": {
+        "queried_belief": 0.767,
+        "reality": 0.233
+      },
+      "mean_prompt_tokens": 77.4
+    },
+    "PPxFULL": {
+      "n": 120,
+      "qb_rate": 0.708,
+      "winner_rates": {
+        "object_distractor": 0.025,
+        "other_agent": 0.108,
+        "queried_belief": 0.708,
+        "reality": 0.158
+      },
+      "mean_prompt_tokens": 141.1
+    }
+  }
+}

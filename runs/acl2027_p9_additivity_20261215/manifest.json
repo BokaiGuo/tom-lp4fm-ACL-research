@@ -1,0 +1,36 @@
+{
+  "rows": 1920,
+  "worlds": 120,
+  "conditions": 16,
+  "access": [
+    "not_observed",
+    "observed"
+  ],
+  "moves": [
+    1,
+    2
+  ],
+  "competitor": [
+    "none",
+    "directory"
+  ],
+  "length": [
+    "short",
+    "long"
+  ],
+  "mean_tokens": {
+    "1|none|short": 79.8,
+    "1|none|long": 96.8,
+    "1|directory|short": 105.7,
+    "1|directory|long": 122.7,
+    "2|none|short": 100.6,
+    "2|none|long": 117.6,
+    "2|directory|short": 126.6,
+    "2|directory|long": 143.6
+  },
+  "note": "three manipulations crossed; additivity of their effects is the test",
+  "evidence_class": "real_data_exploratory_pilot",
+  "claim_eligible": false,
+  "prereg": "docs/research/acl2027_p9_additivity_prereg_20261215.md",
+  "probe_sha256": "430a466b78b42773fdc3375e8fbe7d8f51a79108e213fb7c3fc8912c95196760"
+}

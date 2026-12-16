@@ -1,0 +1,34 @@
+{
+  "rows": 960,
+  "worlds": 120,
+  "conditions": 8,
+  "access": [
+    "not_observed",
+    "observed"
+  ],
+  "competitors": [
+    "none",
+    "report",
+    "directory",
+    "label"
+  ],
+  "correct_role_by_access": {
+    "not_observed": "queried_belief",
+    "observed": "reality"
+  },
+  "mean_tokens": {
+    "not_observed|none": 80.3,
+    "not_observed|report": 108.0,
+    "not_observed|directory": 106.2,
+    "not_observed|label": 104.8,
+    "observed|none": 79.3,
+    "observed|report": 107.0,
+    "observed|directory": 105.2,
+    "observed|label": 103.8
+  },
+  "note": "every competitor names the same role (other_agent); only the licensing language changes",
+  "evidence_class": "real_data_exploratory_pilot",
+  "claim_eligible": false,
+  "prereg": "docs/research/acl2027_p7_competitor_prereg_20261214.md",
+  "probe_sha256": "b02fd3ea587e1ac97b8966d532552ac69422cf4c4fce5cdfe52aa6aca3b68aed"
+}

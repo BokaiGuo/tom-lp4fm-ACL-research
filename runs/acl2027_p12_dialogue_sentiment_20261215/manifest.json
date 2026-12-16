@@ -1,0 +1,41 @@
+{
+  "rows": 1440,
+  "dialogues": 120,
+  "conditions": 12,
+  "access": [
+    "not_observed",
+    "observed"
+  ],
+  "competitor": [
+    "none",
+    "third_party"
+  ],
+  "filler": [
+    "none",
+    "eventive",
+    "descriptive"
+  ],
+  "correct_role_by_access": {
+    "not_observed": "queried_belief",
+    "observed": "reality"
+  },
+  "mean_tokens": {
+    "not_observed|none|none": 135.3,
+    "not_observed|none|eventive": 157.6,
+    "not_observed|none|descriptive": 153.6,
+    "not_observed|third_party|none": 152.2,
+    "not_observed|third_party|eventive": 174.5,
+    "not_observed|third_party|descriptive": 170.5,
+    "observed|none|none": 134.3,
+    "observed|none|eventive": 156.6,
+    "observed|none|descriptive": 152.6,
+    "observed|third_party|none": 151.2,
+    "observed|third_party|eventive": 173.5,
+    "observed|third_party|descriptive": 169.5
+  },
+  "note": "sentiment revision in dialogue; same four-role closed-candidate structure as the spatial probes",
+  "evidence_class": "real_data_exploratory_pilot",
+  "claim_eligible": false,
+  "prereg": "docs/research/acl2027_p12_dialogue_sentiment_prereg_20261215.md",
+  "probe_sha256": "69519c07a34c0290d7deb7951003b5f6c5c6b0da4e39a48299e059488808622e"
+}

@@ -1,0 +1,28 @@
+{
+  "rows": 480,
+  "worlds": 120,
+  "conditions": 4,
+  "access": [
+    "not_observed",
+    "observed"
+  ],
+  "competition": [
+    "isolated",
+    "with_other_agent"
+  ],
+  "correct_role_by_access": {
+    "not_observed": "queried_belief",
+    "observed": "reality"
+  },
+  "mean_tokens": {
+    "not_observed|isolated": 80.3,
+    "not_observed|with_other_agent": 107.6,
+    "observed|isolated": 79.3,
+    "observed|with_other_agent": 106.6
+  },
+  "note": "the access sentence is the only clause that changes the licensed source; every corpus world otherwise has correct_role == queried_belief",
+  "evidence_class": "real_data_exploratory_pilot",
+  "claim_eligible": false,
+  "prereg": "docs/research/acl2027_p6_access_prereg_20261213.md",
+  "probe_sha256": "1820a0f85122dbaefa52a2763c7fa574c8e43e99d34bb208555bb49fc5f5965a"
+}

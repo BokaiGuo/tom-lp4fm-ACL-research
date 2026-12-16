@@ -1,0 +1,19 @@
+{
+  "rows": 720,
+  "worlds": 120,
+  "conditions": 6,
+  "depths": [
+    1,
+    2,
+    3
+  ],
+  "questions": [
+    "belief",
+    "nested"
+  ],
+  "note": "candidate set fixed at four; only chain depth and question order vary",
+  "evidence_class": "real_data_exploratory_pilot",
+  "claim_eligible": false,
+  "prereg": "docs/research/acl2027_p3_complexity_prereg_20261212.md",
+  "probe_sha256": "7470e5eb4fb56f75d0071bd844391f74f3c165b32a3e99a6f51a0519562b7d7e"
+}

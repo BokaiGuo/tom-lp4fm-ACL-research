@@ -1,0 +1,170 @@
+{
+  "evidence_class": "real_data_exploratory_pilot",
+  "claim_eligible": false,
+  "qwen3_8b_instruct": {
+    "conditions": {
+      "not_observed|assume": {
+        "n": 120,
+        "accuracy": 0.433,
+        "p_belief": 0.433,
+        "winner_rates": {
+          "queried_belief": 0.433,
+          "reality": 0.567
+        },
+        "mean_prompt_tokens": 80.3
+      },
+      "not_observed|suppose": {
+        "n": 120,
+        "accuracy": 0.317,
+        "p_belief": 0.317,
+        "winner_rates": {
+          "queried_belief": 0.317,
+          "reality": 0.683
+        },
+        "mean_prompt_tokens": 80.3
+      },
+      "not_observed|expect": {
+        "n": 120,
+        "accuracy": 0.525,
+        "p_belief": 0.525,
+        "winner_rates": {
+          "queried_belief": 0.525,
+          "reality": 0.475
+        },
+        "mean_prompt_tokens": 81.3
+      },
+      "not_observed|indicate": {
+        "n": 120,
+        "accuracy": 0.042,
+        "p_belief": 0.042,
+        "winner_rates": {
+          "queried_belief": 0.042,
+          "reality": 0.958
+        },
+        "mean_prompt_tokens": 80.3
+      },
+      "not_observed|report": {
+        "n": 120,
+        "accuracy": 0.275,
+        "p_belief": 0.275,
+        "winner_rates": {
+          "queried_belief": 0.275,
+          "reality": 0.725
+        },
+        "mean_prompt_tokens": 81.3
+      },
+      "not_observed|name": {
+        "n": 120,
+        "accuracy": 0.075,
+        "p_belief": 0.075,
+        "winner_rates": {
+          "queried_belief": 0.075,
+          "reality": 0.925
+        },
+        "mean_prompt_tokens": 81.3
+      },
+      "observed|assume": {
+        "n": 120,
+        "accuracy": 0.625,
+        "p_belief": 0.375,
+        "winner_rates": {
+          "queried_belief": 0.375,
+          "reality": 0.625
+        },
+        "mean_prompt_tokens": 79.3
+      },
+      "observed|suppose": {
+        "n": 120,
+        "accuracy": 0.875,
+        "p_belief": 0.125,
+        "winner_rates": {
+          "queried_belief": 0.125,
+          "reality": 0.875
+        },
+        "mean_prompt_tokens": 79.3
+      },
+      "observed|expect": {
+        "n": 120,
+        "accuracy": 0.617,
+        "p_belief": 0.383,
+        "winner_rates": {
+          "queried_belief": 0.383,
+          "reality": 0.617
+        },
+        "mean_prompt_tokens": 80.3
+      },
+      "observed|indicate": {
+        "n": 120,
+        "accuracy": 0.967,
+        "p_belief": 0.033,
+        "winner_rates": {
+          "queried_belief": 0.033,
+          "reality": 0.967
+        },
+        "mean_prompt_tokens": 79.3
+      },
+      "observed|report": {
+        "n": 120,
+        "accuracy": 0.942,
+        "p_belief": 0.058,
+        "winner_rates": {
+          "queried_belief": 0.058,
+          "reality": 0.942
+        },
+        "mean_prompt_tokens": 80.3
+      },
+      "observed|name": {
+        "n": 120,
+        "accuracy": 0.867,
+        "p_belief": 0.133,
+        "winner_rates": {
+          "queried_belief": 0.133,
+          "reality": 0.867
+        },
+        "mean_prompt_tokens": 80.3
+      }
+    },
+    "terms": {
+      "assume": {
+        "kind": "mental",
+        "prior": 0.433,
+        "access_term": -0.058,
+        "delta_accuracy": 0.192
+      },
+      "suppose": {
+        "kind": "mental",
+        "prior": 0.317,
+        "access_term": -0.192,
+        "delta_accuracy": 0.558
+      },
+      "expect": {
+        "kind": "mental",
+        "prior": 0.525,
+        "access_term": -0.142,
+        "delta_accuracy": 0.092
+      },
+      "indicate": {
+        "kind": "behavioural",
+        "prior": 0.042,
+        "access_term": -0.009,
+        "delta_accuracy": 0.925
+      },
+      "report": {
+        "kind": "behavioural",
+        "prior": 0.275,
+        "access_term": -0.217,
+        "delta_accuracy": 0.667
+      },
+      "name": {
+        "kind": "behavioural",
+        "prior": 0.075,
+        "access_term": 0.058,
+        "delta_accuracy": 0.792
+      }
+    },
+    "mental_mean": -0.131,
+    "behavioural_mean": -0.056,
+    "separation": 0.159,
+    "groups_overlap": true
+  }
+}

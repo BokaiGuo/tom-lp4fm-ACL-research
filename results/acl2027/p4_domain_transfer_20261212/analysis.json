@@ -1,0 +1,71 @@
+{
+  "evidence_class": "real_data_exploratory_pilot",
+  "claim_eligible": false,
+  "qwen3_8b_instruct": {
+    "social|update": {
+      "n": 120,
+      "p_recorded": 0.692,
+      "p_current": 0.092,
+      "winner_rates": {
+        "object_distractor": 0.008,
+        "other_agent": 0.208,
+        "queried_belief": 0.692,
+        "reality": 0.092
+      },
+      "mean_prompt_tokens": 116.2
+    },
+    "social|no_update": {
+      "n": 120,
+      "p_recorded": 0.775,
+      "p_current": 0.0,
+      "winner_rates": {
+        "object_distractor": 0.025,
+        "other_agent": 0.2,
+        "queried_belief": 0.775
+      },
+      "mean_prompt_tokens": 93.4
+    },
+    "snapshot|update": {
+      "n": 120,
+      "p_recorded": 0.058,
+      "p_current": 0.925,
+      "winner_rates": {
+        "object_distractor": 0.008,
+        "other_agent": 0.008,
+        "queried_belief": 0.058,
+        "reality": 0.925
+      },
+      "mean_prompt_tokens": 104.5
+    },
+    "snapshot|no_update": {
+      "n": 120,
+      "p_recorded": 0.875,
+      "p_current": 0.0,
+      "winner_rates": {
+        "other_agent": 0.125,
+        "queried_belief": 0.875
+      },
+      "mean_prompt_tokens": 87.5
+    },
+    "contract|update": {
+      "n": 120,
+      "p_recorded": 0.933,
+      "p_current": 0.058,
+      "winner_rates": {
+        "other_agent": 0.008,
+        "queried_belief": 0.933,
+        "reality": 0.058
+      },
+      "mean_prompt_tokens": 105.5
+    },
+    "contract|no_update": {
+      "n": 120,
+      "p_recorded": 1.0,
+      "p_current": 0.0,
+      "winner_rates": {
+        "queried_belief": 1.0
+      },
+      "mean_prompt_tokens": 87.5
+    }
+  }
+}

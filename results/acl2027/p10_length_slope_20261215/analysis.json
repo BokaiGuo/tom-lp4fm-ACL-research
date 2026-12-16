@@ -1,0 +1,116 @@
+{
+  "evidence_class": "real_data_exploratory_pilot",
+  "claim_eligible": false,
+  "qwen3_8b_instruct": {
+    "conditions": {
+      "not_observed|L0": {
+        "n": 120,
+        "accuracy": 0.55,
+        "winner_rates": {
+          "queried_belief": 0.55,
+          "reality": 0.45
+        },
+        "mean_prompt_tokens": 80.3
+      },
+      "not_observed|L1": {
+        "n": 120,
+        "accuracy": 0.733,
+        "winner_rates": {
+          "queried_belief": 0.733,
+          "reality": 0.267
+        },
+        "mean_prompt_tokens": 89.3
+      },
+      "not_observed|L2": {
+        "n": 120,
+        "accuracy": 0.708,
+        "winner_rates": {
+          "queried_belief": 0.708,
+          "reality": 0.292
+        },
+        "mean_prompt_tokens": 100.3
+      },
+      "not_observed|L3": {
+        "n": 120,
+        "accuracy": 0.808,
+        "winner_rates": {
+          "queried_belief": 0.808,
+          "reality": 0.192
+        },
+        "mean_prompt_tokens": 112.3
+      },
+      "not_observed|L4": {
+        "n": 120,
+        "accuracy": 0.825,
+        "winner_rates": {
+          "queried_belief": 0.825,
+          "reality": 0.175
+        },
+        "mean_prompt_tokens": 124.3
+      },
+      "observed|L0": {
+        "n": 120,
+        "accuracy": 0.792,
+        "winner_rates": {
+          "queried_belief": 0.208,
+          "reality": 0.792
+        },
+        "mean_prompt_tokens": 79.3
+      },
+      "observed|L1": {
+        "n": 120,
+        "accuracy": 0.642,
+        "winner_rates": {
+          "queried_belief": 0.358,
+          "reality": 0.642
+        },
+        "mean_prompt_tokens": 88.3
+      },
+      "observed|L2": {
+        "n": 120,
+        "accuracy": 0.6,
+        "winner_rates": {
+          "queried_belief": 0.4,
+          "reality": 0.6
+        },
+        "mean_prompt_tokens": 99.3
+      },
+      "observed|L3": {
+        "n": 120,
+        "accuracy": 0.558,
+        "winner_rates": {
+          "queried_belief": 0.442,
+          "reality": 0.558
+        },
+        "mean_prompt_tokens": 111.3
+      },
+      "observed|L4": {
+        "n": 120,
+        "accuracy": 0.508,
+        "winner_rates": {
+          "queried_belief": 0.492,
+          "reality": 0.508
+        },
+        "mean_prompt_tokens": 123.3
+      }
+    },
+    "fits": {
+      "not_observed": {
+        "slope_per_token": 0.00551,
+        "r2": 0.784,
+        "span_tokens": 44.0,
+        "span_accuracy": 0.275,
+        "end_to_end": 0.275,
+        "monotone": false
+      },
+      "observed": {
+        "slope_per_token": -0.00576,
+        "r2": 0.874,
+        "span_tokens": 44.0,
+        "span_accuracy": 0.284,
+        "end_to_end": -0.284,
+        "monotone": true
+      }
+    }
+  }
+}

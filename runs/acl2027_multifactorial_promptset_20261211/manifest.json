@@ -1,0 +1,20 @@
+{
+  "rows": 2640,
+  "worlds": 120,
+  "conditions": 22,
+  "lattice_anchored_rows": 120,
+  "rows_per_design": {
+    "access": 360,
+    "dest": 600,
+    "difficulty": 360,
+    "rivals": 480,
+    "stress": 120,
+    "task": 120,
+    "voice": 480,
+    "voice_O": 120
+  },
+  "evidence_class": "real_data_exploratory_pilot",
+  "claim_eligible": false,
+  "prereg": "docs/research/acl2027_multifactorial_prereg_20261211.md",
+  "promptset_sha256": "ebe6def3ae18ea84c5f129a6ed2e545232371ed590f7b58aaca46bf50b73bd00"
+}

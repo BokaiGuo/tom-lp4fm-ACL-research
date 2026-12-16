@@ -1,0 +1,66 @@
+{
+  "evidence_class": "real_data_exploratory_pilot",
+  "claim_eligible": false,
+  "qwen3_8b_instruct": {
+    "d1|belief": {
+      "n": 120,
+      "p_belief": 0.692,
+      "winner_rates": {
+        "queried_belief": 0.692,
+        "reality": 0.308
+      },
+      "mean_prompt_tokens": 82.3
+    },
+    "d1|nested": {
+      "n": 120,
+      "p_belief": 0.658,
+      "winner_rates": {
+        "queried_belief": 0.658,
+        "reality": 0.342
+      },
+      "mean_prompt_tokens": 86.4
+    },
+    "d2|belief": {
+      "n": 120,
+      "p_belief": 0.567,
+      "winner_rates": {
+        "other_agent": 0.35,
+        "queried_belief": 0.567,
+        "reality": 0.083
+      },
+      "mean_prompt_tokens": 103.1
+    },
+    "d2|nested": {
+      "n": 120,
+      "p_belief": 0.483,
+      "winner_rates": {
+        "other_agent": 0.325,
+        "queried_belief": 0.483,
+        "reality": 0.192
+      },
+      "mean_prompt_tokens": 107.3
+    },
+    "d3|belief": {
+      "n": 120,
+      "p_belief": 0.492,
+      "winner_rates": {
+        "object_distractor": 0.342,
+        "other_agent": 0.142,
+        "queried_belief": 0.492,
+        "reality": 0.025
+      },
+      "mean_prompt_tokens": 124.0
+    },
+    "d3|nested": {
+      "n": 120,
+      "p_belief": 0.392,
+      "winner_rates": {
+        "object_distractor": 0.358,
+        "other_agent": 0.192,
+        "queried_belief": 0.392,
+        "reality": 0.058
+      },
+      "mean_prompt_tokens": 128.2
+    }
+  }
+}

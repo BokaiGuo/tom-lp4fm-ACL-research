@@ -1,0 +1,64 @@
+{
+  "rows": 1200,
+  "worlds": 120,
+  "conditions": 10,
+  "access": [
+    "not_observed",
+    "observed"
+  ],
+  "fillers": [
+    "none",
+    "doc",
+    "weather",
+    "object",
+    "abstract"
+  ],
+  "clauses": {
+    "doc": [
+      "A routine shift report was filed that morning.",
+      "The supervisor countersigned the report before the building closed.",
+      "A second copy went into the office file for the quarter.",
+      "The file is retained for the usual period and then archived."
+    ],
+    "weather": [
+      "The afternoon was overcast and the wind picked up.",
+      "Rain came in shortly after and continued for several hours.",
+      "By evening it had cleared and the temperature dropped.",
+      "The same conditions held for the rest of the week."
+    ],
+    "object": [
+      "The {x} was dusty and had not been handled in a while.",
+      "Its surface showed some wear along one edge.",
+      "The fastening was loose and needed to be tightened.",
+      "It was otherwise in reasonable condition for its age."
+    ],
+    "abstract": [
+      "Several unrelated notes were entered in the same period.",
+      "None of them concerned the same matter as the entry above.",
+      "Most were routine and were closed without further comment.",
+      "The remainder are still open and were left as they were."
+    ],
+    "none": []
+  },
+  "correct_role_by_access": {
+    "not_observed": "queried_belief",
+    "observed": "reality"
+  },
+  "mean_tokens": {
+    "not_observed|none": 80.3,
+    "not_observed|doc": 124.3,
+    "not_observed|weather": 123.3,
+    "not_observed|object": 124.3,
+    "not_observed|abstract": 124.3,
+    "observed|none": 79.3,
+    "observed|doc": 123.3,
+    "observed|weather": 122.3,
+    "observed|object": 123.3,
+    "observed|abstract": 123.3
+  },
+  "note": "filler domain varied at fixed length; no filler names a location",
+  "evidence_class": "real_data_exploratory_pilot",
+  "claim_eligible": false,
+  "prereg": "docs/research/acl2027_p11_filler_domain_prereg_20261215.md",
+  "probe_sha256": "410f0728fed18cca4dc0e4e740f1a0d2ba8cc283de8e4676dd72680e7b03127e"
+}

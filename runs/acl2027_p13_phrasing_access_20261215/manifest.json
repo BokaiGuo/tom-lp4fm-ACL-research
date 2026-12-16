@@ -1,0 +1,40 @@
+{
+  "rows": 960,
+  "worlds": 120,
+  "conditions": 8,
+  "access": [
+    "not_observed",
+    "observed"
+  ],
+  "phrasings": [
+    "think",
+    "would_say",
+    "believe",
+    "take_to_be"
+  ],
+  "questions": {
+    "think": "Where does {q} think the {x} is?",
+    "would_say": "Where would {q} say the {x} is?",
+    "believe": "What location does {q} believe the {x} is in?",
+    "take_to_be": "Where does {q} take the {x} to be?"
+  },
+  "correct_role_by_access": {
+    "not_observed": "queried_belief",
+    "observed": "reality"
+  },
+  "mean_tokens": {
+    "not_observed|think": 80.3,
+    "not_observed|would_say": 80.3,
+    "not_observed|believe": 82.3,
+    "not_observed|take_to_be": 81.3,
+    "observed|think": 79.3,
+    "observed|would_say": 79.3,
+    "observed|believe": 81.3,
+    "observed|take_to_be": 80.3
+  },
+  "note": "access reversal crossed with interrogative phrasing; nothing else varies",
+  "evidence_class": "real_data_exploratory_pilot",
+  "claim_eligible": false,
+  "prereg": "docs/research/acl2027_p13_phrasing_access_prereg_20261215.md",
+  "probe_sha256": "c9bbe83e1adbc9ba1bff8575ae092ff7116fc7acd9b78d3c8fdd1f1bdf3f82b0"
+}
