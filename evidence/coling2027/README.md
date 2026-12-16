@@ -1,21 +1,18 @@
-# COLING 2027 research evidence
+# COLING 2027 evidence index
 
-This directory contains shareable reports, decision records, figures, and
-machine-readable aggregate results associated with the COLING 2027 research
-program. It is organized by the original experiment/audit directory names.
+The canonical COLING experiment outputs are stored once under
+[`results/coling2027/`](../../results/coling2027/). This directory is an index,
+not a second copy of that result tree.
 
 The final paper source and rendered PDF are in
 [`manuscript/coling2027`](../../manuscript/coling2027/).
 
 ## Exclusions and interpretation
 
-This public snapshot omits raw CSV/JSONL score tables, natural-benchmark
-annotation materials, human-review outputs, model weights, activation caches,
-and other restricted or bulky inputs. Therefore, some records are
-decision-level summaries rather than a complete replay package. Evidence
-labels in the records remain authoritative; publishing a result does not
-promote it to a stronger evidence status.
+Evidence labels in the records remain authoritative; publishing a result does
+not promote it to a stronger evidence status. Model weights, restricted data,
+and private human-review materials are not included.
 
 The exact frozen model panel is retained at
-`candidate_set_program_20261008/frozen_model_panel.json`. It records model
-identities and protocol metadata, not model weights.
+[`results/coling2027/candidate_set_program_20261008/frozen_model_panel.json`](../../results/coling2027/candidate_set_program_20261008/frozen_model_panel.json).
+It records model identities and protocol metadata, not model weights.

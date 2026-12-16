@@ -58,7 +58,7 @@ rule-change without fact-change
 
 > 当上下文改变时，模型是在更新当前事实，还是在更新“冲突时哪个来源有资格决定答案”的裁决规则？
 
-这是 `not_evaluated` 的研究设计，不是对 LP4FM 旧结果的重新解释。冻结协议见 `research/frozen_oral_research_design_20260912_zh.md`。
+这是 `not_evaluated` 的研究设计，不是对 LP4FM 旧结果的重新解释。冻结协议见 `docs/research/frozen_oral_research_design_20260912_zh.md`。
 
 ### 1.3 长期统一命题的证据状态
 
@@ -339,7 +339,7 @@ Language_of_evidence × Language_of_query × Diagnosticity × Rule
 | Multilingual reasoning / language-culture | 同一模型跨语言会改变表示、价值和推理结果 | 区分 evidence language 与 query language，并把 culture/tokenization 当控制，不把差异当因果 |
 | Artificial/counterfactual languages | 可受控研究语言先验与 typological learnability | 从“语法是否易学”推进到“义务性区分是否迁移改变 relation control” |
 
-完整 exact-neighbor audit 以 `research/literature_evidence_map_new_study_20260912_zh.md` 为准。当前 gap verdict 是 `partly holds, candidate only`。
+完整 exact-neighbor audit 以 `docs/research/literature_evidence_map_new_study_20260912_zh.md` 为准。当前 gap verdict 是 `partly holds, candidate only`。
 
 ## 14. 共享基础设施
 
@@ -454,8 +454,8 @@ non-claim
 阅读顺序：
 
 1. `MASTER_RESEARCH_PLAN.md`：长期方向与依赖；
-2. `research/frozen_oral_research_design_20260912_zh.md`：当前 A1 冻结协议；
-3. `research/literature_evidence_map_new_study_20260912_zh.md`：当前 exact-neighbor audit；
+2. `docs/research/frozen_oral_research_design_20260912_zh.md`：当前 A1 冻结协议；
+3. `docs/research/literature_evidence_map_new_study_20260912_zh.md`：当前 exact-neighbor audit；
 4. `evidence/PROJECT_REPORT_zh.md`：LP4FM 实验历史和边界；
 5. `evidence/EVIDENCE_LEDGER.md` / `evidence/EVIDENCE_LEDGER_zh.md`：外部材料与本地证据边界；
 6. `docs/program/DOCUMENT_GOVERNANCE_zh.md`：其余文件应保留、修订还是归档；

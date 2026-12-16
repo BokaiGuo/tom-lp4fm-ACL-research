@@ -22,8 +22,8 @@
 | 文件 | 角色 | 状态 |
 |---|---|---|
 | `MASTER_RESEARCH_PLAN.md` | 4–5 年研究纲领、论文依赖与停止条件 | canonical |
-| `research/frozen_oral_research_design_20260912_zh.md` | 当前旗舰 A1 的冻结协议 | `not_evaluated` |
-| `research/literature_evidence_map_new_study_20260912_zh.md` | exact-neighbor audit | candidate gap only |
+| `docs/research/frozen_oral_research_design_20260912_zh.md` | 当前旗舰 A1 的冻结协议 | `not_evaluated` |
+| `docs/research/literature_evidence_map_new_study_20260912_zh.md` | exact-neighbor audit | candidate gap only |
 | `evidence/PROJECT_REPORT_zh.md` | LP4FM 实证历史与 claim 边界 | evidence canonical |
 | `evidence/EVIDENCE_LEDGER.md` / `evidence/EVIDENCE_LEDGER_zh.md` | 外部材料与本地证据边界 | evidence canonical |
 | `docs/program/long_term_research_roadmap.json` | 机器可读论文依赖、gate 与 stop condition | canonical manifest |
@@ -35,21 +35,21 @@
 | `docs/foundations/proposal_harmony_and_focusing.md` | harmony、inversion、focusing、`κ` | B1 详细形式与实验设计 | `not_evaluated`；不声称模型已遵循证明论语义 |
 | `docs/foundations/research_plan_integrated.md` | L1/L2/L3 形式集群 | 44 周工具链、等价层级与门控 | Program B 内部计划，不等于整个研究纲领 |
 | `docs/context-representation/tom_task_info_full_plan.md` | task informativeness × context length | 长上下文 robustness 设计 | 分离 instruction following 与 belief protection |
-| `research/evidence_grounded_oral_research_20260912_zh.md` | 既有 transfer profile | 保留 negative/partial 边界 | 不覆盖 A1 新实验 |
-| `research/related_work_positioning_20260826_zh.md` | 早期 ICL/ToM/authority 文献定位 | 文献 provenance | 由 2026-09-12 exact audit 更新 |
+| `docs/research/evidence_grounded_oral_research_20260912_zh.md` | 既有 transfer profile | 保留 negative/partial 边界 | 不覆盖 A1 新实验 |
+| `docs/research/related_work_positioning_20260826_zh.md` | 早期 ICL/ToM/authority 文献定位 | 文献 provenance | 由 2026-09-12 exact audit 更新 |
 
 ## 4. Historical / superseded 文件
 
 | 文件 | 原对象 | 后来决策 | 处理 |
 |---|---|---|---|
 | `docs/archive/legacy-plans/research_roadmap_multi_stage.md` | Relation Information→Control 路线 | 条件链不再作为既成主线 | historical |
-| `research/best_paper_relation_to_commitment_20260911_zh.md` | identification→commitment | joint readout/behavior evidence 未运行 | conditional branch |
-| `research/best_paper_conflict_as_supervision_20260909_zh.md` | conflict as supervision | 邻近 critical-example/rule-conflict 文献 | 吸收到 A1 Experiment 1 |
-| `research/new_source_policy_induction_20260912_zh.md` | source-policy induction | 对象过宽 | 被 frozen rule-updating design 取代 |
-| `research/next_stage_authority_compositional_generalization_20260826.md` | ACG | authority composition 不再是唯一母对象 | topology/encoding supporting |
-| `research/next_stage_icl_schema_rewriting_20260826_zh.md` | schema rewriting | schema 太宽且易把表示变化当机制 | historical precursor |
-| `research/next_stage_relation_preservation_20260909_zh.md` | relation preservation | identification/control 尚未验证 | supporting precursor |
-| `research/oral_shape_upgrade_20260912_zh.md` | oral-shape 装配 | 早于最终冻结设计 | historical package |
+| `docs/research/best_paper_relation_to_commitment_20260911_zh.md` | identification→commitment | joint readout/behavior evidence 未运行 | conditional branch |
+| `docs/research/best_paper_conflict_as_supervision_20260909_zh.md` | conflict as supervision | 邻近 critical-example/rule-conflict 文献 | 吸收到 A1 Experiment 1 |
+| `docs/research/new_source_policy_induction_20260912_zh.md` | source-policy induction | 对象过宽 | 被 frozen rule-updating design 取代 |
+| `docs/research/next_stage_authority_compositional_generalization_20260826.md` | ACG | authority composition 不再是唯一母对象 | topology/encoding supporting |
+| `docs/research/next_stage_icl_schema_rewriting_20260826_zh.md` | schema rewriting | schema 太宽且易把表示变化当机制 | historical precursor |
+| `docs/research/next_stage_relation_preservation_20260909_zh.md` | relation preservation | identification/control 尚未验证 | supporting precursor |
+| `docs/research/oral_shape_upgrade_20260912_zh.md` | oral-shape 装配 | 早于最终冻结设计 | historical package |
 
 英文对应版、CSV 和 YAML 跟随其母文档的治理状态。
 

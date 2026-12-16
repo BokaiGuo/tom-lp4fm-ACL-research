@@ -26,6 +26,16 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 
+# LaTeX build products
+*.aux
+*.fdb_latexmk
+*.fls
+*.out
+*.synctex.gz
+*.toc
+*.bbl
+*.blg
+
 # Archives built from this repo
 *.zip
 !packages/*.zip

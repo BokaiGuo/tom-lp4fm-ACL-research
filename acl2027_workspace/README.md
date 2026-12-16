@@ -21,7 +21,7 @@ editing.
 - Workspace validity audit:
   [`VALIDITY_AUDIT_20261119.md`](./VALIDITY_AUDIT_20261119.md)
 - Current oral/best-paper asset audit:
-  [`../docs/research/coling2027_oral_best_paper_asset_readiness_joint_v2_20261120.md`](../docs/research/coling2027_oral_best_paper_asset_readiness_joint_v2_20261120.md)
+  [`../docs/research/coling2027/coling2027_oral_best_paper_asset_readiness_joint_v2_20261120.md`](../docs/research/coling2027/coling2027_oral_best_paper_asset_readiness_joint_v2_20261120.md)
 - External benchmark registry (released annotations first):
   [`external_benchmark_registry_20261121.json`](./external_benchmark_registry_20261121.json)
 - External snapshot audit (read-only):

@@ -221,10 +221,11 @@ def check() -> dict[str, Any]:
     reg = json.loads(REGISTRY.read_text()) if REGISTRY.is_file() else index()
     problems = []
     for e in reg["sets"]:
-        if not e["exists"]:
+        data_path = REPO / e["path"] / e["file"]
+        if not data_path.is_file():
             problems.append({"set": e["name"], "problem": "file missing"})
             continue
-        rows = read_rows(REPO / e["path"] / e["file"])
+        rows = read_rows(data_path)
         if e.get("rows") is not None and len(rows) != e["rows"]:
             problems.append({"set": e["name"], "problem": f"rows {len(rows)} != registry {e['rows']}"})
         if e["category"] not in CATEGORIES:
@@ -244,7 +245,9 @@ def main() -> int:
     elif a.cmd == "coverage":
         print(json.dumps(coverage(), indent=1))
     else:
-        print(json.dumps(check(), indent=1))
+        report = check()
+        print(json.dumps(report, indent=1))
+        return 0 if report["ok"] else 1
     return 0
 
 
