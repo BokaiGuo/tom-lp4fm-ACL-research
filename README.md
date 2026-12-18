@@ -18,6 +18,7 @@ Research assets for LP4FM, COLING 2027, and the ACL 2027 candidate-set/source-ar
 | Benchmark registry | [bench/README.md](bench/README.md) |
 | Compact benchmark release | [packages/README.md](packages/README.md) |
 | Experiment code | [scripts/](scripts/) and [code/README.md](code/README.md) |
+| One-command option-free ToMi evaluation | [scripts/tomi_option_free_eval/](scripts/tomi_option_free_eval/) |
 | Run inputs and manifests | [runs/README.md](runs/README.md) |
 | Derived outputs | [results/README.md](results/README.md) |
 | Manuscripts | [manuscript/](manuscript/) |

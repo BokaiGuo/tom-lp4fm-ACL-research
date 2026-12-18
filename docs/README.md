@@ -4,6 +4,8 @@ This directory is the canonical home for research-facing documents.
 
 - `research/` — protocols, preregistrations, evidence-state records, result
   interpretations, and COLING research records.
+- [`research/acl2027_p131_design_20261218.md`](research/acl2027_p131_design_20261218.md)
+  — option-free ToMi evaluation design and scoring contract.
 - `proposals/` — candidate branches that remain `not_evaluated`.
 - `theory/` — conceptual and formal notes.
 - `program/` — roadmap and document-governance records.
