@@ -1,4 +1,7 @@
 import sys
+import json
+import subprocess
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -68,6 +71,15 @@ class EvaluationContractTests(unittest.TestCase):
         self.assertEqual(result["models"]["qwen"]["coverage"], 1.0)
         self.assertIn("qwen_minus_olmo", result["comparisons"])
         self.assertIn("qwen_minus_always_current", result["comparisons"])
+
+    def test_preflight_records_requested_generation_budget(self):
+        with tempfile.TemporaryDirectory() as folder:
+            result = subprocess.run(
+                [sys.executable, str(HERE / "run.py"), "--preflight-only",
+                 "--max-new-tokens", "32", "--output", folder],
+                check=True, capture_output=True, text=True,
+            )
+        self.assertEqual(json.loads(result.stdout)["max_new_tokens"], 32)
 
 
 if __name__ == "__main__":

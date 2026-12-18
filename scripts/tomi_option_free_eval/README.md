@@ -34,11 +34,17 @@ Use `--model NAME=/path/to/model` for a local snapshot. Its weight shards are fi
 
 Pass `--source modelscope` or `--source huggingface` to select one model hub. The default `auto` mode tries both sources and accepts Qwen3 only when every file in the frozen SHA-256 manifest matches.
 
+The frozen run uses a 12-token answer budget. To test a longer answer budget, choose a new output directory so the resumable runner preserves each run's identity:
+
+```bash
+python research/tomi_option_free/run.py --max-new-tokens 32 --output runs/tomi_option_free_32tokens
+```
+
 ## Frozen evaluation contract
 
 - The input is the official story and first-order question with the answer prefix. Demonstrations and answer options are omitted.
 - Room names use the space-separated spelling used in the P104/P109 evaluation.
-- Decoding is greedy with a 12-token budget. Truncation is recorded from generated token IDs.
+- Decoding is greedy with a 12-token budget by default. `--max-new-tokens` changes that budget, and truncation is recorded from generated token IDs.
 - The first nonempty output line must contain exactly one full room name. Ambiguous, missing, malformed, and truncated answers count as incorrect in the primary result.
 - The paired primary outcome is both queried people answered correctly on a story. Per-question accuracy is secondary.
 - The always-current rule is included as a shortcut baseline. Unknown answers are retained in the denominator. Sensitivity bounds assign unknown answers favorably and unfavorably.

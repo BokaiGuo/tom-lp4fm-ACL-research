@@ -206,7 +206,7 @@ def generate(label, model_id, revision, output, rows, args):
         model=model_id, revision=commit, files=files, eos_ids=eos_ids,
         total_input_tokens=sum(prompt_token_counts),
         mean_input_tokens=float(np.mean(prompt_token_counts)),
-        max_new_tokens=12, precision="bfloat16", gpu_fraction=args.gpu_fraction,
+        max_new_tokens=args.max_new_tokens, precision="bfloat16", gpu_fraction=args.gpu_fraction,
         cpu_memory_gib=args.cpu_memory_gib,
         gpus=[torch.cuda.get_device_name(i) for i in range(torch.cuda.device_count())],
         versions=dict(torch=torch.__version__, cuda=torch.version.cuda,
@@ -230,15 +230,17 @@ def generate(label, model_id, revision, output, rows, args):
                         padding=True, add_special_tokens=False).to(device)
             with torch.inference_mode():
                 sequences = model.generate(
-                    **batch, max_new_tokens=12, do_sample=False, num_beams=1,
+                    **batch, max_new_tokens=args.max_new_tokens, do_sample=False, num_beams=1,
                     pad_token_id=tok.pad_token_id, use_cache=True,
                 )[:, batch.input_ids.shape[1]:].tolist()
             records = []
             for row, tokens in zip(batch_rows, sequences, strict=True):
                 first_eos = next((i for i, token in enumerate(tokens) if token in eos_ids), None)
+                tokens = tokens if first_eos is None else tokens[:first_eos + 1]
                 records.append(dict(row_id=row["row_id"], ids=tokens,
                                     text=tok.decode(tokens, skip_special_tokens=True),
-                                    budget_exhausted=first_eos is None and len(tokens) == 12))
+                                    budget_exhausted=(first_eos is None
+                                                      and len(tokens) == args.max_new_tokens)))
             writer.write_chunk(records)
             print(f"{label} {writer.completed_rows}/{len(rows)}", flush=True)
         del model
@@ -361,12 +363,13 @@ def main():
     parser.add_argument("--output", type=Path, default=Path("runs/tomi_option_free"))
     parser.add_argument("--gpu-fraction", type=float, default=.82)
     parser.add_argument("--cpu-memory-gib", type=int, default=32)
+    parser.add_argument("--max-new-tokens", type=int, default=12)
     parser.add_argument("--source", choices=("auto", "huggingface", "modelscope"),
                         default="auto")
     parser.add_argument("--preflight-only", action="store_true")
     args = parser.parse_args()
-    if not 0 < args.gpu_fraction <= 1 or args.cpu_memory_gib <= 0:
-        parser.error("GPU fraction and CPU memory must be positive")
+    if not 0 < args.gpu_fraction <= 1 or args.cpu_memory_gib <= 0 or args.max_new_tokens < 1:
+        parser.error("GPU fraction, CPU memory, and generation budget must be positive")
 
     archive = get_archive(args.archive)
     stories = parse_stories(archive)
@@ -377,6 +380,7 @@ def main():
         archive=str(archive), archive_sha256=ARCHIVE_SHA,
         stories=len(stories), discordant=sum(s["discordant"] for s in stories),
         target_questions=len(rows),
+        max_new_tokens=args.max_new_tokens,
         models=[dict(name=n, model=m, revision=r) for n, m, r in models],
         output=str(args.output.resolve()), claim_eligible=False,
     )
