@@ -1,0 +1,24 @@
+{"row_id": "564|initial", "ids": [6437, 81188, 198, 32298, 25, 9805, 25, 578, 220, 679, 15, 3723], "text": " blue bathtub\nProblem: Context: The 2010 United"}
+{"row_id": "564|current", "ids": [6437, 81188, 198, 70869, 25, 578, 7565, 318, 1677, 574, 1566, 304], "text": " blue bathtub\nExplanation: The persimmon was last in"}
+{"row_id": "565|initial", "ids": [6307, 35498, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488, 13], "text": " green envelope\nExplanation: The answer correctly answers the question."}
+{"row_id": "565|current", "ids": [6307, 35498, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488, 13], "text": " green envelope\nExplanation: The answer correctly answers the question."}
+{"row_id": "566|initial", "ids": [6307, 35498, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488, 13], "text": " green envelope\nExplanation: The answer correctly answers the question."}
+{"row_id": "566|current", "ids": [6307, 35498, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488, 13], "text": " green envelope\nExplanation: The answer correctly answers the question."}
+{"row_id": "567|initial", "ids": [2579, 88949, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488, 13], "text": " red suitcase\nExplanation: The answer correctly answers the question."}
+{"row_id": "567|current", "ids": [2579, 88949, 198, 70869, 25, 47809, 690, 1427, 369, 68798, 304, 279], "text": " red suitcase\nExplanation: Owen will look for spinach in the"}
+{"row_id": "568|initial", "ids": [6307, 5593, 198, 70869, 25, 44146, 690, 1427, 369, 279, 38790, 304], "text": " green container\nExplanation: Logan will look for the pear in"}
+{"row_id": "568|current", "ids": [6307, 88949, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488, 13], "text": " green suitcase\nExplanation: The answer correctly answers the question."}
+{"row_id": "569|initial", "ids": [6307, 81188, 198, 70869, 25, 578, 68798, 574, 7882, 311, 264, 502], "text": " green bathtub\nExplanation: The spinach was moved to a new"}
+{"row_id": "569|current", "ids": [6307, 81188, 198, 70869, 25, 578, 68798, 574, 7882, 311, 264, 2204], "text": " green bathtub\nExplanation: The spinach was moved to a different"}
+{"row_id": "570|initial", "ids": [6307, 14351, 198, 32, 4298, 10862, 279, 6007, 26053, 627, 32, 4298], "text": " green basket\nAria entered the TV_room.\nAria"}
+{"row_id": "570|current", "ids": [6307, 14351, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488, 13], "text": " green basket\nExplanation: The answer correctly answers the question."}
+{"row_id": "571|initial", "ids": [2579, 88949, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488, 13], "text": " red suitcase\nExplanation: The answer correctly answers the question."}
+{"row_id": "571|current", "ids": [2579, 88949, 198, 70869, 25, 60470, 7882, 279, 10804, 263, 505, 279], "text": " red suitcase\nExplanation: Chloe moved the melon from the"}
+{"row_id": "572|initial", "ids": [6307, 27580, 100257, 100277, 100277, 100277, 100277, 100277, 100277, 100277, 100277, 100277], "text": " green drawer"}
+{"row_id": "572|current", "ids": [6307, 27580, 100257, 100277, 100277, 100277, 100277, 100277, 100277, 100277, 100277, 100277], "text": " green drawer"}
+{"row_id": "573|initial", "ids": [6437, 69357, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488, 13], "text": " blue pantry\nExplanation: The answer correctly answers the question."}
+{"row_id": "573|current", "ids": [6437, 69357, 198, 70869, 25, 578, 1193, 1732, 889, 1436, 617, 7882], "text": " blue pantry\nExplanation: The only person who could have moved"}
+{"row_id": "574|initial", "ids": [2579, 27580, 198, 70869, 25, 578, 50625, 574, 1566, 304, 279, 2579], "text": " red drawer\nExplanation: The pumpkin was last in the red"}
+{"row_id": "574|current", "ids": [2579, 27580, 198, 70869, 25, 578, 50625, 574, 1566, 304, 279, 2579], "text": " red drawer\nExplanation: The pumpkin was last in the red"}
+{"row_id": "575|initial", "ids": [2579, 88949, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488, 13], "text": " red suitcase\nExplanation: The answer correctly answers the question."}
+{"row_id": "575|current", "ids": [2579, 88949, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488, 13], "text": " red suitcase\nExplanation: The answer correctly answers the question."}

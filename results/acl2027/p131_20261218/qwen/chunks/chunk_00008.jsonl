@@ -1,0 +1,24 @@
+{"row_id": "96|initial", "ids": [279, 2518, 87849, 198, 32313, 11, 1077, 594, 1430, 311, 7071, 700], "text": " the red suitcase\nOkay, let's try to figure out"}
+{"row_id": "96|current", "ids": [279, 2518, 87849, 198, 28084, 98885, 279, 259, 4003, 482, 198, 32631], "text": " the red suitcase\nJames dislikes the tangerine\nJack"}
+{"row_id": "97|initial", "ids": [60642, 686, 1401, 369, 279, 72600, 304, 279, 6176, 26482, 624, 10061], "text": " Liam will look for the strawberry in the green drawer.\nLet"}
+{"row_id": "97|current", "ids": [576, 6176, 26482, 624, 32313, 11, 1077, 594, 1430, 311, 7071, 700], "text": " The green drawer.\nOkay, let's try to figure out"}
+{"row_id": "98|initial", "ids": [576, 6176, 17717, 382, 785, 32711, 374, 429, 24563, 2115, 279, 4065], "text": " The green crate.\n\nThe reasoning is that Carter left the front"}
+{"row_id": "98|current", "ids": [6176, 17717, 198, 32313, 11, 1077, 594, 1430, 311, 7071, 700, 1380], "text": " green crate\nOkay, let's try to figure out where"}
+{"row_id": "99|initial", "ids": [576, 6176, 3745, 624, 32313, 11, 1077, 594, 1430, 311, 7071, 700], "text": " The green box.\nOkay, let's try to figure out"}
+{"row_id": "99|current", "ids": [576, 6176, 3745, 382, 32313, 11, 1077, 594, 1430, 311, 7071, 700], "text": " The green box.\n\nOkay, let's try to figure out"}
+{"row_id": "100|initial", "ids": [362, 12487, 686, 1401, 369, 279, 37690, 304, 279, 6176, 5476, 624], "text": " Aiden will look for the pear in the green container.\n"}
+{"row_id": "100|current", "ids": [279, 6176, 5476, 198, 32313, 11, 1077, 594, 1430, 311, 7071, 700], "text": " the green container\nOkay, let's try to figure out"}
+{"row_id": "101|initial", "ids": [2518, 15621, 198, 32313, 11, 1077, 594, 1430, 311, 7071, 700, 1380], "text": " red bucket\nOkay, let's try to figure out where"}
+{"row_id": "101|current", "ids": [758, 279, 2518, 15621, 624, 32313, 11, 1077, 594, 1430, 311, 7071], "text": " In the red bucket.\nOkay, let's try to figure"}
+{"row_id": "102|initial", "ids": [279, 6303, 15621, 271, 10061, 594, 1438, 1495, 279, 4357, 3019, 553], "text": " the blue bucket\n\nLet's break down the events step by"}
+{"row_id": "102|current", "ids": [279, 6303, 15621, 271, 32313, 11, 1077, 594, 1430, 311, 7071, 700], "text": " the blue bucket\n\nOkay, let's try to figure out"}
+{"row_id": "103|initial", "ids": [279, 6176, 85941, 271, 10061, 594, 1438, 1495, 279, 4357, 3019, 553], "text": " the green cupboard\n\nLet's break down the events step by"}
+{"row_id": "103|current", "ids": [279, 6176, 85941, 198, 32313, 11, 1077, 594, 1430, 311, 7071, 700], "text": " the green cupboard\nOkay, let's try to figure out"}
+{"row_id": "104|initial", "ids": [576, 6176, 14024, 624, 32313, 11, 1077, 594, 1430, 311, 7071, 700], "text": " The green basket.\nOkay, let's try to figure out"}
+{"row_id": "104|current", "ids": [279, 6176, 14024, 198, 32313, 11, 1077, 594, 1430, 311, 7071, 700], "text": " the green basket\nOkay, let's try to figure out"}
+{"row_id": "105|initial", "ids": [70371, 686, 1401, 369, 279, 38734, 304, 279, 50802, 624, 32313, 11], "text": " Sophia will look for the potato in the hallway.\nOkay,"}
+{"row_id": "105|current", "ids": [279, 6176, 31626, 15138, 198, 32313, 11, 1077, 594, 1430, 311, 7071], "text": " the green treasure chest\nOkay, let's try to figure"}
+{"row_id": "106|initial", "ids": [279, 6176, 87849, 198, 10061, 594, 1438, 1495, 279, 4357, 311, 8253], "text": " the green suitcase\nLet's break down the events to determine"}
+{"row_id": "106|current", "ids": [46709, 686, 1401, 369, 279, 8862, 812, 304, 279, 6176, 87849, 624], "text": " Owen will look for the radish in the green suitcase.\n"}
+{"row_id": "107|initial", "ids": [2518, 31626, 15138, 198, 32313, 11, 1077, 594, 1430, 311, 7071, 700], "text": " red treasure chest\nOkay, let's try to figure out"}
+{"row_id": "107|current", "ids": [279, 2518, 31626, 15138, 198, 32313, 11, 1077, 594, 1430, 311, 7071], "text": " the red treasure chest\nOkay, let's try to figure"}

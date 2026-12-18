@@ -1,0 +1,24 @@
+{"row_id": "396|initial", "ids": [70371, 686, 1401, 369, 279, 43096, 304, 279, 2518, 31626, 15138, 624], "text": " Sophia will look for the banana in the red treasure chest.\n"}
+{"row_id": "396|current", "ids": [758, 279, 2518, 31626, 15138, 624, 32313, 11, 1077, 594, 1430, 311], "text": " In the red treasure chest.\nOkay, let's try to"}
+{"row_id": "397|initial", "ids": [362, 4204, 686, 1401, 369, 279, 64932, 304, 279, 2518, 85941, 624], "text": " Aria will look for the cucumber in the red cupboard.\n"}
+{"row_id": "397|current", "ids": [362, 12487, 686, 1401, 369, 279, 64932, 304, 279, 2518, 85941, 624], "text": " Aiden will look for the cucumber in the red cupboard.\n"}
+{"row_id": "398|initial", "ids": [576, 2518, 87849, 382, 10061, 594, 1438, 1495, 279, 32711, 1588, 13], "text": " The red suitcase.\n\nLet's break down the reasoning here."}
+{"row_id": "398|current", "ids": [23133, 686, 1401, 369, 279, 8862, 812, 304, 279, 2518, 87849, 382], "text": " Hunter will look for the radish in the red suitcase.\n\n"}
+{"row_id": "399|initial", "ids": [576, 6176, 14024, 624, 785, 32711, 374, 429, 90879, 374, 537, 304], "text": " The green basket.\nThe reasoning is that Amelia is not in"}
+{"row_id": "399|current", "ids": [362, 4204, 686, 1401, 369, 279, 10581, 263, 304, 279, 6176, 14024], "text": " Aria will look for the melon in the green basket"}
+{"row_id": "400|initial", "ids": [28827, 686, 1401, 369, 279, 51152, 35598, 304, 279, 5883, 25003, 624], "text": " Mason will look for the grapefruit in the TV_room.\n"}
+{"row_id": "400|current", "ids": [279, 6303, 87849, 271, 32313, 11, 1077, 594, 1430, 311, 7071, 700], "text": " the blue suitcase\n\nOkay, let's try to figure out"}
+{"row_id": "401|initial", "ids": [59287, 686, 1401, 369, 279, 41172, 304, 279, 2518, 17717, 382, 10061], "text": " Olivia will look for the plum in the red crate.\n\nLet"}
+{"row_id": "401|current", "ids": [576, 6176, 26482, 624, 32313, 11, 1077, 594, 1430, 311, 7071, 700], "text": " The green drawer.\nOkay, let's try to figure out"}
+{"row_id": "402|initial", "ids": [576, 2518, 17717, 624, 32313, 11, 1077, 594, 1430, 311, 7071, 700], "text": " The red crate.\nOkay, let's try to figure out"}
+{"row_id": "402|current", "ids": [41984, 686, 1401, 369, 279, 37690, 304, 279, 2518, 17717, 624, 32313], "text": " Noah will look for the pear in the red crate.\nOkay"}
+{"row_id": "403|initial", "ids": [6303, 80088, 198, 32313, 11, 1077, 594, 1430, 311, 7071, 700, 1380], "text": " blue bathtub\nOkay, let's try to figure out where"}
+{"row_id": "403|current", "ids": [6303, 80088, 198, 32313, 11, 1077, 594, 1430, 311, 7071, 700, 1380], "text": " blue bathtub\nOkay, let's try to figure out where"}
+{"row_id": "404|initial", "ids": [3680, 84206, 686, 1401, 369, 279, 29464, 304, 279, 2518, 17717, 624], "text": " Abigail will look for the lemon in the red crate.\n"}
+{"row_id": "404|current", "ids": [758, 279, 2518, 17717, 382, 32313, 11, 1077, 594, 1430, 311, 7071], "text": " In the red crate.\n\nOkay, let's try to figure"}
+{"row_id": "405|initial", "ids": [70371, 686, 1401, 369, 279, 41020, 304, 279, 6176, 15621, 624, 10061], "text": " Sophia will look for the tomato in the green bucket.\nLet"}
+{"row_id": "405|current", "ids": [279, 6176, 15621, 271, 32313, 11, 1077, 594, 1430, 311, 7071, 700], "text": " the green bucket\n\nOkay, let's try to figure out"}
+{"row_id": "406|initial", "ids": [576, 77082, 374, 304, 279, 6176, 87849, 13, 2055, 11, 36737, 686], "text": " The pineapple is in the green suitcase. So, Nathan will"}
+{"row_id": "406|current", "ids": [70371, 686, 1401, 369, 279, 77082, 304, 279, 6176, 87849, 624, 10061], "text": " Sophia will look for the pineapple in the green suitcase.\nLet"}
+{"row_id": "407|initial", "ids": [90879, 686, 1401, 369, 279, 6176, 36367, 6922, 304, 279, 6303, 5476], "text": " Amelia will look for the green_pepper in the blue container"}
+{"row_id": "407|current", "ids": [576, 6303, 5476, 624, 785, 32711, 374, 429, 67480, 7726, 279, 6176], "text": " The blue container.\nThe reasoning is that Avery moved the green"}

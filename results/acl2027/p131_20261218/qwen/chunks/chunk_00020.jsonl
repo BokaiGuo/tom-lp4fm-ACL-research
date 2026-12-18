@@ -1,0 +1,24 @@
+{"row_id": "240|initial", "ids": [362, 12487, 686, 1401, 369, 279, 6176, 36367, 6922, 304, 279, 19277], "text": " Aiden will look for the green_pepper in the garage"}
+{"row_id": "240|current", "ids": [362, 4204, 686, 1401, 369, 279, 6176, 36367, 6922, 304, 279, 6303], "text": " Aria will look for the green_pepper in the blue"}
+{"row_id": "241|initial", "ids": [41984, 686, 1401, 369, 279, 67698, 304, 279, 2518, 16486, 624, 10061], "text": " Noah will look for the spinach in the red bottle.\nLet"}
+{"row_id": "241|current", "ids": [279, 2518, 16486, 271, 10061, 594, 1438, 1495, 279, 4357, 3019, 553], "text": " the red bottle\n\nLet's break down the events step by"}
+{"row_id": "242|initial", "ids": [576, 6303, 26482, 624, 785, 32711, 374, 429, 24563, 374, 537, 304], "text": " The blue drawer.\nThe reasoning is that Carter is not in"}
+{"row_id": "242|current", "ids": [41984, 686, 1401, 369, 279, 72600, 304, 279, 6303, 26482, 624, 32313], "text": " Noah will look for the strawberry in the blue drawer.\nOkay"}
+{"row_id": "243|initial", "ids": [59370, 686, 1401, 369, 279, 41719, 304, 279, 14852, 382, 10061, 752], "text": " Chloe will look for the lime in the bathroom.\n\nLet me"}
+{"row_id": "243|current", "ids": [279, 6176, 17717, 271, 32313, 11, 1077, 594, 1430, 311, 7071, 700], "text": " the green crate\n\nOkay, let's try to figure out"}
+{"row_id": "244|initial", "ids": [758, 279, 6176, 5476, 624, 10061, 594, 1438, 1495, 279, 32711, 4815], "text": " In the green container.\nLet's break down the reasoning behind"}
+{"row_id": "244|current", "ids": [3680, 84206, 686, 1401, 369, 279, 41020, 304, 279, 6176, 5476, 624], "text": " Abigail will look for the tomato in the green container.\n"}
+{"row_id": "245|initial", "ids": [41984, 686, 1401, 369, 279, 41172, 304, 279, 6303, 87849, 624, 32313], "text": " Noah will look for the plum in the blue suitcase.\nOkay"}
+{"row_id": "245|current", "ids": [576, 6303, 87849, 624, 32313, 11, 1077, 594, 1430, 311, 7071, 700], "text": " The blue suitcase.\nOkay, let's try to figure out"}
+{"row_id": "246|initial", "ids": [576, 6176, 15621, 624, 785, 32711, 374, 429, 7801, 2115, 279, 50802], "text": " The green bucket.\nThe reasoning is that James left the hallway"}
+{"row_id": "246|current", "ids": [758, 279, 6176, 16486, 624, 32313, 11, 1077, 594, 1430, 311, 7071], "text": " In the green bottle.\nOkay, let's try to figure"}
+{"row_id": "247|initial", "ids": [60642, 686, 1401, 369, 279, 46036, 304, 279, 6176, 34398, 624, 32313], "text": " Liam will look for the peas in the green envelope.\nOkay"}
+{"row_id": "247|current", "ids": [41984, 686, 1401, 369, 279, 46036, 304, 279, 6176, 34398, 624, 32313], "text": " Noah will look for the peas in the green envelope.\nOkay"}
+{"row_id": "248|initial", "ids": [576, 6176, 16486, 382, 32313, 11, 1077, 594, 1430, 311, 7071, 700], "text": " The green bottle.\n\nOkay, let's try to figure out"}
+{"row_id": "248|current", "ids": [279, 6176, 16486, 271, 32313, 11, 1077, 594, 1430, 311, 7071, 700], "text": " the green bottle\n\nOkay, let's try to figure out"}
+{"row_id": "249|initial", "ids": [60597, 686, 1401, 369, 279, 18575, 304, 279, 6303, 17717, 382, 10061], "text": " Mia will look for the orange in the blue crate.\n\nLet"}
+{"row_id": "249|current", "ids": [279, 6176, 34398, 271, 10061, 594, 1438, 1495, 279, 4357, 3019, 553], "text": " the green envelope\n\nLet's break down the events step by"}
+{"row_id": "250|initial", "ids": [576, 6303, 5476, 624, 785, 32711, 374, 429, 60642, 7726, 279, 438], "text": " The blue container.\nThe reasoning is that Liam moved the as"}
+{"row_id": "250|current", "ids": [60642, 686, 1401, 369, 279, 438, 93689, 304, 279, 6303, 5476, 624], "text": " Liam will look for the asparagus in the blue container.\n"}
+{"row_id": "251|initial", "ids": [576, 6303, 16486, 624, 32313, 11, 1077, 594, 1430, 311, 7071, 700], "text": " The blue bottle.\nOkay, let's try to figure out"}
+{"row_id": "251|current", "ids": [6303, 16486, 271, 32313, 11, 1077, 594, 1430, 311, 7071, 700, 1380], "text": " blue bottle\n\nOkay, let's try to figure out where"}

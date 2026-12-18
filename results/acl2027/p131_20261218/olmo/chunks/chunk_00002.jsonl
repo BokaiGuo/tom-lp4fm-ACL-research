@@ -1,0 +1,24 @@
+{"row_id": "24|initial", "ids": [6437, 69357, 198, 70869, 25, 578, 4495, 4320, 374, 7941, 478, 3196], "text": " blue pantry\nExplanation: The correct answer is smartest based"}
+{"row_id": "24|current", "ids": [6437, 69357, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488, 13], "text": " blue pantry\nExplanation: The answer correctly answers the question."}
+{"row_id": "25|initial", "ids": [6307, 890, 9746, 198, 70869, 25, 1115, 374, 264, 1695, 3187, 13], "text": " green_basket\nExplanation: This is a good example."}
+{"row_id": "25|current", "ids": [6307, 890, 9746, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488], "text": " green_basket\nExplanation: The answer correctly answers the question"}
+{"row_id": "26|initial", "ids": [2579, 32726, 15489, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488], "text": " red treasure chest\nExplanation: The answer correctly answers the question"}
+{"row_id": "26|current", "ids": [2579, 32726, 15489, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488], "text": " red treasure chest\nExplanation: The answer correctly answers the question"}
+{"row_id": "27|initial", "ids": [6437, 18187, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488, 13], "text": " blue crate\nExplanation: The answer correctly answers the question."}
+{"row_id": "27|current", "ids": [6437, 18187, 198, 70869, 25, 1115, 374, 264, 1695, 3187, 13, 578], "text": " blue crate\nExplanation: This is a good example. The"}
+{"row_id": "28|initial", "ids": [2579, 18187, 198, 70869, 25, 47809, 574, 304, 279, 7491, 90179, 3039], "text": " red crate\nExplanation: Owen was in the master_bedroom"}
+{"row_id": "28|current", "ids": [2579, 18187, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488, 13], "text": " red crate\nExplanation: The answer correctly answers the question."}
+{"row_id": "29|initial", "ids": [6307, 18187, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488, 13], "text": " green crate\nExplanation: The answer correctly answers the question."}
+{"row_id": "29|current", "ids": [6307, 18187, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488, 13], "text": " green crate\nExplanation: The answer correctly answers the question."}
+{"row_id": "30|initial", "ids": [6437, 69357, 198, 70869, 25, 578, 68798, 574, 7882, 505, 279, 18397], "text": " blue pantry\nExplanation: The spinach was moved from the dining"}
+{"row_id": "30|current", "ids": [6437, 69357, 198, 70869, 25, 578, 68798, 574, 7882, 505, 279, 18397], "text": " blue pantry\nExplanation: The spinach was moved from the dining"}
+{"row_id": "31|initial", "ids": [6307, 15994, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488, 13], "text": " green bucket\nExplanation: The answer correctly answers the question."}
+{"row_id": "31|current", "ids": [6307, 15994, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488, 13], "text": " green bucket\nExplanation: The answer correctly answers the question."}
+{"row_id": "32|initial", "ids": [6307, 5593, 100257, 100277, 100277, 100277, 100277, 100277, 100277, 100277, 100277, 100277], "text": " green container"}
+{"row_id": "32|current", "ids": [6307, 5593, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488, 13], "text": " green container\nExplanation: The answer correctly answers the question."}
+{"row_id": "33|initial", "ids": [6307, 18187, 198, 70869, 25, 1115, 374, 264, 1695, 3187, 13, 578], "text": " green crate\nExplanation: This is a good example. The"}
+{"row_id": "33|current", "ids": [6307, 18187, 198, 70869, 25, 1115, 374, 264, 1695, 3187, 13, 578], "text": " green crate\nExplanation: This is a good example. The"}
+{"row_id": "34|initial", "ids": [2579, 14351, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488, 13], "text": " red basket\nExplanation: The answer correctly answers the question."}
+{"row_id": "34|current", "ids": [2579, 14351, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488, 13], "text": " red basket\nExplanation: The answer correctly answers the question."}
+{"row_id": "35|initial", "ids": [2579, 32726, 15489, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488], "text": " red treasure chest\nExplanation: The answer correctly answers the question"}
+{"row_id": "35|current", "ids": [2579, 32726, 15489, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488], "text": " red treasure chest\nExplanation: The answer correctly answers the question"}

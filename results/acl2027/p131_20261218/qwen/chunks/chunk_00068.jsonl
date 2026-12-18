@@ -1,0 +1,24 @@
+{"row_id": "816|initial", "ids": [6303, 17717, 198, 32313, 11, 1077, 594, 1430, 311, 7071, 700, 1380], "text": " blue crate\nOkay, let's try to figure out where"}
+{"row_id": "816|current", "ids": [6303, 17717, 198, 32313, 11, 1077, 594, 1430, 311, 7071, 700, 1380], "text": " blue crate\nOkay, let's try to figure out where"}
+{"row_id": "817|initial", "ids": [279, 6303, 5476, 271, 32313, 11, 1077, 594, 1430, 311, 7071, 700], "text": " the blue container\n\nOkay, let's try to figure out"}
+{"row_id": "817|current", "ids": [576, 6303, 5476, 382, 32313, 11, 1077, 594, 1430, 311, 7071, 700], "text": " The blue container.\n\nOkay, let's try to figure out"}
+{"row_id": "818|initial", "ids": [576, 2518, 15621, 382, 32313, 11, 1077, 594, 1430, 311, 7071, 700], "text": " The red bucket.\n\nOkay, let's try to figure out"}
+{"row_id": "818|current", "ids": [2518, 15621, 198, 32313, 11, 1077, 594, 1430, 311, 7071, 700, 1380], "text": " red bucket\nOkay, let's try to figure out where"}
+{"row_id": "819|initial", "ids": [279, 6303, 80088, 198, 10061, 594, 1438, 1495, 279, 32711, 4815, 419], "text": " the blue bathtub\nLet's break down the reasoning behind this"}
+{"row_id": "819|current", "ids": [279, 6303, 80088, 198, 32313, 11, 1077, 594, 1430, 311, 7071, 700], "text": " the blue bathtub\nOkay, let's try to figure out"}
+{"row_id": "820|initial", "ids": [758, 279, 6176, 34398, 382, 32313, 11, 1077, 594, 1430, 311, 7071], "text": " In the green envelope.\n\nOkay, let's try to figure"}
+{"row_id": "820|current", "ids": [758, 279, 6176, 34398, 382, 32313, 11, 1077, 594, 1430, 311, 7071], "text": " In the green envelope.\n\nOkay, let's try to figure"}
+{"row_id": "821|initial", "ids": [279, 2518, 15621, 198, 10061, 594, 1744, 3019, 553, 3019, 311, 3535], "text": " the red bucket\nLet's think step by step to understand"}
+{"row_id": "821|current", "ids": [279, 2518, 15621, 198, 32313, 11, 1077, 594, 1430, 311, 7071, 700], "text": " the red bucket\nOkay, let's try to figure out"}
+{"row_id": "822|initial", "ids": [10147, 64, 686, 1401, 369, 279, 41172, 304, 279, 6303, 87849, 624], "text": " Mila will look for the plum in the blue suitcase.\n"}
+{"row_id": "822|current", "ids": [77796, 686, 1401, 369, 279, 41172, 304, 279, 6303, 87849, 624, 32313], "text": " Ella will look for the plum in the blue suitcase.\nOkay"}
+{"row_id": "823|initial", "ids": [576, 2518, 80088, 624, 32313, 11, 1077, 594, 1430, 311, 7071, 700], "text": " The red bathtub.\nOkay, let's try to figure out"}
+{"row_id": "823|current", "ids": [576, 2518, 80088, 624, 32313, 11, 1077, 594, 1430, 311, 7071, 700], "text": " The red bathtub.\nOkay, let's try to figure out"}
+{"row_id": "824|initial", "ids": [46709, 686, 1401, 369, 279, 37690, 304, 279, 6303, 17717, 624, 32313], "text": " Owen will look for the pear in the blue crate.\nOkay"}
+{"row_id": "824|current", "ids": [60597, 686, 1401, 369, 279, 37690, 304, 279, 6303, 17717, 624, 32313], "text": " Mia will look for the pear in the blue crate.\nOkay"}
+{"row_id": "825|initial", "ids": [576, 6176, 36367, 6922, 374, 304, 279, 6176, 31626, 15138, 624, 32313], "text": " The green_pepper is in the green treasure chest.\nOkay"}
+{"row_id": "825|current", "ids": [59370, 686, 1401, 369, 279, 6176, 36367, 6922, 304, 279, 6176, 31626], "text": " Chloe will look for the green_pepper in the green treasure"}
+{"row_id": "826|initial", "ids": [2518, 80088, 198, 10061, 594, 1438, 1495, 279, 4357, 3019, 553, 3019], "text": " red bathtub\nLet's break down the events step by step"}
+{"row_id": "826|current", "ids": [2518, 80088, 198, 32313, 11, 1077, 594, 1430, 311, 7071, 700, 1380], "text": " red bathtub\nOkay, let's try to figure out where"}
+{"row_id": "827|initial", "ids": [20731, 686, 1401, 369, 279, 41172, 304, 279, 2518, 26482, 624, 10061], "text": " Elizabeth will look for the plum in the red drawer.\nLet"}
+{"row_id": "827|current", "ids": [576, 6303, 80088, 624, 89283, 510, 32, 8, 576, 2518, 26482, 198], "text": " The blue bathtub.\nChoices:\nA) The red drawer\n"}

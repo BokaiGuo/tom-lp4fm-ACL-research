@@ -1,0 +1,24 @@
+{"row_id": "936|initial", "ids": [6307, 18187, 198, 70869, 25, 578, 1455, 14791, 3492, 311, 8454, 279], "text": " green crate\nExplanation: The most suitable word to replace the"}
+{"row_id": "936|current", "ids": [6307, 18187, 198, 70869, 25, 578, 1455, 14791, 3492, 311, 8454, 279], "text": " green crate\nExplanation: The most suitable word to replace the"}
+{"row_id": "937|initial", "ids": [6307, 81188, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488, 13], "text": " green bathtub\nExplanation: The answer correctly answers the question."}
+{"row_id": "937|current", "ids": [6307, 81188, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488, 13], "text": " green bathtub\nExplanation: The answer correctly answers the question."}
+{"row_id": "938|initial", "ids": [6307, 32726, 15489, 100257, 100277, 100277, 100277, 100277, 100277, 100277, 100277, 100277], "text": " green treasure chest"}
+{"row_id": "938|current", "ids": [6307, 32726, 15489, 100257, 100277, 100277, 100277, 100277, 100277, 100277, 100277, 100277], "text": " green treasure chest"}
+{"row_id": "939|initial", "ids": [2579, 18187, 100257, 100277, 100277, 100277, 100277, 100277, 100277, 100277, 100277, 100277], "text": " red crate"}
+{"row_id": "939|current", "ids": [2579, 18187, 198, 70869, 25, 578, 4320, 25, 2579, 18187, 374, 4495], "text": " red crate\nExplanation: The answer: red crate is correct"}
+{"row_id": "940|initial", "ids": [2579, 87041, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488, 13], "text": " red cupboard\nExplanation: The answer correctly answers the question."}
+{"row_id": "940|current", "ids": [2579, 87041, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488, 13], "text": " red cupboard\nExplanation: The answer correctly answers the question."}
+{"row_id": "941|initial", "ids": [6437, 18187, 100257, 100277, 100277, 100277, 100277, 100277, 100277, 100277, 100277, 100277], "text": " blue crate"}
+{"row_id": "941|current", "ids": [6437, 18187, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488, 13], "text": " blue crate\nExplanation: The answer correctly answers the question."}
+{"row_id": "942|initial", "ids": [6437, 5593, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488, 13], "text": " blue container\nExplanation: The answer correctly answers the question."}
+{"row_id": "942|current", "ids": [6437, 5593, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488, 13], "text": " blue container\nExplanation: The answer correctly answers the question."}
+{"row_id": "943|initial", "ids": [6307, 87041, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488, 13], "text": " green cupboard\nExplanation: The answer correctly answers the question."}
+{"row_id": "943|current", "ids": [6307, 87041, 198, 70869, 25, 578, 1193, 1732, 889, 1436, 617, 7882], "text": " green cupboard\nExplanation: The only person who could have moved"}
+{"row_id": "944|initial", "ids": [2579, 15994, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488, 13], "text": " red bucket\nExplanation: The answer correctly answers the question."}
+{"row_id": "944|current", "ids": [2579, 15994, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488, 13], "text": " red bucket\nExplanation: The answer correctly answers the question."}
+{"row_id": "945|initial", "ids": [6307, 32726, 15489, 198, 70869, 25, 578, 9038, 819, 574, 7882, 311], "text": " green treasure chest\nExplanation: The radish was moved to"}
+{"row_id": "945|current", "ids": [6307, 32726, 15489, 198, 70869, 25, 578, 9038, 819, 574, 7882, 311], "text": " green treasure chest\nExplanation: The radish was moved to"}
+{"row_id": "946|initial", "ids": [2579, 81188, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488, 13], "text": " red bathtub\nExplanation: The answer correctly answers the question."}
+{"row_id": "946|current", "ids": [2579, 81188, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488, 13], "text": " red bathtub\nExplanation: The answer correctly answers the question."}
+{"row_id": "947|initial", "ids": [6307, 15994, 198, 70869, 25, 578, 1193, 1732, 889, 1436, 617, 2231], "text": " green bucket\nExplanation: The only person who could have put"}
+{"row_id": "947|current", "ids": [6307, 15994, 198, 70869, 25, 578, 1193, 1732, 889, 1436, 617, 7882], "text": " green bucket\nExplanation: The only person who could have moved"}

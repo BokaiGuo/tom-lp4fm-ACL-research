@@ -1,0 +1,24 @@
+{"row_id": "864|initial", "ids": [2160, 4260, 686, 1401, 369, 279, 43096, 304, 279, 6303, 5476, 624], "text": " Isla will look for the banana in the blue container.\n"}
+{"row_id": "864|current", "ids": [46709, 686, 1401, 369, 279, 43096, 304, 279, 6303, 5476, 624, 40], "text": " Owen will look for the banana in the blue container.\nI"}
+{"row_id": "865|initial", "ids": [59287, 686, 1401, 369, 279, 78176, 304, 279, 2518, 15621, 624, 10061], "text": " Olivia will look for the broccoli in the red bucket.\nLet"}
+{"row_id": "865|current", "ids": [758, 279, 2518, 15621, 624, 785, 78176, 374, 304, 279, 2518, 15621], "text": " In the red bucket.\nThe broccoli is in the red bucket"}
+{"row_id": "866|initial", "ids": [279, 6176, 26482, 198, 32313, 11, 1077, 594, 1430, 311, 7071, 700], "text": " the green drawer\nOkay, let's try to figure out"}
+{"row_id": "866|current", "ids": [362, 12487, 686, 1401, 369, 279, 6176, 36367, 6922, 304, 279, 6176], "text": " Aiden will look for the green_pepper in the green"}
+{"row_id": "867|initial", "ids": [279, 6176, 85941, 198, 32313, 11, 1077, 594, 1430, 311, 7071, 700], "text": " the green cupboard\nOkay, let's try to figure out"}
+{"row_id": "867|current", "ids": [576, 37327, 374, 304, 279, 6176, 85941, 624, 32313, 11, 1077, 594], "text": " The onion is in the green cupboard.\nOkay, let's"}
+{"row_id": "868|initial", "ids": [2160, 4260, 686, 1401, 369, 279, 8862, 812, 304, 279, 2518, 85941], "text": " Isla will look for the radish in the red cupboard"}
+{"row_id": "868|current", "ids": [576, 2518, 85941, 624, 14582, 25, 10967, 686, 2160, 4260, 1401, 369], "text": " The red cupboard.\nQuestion: Where will Isla look for"}
+{"row_id": "869|initial", "ids": [279, 6176, 26482, 198, 10061, 594, 1438, 1495, 279, 4357, 311, 8253], "text": " the green drawer\nLet's break down the events to determine"}
+{"row_id": "869|current", "ids": [362, 4204, 686, 1401, 369, 279, 49525, 304, 279, 6176, 26482, 624], "text": " Aria will look for the pumpkin in the green drawer.\n"}
+{"row_id": "870|initial", "ids": [279, 6176, 3745, 198, 785, 32711, 374, 429, 47261, 7726, 279, 6176], "text": " the green box\nThe reasoning is that Hannah moved the green"}
+{"row_id": "870|current", "ids": [279, 6176, 3745, 271, 10061, 594, 1438, 1495, 279, 4357, 311, 8253], "text": " the green box\n\nLet's break down the events to determine"}
+{"row_id": "871|initial", "ids": [6303, 15621, 198, 10061, 594, 1438, 1495, 279, 4357, 3019, 553, 3019], "text": " blue bucket\nLet's break down the events step by step"}
+{"row_id": "871|current", "ids": [6303, 15621, 271, 10061, 594, 1438, 1495, 279, 4357, 3019, 553, 3019], "text": " blue bucket\n\nLet's break down the events step by step"}
+{"row_id": "872|initial", "ids": [2518, 15621, 198, 785, 32711, 374, 429, 90879, 5485, 362, 12487, 3271], "text": " red bucket\nThe reasoning is that Amelia saw Aiden move"}
+{"row_id": "872|current", "ids": [362, 12487, 686, 1401, 369, 279, 64908, 304, 279, 2518, 15621, 624], "text": " Aiden will look for the grapes in the red bucket.\n"}
+{"row_id": "873|initial", "ids": [18919, 5183, 686, 1401, 369, 279, 43096, 304, 279, 2518, 26482, 624], "text": " Jayden will look for the banana in the red drawer.\n"}
+{"row_id": "873|current", "ids": [59370, 686, 1401, 369, 279, 43096, 304, 279, 2518, 26482, 624, 10061], "text": " Chloe will look for the banana in the red drawer.\nLet"}
+{"row_id": "874|initial", "ids": [576, 6303, 5476, 624, 32313, 11, 1077, 594, 1430, 311, 7071, 700], "text": " The blue container.\nOkay, let's try to figure out"}
+{"row_id": "874|current", "ids": [362, 12487, 686, 1401, 369, 279, 41719, 304, 279, 6303, 5476, 624], "text": " Aiden will look for the lime in the blue container.\n"}
+{"row_id": "875|initial", "ids": [576, 2518, 15621, 624, 10061, 594, 1438, 1495, 279, 32711, 1588, 13], "text": " The red bucket.\nLet's break down the reasoning here."}
+{"row_id": "875|current", "ids": [279, 2518, 15621, 198, 10061, 594, 1438, 1495, 279, 32711, 1588, 13], "text": " the red bucket\nLet's break down the reasoning here."}

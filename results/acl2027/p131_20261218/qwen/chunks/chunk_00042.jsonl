@@ -1,0 +1,24 @@
+{"row_id": "504|initial", "ids": [12375, 686, 1401, 369, 279, 51152, 35598, 304, 279, 6176, 34398, 624], "text": " William will look for the grapefruit in the green envelope.\n"}
+{"row_id": "504|current", "ids": [6176, 34398, 271, 32313, 11, 1077, 594, 1430, 311, 7071, 700, 1380], "text": " green envelope\n\nOkay, let's try to figure out where"}
+{"row_id": "505|initial", "ids": [279, 2518, 80088, 198, 32313, 11, 1077, 594, 1430, 311, 7071, 700], "text": " the red bathtub\nOkay, let's try to figure out"}
+{"row_id": "505|current", "ids": [279, 6176, 17717, 271, 32313, 11, 1077, 594, 1430, 311, 7071, 700], "text": " the green crate\n\nOkay, let's try to figure out"}
+{"row_id": "506|initial", "ids": [576, 6303, 16486, 382, 785, 32711, 374, 429, 2160, 71590, 5485, 12375], "text": " The blue bottle.\n\nThe reasoning is that Isabella saw William"}
+{"row_id": "506|current", "ids": [6303, 16486, 198, 785, 32711, 374, 429, 12375, 7726, 279, 70555, 311], "text": " blue bottle\nThe reasoning is that William moved the lettuce to"}
+{"row_id": "507|initial", "ids": [18919, 5183, 686, 1401, 369, 279, 64908, 304, 279, 2518, 80088, 624], "text": " Jayden will look for the grapes in the red bathtub.\n"}
+{"row_id": "507|current", "ids": [279, 2518, 80088, 198, 32313, 11, 1077, 594, 1430, 311, 7071, 700], "text": " the red bathtub\nOkay, let's try to figure out"}
+{"row_id": "508|initial", "ids": [279, 2518, 14024, 271, 10061, 594, 1438, 1495, 279, 4357, 3019, 553], "text": " the red basket\n\nLet's break down the events step by"}
+{"row_id": "508|current", "ids": [279, 2518, 14024, 198, 32313, 11, 1077, 594, 1430, 311, 7071, 700], "text": " the red basket\nOkay, let's try to figure out"}
+{"row_id": "509|initial", "ids": [2518, 87849, 198, 32313, 11, 1077, 594, 1430, 311, 7071, 700, 1380], "text": " red suitcase\nOkay, let's try to figure out where"}
+{"row_id": "509|current", "ids": [2518, 87849, 271, 32313, 11, 1077, 594, 1430, 311, 7071, 700, 1380], "text": " red suitcase\n\nOkay, let's try to figure out where"}
+{"row_id": "510|initial", "ids": [576, 6176, 26482, 382, 32313, 11, 1077, 594, 1430, 311, 7071, 700], "text": " The green drawer.\n\nOkay, let's try to figure out"}
+{"row_id": "510|current", "ids": [279, 6176, 26482, 271, 32313, 11, 1077, 594, 1430, 311, 7071, 700], "text": " the green drawer\n\nOkay, let's try to figure out"}
+{"row_id": "511|initial", "ids": [279, 6176, 31626, 15138, 198, 10061, 594, 1438, 1495, 279, 4357, 3019], "text": " the green treasure chest\nLet's break down the events step"}
+{"row_id": "511|current", "ids": [758, 279, 6176, 31626, 15138, 624, 32313, 11, 1077, 594, 1430, 311], "text": " In the green treasure chest.\nOkay, let's try to"}
+{"row_id": "512|initial", "ids": [12375, 686, 1401, 369, 279, 13776, 304, 279, 6303, 5476, 624, 10061], "text": " William will look for the corn in the blue container.\nLet"}
+{"row_id": "512|current", "ids": [362, 12487, 686, 1401, 369, 279, 13776, 304, 279, 6303, 5476, 624], "text": " Aiden will look for the corn in the blue container.\n"}
+{"row_id": "513|initial", "ids": [46709, 7726, 279, 77082, 311, 279, 6303, 87849, 13, 2055, 11, 62164], "text": " Owen moved the pineapple to the blue suitcase. So, Ethan"}
+{"row_id": "513|current", "ids": [46709, 686, 1401, 369, 279, 77082, 304, 279, 6303, 87849, 624, 32313], "text": " Owen will look for the pineapple in the blue suitcase.\nOkay"}
+{"row_id": "514|initial", "ids": [2518, 87849, 271, 10061, 594, 1438, 1495, 279, 4357, 3019, 553, 3019], "text": " red suitcase\n\nLet's break down the events step by step"}
+{"row_id": "514|current", "ids": [2518, 87849, 271, 10061, 594, 1438, 1495, 279, 4357, 3019, 553, 3019], "text": " red suitcase\n\nLet's break down the events step by step"}
+{"row_id": "515|initial", "ids": [576, 6303, 87849, 624, 10061, 594, 1438, 1495, 279, 32711, 1588, 624], "text": " The blue suitcase.\nLet's break down the reasoning here.\n"}
+{"row_id": "515|current", "ids": [90879, 686, 1401, 369, 279, 2484, 573, 304, 279, 6303, 87849, 624], "text": " Amelia will look for the turnip in the blue suitcase.\n"}

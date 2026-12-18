@@ -1,0 +1,24 @@
+{"row_id": "900|initial", "ids": [6307, 81188, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488, 13], "text": " green bathtub\nExplanation: The answer correctly answers the question."}
+{"row_id": "900|current", "ids": [6307, 81188, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488, 13], "text": " green bathtub\nExplanation: The answer correctly answers the question."}
+{"row_id": "901|initial", "ids": [6307, 35498, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488, 13], "text": " green envelope\nExplanation: The answer correctly answers the question."}
+{"row_id": "901|current", "ids": [6307, 35498, 198, 70869, 25, 578, 1193, 1732, 889, 1436, 617, 2231], "text": " green envelope\nExplanation: The only person who could have put"}
+{"row_id": "902|initial", "ids": [6307, 18187, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488, 13], "text": " green crate\nExplanation: The answer correctly answers the question."}
+{"row_id": "902|current", "ids": [6307, 18187, 198, 70869, 25, 578, 24149, 574, 7882, 505, 279, 6307], "text": " green crate\nExplanation: The apple was moved from the green"}
+{"row_id": "903|initial", "ids": [2579, 87041, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488, 13], "text": " red cupboard\nExplanation: The answer correctly answers the question."}
+{"row_id": "903|current", "ids": [2579, 87041, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488, 13], "text": " red cupboard\nExplanation: The answer correctly answers the question."}
+{"row_id": "904|initial", "ids": [2579, 27580, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488, 13], "text": " red drawer\nExplanation: The answer correctly answers the question."}
+{"row_id": "904|current", "ids": [2579, 27580, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488, 13], "text": " red drawer\nExplanation: The answer correctly answers the question."}
+{"row_id": "905|initial", "ids": [6307, 14351, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488, 13], "text": " green basket\nExplanation: The answer correctly answers the question."}
+{"row_id": "905|current", "ids": [6307, 14351, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488, 13], "text": " green basket\nExplanation: The answer correctly answers the question."}
+{"row_id": "906|initial", "ids": [6437, 16893, 198, 70869, 25, 578, 1193, 2035, 1405, 279, 71655, 1436], "text": " blue bottle\nExplanation: The only place where the lettuce could"}
+{"row_id": "906|current", "ids": [6437, 16893, 198, 70869, 25, 578, 1193, 2035, 1405, 362, 4298, 1436], "text": " blue bottle\nExplanation: The only place where Aria could"}
+{"row_id": "907|initial", "ids": [2579, 27580, 198, 70869, 25, 578, 1193, 2035, 1405, 279, 38790, 1436], "text": " red drawer\nExplanation: The only place where the pear could"}
+{"row_id": "907|current", "ids": [2579, 27580, 198, 70869, 25, 578, 1193, 2035, 1405, 279, 38790, 1436], "text": " red drawer\nExplanation: The only place where the pear could"}
+{"row_id": "908|initial", "ids": [6307, 88949, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488, 13], "text": " green suitcase\nExplanation: The answer correctly answers the question."}
+{"row_id": "908|current", "ids": [6307, 88949, 198, 70869, 25, 7762, 52383, 279, 62862, 323, 1243, 10862], "text": " green suitcase\nExplanation: Jack exited the staircase and then entered"}
+{"row_id": "909|initial", "ids": [6437, 15994, 198, 70869, 25, 578, 4495, 4320, 374, 4495, 1606, 279], "text": " blue bucket\nExplanation: The correct answer is correct because the"}
+{"row_id": "909|current", "ids": [6437, 15994, 198, 70869, 25, 578, 4495, 4320, 374, 4495, 1606, 279], "text": " blue bucket\nExplanation: The correct answer is correct because the"}
+{"row_id": "910|initial", "ids": [2579, 14351, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488, 13], "text": " red basket\nExplanation: The answer correctly answers the question."}
+{"row_id": "910|current", "ids": [2579, 14351, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488, 13], "text": " red basket\nExplanation: The answer correctly answers the question."}
+{"row_id": "911|initial", "ids": [6437, 18187, 100257, 100277, 100277, 100277, 100277, 100277, 100277, 100277, 100277, 100277], "text": " blue crate"}
+{"row_id": "911|current", "ids": [6437, 18187, 198, 70869, 25, 578, 4495, 4320, 374, 4495, 1606, 279], "text": " blue crate\nExplanation: The correct answer is correct because the"}

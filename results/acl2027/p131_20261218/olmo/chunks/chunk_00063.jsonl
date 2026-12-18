@@ -1,0 +1,24 @@
+{"row_id": "756|initial", "ids": [2579, 27580, 198, 70869, 25, 578, 1193, 1732, 889, 1436, 617, 7882], "text": " red drawer\nExplanation: The only person who could have moved"}
+{"row_id": "756|current", "ids": [2579, 27580, 198, 70869, 25, 578, 1193, 1732, 889, 1436, 617, 7882], "text": " red drawer\nExplanation: The only person who could have moved"}
+{"row_id": "757|initial", "ids": [6437, 69357, 198, 70869, 25, 1115, 374, 264, 1695, 4320, 13, 578], "text": " blue pantry\nExplanation: This is a good answer. The"}
+{"row_id": "757|current", "ids": [6437, 69357, 198, 70869, 25, 60470, 7882, 279, 3090, 72218, 505, 279], "text": " blue pantry\nExplanation: Chloe moved the watermelon from the"}
+{"row_id": "758|initial", "ids": [6437, 18187, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488, 13], "text": " blue crate\nExplanation: The answer correctly answers the question."}
+{"row_id": "758|current", "ids": [6437, 18187, 198, 70869, 25, 578, 4320, 374, 4495, 3196, 389, 279], "text": " blue crate\nExplanation: The answer is correct based on the"}
+{"row_id": "759|initial", "ids": [6437, 16893, 100257, 100277, 100277, 100277, 100277, 100277, 100277, 100277, 100277, 100277], "text": " blue bottle"}
+{"row_id": "759|current", "ids": [6437, 16893, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488, 13], "text": " blue bottle\nExplanation: The answer correctly answers the question."}
+{"row_id": "760|initial", "ids": [2579, 87041, 100257, 100277, 100277, 100277, 100277, 100277, 100277, 100277, 100277, 100277], "text": " red cupboard"}
+{"row_id": "760|current", "ids": [2579, 87041, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488, 13], "text": " red cupboard\nExplanation: The answer correctly answers the question."}
+{"row_id": "761|initial", "ids": [2579, 87041, 198, 70869, 25, 578, 1455, 4461, 3813, 369, 279, 42120], "text": " red cupboard\nExplanation: The most likely location for the tomato"}
+{"row_id": "761|current", "ids": [2579, 87041, 198, 70869, 25, 578, 1455, 14791, 3492, 311, 8454, 279], "text": " red cupboard\nExplanation: The most suitable word to replace the"}
+{"row_id": "762|initial", "ids": [2579, 32726, 15489, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488], "text": " red treasure chest\nExplanation: The answer correctly answers the question"}
+{"row_id": "762|current", "ids": [2579, 32726, 15489, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488], "text": " red treasure chest\nExplanation: The answer correctly answers the question"}
+{"row_id": "763|initial", "ids": [6307, 15994, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488, 13], "text": " green bucket\nExplanation: The answer correctly answers the question."}
+{"row_id": "763|current", "ids": [6307, 32726, 15489, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488], "text": " green treasure chest\nExplanation: The answer correctly answers the question"}
+{"row_id": "764|initial", "ids": [6307, 27580, 198, 70869, 25, 578, 4495, 4320, 374, 7941, 398, 13], "text": " green drawer\nExplanation: The correct answer is smartly."}
+{"row_id": "764|current", "ids": [6307, 27580, 198, 70869, 25, 578, 4495, 4320, 374, 4495, 1606, 279], "text": " green drawer\nExplanation: The correct answer is correct because the"}
+{"row_id": "765|initial", "ids": [2579, 81188, 198, 70869, 25, 578, 1193, 2035, 1405, 279, 9038, 819], "text": " red bathtub\nExplanation: The only place where the radish"}
+{"row_id": "765|current", "ids": [2579, 81188, 198, 70869, 25, 578, 9038, 819, 574, 7882, 505, 279], "text": " red bathtub\nExplanation: The radish was moved from the"}
+{"row_id": "766|initial", "ids": [2579, 95607, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488, 13], "text": " red_drawer\nExplanation: The answer correctly answers the question."}
+{"row_id": "766|current", "ids": [2579, 95607, 198, 70869, 25, 578, 4320, 12722, 11503, 279, 3488, 13], "text": " red_drawer\nExplanation: The answer correctly answers the question."}
+{"row_id": "767|initial", "ids": [6437, 88949, 198, 70869, 25, 578, 73700, 574, 7882, 311, 279, 6437], "text": " blue suitcase\nExplanation: The strawberry was moved to the blue"}
+{"row_id": "767|current", "ids": [6437, 88949, 198, 70869, 25, 7762, 7882, 279, 73700, 505, 279, 18397], "text": " blue suitcase\nExplanation: Jack moved the strawberry from the dining"}
