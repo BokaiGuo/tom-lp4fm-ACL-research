@@ -1,0 +1,52 @@
+{
+  "claim_eligible": false,
+  "posthoc": true,
+  "tomi": {
+    "discordant_nonmover_room_to": {
+      "current": 107,
+      "unmapped": 5,
+      "initial": 16
+    },
+    "format_scores_sha256": "3273ebd5b9f3c5fde0236c6aa14f2de39c79234291618797ac4fd7d5687b7557",
+    "container_scores_sha256": "5daa3dc7d63dcf1764e815fc6dd7d3ad98903d162b0dd3e6c232a813a994783c"
+  },
+  "hitom": {
+    "format": {
+      "counts": {
+        "all": {
+          "correct": 229,
+          "wrong_official_container": 327,
+          "other_unmapped": 103,
+          "exact_story_room": 166,
+          "exact_story_line_number": 375
+        },
+        "order_1": {
+          "wrong_official_container": 54,
+          "other_unmapped": 38,
+          "correct": 49,
+          "exact_story_room": 7,
+          "exact_story_line_number": 92
+        }
+      },
+      "scores_sha256": "95a86193a01ae790800e9403cab515eecd30ce0bc7f927e14a570dc7ba7d341e"
+    },
+    "container": {
+      "counts": {
+        "all": {
+          "correct": 319,
+          "wrong_official_container": 434,
+          "other_unmapped": 72,
+          "exact_story_room": 8,
+          "exact_story_line_number": 367
+        },
+        "order_1": {
+          "wrong_official_container": 64,
+          "other_unmapped": 14,
+          "correct": 65,
+          "exact_story_line_number": 97
+        }
+      },
+      "scores_sha256": "32548640cfe91e83b10d678c3a97f819cfc65e8447ddb9e04efe353d4c677c32"
+    }
+  }
+}
