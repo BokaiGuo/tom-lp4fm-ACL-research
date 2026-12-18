@@ -20,12 +20,13 @@ import run as evaluation
 
 RESULTS = REPO / "results/acl2027/p131_20261218"
 OUTPUT = RESULTS / "role_analysis.json"
+STOP_MANIFEST = RESULTS / "line_stop_ids.json"
 MODELS = ("qwen", "olmo")
-EOS = {"qwen": {151645, 151643}, "olmo": {100257}}
 
 
 def main():
     stories = evaluation.parse_stories(evaluation.get_archive())
+    stop_manifest = json.loads(STOP_MANIFEST.read_text())
     masks = {
         "discordant": np.array([story["discordant"] for story in stories]),
         "concordant": np.array([not story["discordant"] for story in stories]),
@@ -38,6 +39,8 @@ def main():
         folder = RESULTS / model
         rows = [json.loads(line) for line in (folder / "scores.jsonl").read_text().splitlines()]
         progress = json.loads((folder / "progress.json").read_text())
+        stop_info = stop_manifest["models"][model]
+        stop_ids = set(stop_info["eos_ids"] + stop_info["newline_ending_token_ids"])
         assert len(rows) == 1998
         labels = np.array([
             evaluation.map_answer(row["text"], story["names"]) or "unknown"
@@ -50,7 +53,7 @@ def main():
         predictions[model] = dict(
             labels=labels, known=labels != "unknown", correct=labels == gold,
             budget=np.array([
-                not any(token in EOS[model] for token in row["ids"])
+                not any(token in stop_ids for token in row["ids"])
                 for row in rows
             ], dtype=bool).reshape(-1, 2),
         )
@@ -58,6 +61,7 @@ def main():
             revision=progress["identity"]["revision"],
             input_sha256=progress["identity"]["inputs"],
             output_sha256=hashlib.sha256((folder / "scores.jsonl").read_bytes()).hexdigest(),
+            stop_ids_sha256=stop_info["stop_ids_sha256"],
         )
 
     for stratum, mask in masks.items():

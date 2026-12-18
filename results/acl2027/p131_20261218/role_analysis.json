@@ -20,7 +20,7 @@
                 0.2599009900990099
               ],
               "coverage": 0.9331683168316832,
-              "budget_exhausted": 404
+              "budget_exhausted": 26
             },
             "mover": {
               "correct": 399,
@@ -31,7 +31,7 @@
                 0.9975247524752475
               ],
               "coverage": 0.9876237623762376,
-              "budget_exhausted": 404
+              "budget_exhausted": 14
             }
           },
           "both_correct": 88,
@@ -48,7 +48,7 @@
                 0.06435643564356436
               ],
               "coverage": 0.9975247524752475,
-              "budget_exhausted": 383
+              "budget_exhausted": 0
             },
             "mover": {
               "correct": 396,
@@ -59,7 +59,7 @@
                 0.9925742574257426
               ],
               "coverage": 0.9975247524752475,
-              "budget_exhausted": 384
+              "budget_exhausted": 0
             }
           },
           "both_correct": 11,
@@ -97,7 +97,7 @@
                 0.9243697478991597
               ],
               "coverage": 0.9630252100840336,
-              "budget_exhausted": 595
+              "budget_exhausted": 37
             },
             "mover": {
               "correct": 586,
@@ -108,7 +108,7 @@
                 0.9932773109243698
               ],
               "coverage": 0.984873949579832,
-              "budget_exhausted": 595
+              "budget_exhausted": 30
             }
           },
           "both_correct": 529,
@@ -125,7 +125,7 @@
                 0.9831932773109243
               ],
               "coverage": 0.9966386554621849,
-              "budget_exhausted": 567
+              "budget_exhausted": 0
             },
             "mover": {
               "correct": 587,
@@ -136,7 +136,7 @@
                 0.9949579831932773
               ],
               "coverage": 0.9983193277310924,
-              "budget_exhausted": 565
+              "budget_exhausted": 0
             }
           },
           "both_correct": 576,
@@ -174,7 +174,7 @@
                 0.6546546546546547
               ],
               "coverage": 0.950950950950951,
-              "budget_exhausted": 999
+              "budget_exhausted": 63
             },
             "mover": {
               "correct": 985,
@@ -185,7 +185,7 @@
                 0.992992992992993
               ],
               "coverage": 0.985985985985986,
-              "budget_exhausted": 999
+              "budget_exhausted": 44
             }
           },
           "both_correct": 617,
@@ -202,7 +202,7 @@
                 0.6256256256256256
               ],
               "coverage": 0.996996996996997,
-              "budget_exhausted": 950
+              "budget_exhausted": 0
             },
             "mover": {
               "correct": 983,
@@ -213,7 +213,7 @@
                 0.990990990990991
               ],
               "coverage": 0.997997997997998,
-              "budget_exhausted": 949
+              "budget_exhausted": 0
             }
           },
           "both_correct": 587,
@@ -242,12 +242,14 @@
     "qwen": {
       "revision": "modelscope-snapshot-20261209",
       "input_sha256": "c9f8394fcc9943ffca6156acf187d1ea16edc829630a003184c04b6871ad82b3",
-      "output_sha256": "4f0a9a8383b562cc4bb56dac0899f0d0b3274ff33f365d0fa1f24bd306bad159"
+      "output_sha256": "4f0a9a8383b562cc4bb56dac0899f0d0b3274ff33f365d0fa1f24bd306bad159",
+      "stop_ids_sha256": "ba4ab7cbdb943a79f20c42fe179955b6a72968b9ea0eb89707f7be1e69a1e11b"
     },
     "olmo": {
       "revision": "a1847dff35000b4271fa70afc5db10fd29fedbdf",
       "input_sha256": "c9f8394fcc9943ffca6156acf187d1ea16edc829630a003184c04b6871ad82b3",
-      "output_sha256": "e95fb28a1d2afd90235a365f9c1fd270e4464b54820ff0e5b01bbcda727f7db7"
+      "output_sha256": "e95fb28a1d2afd90235a365f9c1fd270e4464b54820ff0e5b01bbcda727f7db7",
+      "stop_ids_sha256": "5030d947339e3b950a16bea24d1d74a9b26f6e831270d1212c1b61d4f62960ea"
     }
   }
 }

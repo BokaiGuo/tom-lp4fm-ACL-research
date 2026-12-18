@@ -1,0 +1,24 @@
+{"row_id": "840|initial", "ids": [2160, 71590, 686, 1401, 369, 279, 77082, 304, 279, 6303, 68257, 624], "text": " Isabella will look for the pineapple in the blue pantry.\n", "budget_exhausted": false}
+{"row_id": "840|current", "ids": [279, 6176, 3745, 198], "text": " the green box\n", "budget_exhausted": false}
+{"row_id": "841|initial", "ids": [70371, 686, 1401, 369, 279, 3015, 71118, 304, 279, 6303, 68257, 624], "text": " Sophia will look for the watermelon in the blue pantry.\n", "budget_exhausted": false}
+{"row_id": "841|current", "ids": [6303, 68257, 271], "text": " blue pantry\n\n", "budget_exhausted": false}
+{"row_id": "842|initial", "ids": [576, 6176, 26482, 624], "text": " The green drawer.\n", "budget_exhausted": false}
+{"row_id": "842|current", "ids": [576, 6176, 3745, 382], "text": " The green box.\n\n", "budget_exhausted": false}
+{"row_id": "843|initial", "ids": [10147, 64, 686, 1401, 369, 279, 73773, 304, 279, 6303, 87849, 624], "text": " Mila will look for the cabbage in the blue suitcase.\n", "budget_exhausted": false}
+{"row_id": "843|current", "ids": [279, 6303, 87849, 271], "text": " the blue suitcase\n\n", "budget_exhausted": false}
+{"row_id": "844|initial", "ids": [576, 6176, 26482, 624], "text": " The green drawer.\n", "budget_exhausted": false}
+{"row_id": "844|current", "ids": [576, 6176, 26482, 624], "text": " The green drawer.\n", "budget_exhausted": false}
+{"row_id": "845|initial", "ids": [10147, 64, 686, 1401, 369, 279, 7413, 318, 1645, 304, 279, 6176, 80088, 624], "text": " Mila will look for the persimmon in the green bathtub.\n", "budget_exhausted": false}
+{"row_id": "845|current", "ids": [279, 6176, 80088, 198], "text": " the green bathtub\n", "budget_exhausted": false}
+{"row_id": "846|initial", "ids": [362, 4204, 686, 1401, 369, 279, 64932, 304, 279, 6303, 31626, 15138, 624], "text": " Aria will look for the cucumber in the blue treasure chest.\n", "budget_exhausted": false}
+{"row_id": "846|current", "ids": [758, 279, 6176, 15621, 624], "text": " In the green bucket.\n", "budget_exhausted": false}
+{"row_id": "847|initial", "ids": [90879, 686, 1401, 369, 279, 41172, 304, 279, 6176, 31626, 15138, 624], "text": " Amelia will look for the plum in the green treasure chest.\n", "budget_exhausted": false}
+{"row_id": "847|current", "ids": [12375, 686, 1401, 369, 279, 41172, 304, 279, 6176, 31626, 15138, 624], "text": " William will look for the plum in the green treasure chest.\n", "budget_exhausted": false}
+{"row_id": "848|initial", "ids": [60642, 686, 1401, 369, 279, 64908, 304, 279, 2518, 31626, 15138, 624], "text": " Liam will look for the grapes in the red treasure chest.\n", "budget_exhausted": false}
+{"row_id": "848|current", "ids": [758, 279, 2518, 31626, 15138, 624], "text": " In the red treasure chest.\n", "budget_exhausted": false}
+{"row_id": "849|initial", "ids": [60642, 686, 1401, 369, 279, 3015, 71118, 304, 279, 6176, 3745, 624], "text": " Liam will look for the watermelon in the green box.\n", "budget_exhausted": false}
+{"row_id": "849|current", "ids": [59287, 686, 1401, 369, 279, 3015, 71118, 304, 279, 6176, 3745, 624], "text": " Olivia will look for the watermelon in the green box.\n", "budget_exhausted": false}
+{"row_id": "850|initial", "ids": [576, 2518, 17717, 382], "text": " The red crate.\n\n", "budget_exhausted": false}
+{"row_id": "850|current", "ids": [59287, 686, 1401, 369, 279, 10581, 263, 304, 279, 2518, 17717, 624], "text": " Olivia will look for the melon in the red crate.\n", "budget_exhausted": false}
+{"row_id": "851|initial", "ids": [70371, 686, 1401, 369, 279, 46036, 304, 279, 2518, 14024, 624], "text": " Sophia will look for the peas in the red basket.\n", "budget_exhausted": false}
+{"row_id": "851|current", "ids": [576, 2518, 14024, 624], "text": " The red basket.\n", "budget_exhausted": false}

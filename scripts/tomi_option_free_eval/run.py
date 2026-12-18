@@ -32,6 +32,38 @@ def digest(path):
         return hashlib.file_digest(source, "sha256").hexdigest()
 
 
+def has_model_weights(files):
+    return any(name.endswith((".safetensors", ".bin")) for name in files)
+
+
+def prefer_safetensors(files):
+    return any(name.endswith(".safetensors") for name in files)
+
+
+def verify_qwen_checkpoint(model_id, files):
+    if model_id != QWEN_LOCK["model"]:
+        return
+    mismatches = {
+        name: (expected, files.get(name))
+        for name, expected in QWEN_LOCK["files"].items()
+        if files.get(name) != expected
+    }
+    if mismatches:
+        raise RuntimeError("Qwen checkpoint SHA-256 mismatch: "
+                           + json.dumps(mismatches, sort_keys=True))
+
+
+def generation_stop_ids(eos_token_id, newline_token_ids):
+    eos_ids = eos_token_id if isinstance(eos_token_id, list) else [eos_token_id]
+    return list(dict.fromkeys([*(token for token in eos_ids if token is not None),
+                               *newline_token_ids]))
+
+
+def newline_ending_token_ids(tokenizer):
+    return [token_id for token_id in range(len(tokenizer))
+            if "\n" in tokenizer.decode([token_id], skip_special_tokens=True)]
+
+
 def write_json(path, value):
     temp = path.with_suffix(".tmp")
     temp.write_text(json.dumps(value, indent=2) + "\n", encoding="utf-8")
@@ -114,10 +146,11 @@ def load_snapshot(label, model_id, revision, output, source):
     if local.is_dir():
         snapshot = local.resolve()
         all_files = sorted(path for path in snapshot.rglob("*") if path.is_file())
-        model_files = [path for path in all_files if path.suffix == ".safetensors"]
+        model_files = [path for path in all_files if path.suffix in {".safetensors", ".bin"}]
         if not model_files:
-            raise RuntimeError(f"No safetensors weights found at {snapshot}")
+            raise RuntimeError(f"No supported weights found at {snapshot}")
         file_hashes = {str(path.relative_to(snapshot)): digest(path) for path in all_files}
+        verify_qwen_checkpoint(model_id, file_hashes)
         fingerprint = hashlib.sha256()
         for path in model_files:
             fingerprint.update(str(path.relative_to(snapshot)).encode())
@@ -133,7 +166,7 @@ def load_snapshot(label, model_id, revision, output, source):
         locked_provider = locked["provider"]
         if locked_provider == "huggingface":
             revision = locked["commit"]
-    patterns = ["LICENSE", "*.json", "*.txt", "*.model", "*.tiktoken", "*.jinja", "*.py", "*.safetensors"]
+    patterns = ["LICENSE", "*.json", "*.txt", "*.model", "*.tiktoken", "*.jinja", "*.py", "*.safetensors", "*.bin"]
     providers = ([locked_provider] if locked_provider else
                  ["huggingface", "modelscope"] if source == "auto" else [source])
     failures = []
@@ -156,13 +189,9 @@ def load_snapshot(label, model_id, revision, output, source):
                 str(file.relative_to(path)): digest(file)
                 for file in sorted(path.rglob("*")) if file.is_file()
             }
-            if model_id == QWEN_LOCK["model"]:
-                mismatches = {name: (expected, file_hashes.get(name))
-                              for name, expected in QWEN_LOCK["files"].items()
-                              if file_hashes.get(name) != expected}
-                if mismatches:
-                    raise RuntimeError("Qwen checkpoint SHA-256 mismatch: "
-                                       + json.dumps(mismatches, sort_keys=True))
+            if not has_model_weights(file_hashes):
+                raise RuntimeError(f"Snapshot at {path} has no safetensors or PyTorch weights")
+            verify_qwen_checkpoint(model_id, file_hashes)
             write_json(resolution_file, dict(requested=requested, provider=provider,
                                              commit=commit, files=file_hashes))
             return path, commit, file_hashes
@@ -181,8 +210,8 @@ def generate(label, model_id, revision, output, rows, args):
     torch.set_num_threads(4)
     path, commit, files = load_snapshot(label, model_id, revision, output, args.source)
     # Snapshot files are hashed so local checkpoints and resumed runs stay auditable.
-    if not any(name.endswith(".safetensors") for name in files):
-        raise RuntimeError(f"No safetensors weights found at {path}")
+    if not has_model_weights(files):
+        raise RuntimeError(f"No supported weights found at {path}")
     tok = transformers.AutoTokenizer.from_pretrained(path, local_files_only=True)
     if tok.pad_token_id is None:
         tok.pad_token_id = tok.eos_token_id
@@ -190,8 +219,7 @@ def generate(label, model_id, revision, output, rows, args):
     config = transformers.GenerationConfig.from_pretrained(path) if (path / "generation_config.json").exists() else (
         transformers.GenerationConfig.from_model_config(transformers.AutoConfig.from_pretrained(path))
     )
-    eos = config.eos_token_id
-    eos_ids = eos if isinstance(eos, list) else ([] if eos is None else [eos])
+    stop_ids = generation_stop_ids(config.eos_token_id, newline_ending_token_ids(tok))
     max_memory = {
         i: int(torch.cuda.mem_get_info(i)[0] * args.gpu_fraction)
         for i in range(torch.cuda.device_count())
@@ -203,7 +231,7 @@ def generate(label, model_id, revision, output, rows, args):
         archive=ARCHIVE_SHA, code=digest(Path(__file__)),
         checkpoint_lock=digest(HERE / "qwen3_8b_instruct_sha256.json"),
         input_sha256=hashlib.sha256(json.dumps(rows).encode()).hexdigest(),
-        model=model_id, revision=commit, files=files, eos_ids=eos_ids,
+        model=model_id, revision=commit, files=files, eos_ids=stop_ids,
         total_input_tokens=sum(prompt_token_counts),
         mean_input_tokens=float(np.mean(prompt_token_counts)),
         max_new_tokens=args.max_new_tokens, precision="bfloat16", gpu_fraction=args.gpu_fraction,
@@ -219,7 +247,7 @@ def generate(label, model_id, revision, output, rows, args):
         model = transformers.AutoModelForCausalLM.from_pretrained(
             path, dtype=torch.bfloat16, device_map="auto", max_memory=max_memory,
             offload_folder=str(target / "offload"), local_files_only=True,
-            low_cpu_mem_usage=True, use_safetensors=True,
+            low_cpu_mem_usage=True, use_safetensors=prefer_safetensors(files),
         ).eval()
         device = model.get_input_embeddings().weight.device
         if device.type == "meta":
@@ -231,11 +259,11 @@ def generate(label, model_id, revision, output, rows, args):
             with torch.inference_mode():
                 sequences = model.generate(
                     **batch, max_new_tokens=args.max_new_tokens, do_sample=False, num_beams=1,
-                    pad_token_id=tok.pad_token_id, use_cache=True,
+                    pad_token_id=tok.pad_token_id, eos_token_id=stop_ids, use_cache=True,
                 )[:, batch.input_ids.shape[1]:].tolist()
             records = []
             for row, tokens in zip(batch_rows, sequences, strict=True):
-                first_eos = next((i for i, token in enumerate(tokens) if token in eos_ids), None)
+                first_eos = next((i for i, token in enumerate(tokens) if token in stop_ids), None)
                 tokens = tokens if first_eos is None else tokens[:first_eos + 1]
                 records.append(dict(row_id=row["row_id"], ids=tokens,
                                     text=tok.decode(tokens, skip_special_tokens=True),
@@ -302,7 +330,7 @@ def analyze(stories, records_by_model, provenance):
                                 "question_accuracy": (hits.mean(1), favorable.mean(1))}
             subset_records = (
                 [record for story_index in np.flatnonzero(mask)
-                 for record in records[2 * story_index:2 * story_index + 2]]
+                 for record in records_by_model[model][2 * story_index:2 * story_index + 2]]
                 if model in records_by_model else []
             )
             summary["models"][model] = dict(

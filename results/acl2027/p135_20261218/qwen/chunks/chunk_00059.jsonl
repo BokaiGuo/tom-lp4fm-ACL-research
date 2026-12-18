@@ -1,0 +1,24 @@
+{"row_id": "708|initial", "ids": [6303, 68257, 198], "text": " blue pantry\n", "budget_exhausted": false}
+{"row_id": "708|current", "ids": [6303, 16486, 271], "text": " blue bottle\n\n", "budget_exhausted": false}
+{"row_id": "709|initial", "ids": [279, 6303, 16486, 198], "text": " the blue bottle\n", "budget_exhausted": false}
+{"row_id": "709|current", "ids": [6303, 16486, 198], "text": " blue bottle\n", "budget_exhausted": false}
+{"row_id": "710|initial", "ids": [576, 6176, 15621, 382], "text": " The green bucket.\n\n", "budget_exhausted": false}
+{"row_id": "710|current", "ids": [758, 279, 6176, 15621, 382], "text": " In the green bucket.\n\n", "budget_exhausted": false}
+{"row_id": "711|initial", "ids": [6303, 80088, 198], "text": " blue bathtub\n", "budget_exhausted": false}
+{"row_id": "711|current", "ids": [6303, 80088, 198], "text": " blue bathtub\n", "budget_exhausted": false}
+{"row_id": "712|initial", "ids": [279, 2518, 26482, 198], "text": " the red drawer\n", "budget_exhausted": false}
+{"row_id": "712|current", "ids": [2518, 26482, 198], "text": " red drawer\n", "budget_exhausted": false}
+{"row_id": "713|initial", "ids": [6303, 31626, 15138, 198], "text": " blue treasure chest\n", "budget_exhausted": false}
+{"row_id": "713|current", "ids": [279, 6303, 31626, 15138, 271], "text": " the blue treasure chest\n\n", "budget_exhausted": false}
+{"row_id": "714|initial", "ids": [576, 6176, 26482, 624], "text": " The green drawer.\n", "budget_exhausted": false}
+{"row_id": "714|current", "ids": [758, 279, 6176, 26482, 624], "text": " In the green drawer.\n", "budget_exhausted": false}
+{"row_id": "715|initial", "ids": [43046, 686, 1401, 369, 279, 51152, 35598, 304, 279, 6303, 80088, 624], "text": " Logan will look for the grapefruit in the blue bathtub.\n", "budget_exhausted": false}
+{"row_id": "715|current", "ids": [279, 6303, 80088, 198], "text": " the blue bathtub\n", "budget_exhausted": false}
+{"row_id": "716|initial", "ids": [279, 6176, 17717, 198], "text": " the green crate\n", "budget_exhausted": false}
+{"row_id": "716|current", "ids": [279, 6176, 17717, 198], "text": " the green crate\n", "budget_exhausted": false}
+{"row_id": "717|initial", "ids": [279, 6303, 17717, 271], "text": " the blue crate\n\n", "budget_exhausted": false}
+{"row_id": "717|current", "ids": [279, 6303, 17717, 271], "text": " the blue crate\n\n", "budget_exhausted": false}
+{"row_id": "718|initial", "ids": [576, 6176, 80088, 624], "text": " The green bathtub.\n", "budget_exhausted": false}
+{"row_id": "718|current", "ids": [279, 6176, 80088, 198], "text": " the green bathtub\n", "budget_exhausted": false}
+{"row_id": "719|initial", "ids": [279, 6303, 15621, 198], "text": " the blue bucket\n", "budget_exhausted": false}
+{"row_id": "719|current", "ids": [279, 6303, 15621, 198], "text": " the blue bucket\n", "budget_exhausted": false}

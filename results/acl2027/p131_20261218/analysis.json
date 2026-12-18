@@ -46,7 +46,8 @@
           "generated_tokens_mean": 12.0,
           "coverage": 0.9603960396039604,
           "coverage_below_90": false,
-          "budget_exhausted_questions": 808
+          "budget_exhausted_questions": 40,
+          "legacy_model_eos_missing_questions": 808
         },
         "olmo": {
           "both_people_correct": 11,
@@ -58,7 +59,8 @@
           "generated_tokens_mean": 12.0,
           "coverage": 0.9975247524752475,
           "coverage_below_90": false,
-          "budget_exhausted_questions": 767
+          "budget_exhausted_questions": 0,
+          "legacy_model_eos_missing_questions": 767
         },
         "always_current": {
           "both_people_correct": 0,
@@ -167,7 +169,8 @@
           "generated_tokens_mean": 12.0,
           "coverage": 0.9739495798319328,
           "coverage_below_90": false,
-          "budget_exhausted_questions": 1190
+          "budget_exhausted_questions": 67,
+          "legacy_model_eos_missing_questions": 1190
         },
         "olmo": {
           "both_people_correct": 576,
@@ -179,7 +182,8 @@
           "generated_tokens_mean": 12.0,
           "coverage": 0.9974789915966387,
           "coverage_below_90": false,
-          "budget_exhausted_questions": 1132
+          "budget_exhausted_questions": 0,
+          "legacy_model_eos_missing_questions": 1132
         },
         "always_current": {
           "both_people_correct": 595,
@@ -288,7 +292,8 @@
           "generated_tokens_mean": 12.0,
           "coverage": 0.9684684684684685,
           "coverage_below_90": false,
-          "budget_exhausted_questions": 1998
+          "budget_exhausted_questions": 107,
+          "legacy_model_eos_missing_questions": 1998
         },
         "olmo": {
           "both_people_correct": 587,
@@ -300,7 +305,8 @@
           "generated_tokens_mean": 12.0,
           "coverage": 0.9974974974974975,
           "coverage_below_90": false,
-          "budget_exhausted_questions": 1899
+          "budget_exhausted_questions": 0,
+          "legacy_model_eos_missing_questions": 1899
         },
         "always_current": {
           "both_people_correct": 595,
@@ -398,5 +404,6 @@
     }
   },
   "analysis_code_sha256": "5052315776e7c24f6032d38f0aaa52aab4b767da0e621082fa96f857f815b816",
-  "model_evaluation_note": "P131 raw outputs were produced by the archived local scoring runner. The one-command GitHub package is a clean-run reproduction with pinned checkpoint identities, not the generating program for these archived rows."
+  "model_evaluation_note": "P131 raw outputs were produced by the archived local scoring runner. The one-command GitHub package is a clean-run reproduction with pinned checkpoint identities, not the generating program for these archived rows.",
+  "budget_exhaustion_definition": "No EOS or newline-containing decoded token within the generation budget."
 }

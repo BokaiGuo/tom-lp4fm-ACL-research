@@ -6,17 +6,17 @@ The design evaluates 999 official ToMi test stories and 1,998 questions. It repo
 
 ## One-command run
 
-Use Python 3.10 or newer and a CUDA GPU that supports BF16. Install a CUDA-enabled PyTorch build using the official PyTorch selector for the machine. Then run:
+Use Python 3.11 or newer and a CUDA GPU that supports BF16. Install a CUDA-enabled PyTorch build using the official PyTorch selector for the machine. Then run:
 
 ```bash
 python -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade pip
-python -m pip install -r research/tomi_option_free/requirements.txt
-python research/tomi_option_free/run.py
+python -m pip install -r scripts/tomi_option_free_eval/requirements.txt
+python scripts/tomi_option_free_eval/run.py
 ```
 
-The default command evaluates Qwen3-8B and OLMo-2-0425-1B. Qwen3 model files are checked against the exact SHA-256 manifest from the research checkpoint. The runner tries Hugging Face first and ModelScope if that download fails or does not match. OLMo uses the frozen Hugging Face revision `a1847dff35000b4271fa70afc5db10fd29fedbdf`. Each resolved source and snapshot is recorded. Request access to gated models and set `HF_TOKEN` in the environment before running when required.
+The default command evaluates Qwen3-8B and OLMo-2-0425-1B. Qwen3 model files are checked against the exact SHA-256 manifest from the research checkpoint. The runner tries Hugging Face first and ModelScope if that download fails or does not match. It supports both safetensors and PyTorch `.bin` checkpoints, preferring safetensors when both are present. OLMo uses the frozen Hugging Face revision `a1847dff35000b4271fa70afc5db10fd29fedbdf`. Each resolved source and snapshot is recorded. Request access to gated models and set `HF_TOKEN` in the environment before running when required.
 
 The default output folder is `runs/tomi_option_free`. Each model is generated serially, and completed chunks survive interruption. Re-running the same command resumes matching outputs. A changed model revision, input, prompt, generation contract, or script refuses to reuse old output.
 
@@ -25,7 +25,7 @@ The default output folder is `runs/tomi_option_free`. Each model is generated se
 Replace the defaults with one or more Hugging Face repositories or local model folders.
 
 ```bash
-python research/tomi_option_free/run.py \
+python scripts/tomi_option_free_eval/run.py \
   --model qwen=Qwen/Qwen3-8B#main \
   --model olmo=allenai/OLMo-2-0425-1B#a1847dff35000b4271fa70afc5db10fd29fedbdf
 ```
@@ -34,18 +34,20 @@ Use `--model NAME=/path/to/model` for a local snapshot. Its weight shards are fi
 
 Pass `--source modelscope` or `--source huggingface` to select one model hub. The default `auto` mode tries both sources and accepts Qwen3 only when every file in the frozen SHA-256 manifest matches.
 
+If Hugging Face itself is unavailable but the Hugging Face mirror is reachable, set `HF_ENDPOINT=https://hf-mirror.com` before running. ModelScope is tried by default if the Hugging Face request fails.
+
 The frozen run uses a 12-token answer budget. To test a longer answer budget, choose a new output directory so the resumable runner preserves each run's identity:
 
 ```bash
-python research/tomi_option_free/run.py --max-new-tokens 32 --output runs/tomi_option_free_32tokens
+python scripts/tomi_option_free_eval/run.py --max-new-tokens 32 --output runs/tomi_option_free_32tokens
 ```
 
 ## Frozen evaluation contract
 
 - The input is the official story and first-order question with the answer prefix. Demonstrations and answer options are omitted.
 - Room names use the space-separated spelling used in the P104/P109 evaluation.
-- Decoding is greedy with a 12-token budget by default. `--max-new-tokens` changes that budget, and truncation is recorded from generated token IDs.
-- The first nonempty output line must contain exactly one full room name. Ambiguous, missing, malformed, and truncated answers count as incorrect in the primary result.
+- Decoding is greedy with a 12-token budget by default. Generation stops at the model's EOS or any token that decodes to a newline, matching the frozen scorer's first-line answer contract. `--max-new-tokens` changes the budget, and true budget exhaustion is recorded from generated token IDs.
+- The first nonempty output line must contain exactly one full room name. Missing or ambiguous locations count as incorrect. A budget-limited answer with a unique full location is still scored.
 - The paired primary outcome is both queried people answered correctly on a story. Per-question accuracy is secondary.
 - The always-current rule is included as a shortcut baseline. Unknown answers are retained in the denominator. Sensitivity bounds assign unknown answers favorably and unfavorably.
 - Bootstrap resampling is clustered by story, with 10,000 paired percentile draws and seed 13118.
@@ -62,6 +64,6 @@ python research/tomi_option_free/run.py --max-new-tokens 32 --output runs/tomi_o
 
 ## Reproduction and licensing
 
-The story archive is downloaded from the pinned upstream ToMi repository commit and checked against SHA-256 `d8389ecf09749b4a49c56752a8ce44afac8c3d363391b5c29c8fa7032613ece6`. The ToMi source is MIT licensed. The Hugging Face snapshot retains its model card license. Check each model's terms before redistribution. Model weights are downloaded locally and are never copied into the repository.
+The story archive is downloaded from the pinned upstream ToMi repository commit and checked against SHA-256 `d8389ecf09749b4a49c56752a8ce44afac8c3d363391b5c29c8fa7032613ece6`. See the upstream ToMi LICENSE for redistribution terms. The Hugging Face snapshot retains its model card license. Check each model's terms before redistribution. Model weights are downloaded locally and are never copied into the repository.
 
-For a dataset-only smoke check, run `python research/tomi_option_free/run.py --preflight-only`. Unit tests run with `python -m unittest discover -s research/tomi_option_free/tests -v`.
+For a dataset-only smoke check, run `python scripts/tomi_option_free_eval/run.py --preflight-only`. Unit tests run with `python -m unittest discover -s scripts/tomi_option_free_eval/tests -v`.
