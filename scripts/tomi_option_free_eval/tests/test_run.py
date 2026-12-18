@@ -23,6 +23,7 @@ class EvaluationContractTests(unittest.TestCase):
         names = {"initial": "red bottle", "current": "blue bathtub"}
         self.assertEqual(run.map_answer("RED_BOTTLE\n", names), "initial")
         self.assertEqual(run.map_answer("I choose the blue bathtub.", names), "current")
+        self.assertEqual(run.map_answer("Aiden will look in the blue bathtub", names), "current")
         self.assertIsNone(run.map_answer("red", names))
         self.assertIsNone(run.map_answer("red bottle or blue bathtub", names))
         self.assertIsNone(run.map_answer("No answer.", names))

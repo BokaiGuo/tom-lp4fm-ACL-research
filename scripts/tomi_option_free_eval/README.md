@@ -1,6 +1,6 @@
 # Option-free ToMi evaluation
 
-Run the complete, resumable evaluation of first-order belief questions from a clean checkout. The runner downloads and verifies the official ToMi archive, downloads pinned model snapshots from Hugging Face, generates answers, maps answers using a frozen rule, and writes paired bootstrap results with run hashes.
+Run the complete, resumable evaluation of first-order belief questions from a clean checkout. The runner downloads and verifies the official ToMi archive, downloads pinned model snapshots from Hugging Face or ModelScope, generates answers, maps answers using a frozen rule, and writes paired bootstrap results with run hashes.
 
 The design evaluates 999 official ToMi test stories and 1,998 questions. It reports results for the 404 stories whose two people have different correct locations, the remaining 595 stories, and all 999 stories. The archived benchmark's story labels define the two report strata. They never enter model prompts.
 
@@ -16,7 +16,7 @@ python -m pip install -r research/tomi_option_free/requirements.txt
 python research/tomi_option_free/run.py
 ```
 
-The default command evaluates Qwen3-8B and OLMo-2-0425-1B. Hugging Face downloads resume through the standard cache. Qwen3's resolved commit is recorded at first download. OLMo uses the frozen revision `a1847dff35000b4271fa70afc5db10fd29fedbdf`. Request access to gated models and set `HF_TOKEN` in the environment before running when required.
+The default command evaluates Qwen3-8B and OLMo-2-0425-1B. Qwen3 model files are checked against the exact SHA-256 manifest from the research checkpoint. The runner tries Hugging Face first and ModelScope if that download fails or does not match. OLMo uses the frozen Hugging Face revision `a1847dff35000b4271fa70afc5db10fd29fedbdf`. Each resolved source and snapshot is recorded. Request access to gated models and set `HF_TOKEN` in the environment before running when required.
 
 The default output folder is `runs/tomi_option_free`. Each model is generated serially, and completed chunks survive interruption. Re-running the same command resumes matching outputs. A changed model revision, input, prompt, generation contract, or script refuses to reuse old output.
 
@@ -32,6 +32,8 @@ python research/tomi_option_free/run.py \
 
 Use `--model NAME=/path/to/model` for a local snapshot. Its weight shards are fingerprinted. `--gpu-fraction` caps the memory requested for each GPU, and `--cpu-memory-gib` controls the CPU offload budget. Run `--preflight-only` to verify the dataset and target count before downloading any model.
 
+Pass `--source modelscope` or `--source huggingface` to select one model hub. The default `auto` mode tries both sources and accepts Qwen3 only when every file in the frozen SHA-256 manifest matches.
+
 ## Frozen evaluation contract
 
 - The input is the official story and first-order question with the answer prefix. Demonstrations and answer options are omitted.
@@ -46,7 +48,7 @@ Use `--model NAME=/path/to/model` for a local snapshot. Its weight shards are fi
 ## Outputs
 
 - `run_plan.json` records models, revisions requested, sample counts, and archive hash.
-- `NAME.snapshot.json` records each resolved Hugging Face commit.
+- `NAME.snapshot.json` records the resolved model source, snapshot identifier, and file hashes.
 - `NAME/progress.json` and `NAME/chunks/` preserve resumable raw generations and input/model/code hashes.
 - `NAME/scores.jsonl` contains generated token IDs and decoded answers.
 - `analysis.json` contains coverage, correctness, paired confidence intervals, unknown-answer bounds, and stratum results.

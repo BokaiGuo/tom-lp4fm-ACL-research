@@ -21,6 +21,7 @@ TOMI_URL = (
     "dea2bca9b366c41cdab0bd717353cc02453e193e/tomi_balanced_story_types.zip"
 )
 OLMO_REV = "a1847dff35000b4271fa70afc5db10fd29fedbdf"
+QWEN_LOCK = json.loads((HERE / "qwen3_8b_instruct_sha256.json").read_text())
 DEFAULT_MODELS = [("qwen", "Qwen/Qwen3-8B", "main"),
                   ("olmo", "allenai/OLMo-2-0425-1B", OLMO_REV)]
 ROLES = ("initial", "current")
@@ -108,39 +109,66 @@ def map_answer(text, names):
     return hits[0] if len(hits) == 1 else None
 
 
-def load_snapshot(label, model_id, revision, output):
-    from huggingface_hub import snapshot_download
-
+def load_snapshot(label, model_id, revision, output, source):
     local = Path(model_id).expanduser()
     if local.is_dir():
         snapshot = local.resolve()
-        model_files = sorted(
-            path for path in snapshot.rglob("*")
-            if path.is_file() and path.suffix == ".safetensors"
-        )
+        all_files = sorted(path for path in snapshot.rglob("*") if path.is_file())
+        model_files = [path for path in all_files if path.suffix == ".safetensors"]
         if not model_files:
             raise RuntimeError(f"No safetensors weights found at {snapshot}")
+        file_hashes = {str(path.relative_to(snapshot)): digest(path) for path in all_files}
         fingerprint = hashlib.sha256()
         for path in model_files:
             fingerprint.update(str(path.relative_to(snapshot)).encode())
-            fingerprint.update(digest(path).encode())
-        return snapshot, "local-sha256-" + fingerprint.hexdigest()
+            fingerprint.update(file_hashes[str(path.relative_to(snapshot))].encode())
+        return snapshot, "local-sha256-" + fingerprint.hexdigest(), file_hashes
     resolution_file = output / f"{label}.snapshot.json"
-    requested = dict(model=model_id, revision=revision)
+    requested = dict(model=model_id, revision=revision, source=source)
+    locked_provider = None
     if resolution_file.exists():
         locked = json.loads(resolution_file.read_text())
         if requested != locked["requested"]:
             raise ValueError(f"Model request differs from {resolution_file}")
-        revision = locked["commit"]
-    path = Path(snapshot_download(
-        model_id, revision=revision, allow_patterns=["*.json", "*.txt", "*.model",
-                                                      "*.tiktoken", "*.jinja", "*.py", "*.safetensors"]
-    ))
-    commit = path.name
-    if not re.fullmatch(r"[0-9a-f]{40}", commit):
-        raise RuntimeError(f"Expected resolved HF snapshot commit, found {path}")
-    write_json(resolution_file, dict(requested=requested, commit=commit))
-    return path, commit
+        locked_provider = locked["provider"]
+        if locked_provider == "huggingface":
+            revision = locked["commit"]
+    patterns = ["LICENSE", "*.json", "*.txt", "*.model", "*.tiktoken", "*.jinja", "*.py", "*.safetensors"]
+    providers = ([locked_provider] if locked_provider else
+                 ["huggingface", "modelscope"] if source == "auto" else [source])
+    failures = []
+    for provider in providers:
+        try:
+            if provider == "huggingface":
+                from huggingface_hub import snapshot_download
+                path = Path(snapshot_download(model_id, revision=revision, allow_patterns=patterns))
+                commit = path.name
+                if not re.fullmatch(r"[0-9a-f]{40}", commit):
+                    raise RuntimeError(f"Expected resolved HF snapshot commit, found {path}")
+            else:
+                from modelscope import snapshot_download
+                modelscope_revision = "master" if revision == "main" else revision
+                path = Path(snapshot_download(model_id=model_id, revision=modelscope_revision,
+                                              cache_dir=str(output / "model_cache"),
+                                              allow_patterns=patterns))
+                commit = f"modelscope-{modelscope_revision}"
+            file_hashes = {
+                str(file.relative_to(path)): digest(file)
+                for file in sorted(path.rglob("*")) if file.is_file()
+            }
+            if model_id == QWEN_LOCK["model"]:
+                mismatches = {name: (expected, file_hashes.get(name))
+                              for name, expected in QWEN_LOCK["files"].items()
+                              if file_hashes.get(name) != expected}
+                if mismatches:
+                    raise RuntimeError("Qwen checkpoint SHA-256 mismatch: "
+                                       + json.dumps(mismatches, sort_keys=True))
+            write_json(resolution_file, dict(requested=requested, provider=provider,
+                                             commit=commit, files=file_hashes))
+            return path, commit, file_hashes
+        except Exception as exc:
+            failures.append(f"{provider}: {type(exc).__name__}: {exc}")
+    raise RuntimeError("Could not download an accepted model snapshot. " + " | ".join(failures))
 
 
 def generate(label, model_id, revision, output, rows, args):
@@ -151,13 +179,8 @@ def generate(label, model_id, revision, output, rows, args):
     if not torch.cuda.is_available() or not torch.cuda.is_bf16_supported():
         raise RuntimeError("A CUDA GPU supporting BF16 is required for generation.")
     torch.set_num_threads(4)
-    path, commit = load_snapshot(label, model_id, revision, output)
+    path, commit, files = load_snapshot(label, model_id, revision, output, args.source)
     # Snapshot files are hashed so local checkpoints and resumed runs stay auditable.
-    files = {
-        str(file.relative_to(path)): digest(file)
-        for file in sorted(path.rglob("*"))
-        if file.is_file() and file.suffix in {".safetensors", ".json", ".txt", ".model", ".tiktoken", ".jinja"}
-    }
     if not any(name.endswith(".safetensors") for name in files):
         raise RuntimeError(f"No safetensors weights found at {path}")
     tok = transformers.AutoTokenizer.from_pretrained(path, local_files_only=True)
@@ -178,6 +201,7 @@ def generate(label, model_id, revision, output, rows, args):
                            for row in rows]
     identity = dict(
         archive=ARCHIVE_SHA, code=digest(Path(__file__)),
+        checkpoint_lock=digest(HERE / "qwen3_8b_instruct_sha256.json"),
         input_sha256=hashlib.sha256(json.dumps(rows).encode()).hexdigest(),
         model=model_id, revision=commit, files=files, eos_ids=eos_ids,
         total_input_tokens=sum(prompt_token_counts),
@@ -252,9 +276,7 @@ def analyze(stories, records_by_model, provenance):
     for model, records in records_by_model.items():
         mapped[model] = np.array([
             [
-                (map_answer(record["text"], story["names"])
-                 if not record.get("budget_exhausted", False) else None)
-                or "unknown"
+                map_answer(record["text"], story["names"]) or "unknown"
                 for record in pair
             ]
             for story, pair in zip(stories, zip(records[::2], records[1::2], strict=True), strict=True)
@@ -276,13 +298,20 @@ def analyze(stories, records_by_model, provenance):
             favorable = hits | ~known
             successes[model] = {"both_people_correct": (hits.all(1), favorable.all(1)),
                                 "question_accuracy": (hits.mean(1), favorable.mean(1))}
+            subset_records = (
+                [record for story_index in np.flatnonzero(mask)
+                 for record in records[2 * story_index:2 * story_index + 2]]
+                if model in records_by_model else []
+            )
             summary["models"][model] = dict(
                 both_people_correct=int(hits.all(1).sum()),
                 correct_questions=int(hits.sum()), mapped_questions=int(known.sum()),
                 same_answer_both=int((known.all(1) & (subset[:, 0] == subset[:, 1])).sum()),
                 one_or_more_unknown=int((~known.all(1)).sum()),
-                generated_tokens_total=int(sum(len(r.get("ids", [])) for r in records)),
-                generated_tokens_mean=float(np.mean([len(r.get("ids", [])) for r in records])),
+                generated_tokens_total=(int(sum(len(r.get("ids", [])) for r in subset_records))
+                                        if subset_records else None),
+                generated_tokens_mean=(float(np.mean([len(r.get("ids", [])) for r in subset_records]))
+                                       if subset_records else None),
                 coverage=float(known.mean()), coverage_below_90=bool(known.mean() < .90),
                 budget_exhausted_questions=(
                     int(budget[model][mask].sum()) if model in budget
@@ -332,6 +361,8 @@ def main():
     parser.add_argument("--output", type=Path, default=Path("runs/tomi_option_free"))
     parser.add_argument("--gpu-fraction", type=float, default=.82)
     parser.add_argument("--cpu-memory-gib", type=int, default=32)
+    parser.add_argument("--source", choices=("auto", "huggingface", "modelscope"),
+                        default="auto")
     parser.add_argument("--preflight-only", action="store_true")
     args = parser.parse_args()
     if not 0 < args.gpu_fraction <= 1 or args.cpu_memory_gib <= 0:
