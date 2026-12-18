@@ -130,6 +130,8 @@ def main() -> None:
         write_csv(output / f"annotator_{annotator}.csv", public)
     decision = {
         "decision": "natural_candidate_blinded_validation_pack_ready",
+        "validation_template_sha256": hashlib.sha256((output / "annotator_A.csv").read_bytes()).hexdigest(),
+        "hidden_key_sha256": hashlib.sha256((output / "hidden_candidate_key.csv").read_bytes()).hexdigest(),
         "constructor_sha256": hashlib.sha256(constructor.read_bytes()).hexdigest(),
         "blinding_seed": args.seed,
         "n_items": len(public),

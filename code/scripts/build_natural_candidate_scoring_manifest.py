@@ -9,6 +9,13 @@ import json
 from pathlib import Path
 from typing import Any
 
+if __package__:
+    from .audit_natural_candidate_annotations import complete_gate, gates_pass
+    from .adjudicate_natural_candidate_annotations import ADJUDICATION_GATES
+else:
+    from audit_natural_candidate_annotations import complete_gate, gates_pass
+    from adjudicate_natural_candidate_annotations import ADJUDICATION_GATES
+
 
 ROLES = ("queried_belief", "reality", "other_source", "generic_plausible")
 INTERFACES = {
@@ -30,16 +37,17 @@ def read_csv(path: Path) -> list[dict[str, str]]:
 
 def human_gate_passed(path: Path) -> bool:
     decision = json.loads(path.read_text(encoding="utf-8"))
-    return decision.get("decision") == "natural_candidate_human_validity_gate_pass" and all(decision.get("gates", {}).values())
+    return complete_gate(decision)
 
 
-def adjudication_passed(path: Path, candidate_path: Path) -> bool:
+def adjudication_passed(path: Path, candidate_path: Path, human_gate_path: Path) -> bool:
     decision = json.loads(path.read_text(encoding="utf-8"))
     return (
         decision.get("decision") == "natural_candidate_adjudication_pass"
         and decision.get("model_scoring_authorized") is True
         and decision.get("adjudicated_candidates_sha256") == sha256(candidate_path)
-        and all(decision.get("gates", {}).values())
+        and decision.get("human_gate_sha256") == sha256(human_gate_path)
+        and gates_pass(decision.get("gates"), ADJUDICATION_GATES)
     )
 
 
@@ -93,7 +101,7 @@ def main() -> None:
     if not human_gate_passed(gate_path):
         raise PermissionError("human candidate-validity gate has not passed; model scoring manifest is locked")
     adjudication_path = Path(args.adjudication_decision)
-    if not adjudication_passed(adjudication_path, candidate_path):
+    if not adjudication_passed(adjudication_path, candidate_path, gate_path):
         raise PermissionError("third-human candidate adjudication has not passed")
     rows = build_rows(read_csv(candidate_path))
     for row in rows:

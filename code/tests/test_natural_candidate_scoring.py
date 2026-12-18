@@ -27,3 +27,30 @@ def test_nested_interfaces_hide_candidates_from_prompt() -> None:
 
 def test_answer_sequence_contains_terminator_token() -> None:
     assert len(answer_ids(Tokenizer(), "old box")) == 3
+
+
+def test_adjudication_must_match_human_gate_and_list_all_checks(tmp_path):
+    import json
+
+    from scripts.adjudicate_natural_candidate_annotations import ADJUDICATION_GATES
+    from scripts.build_natural_candidate_scoring_manifest import adjudication_passed, sha256
+
+    candidates, human_gate, decision = (
+        tmp_path / filename for filename in ("candidates.csv", "human.json", "decision.json")
+    )
+    candidates.write_text("synthetic candidate fixture")
+    human_gate.write_text("synthetic audit fixture")
+    record = {
+        "decision": "natural_candidate_adjudication_pass",
+        "model_scoring_authorized": True,
+        "adjudicated_candidates_sha256": sha256(candidates),
+        "human_gate_sha256": sha256(human_gate),
+    }
+    for gates in ({}, {"unrecognized_check": True},
+                  dict.fromkeys(ADJUDICATION_GATES, "true")):
+        decision.write_text(json.dumps(dict(record, gates=gates)))
+        assert not adjudication_passed(decision, candidates, human_gate)
+    decision.write_text(json.dumps(dict(record, gates=dict.fromkeys(ADJUDICATION_GATES, True))))
+    assert adjudication_passed(decision, candidates, human_gate)
+    human_gate.write_text("unrelated audit fixture")
+    assert not adjudication_passed(decision, candidates, human_gate)

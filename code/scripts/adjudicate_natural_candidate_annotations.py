@@ -9,9 +9,19 @@ import json
 from pathlib import Path
 from typing import Any
 
+if __package__:
+    from .audit_natural_candidate_annotations import complete_gate, match_stimuli
+else:
+    from audit_natural_candidate_annotations import complete_gate, match_stimuli
+
 
 LABELS = ("A", "B", "C", "D")
 ROLES = ("queried_belief", "reality", "other_source", "generic_plausible")
+ADJUDICATION_GATES = frozenset({
+    "at_least_150_fantom_conversations",
+    "at_least_150_opentom_stories",
+    "all_retained_items_have_one_to_one_roles",
+})
 PROVENANCE_FIELD = "candidate_{}_provenance_queried_belief_reality_other_source_generic_invalid_uncertain"
 FINAL_FIELD = "candidate_{}_final_role_queried_belief_reality_other_source_generic_plausible_exclude"
 
@@ -36,8 +46,7 @@ def write_csv(path: Path, rows: list[dict[str, Any]]) -> None:
 
 
 def build_pack(first: list[dict[str, str]], second: list[dict[str, str]]) -> list[dict[str, Any]]:
-    if [row["item_id"] for row in first] != [row["item_id"] for row in second]:
-        raise ValueError("validator membership or order differs")
+    match_stimuli(first, second)
     output: list[dict[str, Any]] = []
     for left, right in zip(first, second, strict=True):
         row: dict[str, Any] = {
@@ -66,6 +75,8 @@ def build_pack(first: list[dict[str, str]], second: list[dict[str, str]]) -> lis
 
 def finalize(rows: list[dict[str, str]], hidden: list[dict[str, str]]) -> tuple[list[dict[str, Any]], dict[str, Any]]:
     hidden_by_item = {row["item_id"]: row for row in hidden}
+    if len(hidden_by_item) != len(hidden) or len({r["item_id"] for r in rows}) != len(rows):
+        raise ValueError("Duplicate adjudication or hidden-key item")
     if set(hidden_by_item) != {row["item_id"] for row in rows}:
         raise ValueError("adjudication membership differs from hidden key")
     retained: list[dict[str, Any]] = []
@@ -132,28 +143,39 @@ def main() -> None:
     args = parser.parse_args()
     gate_path = Path(args.human_gate)
     gate = json.loads(gate_path.read_text(encoding="utf-8"))
-    if gate.get("decision") != "natural_candidate_human_validity_gate_pass" or not all(gate.get("gates", {}).values()):
+    if not complete_gate(gate):
         raise PermissionError("two-validator human-validity gate has not passed")
     output = Path(args.output_dir)
     output.mkdir(parents=True, exist_ok=True)
     hidden_path = Path(args.hidden_key)
+    if not args.validator or len(args.validator) != 2:
+        raise ValueError("The two audited validator sheets are required")
+    validator_paths = [Path(path) for path in args.validator]
+    if gate.get("validator_sha256") != [sha256(path) for path in validator_paths]:
+        raise ValueError("Validator sheets differ from the human gate record")
+    if gate.get("hidden_key_sha256") != sha256(hidden_path):
+        raise ValueError("Hidden key differs from the human gate record")
+    pack = build_pack(read_csv(validator_paths[0]), read_csv(validator_paths[1]))
     if args.completed_adjudication:
         completed_path = Path(args.completed_adjudication)
-        candidates, decision = finalize(read_csv(completed_path), read_csv(hidden_path))
+        completed = read_csv(completed_path)
+        match_stimuli(completed, pack)
+        for row, original in zip(completed, pack, strict=True):
+            if any(row[field] != value for field, value in original.items()
+                   if field.startswith("validator_")):
+                raise ValueError("Adjudication changed a frozen validator judgment")
+        candidates, decision = finalize(completed, read_csv(hidden_path))
         candidate_path = output / "adjudicated_candidates.csv"
-        write_csv(candidate_path, candidates)
+        if candidates:
+            write_csv(candidate_path, candidates)
         decision.update({
             "completed_adjudication_sha256": sha256(completed_path),
             "hidden_key_sha256": sha256(hidden_path),
             "human_gate_sha256": sha256(gate_path),
-            "adjudicated_candidates_sha256": sha256(candidate_path),
+            "adjudicated_candidates_sha256": sha256(candidate_path) if candidates else None,
         })
         decision_path = output / "adjudication_decision.json"
     else:
-        if not args.validator or len(args.validator) != 2:
-            raise ValueError("exactly two completed validator sheets are required to build adjudication")
-        validator_paths = [Path(path) for path in args.validator]
-        pack = build_pack(read_csv(validator_paths[0]), read_csv(validator_paths[1]))
         pack_path = output / "third_human_adjudication.csv"
         write_csv(pack_path, pack)
         decision = {

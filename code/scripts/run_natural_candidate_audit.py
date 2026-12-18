@@ -77,9 +77,21 @@ def score_batch(model: Any, tokenizer: Any, device: torch.device, rows: list[dic
 
 
 def main() -> None:
+    if __package__:
+        from .build_natural_candidate_scoring_manifest import (
+            adjudication_passed, build_rows, human_gate_passed, read_csv,
+        )
+    else:
+        from build_natural_candidate_scoring_manifest import (
+            adjudication_passed, build_rows, human_gate_passed, read_csv,
+        )
     parser = argparse.ArgumentParser()
     parser.add_argument("--input", required=True)
     parser.add_argument("--expected-input-sha256", required=True)
+    parser.add_argument("--manifest-decision", required=True, type=Path)
+    parser.add_argument("--human-gate", required=True, type=Path)
+    parser.add_argument("--adjudication-decision", required=True, type=Path)
+    parser.add_argument("--adjudicated-candidates", required=True, type=Path)
     parser.add_argument("--output", required=True)
     parser.add_argument("--model", required=True)
     parser.add_argument("--model-id", required=True, help="Frozen panel analysis_id")
@@ -108,6 +120,25 @@ def main() -> None:
         raise ValueError("frozen natural candidate manifest hash mismatch")
     with source_path.open(encoding="utf-8") as handle:
         source = [json.loads(line) for line in handle if line.strip()]
+    if not human_gate_passed(args.human_gate) or not adjudication_passed(
+        args.adjudication_decision, args.adjudicated_candidates, args.human_gate
+    ):
+        raise PermissionError("Scoring requires the passed human audit and matching adjudication")
+    expected_hashes = {
+        "human_gate_sha256": sha256(args.human_gate),
+        "adjudication_decision_sha256": sha256(args.adjudication_decision),
+        "candidate_key_sha256": sha256(args.adjudicated_candidates),
+    }
+    decision = json.loads(args.manifest_decision.read_text(encoding="utf-8"))
+    if (decision.get("decision") != "natural_candidate_scoring_manifest_frozen"
+        or decision.get("manifest_sha256") != args.expected_input_sha256
+        or decision.get("n_rows") != len(source)
+        or any(decision.get(key) != value for key, value in expected_hashes.items())):
+        raise ValueError("Scoring manifest decision differs from the supplied gate artifacts")
+    if source != [
+        {**row, **expected_hashes} for row in build_rows(read_csv(args.adjudicated_candidates))
+    ]:
+        raise ValueError("Scoring rows differ from the adjudicated candidate table")
     tokenizer = AutoTokenizer.from_pretrained(args.model, local_files_only=True, use_fast=True)
     kwargs: dict[str, Any] = {
         "device_map": "auto", "local_files_only": True,
