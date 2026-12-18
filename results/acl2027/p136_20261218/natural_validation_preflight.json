@@ -1,0 +1,22 @@
+{
+  "paths_and_hashes": {
+    "runs/coling2027_option_free_prediction_20261008/registry_decision.json": "3443629716a1fa325f0a3a3e9fb1cacb930a66d2381e900a056203897a77e834",
+    "results/coling2027/natural_candidate_audit_20261010/human_annotations/all_item_human_review_registry.csv": "ce3262d0ba6d7a7dfa1c50bcc24950d484bff136dc51ee9c2134debbbaf58453",
+    "results/coling2027/preregistration_archive_20261009/archive_manifest.json": "e94516eea61942e9538552debd9d84eb2d02b57e67c77e33c39000673aefe94b",
+    "results/coling2027/candidate_set_program_20261008/execution_status.json": "d52351eecec89f031f2cdd34c34f15d46433ae259b7a4cbcdcd0c7349c994b95"
+  },
+  "review_rows": {
+    "FANToM-v1": 237,
+    "OpenToM": 343
+  },
+  "human_final_labels": 0,
+  "genuine_human_annotation_values": {
+    "false": 580
+  },
+  "candidate_gate_eligibility_values": {
+    "false": 580
+  },
+  "external_timestamp": null,
+  "decision_utility_status": "analysis_implemented_locked_pending_human_validity_and_scores",
+  "held_out_prediction_status": "analysis_and_dual_human_mapping_implemented_pending_inputs"
+}

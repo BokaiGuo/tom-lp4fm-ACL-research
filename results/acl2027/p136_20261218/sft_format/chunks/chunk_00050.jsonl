@@ -1,0 +1,24 @@
+{"row_id": "600|initial", "ids": [6307, 5593, 100257], "text": " green container", "budget_exhausted": false}
+{"row_id": "600|current", "ids": [6307, 27580, 100257], "text": " green drawer", "budget_exhausted": false}
+{"row_id": "601|initial", "ids": [6307, 88949, 100257], "text": " green suitcase", "budget_exhausted": false}
+{"row_id": "601|current", "ids": [6437, 88949, 100257], "text": " blue suitcase", "budget_exhausted": false}
+{"row_id": "602|initial", "ids": [47809, 690, 1427, 369, 279, 44196, 304, 279, 6307, 88949, 13, 100257], "text": " Owen will look for the banana in the green suitcase.", "budget_exhausted": false}
+{"row_id": "602|current", "ids": [2579, 15994, 100257], "text": " red bucket", "budget_exhausted": false}
+{"row_id": "603|initial", "ids": [1514, 3039, 100257], "text": " playroom", "budget_exhausted": false}
+{"row_id": "603|current", "ids": [1514, 3039, 100257], "text": " playroom", "budget_exhausted": false}
+{"row_id": "604|initial", "ids": [6307, 3670, 13, 100257], "text": " greencontainer.", "budget_exhausted": false}
+{"row_id": "604|current", "ids": [6307, 5593, 13, 100257], "text": " green container.", "budget_exhausted": false}
+{"row_id": "605|initial", "ids": [2579, 32726, 15489, 100257], "text": " red treasure chest", "budget_exhausted": false}
+{"row_id": "605|current", "ids": [2579, 32726, 15489, 100257], "text": " red treasure chest", "budget_exhausted": false}
+{"row_id": "606|initial", "ids": [31741, 100257], "text": " basement", "budget_exhausted": false}
+{"row_id": "606|current", "ids": [2579, 15994, 100257], "text": " red bucket", "budget_exhausted": false}
+{"row_id": "607|initial", "ids": [76875, 100257], "text": " cellar", "budget_exhausted": false}
+{"row_id": "607|current", "ids": [6437, 32726, 15489, 100257], "text": " blue treasure chest", "budget_exhausted": false}
+{"row_id": "608|initial", "ids": [31741, 13, 100257], "text": " basement.", "budget_exhausted": false}
+{"row_id": "608|current", "ids": [31741, 13, 100257], "text": " basement.", "budget_exhausted": false}
+{"row_id": "609|initial", "ids": [6437, 16893, 100257], "text": " blue bottle", "budget_exhausted": false}
+{"row_id": "609|current", "ids": [6437, 16893, 13, 100257], "text": " blue bottle.", "budget_exhausted": false}
+{"row_id": "610|initial", "ids": [13863, 100257], "text": " garden", "budget_exhausted": false}
+{"row_id": "610|current", "ids": [279, 35498, 13, 100257], "text": " the envelope.", "budget_exhausted": false}
+{"row_id": "611|initial", "ids": [4156, 4271, 569, 100257], "text": " front_yard", "budget_exhausted": false}
+{"row_id": "611|current", "ids": [4156, 4271, 569, 100257], "text": " front_yard", "budget_exhausted": false}

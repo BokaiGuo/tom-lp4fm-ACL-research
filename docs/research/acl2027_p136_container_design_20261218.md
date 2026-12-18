@@ -1,0 +1,5 @@
+# P136: Does specifying the answer type resolve room responses?
+
+Use the official ToMi test archive and compare the same matched OLMo Base and SFT checkpoints as P133. Keep the original story, question, raw completion interface, batch size, BF16, greedy decoding, 64-token budget, answer-line stopping and location mapping. Insert a short instruction between the question and answer prefix. The format control is “Reply with the name only.” The answer-type arm is “Reply with the name of the container only.” Neither arm lists answers or changes the queried character. Keep archived P133/P135 completions as a secondary reference.
+
+Primary on the 404 discordant stories for SFT: paired differences in the fraction of all questions whose unmapped answer exactly names a story room, and nonmover accuracy. Report mover accuracy, both-person accuracy, and coverage. Report the same paired estimates for Base as diagnostics. Bootstrap paired stories with 10,000 draws and seed 13618. Count unmapped answers as incorrect. No changes to selection, aliases, or scoring after generation. This is a same-data diagnostic prompted by the already observed room responses.

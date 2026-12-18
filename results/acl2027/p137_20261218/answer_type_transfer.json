@@ -1,0 +1,526 @@
+{
+  "claim_eligible": false,
+  "source_sha256": "e64492527ac15119b4a60aacb2803a615b3fbc13bc37bbbceba6e339f42f3810",
+  "checkpoints": {
+    "base": {
+      "strata": {
+        "all": {
+          "questions": 1200,
+          "stories": 243,
+          "metrics": {
+            "accuracy": {
+              "format": 0.42333333333333334,
+              "container": 0.4,
+              "difference_pp": -2.3333333333333335,
+              "ci95_pp": [
+                -4.713903993600708,
+                0.0
+              ]
+            },
+            "coverage": {
+              "format": 0.9666666666666667,
+              "container": 0.9258333333333333,
+              "difference_pp": -4.083333333333333,
+              "ci95_pp": [
+                -6.365159128978225,
+                -1.9966722129783694
+              ]
+            },
+            "exact_story_room_error": {
+              "format": 0.0008333333333333334,
+              "container": 0.0,
+              "difference_pp": -0.08333333333333334,
+              "ci95_pp": [
+                -0.2514668901927913,
+                0.0
+              ]
+            },
+            "budget_exhaustion": {
+              "format": 0.0,
+              "container": 0.0,
+              "difference_pp": 0.0,
+              "ci95_pp": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "0": {
+          "questions": 240,
+          "stories": 240,
+          "metrics": {
+            "accuracy": {
+              "format": 0.36666666666666664,
+              "container": 0.37916666666666665,
+              "difference_pp": 1.25,
+              "ci95_pp": [
+                -3.3333333333333335,
+                5.833333333333333
+              ]
+            },
+            "coverage": {
+              "format": 0.9583333333333334,
+              "container": 0.9416666666666667,
+              "difference_pp": -1.6666666666666667,
+              "ci95_pp": [
+                -5.0,
+                1.6666666666666667
+              ]
+            },
+            "exact_story_room_error": {
+              "format": 0.0,
+              "container": 0.0,
+              "difference_pp": 0.0,
+              "ci95_pp": [
+                0.0,
+                0.0
+              ]
+            },
+            "budget_exhaustion": {
+              "format": 0.0,
+              "container": 0.0,
+              "difference_pp": 0.0,
+              "ci95_pp": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "1": {
+          "questions": 240,
+          "stories": 240,
+          "metrics": {
+            "accuracy": {
+              "format": 0.4583333333333333,
+              "container": 0.44583333333333336,
+              "difference_pp": -1.25,
+              "ci95_pp": [
+                -5.833333333333333,
+                3.75
+              ]
+            },
+            "coverage": {
+              "format": 0.9666666666666667,
+              "container": 0.9333333333333333,
+              "difference_pp": -3.3333333333333335,
+              "ci95_pp": [
+                -6.25,
+                -0.4166666666666667
+              ]
+            },
+            "exact_story_room_error": {
+              "format": 0.004166666666666667,
+              "container": 0.0,
+              "difference_pp": -0.4166666666666667,
+              "ci95_pp": [
+                -1.25,
+                0.0
+              ]
+            },
+            "budget_exhaustion": {
+              "format": 0.0,
+              "container": 0.0,
+              "difference_pp": 0.0,
+              "ci95_pp": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "2": {
+          "questions": 240,
+          "stories": 240,
+          "metrics": {
+            "accuracy": {
+              "format": 0.45,
+              "container": 0.4,
+              "difference_pp": -5.0,
+              "ci95_pp": [
+                -9.583333333333334,
+                -0.4166666666666667
+              ]
+            },
+            "coverage": {
+              "format": 0.9708333333333333,
+              "container": 0.9333333333333333,
+              "difference_pp": -3.75,
+              "ci95_pp": [
+                -6.666666666666667,
+                -0.8333333333333334
+              ]
+            },
+            "exact_story_room_error": {
+              "format": 0.0,
+              "container": 0.0,
+              "difference_pp": 0.0,
+              "ci95_pp": [
+                0.0,
+                0.0
+              ]
+            },
+            "budget_exhaustion": {
+              "format": 0.0,
+              "container": 0.0,
+              "difference_pp": 0.0,
+              "ci95_pp": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "3": {
+          "questions": 240,
+          "stories": 240,
+          "metrics": {
+            "accuracy": {
+              "format": 0.4166666666666667,
+              "container": 0.3875,
+              "difference_pp": -2.9166666666666665,
+              "ci95_pp": [
+                -7.5,
+                1.6666666666666667
+              ]
+            },
+            "coverage": {
+              "format": 0.9666666666666667,
+              "container": 0.9208333333333333,
+              "difference_pp": -4.583333333333333,
+              "ci95_pp": [
+                -7.916666666666666,
+                -1.6666666666666667
+              ]
+            },
+            "exact_story_room_error": {
+              "format": 0.0,
+              "container": 0.0,
+              "difference_pp": 0.0,
+              "ci95_pp": [
+                0.0,
+                0.0
+              ]
+            },
+            "budget_exhaustion": {
+              "format": 0.0,
+              "container": 0.0,
+              "difference_pp": 0.0,
+              "ci95_pp": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "4": {
+          "questions": 240,
+          "stories": 240,
+          "metrics": {
+            "accuracy": {
+              "format": 0.425,
+              "container": 0.3875,
+              "difference_pp": -3.75,
+              "ci95_pp": [
+                -7.916666666666666,
+                0.4166666666666667
+              ]
+            },
+            "coverage": {
+              "format": 0.9708333333333333,
+              "container": 0.9,
+              "difference_pp": -7.083333333333333,
+              "ci95_pp": [
+                -10.833333333333334,
+                -3.3333333333333335
+              ]
+            },
+            "exact_story_room_error": {
+              "format": 0.0,
+              "container": 0.0,
+              "difference_pp": 0.0,
+              "ci95_pp": [
+                0.0,
+                0.0
+              ]
+            },
+            "budget_exhaustion": {
+              "format": 0.0,
+              "container": 0.0,
+              "difference_pp": 0.0,
+              "ci95_pp": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        }
+      },
+      "score_sha256": {
+        "format": "2c734b0cb8ec40536b1c70e1dd973ca908e84dbd510001c581664430507a2b50",
+        "container": "553a6be441cb0508049659ab4353848280e9b09d67eb5696526feef39b9034c4"
+      }
+    },
+    "sft": {
+      "strata": {
+        "all": {
+          "questions": 1200,
+          "stories": 243,
+          "metrics": {
+            "accuracy": {
+              "format": 0.19083333333333333,
+              "container": 0.2658333333333333,
+              "difference_pp": 7.5,
+              "ci95_pp": [
+                4.975124378109453,
+                10.16845653119344
+              ]
+            },
+            "coverage": {
+              "format": 0.4633333333333333,
+              "container": 0.6275,
+              "difference_pp": 16.416666666666664,
+              "ci95_pp": [
+                12.520868113522537,
+                20.165306402386747
+              ]
+            },
+            "exact_story_room_error": {
+              "format": 0.13833333333333334,
+              "container": 0.006666666666666667,
+              "difference_pp": -13.166666666666666,
+              "ci95_pp": [
+                -15.846561753438598,
+                -10.53067993366501
+              ]
+            },
+            "budget_exhaustion": {
+              "format": 0.0,
+              "container": 0.0,
+              "difference_pp": 0.0,
+              "ci95_pp": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "0": {
+          "questions": 240,
+          "stories": 240,
+          "metrics": {
+            "accuracy": {
+              "format": 0.3875,
+              "container": 0.31666666666666665,
+              "difference_pp": -7.083333333333333,
+              "ci95_pp": [
+                -12.083333333333334,
+                -2.083333333333333
+              ]
+            },
+            "coverage": {
+              "format": 0.8875,
+              "container": 0.7208333333333333,
+              "difference_pp": -16.666666666666664,
+              "ci95_pp": [
+                -23.333333333333332,
+                -10.0
+              ]
+            },
+            "exact_story_room_error": {
+              "format": 0.004166666666666667,
+              "container": 0.0,
+              "difference_pp": -0.4166666666666667,
+              "ci95_pp": [
+                -1.25,
+                0.0
+              ]
+            },
+            "budget_exhaustion": {
+              "format": 0.0,
+              "container": 0.0,
+              "difference_pp": 0.0,
+              "ci95_pp": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "1": {
+          "questions": 240,
+          "stories": 240,
+          "metrics": {
+            "accuracy": {
+              "format": 0.20416666666666666,
+              "container": 0.2708333333333333,
+              "difference_pp": 6.666666666666667,
+              "ci95_pp": [
+                2.083333333333333,
+                11.25
+              ]
+            },
+            "coverage": {
+              "format": 0.42916666666666664,
+              "container": 0.5375,
+              "difference_pp": 10.833333333333334,
+              "ci95_pp": [
+                4.583333333333333,
+                17.083333333333332
+              ]
+            },
+            "exact_story_room_error": {
+              "format": 0.029166666666666667,
+              "container": 0.0,
+              "difference_pp": -2.9166666666666665,
+              "ci95_pp": [
+                -5.416666666666667,
+                -0.8333333333333334
+              ]
+            },
+            "budget_exhaustion": {
+              "format": 0.0,
+              "container": 0.0,
+              "difference_pp": 0.0,
+              "ci95_pp": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "2": {
+          "questions": 240,
+          "stories": 240,
+          "metrics": {
+            "accuracy": {
+              "format": 0.12916666666666668,
+              "container": 0.22083333333333333,
+              "difference_pp": 9.166666666666666,
+              "ci95_pp": [
+                4.583333333333333,
+                14.166666666666666
+              ]
+            },
+            "coverage": {
+              "format": 0.32083333333333336,
+              "container": 0.5666666666666667,
+              "difference_pp": 24.583333333333332,
+              "ci95_pp": [
+                18.75,
+                30.416666666666664
+              ]
+            },
+            "exact_story_room_error": {
+              "format": 0.1625,
+              "container": 0.0125,
+              "difference_pp": -15.0,
+              "ci95_pp": [
+                -19.583333333333332,
+                -10.416666666666668
+              ]
+            },
+            "budget_exhaustion": {
+              "format": 0.0,
+              "container": 0.0,
+              "difference_pp": 0.0,
+              "ci95_pp": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "3": {
+          "questions": 240,
+          "stories": 240,
+          "metrics": {
+            "accuracy": {
+              "format": 0.14166666666666666,
+              "container": 0.2708333333333333,
+              "difference_pp": 12.916666666666668,
+              "ci95_pp": [
+                7.916666666666666,
+                17.916666666666668
+              ]
+            },
+            "coverage": {
+              "format": 0.31666666666666665,
+              "container": 0.625,
+              "difference_pp": 30.833333333333336,
+              "ci95_pp": [
+                25.0,
+                37.083333333333336
+              ]
+            },
+            "exact_story_room_error": {
+              "format": 0.225,
+              "container": 0.008333333333333333,
+              "difference_pp": -21.666666666666668,
+              "ci95_pp": [
+                -27.083333333333332,
+                -16.666666666666664
+              ]
+            },
+            "budget_exhaustion": {
+              "format": 0.0,
+              "container": 0.0,
+              "difference_pp": 0.0,
+              "ci95_pp": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "4": {
+          "questions": 240,
+          "stories": 240,
+          "metrics": {
+            "accuracy": {
+              "format": 0.09166666666666666,
+              "container": 0.25,
+              "difference_pp": 15.833333333333332,
+              "ci95_pp": [
+                11.25,
+                20.833333333333336
+              ]
+            },
+            "coverage": {
+              "format": 0.3625,
+              "container": 0.6875,
+              "difference_pp": 32.5,
+              "ci95_pp": [
+                26.25,
+                38.75
+              ]
+            },
+            "exact_story_room_error": {
+              "format": 0.2708333333333333,
+              "container": 0.0125,
+              "difference_pp": -25.833333333333336,
+              "ci95_pp": [
+                -31.25,
+                -20.416666666666668
+              ]
+            },
+            "budget_exhaustion": {
+              "format": 0.0,
+              "container": 0.0,
+              "difference_pp": 0.0,
+              "ci95_pp": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        }
+      },
+      "score_sha256": {
+        "format": "95a86193a01ae790800e9403cab515eecd30ce0bc7f927e14a570dc7ba7d341e",
+        "container": "32548640cfe91e83b10d678c3a97f819cfc65e8447ddb9e04efe353d4c677c32"
+      }
+    }
+  }
+}

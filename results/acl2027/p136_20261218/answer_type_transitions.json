@@ -1,0 +1,124 @@
+{
+  "claim_eligible": false,
+  "analysis": "posthoc paired transitions",
+  "tomi": {
+    "base": {
+      "nonmover": {
+        "correct": {
+          "correct": 7,
+          "wrong_container": 4
+        },
+        "other_unmapped": {
+          "other_unmapped": 1
+        },
+        "wrong_container": {
+          "correct": 1,
+          "other_unmapped": 2,
+          "wrong_container": 389
+        }
+      },
+      "mover": {
+        "correct": {
+          "correct": 396,
+          "other_unmapped": 2,
+          "wrong_container": 3
+        },
+        "other_unmapped": {
+          "other_unmapped": 1
+        },
+        "wrong_container": {
+          "correct": 2
+        }
+      }
+    },
+    "sft": {
+      "nonmover": {
+        "correct": {
+          "correct": 30,
+          "other_unmapped": 4,
+          "wrong_container": 28
+        },
+        "other_unmapped": {
+          "correct": 2,
+          "other_unmapped": 2,
+          "wrong_container": 17
+        },
+        "story_room": {
+          "correct": 16,
+          "other_unmapped": 1,
+          "story_room": 4,
+          "wrong_container": 107
+        },
+        "wrong_container": {
+          "correct": 7,
+          "other_unmapped": 2,
+          "wrong_container": 184
+        }
+      },
+      "mover": {
+        "correct": {
+          "correct": 304,
+          "other_unmapped": 2,
+          "wrong_container": 3
+        },
+        "other_unmapped": {
+          "correct": 16,
+          "other_unmapped": 3
+        },
+        "story_room": {
+          "correct": 61,
+          "story_room": 1,
+          "wrong_container": 1
+        },
+        "wrong_container": {
+          "correct": 10,
+          "wrong_container": 3
+        }
+      }
+    }
+  },
+  "hitom": {
+    "base": {
+      "correct": {
+        "correct": 91,
+        "other_unmapped": 4,
+        "wrong_container": 15
+      },
+      "other_unmapped": {
+        "correct": 1,
+        "other_unmapped": 5,
+        "wrong_container": 1
+      },
+      "story_room": {
+        "correct": 1
+      },
+      "wrong_container": {
+        "correct": 14,
+        "other_unmapped": 7,
+        "wrong_container": 101
+      }
+    },
+    "sft": {
+      "correct": {
+        "correct": 41,
+        "other_unmapped": 7,
+        "wrong_container": 1
+      },
+      "other_unmapped": {
+        "correct": 16,
+        "other_unmapped": 92,
+        "wrong_container": 22
+      },
+      "story_room": {
+        "correct": 3,
+        "other_unmapped": 3,
+        "wrong_container": 1
+      },
+      "wrong_container": {
+        "correct": 5,
+        "other_unmapped": 9,
+        "wrong_container": 40
+      }
+    }
+  }
+}

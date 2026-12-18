@@ -1,0 +1,24 @@
+{"row_id": "0|initial", "ids": [4156, 4271, 569, 13, 100257], "text": " front_yard.", "budget_exhausted": false}
+{"row_id": "0|current", "ids": [6437, 5593, 13, 100257], "text": " blue container.", "budget_exhausted": false}
+{"row_id": "1|initial", "ids": [279, 14321, 100257], "text": " the hall", "budget_exhausted": false}
+{"row_id": "1|current", "ids": [6437, 18187, 100257], "text": " blue crate", "budget_exhausted": false}
+{"row_id": "2|initial", "ids": [3453, 100257], "text": " den", "budget_exhausted": false}
+{"row_id": "2|current", "ids": [3453, 100257], "text": " den", "budget_exhausted": false}
+{"row_id": "3|initial", "ids": [2579, 27580, 100257], "text": " red drawer", "budget_exhausted": false}
+{"row_id": "3|current", "ids": [2579, 27580, 100257], "text": " red drawer", "budget_exhausted": false}
+{"row_id": "4|initial", "ids": [2579, 27580, 100257], "text": " red drawer", "budget_exhausted": false}
+{"row_id": "4|current", "ids": [2579, 27580, 13, 100257], "text": " red drawer.", "budget_exhausted": false}
+{"row_id": "5|initial", "ids": [6437, 14351, 100257], "text": " blue basket", "budget_exhausted": false}
+{"row_id": "5|current", "ids": [6437, 100257], "text": " blue", "budget_exhausted": false}
+{"row_id": "6|initial", "ids": [6437, 18187, 13, 100257], "text": " blue crate.", "budget_exhausted": false}
+{"row_id": "6|current", "ids": [6437, 18187, 13, 100257], "text": " blue crate.", "budget_exhausted": false}
+{"row_id": "7|initial", "ids": [6307, 14351, 100257], "text": " green basket", "budget_exhausted": false}
+{"row_id": "7|current", "ids": [6307, 14351, 100257], "text": " green basket", "budget_exhausted": false}
+{"row_id": "8|initial", "ids": [33044, 100257], "text": " closet", "budget_exhausted": false}
+{"row_id": "8|current", "ids": [2579, 15994, 100257], "text": " red bucket", "budget_exhausted": false}
+{"row_id": "9|initial", "ids": [6307, 87041, 13, 100257], "text": " green cupboard.", "budget_exhausted": false}
+{"row_id": "9|current", "ids": [6437, 88949, 13, 100257], "text": " blue suitcase.", "budget_exhausted": false}
+{"row_id": "10|initial", "ids": [2579, 88949, 13, 100257], "text": " red suitcase.", "budget_exhausted": false}
+{"row_id": "10|current", "ids": [2579, 88949, 13, 100257], "text": " red suitcase.", "budget_exhausted": false}
+{"row_id": "11|initial", "ids": [2579, 530, 265, 4058, 4231, 478, 13, 100257], "text": " red_treasure_chest.", "budget_exhausted": false}
+{"row_id": "11|current", "ids": [6437, 69357, 13, 100257], "text": " blue pantry.", "budget_exhausted": false}
