@@ -52,7 +52,8 @@ def sha256(path: Path) -> str:
 
 
 def read_rows(path: Path) -> pd.DataFrame:
-    frame = pd.read_csv(path, keep_default_na=False)
+    frame = pd.read_csv(path, keep_default_na=False,
+                        dtype={field: str for field in ("dataset", "model_id", "item_id", "cluster_id")})
     required = {
         "item_id", "dataset", "model_id", "cluster_id", "pairwise_correct",
         "hidden_failure", "audit_vulnerability", "pairwise_margin",
@@ -66,10 +67,22 @@ def read_rows(path: Path) -> pd.DataFrame:
         raise ValueError("item_id must be unique within dataset and model")
     for field in (*NUMERIC, "pairwise_correct", "generation_mapped"):
         frame[field] = pd.to_numeric(frame[field], errors="raise")
+        if not np.isfinite(frame[field]).all():
+            raise ValueError(f"Nonfinite prediction input: {field}")
+    for field in ("pairwise_correct", "hidden_failure", "generation_mapped"):
+        if not frame[field].isin([0, 1]).all():
+            raise ValueError(f"Nonbinary prediction input: {field}")
+    expected_hidden = (frame["pairwise_correct"] == 1) & (frame["audit_vulnerability"] >= 0)
+    if not (frame["hidden_failure"] == expected_hidden).all():
+        raise ValueError("Hidden-failure label disagrees with the frozen strict comparison")
     observed_roles = set(frame.loc[frame["generation_mapped"] == 1, "generation_role"])
     unexpected = observed_roles - set(MAPPED_ROLES)
     if unexpected:
         raise ValueError(f"unexpected mapped generation roles: {sorted(unexpected)}")
+    if not frame.loc[frame["generation_mapped"] == 0, "generation_role"].isin(
+        ["unresolved", "unresolvable"]
+    ).all():
+        raise ValueError("Unmapped generation has a resolved role")
     frame["generation_error"] = frame["generation_role"].isin(ERROR_ROLES).astype(int)
     return frame
 
@@ -374,15 +387,23 @@ def validate_registry(path: Path, frame: pd.DataFrame) -> dict[str, Any]:
     registry_path = path.parent / "cluster_registry.csv"
     if not registry_path.is_file() or sha256(registry_path) != decision["registry_sha256"]:
         raise ValueError("cluster registry hash does not match its frozen decision")
-    registry = pd.read_csv(registry_path, keep_default_na=False)
-    allowed = set(zip(registry["dataset"].astype(str), registry["cluster_id"].astype(str), strict=True))
-    observed = set(zip(frame["dataset"].astype(str), frame["cluster_id"].astype(str), strict=True))
-    if not observed <= allowed:
-        raise ValueError("prediction table contains clusters outside the frozen registry")
+    registry = pd.read_csv(registry_path, keep_default_na=False, dtype=str)
+    if registry.duplicated(["dataset", "construction_id"]).any():
+        raise ValueError("Duplicate construction IDs in frozen registry")
+    allowed_items = set(registry[["dataset", "construction_id", "cluster_id"]]
+                        .itertuples(index=False, name=None))
+    observed_items = set(frame[["dataset", "item_id", "cluster_id"]]
+                         .itertuples(index=False, name=None))
+    if not observed_items <= allowed_items:
+        raise ValueError("Prediction table contains an item or cluster outside the frozen registry")
+    for _, rows in frame.groupby("model_id", sort=False):
+        if set(rows[["dataset", "item_id", "cluster_id"]].itertuples(index=False, name=None)) != observed_items:
+            raise ValueError("Frozen panel models must share the adjudicated item set")
     return {
         "path": str(path), "sha256": sha256(path),
         "registry_path": str(registry_path), "registry_sha256": decision["registry_sha256"],
-        "n_frozen_clusters": len(allowed), "n_observed_clusters": len(observed),
+        "n_frozen_clusters": len({(dataset, cluster) for dataset, _, cluster in allowed_items}),
+        "n_observed_clusters": len({(dataset, cluster) for dataset, _, cluster in observed_items}),
     }
 
 
@@ -399,6 +420,7 @@ def validate_panel(path: Path, observed_models: set[str]) -> dict[str, Any]:
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--input", required=True)
+    parser.add_argument("--table-decision", required=True, type=Path)
     parser.add_argument("--registry-decision", required=True)
     parser.add_argument("--panel-registry", required=True)
     parser.add_argument("--output", required=True)
@@ -406,7 +428,14 @@ def main() -> None:
     parser.add_argument("--seed", type=int, default=20261008)
     args = parser.parse_args()
     source = Path(args.input)
+    table_decision = json.loads(args.table_decision.read_text(encoding="utf-8"))
+    source_hash = sha256(source)
+    if (table_decision.get("decision") != "cross_dataset_option_free_prediction_table_frozen"
+        or table_decision.get("output_sha256") != source_hash):
+        raise ValueError("Prediction table differs from its frozen assembly decision")
     frame = read_rows(source)
+    if table_decision.get("n_rows") != len(frame):
+        raise ValueError("Prediction table row count differs from its assembly decision")
     if set(frame["dataset"]) != {TRAIN_DATASET, TEST_DATASET}:
         raise ValueError("dataset roles differ from frozen FANToM/OpenToM registry")
     registry_record = validate_registry(Path(args.registry_decision), frame)
@@ -418,7 +447,8 @@ def main() -> None:
     complete = len(models) == 4 and all(model["cross_dataset_prediction_gate_pass"] for model in models)
     output = {
         "decision": "cross_dataset_option_free_prediction_pass" if complete else "cross_dataset_option_free_prediction_fail_or_inconclusive",
-        "input": {"path": str(source), "sha256": sha256(source)},
+        "input": {"path": str(source), "sha256": source_hash,
+                  "table_decision_sha256": sha256(args.table_decision)},
         "dataset_registry": registry_record,
         "model_panel": panel_record,
         "dataset_A": TRAIN_DATASET,

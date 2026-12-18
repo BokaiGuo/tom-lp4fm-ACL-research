@@ -6,6 +6,7 @@ import argparse
 import csv
 import hashlib
 import json
+import math
 import time
 from pathlib import Path
 from typing import Any
@@ -37,6 +38,30 @@ def answer_ids(tokenizer: Any, answer: str) -> list[int]:
     if not ids:
         raise ValueError("empty tokenized answer")
     return ids
+
+
+def resume_rows(path, source, identity, resume):
+    if not path.is_file() or not path.stat().st_size:
+        return []
+    if not resume:
+        raise FileExistsError(f"{path} already contains scores; use --resume or a new output")
+    with path.open(encoding="utf-8", newline="") as handle:
+        rows = list(csv.DictReader(handle))
+    expected = {row["score_id"]: row for row in source}
+    if len(expected) != len(source) or len({row["score_id"] for row in rows}) != len(rows):
+        raise ValueError("Duplicate score IDs in manifest or resume output")
+    for row in rows:
+        item = expected.get(row["score_id"])
+        if item is None or any(row.get(key) != str(value)
+                               for key, value in {**item, **identity}.items()):
+            raise ValueError(f"Resume row differs from the current run: {row['score_id']}")
+        roles = set(json.loads(item["candidate_roles_json"]))
+        for field in ("primary_sequence_logprobs_json", "mean_token_logprobs_json",
+                      "contextual_calibrated_logprobs_json"):
+            scores = json.loads(row[field])
+            if set(scores) != roles or not all(math.isfinite(value) for value in scores.values()):
+                raise ValueError(f"Invalid resumed scores: {row['score_id']}/{field}")
+    return rows
 
 
 def score_batch(model: Any, tokenizer: Any, device: torch.device, rows: list[dict[str, Any]], prompt_field: str) -> list[dict[str, Any]]:
@@ -139,6 +164,27 @@ def main() -> None:
         {**row, **expected_hashes} for row in build_rows(read_csv(args.adjudicated_candidates))
     ]:
         raise ValueError("Scoring rows differ from the adjudicated candidate table")
+    output_path = Path(args.output)
+    identity = {
+        "model": str(args.model),
+        "model_id": args.model_id,
+        "model_precision": args.dtype,
+        "score_evidence_tier": args.evidence_tier,
+        "panel_registry_sha256": sha256(panel_path),
+        "manifest_sha256": args.expected_input_sha256,
+        "scorer_sha256": sha256(Path(__file__)),
+        "row_batch_size": args.row_batch_size,
+    }
+    if len({row["score_id"] for row in source}) != len(source):
+        raise ValueError("Duplicate score IDs in manifest")
+    output_rows = resume_rows(output_path, source, identity, args.resume)
+    completed = {row["score_id"] for row in output_rows}
+    pending = [row for row in source if row["score_id"] not in completed]
+    if not pending:
+        print(json.dumps({"decision": "natural_candidate_scoring_complete", "n_rows": len(output_rows),
+                          "output_sha256": sha256(output_path)}, indent=2))
+        return
+    output_path.parent.mkdir(parents=True, exist_ok=True)
     tokenizer = AutoTokenizer.from_pretrained(args.model, local_files_only=True, use_fast=True)
     kwargs: dict[str, Any] = {
         "device_map": "auto", "local_files_only": True,
@@ -149,14 +195,6 @@ def main() -> None:
     model = AutoModelForCausalLM.from_pretrained(args.model, **kwargs)
     model.eval()
     device = model.get_input_embeddings().weight.device
-    output_path = Path(args.output)
-    completed: set[str] = set()
-    output_rows: list[dict[str, Any]] = []
-    if args.resume and output_path.is_file() and output_path.stat().st_size:
-        with output_path.open(encoding="utf-8", newline="") as handle:
-            output_rows = list(csv.DictReader(handle))
-        completed = {row["score_id"] for row in output_rows}
-    pending = [row for row in source if row["score_id"] not in completed]
     started = time.monotonic()
     for start in range(0, len(pending), args.row_batch_size):
         batch = pending[start : start + args.row_batch_size]
@@ -168,11 +206,7 @@ def main() -> None:
             calibrated = {role: primary[role] - prior[role]["sum_with_terminator"] for role in primary}
             output_rows.append({
                 **row,
-                "model": str(args.model),
-                "model_id": args.model_id,
-                "model_precision": args.dtype,
-                "score_evidence_tier": args.evidence_tier,
-                "panel_registry_sha256": sha256(panel_path),
+                **identity,
                 "primary_sequence_logprobs_json": json.dumps(primary, sort_keys=True),
                 "mean_token_logprobs_json": json.dumps(mean_scores, sort_keys=True),
                 "contextual_calibrated_logprobs_json": json.dumps(calibrated, sort_keys=True),
@@ -180,7 +214,6 @@ def main() -> None:
                 "primary_predicted_role": max(primary, key=primary.get),
                 "mean_token_predicted_role": max(mean_scores, key=mean_scores.get),
                 "calibrated_predicted_role": max(calibrated, key=calibrated.get),
-                "manifest_sha256": args.expected_input_sha256,
             })
         if len(output_rows) % args.checkpoint_every < len(batch):
             write_csv(output_path, output_rows)

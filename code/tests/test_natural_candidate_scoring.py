@@ -54,3 +54,28 @@ def test_adjudication_must_match_human_gate_and_list_all_checks(tmp_path):
     assert adjudication_passed(decision, candidates, human_gate)
     human_gate.write_text("unrelated audit fixture")
     assert not adjudication_passed(decision, candidates, human_gate)
+
+
+def test_resume_checks_model_identity_and_protocol(tmp_path):
+    import pytest
+
+    from scripts.run_natural_candidate_audit import resume_rows, write_csv
+
+    source = [dict(score_id="1", candidate_roles_json='["queried_belief"]', prompt="fixed")]
+    identity = dict(model_id="first", manifest_sha256="hash", row_batch_size=1)
+    stored = {**source[0], **identity}
+    for field in ("primary_sequence_logprobs_json", "mean_token_logprobs_json",
+                  "contextual_calibrated_logprobs_json"):
+        stored[field] = '{"queried_belief": -1}'
+    path = tmp_path / "scores.csv"
+    write_csv(path, [stored])
+    assert resume_rows(path, source, identity, True)[0]["score_id"] == "1"
+    with pytest.raises(FileExistsError):
+        resume_rows(path, source, identity, False)
+    with pytest.raises(ValueError, match="differs"):
+        resume_rows(path, source, dict(identity, model_id="second"), True)
+    with pytest.raises(ValueError, match="differs"):
+        resume_rows(path, [dict(source[0], prompt="changed")], identity, True)
+    write_csv(path, [stored, stored])
+    with pytest.raises(ValueError, match="Duplicate"):
+        resume_rows(path, source, identity, True)
