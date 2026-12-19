@@ -18,7 +18,7 @@ python scripts/tomi_option_free_eval/run.py
 
 The default command evaluates Qwen3-8B and OLMo-2-0425-1B. Qwen3 model files are checked against the exact SHA-256 manifest from the research checkpoint. The runner tries Hugging Face first and ModelScope if that download fails or does not match. It supports both safetensors and PyTorch `.bin` checkpoints, preferring safetensors when both are present. OLMo uses the frozen Hugging Face revision `a1847dff35000b4271fa70afc5db10fd29fedbdf`. Each resolved source and snapshot is recorded. Request access to gated models and set `HF_TOKEN` in the environment before running when required.
 
-The default output folder is `runs/tomi_option_free`. Each model is generated serially, and completed chunks survive interruption. Re-running the same command resumes matching outputs. A changed model revision, input, prompt, generation contract, or script refuses to reuse old output.
+The default output folder is `runs/tomi_option_free_64tokens`. Each model is generated serially, and completed chunks survive interruption. Re-running the same command resumes matching outputs. A changed model revision, input, prompt, generation contract, or script refuses to reuse old output.
 
 ## Model and hardware options
 
@@ -36,17 +36,30 @@ Pass `--source modelscope` or `--source huggingface` to select one model hub. Th
 
 If Hugging Face itself is unavailable but the Hugging Face mirror is reachable, set `HF_ENDPOINT=https://hf-mirror.com` before running. ModelScope is tried by default if the Hugging Face request fails.
 
-The frozen run uses a 12-token answer budget. To test a longer answer budget, choose a new output directory so the resumable runner preserves each run's identity:
+The one-command replay defaults to the 64-token answer budget used by the extended ToMi run. An explicit token budget selects a correspondingly named output directory unless you supply `--output`:
 
 ```bash
 python scripts/tomi_option_free_eval/run.py --max-new-tokens 32 --output runs/tomi_option_free_32tokens
 ```
 
+## Offline replay
+
+For offline analysis of a completed run, use Python and NumPy with the official ToMi ZIP and the original run directory:
+
+```bash
+python scripts/tomi_option_free_eval/run.py \
+  --analyze-only /path/to/completed/run \
+  --archive /path/to/tomi_balanced_story_types.zip \
+  --output runs/tomi_offline_replay
+```
+
+Replay reads the model panel and token budget from the archived run. It verifies the input identity, chunk hashes, merged scores, and recorded provenance before writing a fresh report. The source directory is read-only during replay.
+
 ## Frozen evaluation contract
 
 - The input is the official story and first-order question with the answer prefix. Demonstrations and answer options are omitted.
 - Room names use the space-separated spelling used in the P104/P109 evaluation.
-- Decoding is greedy with a 12-token budget by default. Generation stops at the model's EOS or any token that decodes to a newline, matching the frozen scorer's first-line answer contract. `--max-new-tokens` changes the budget, and true budget exhaustion is recorded from generated token IDs.
+- Decoding is greedy with a 64-token budget by default. Generation stops at the model's EOS or any token that decodes to a newline, matching the scorer's first-line answer contract. `--max-new-tokens` changes the budget, and true budget exhaustion is recorded from generated token IDs.
 - The first nonempty output line must contain exactly one full room name. Missing or ambiguous locations count as incorrect. A budget-limited answer with a unique full location is still scored.
 - The paired primary outcome is both queried people answered correctly on a story. Per-question accuracy is secondary.
 - The always-current rule is included as a shortcut baseline. Unknown answers are retained in the denominator. Sensitivity bounds assign unknown answers favorably and unfavorably.

@@ -1,0 +1,22 @@
+{
+  "archive": "/home/gbk/code/ToM/external/tomi-official/tomi_balanced_story_types.zip",
+  "archive_sha256": "d8389ecf09749b4a49c56752a8ce44afac8c3d363391b5c29c8fa7032613ece6",
+  "stories": 999,
+  "discordant": 404,
+  "target_questions": 1998,
+  "max_new_tokens": 64,
+  "models": [
+    {
+      "name": "qwen",
+      "model": "/home/gbk/runs/acl2027_extended_panel_20261209/Qwen3-8B",
+      "revision": "main"
+    },
+    {
+      "name": "olmo",
+      "model": "/home/gbk/.cache/huggingface/hub/models--allenai--OLMo-2-0425-1B/snapshots/a1847dff35000b4271fa70afc5db10fd29fedbdf",
+      "revision": "main"
+    }
+  ],
+  "output": "/home/gbk/code/ToM/results/acl2027/p135_20261218",
+  "claim_eligible": false
+}

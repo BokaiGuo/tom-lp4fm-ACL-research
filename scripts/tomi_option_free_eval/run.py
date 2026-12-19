@@ -70,7 +70,7 @@ def write_json(path, value):
     temp.replace(path)
 
 
-def get_archive(path=None):
+def get_archive(path=None, *, offline=False):
     import urllib.request
 
     if path is None:
@@ -80,6 +80,8 @@ def get_archive(path=None):
                 return get_archive(candidate)
         path = HERE / "tomi_balanced_story_types.zip"
         if not path.is_file():
+            if offline:
+                raise FileNotFoundError("Supply the local official ToMi ZIP with --archive")
             with urllib.request.urlopen(TOMI_URL, timeout=90) as response:
                 temporary = path.with_suffix(".download")
                 with temporary.open("wb") as destination:
@@ -279,20 +281,24 @@ def generate(label, model_id, revision, output, rows, args):
 def read_records(output, label, rows):
     folder = output / label
     progress = json.loads((folder / "progress.json").read_text())
-    assert progress["identity"]["archive"] == ARCHIVE_SHA
+    if progress["identity"]["archive"] != ARCHIVE_SHA:
+        raise ValueError(f"ToMi archive hash differs for {label}")
     expected_inputs = hashlib.sha256(json.dumps(rows).encode()).hexdigest()
     identity = progress["identity"]
-    assert identity.get("input_sha256", identity.get("inputs")) == expected_inputs
+    if identity.get("input_sha256", identity.get("inputs")) != expected_inputs:
+        raise ValueError(f"ToMi input hash differs for {label}")
     writer = ChunkedOutput(folder, {k: v for k, v in identity.items()
                                     if k not in {"targets_sha256", "target_count", "chunk_size"}},
                            [r["row_id"] for r in rows], 24, True)
-    if writer.remaining():
+    if writer.completed_rows != len(rows):
         raise ValueError(f"Incomplete generation for {label}: {writer.completed_rows}/{len(rows)}")
     path = folder / "scores.jsonl"
     chunks = b"".join((folder / "chunks" / c["file"]).read_bytes() for c in writer.done)
-    assert chunks == path.read_bytes()
+    if chunks != path.read_bytes():
+        raise ValueError(f"Merged scores differ from validated chunks for {label}")
     records = [json.loads(line) for line in chunks.splitlines()]
-    assert [r["row_id"] for r in records] == [r["row_id"] for r in rows]
+    if [r["row_id"] for r in records] != [r["row_id"] for r in rows]:
+        raise ValueError(f"ToMi score row IDs differ for {label}")
     return records, dict(identity=identity, scores_sha256=digest(path),
                          progress_sha256=digest(folder / "progress.json"))
 
@@ -384,24 +390,69 @@ def parse_models(values):
     return models
 
 
+def replay(archive_dir, archive, stories, rows):
+    plan = json.loads((archive_dir / "run_plan.json").read_text())
+    expected_plan = dict(archive_sha256=ARCHIVE_SHA, stories=len(stories),
+                         discordant=sum(story["discordant"] for story in stories),
+                         target_questions=len(rows), claim_eligible=False)
+    if any(plan.get(key) != value for key, value in expected_plan.items()):
+        raise ValueError("Archived run plan differs from the official replay inputs")
+    models = parse_models([f"{m['name']}={m['model']}#{m['revision']}" for m in plan["models"]])
+    if not models:
+        raise ValueError("Archived run plan lists no models")
+    records, provenance = {}, dict(archive_sha256=ARCHIVE_SHA)
+    for label, model_id, _ in models:
+        records[label], provenance[label] = read_records(archive_dir, label, rows)
+        identity = provenance[label]["identity"]
+        if (identity["model"] != model_id or identity["max_new_tokens"] != plan["max_new_tokens"]
+                or identity["precision"] != "bfloat16" or identity["claim_eligible"] is not False):
+            raise ValueError(f"Archived generation identity differs from the run plan for {label}")
+    if provenance != json.loads((archive_dir / "provenance.json").read_text()):
+        raise ValueError("Archived generations differ from the recorded provenance")
+    report = analyze(stories, records, provenance)
+    report["run_plan"] = plan
+    report["replay"] = dict(source=str(archive_dir), archive=str(archive),
+                            runner_sha256=digest(Path(__file__)))
+    return report, provenance
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--model", action="append", metavar="NAME=ORG/REPO[#REVISION]")
     parser.add_argument("--archive", type=Path)
-    parser.add_argument("--output", type=Path, default=Path("runs/tomi_option_free"))
+    parser.add_argument("--output", type=Path)
     parser.add_argument("--gpu-fraction", type=float, default=.82)
     parser.add_argument("--cpu-memory-gib", type=int, default=32)
-    parser.add_argument("--max-new-tokens", type=int, default=12)
+    parser.add_argument("--max-new-tokens", type=int, default=64)
     parser.add_argument("--source", choices=("auto", "huggingface", "modelscope"),
                         default="auto")
-    parser.add_argument("--preflight-only", action="store_true")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--preflight-only", action="store_true")
+    mode.add_argument("--analyze-only", type=Path, metavar="RUN_DIR",
+                      help="Verify and replay a completed run offline in a new --output directory")
     args = parser.parse_args()
     if not 0 < args.gpu_fraction <= 1 or args.cpu_memory_gib <= 0 or args.max_new_tokens < 1:
         parser.error("GPU fraction, CPU memory, and generation budget must be positive")
+    if args.analyze_only is not None:
+        args.analyze_only = args.analyze_only.resolve()
+        if args.output is None or args.model:
+            parser.error("--analyze-only needs a new --output and reads models from RUN_DIR")
+        if args.output.resolve().is_relative_to(args.analyze_only) or args.output.exists():
+            parser.error("--output must be a new directory outside RUN_DIR")
+    elif args.output is None:
+        args.output = Path(f"runs/tomi_option_free_{args.max_new_tokens}tokens")
 
-    archive = get_archive(args.archive)
+    archive = get_archive(args.archive, offline=args.analyze_only is not None)
     stories = parse_stories(archive)
     rows = [item for story in stories for item in story["inputs"]]
+    if args.analyze_only is not None:
+        report, provenance = replay(args.analyze_only, archive, stories, rows)
+        report["environment"] = dict(python=sys.version, numpy=np.__version__)
+        args.output.mkdir(parents=True)
+        write_json(args.output / "analysis.json", report)
+        write_json(args.output / "provenance.json", provenance)
+        print(json.dumps(report, indent=2))
+        return
     args.output.mkdir(parents=True, exist_ok=True)
     models = parse_models(args.model) if args.model else DEFAULT_MODELS
     plan = dict(
