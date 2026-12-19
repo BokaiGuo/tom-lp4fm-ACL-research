@@ -1,0 +1,408 @@
+{
+  "claim_eligible": false,
+  "design_only": true,
+  "registry_decision": "runs/coling2027_option_free_prediction_20261008/registry_decision.json",
+  "sample_sizes": [
+    150,
+    343
+  ],
+  "sampling_model": "independent stories; one item per story; mapping independent of H and error",
+  "simulation_assumptions": {
+    "seed": 20261219,
+    "mapping_rate": 0.95,
+    "pairwise_correct_rate": 0.75,
+    "error_rate_among_pairwise_correct_without_hidden_failure": 0.15,
+    "trials": 1600,
+    "simulation_bootstrap_resamples": 2000
+  },
+  "support_and_coverage": [
+    {
+      "stories": 150,
+      "hidden_prevalence": 0.03,
+      "mapping_rate": 0.9,
+      "probability": 3.917290391494177e-09
+    },
+    {
+      "stories": 150,
+      "hidden_prevalence": 0.03,
+      "mapping_rate": 0.95,
+      "probability": 1.2883239069433298e-08
+    },
+    {
+      "stories": 150,
+      "hidden_prevalence": 0.03,
+      "mapping_rate": 0.99,
+      "probability": 2.529491396150162e-08
+    },
+    {
+      "stories": 150,
+      "hidden_prevalence": 0.06,
+      "mapping_rate": 0.9,
+      "probability": 0.0001278082539203565
+    },
+    {
+      "stories": 150,
+      "hidden_prevalence": 0.06,
+      "mapping_rate": 0.95,
+      "probability": 0.00036296193092208223
+    },
+    {
+      "stories": 150,
+      "hidden_prevalence": 0.06,
+      "mapping_rate": 0.99,
+      "probability": 0.0006104130128711443
+    },
+    {
+      "stories": 150,
+      "hidden_prevalence": 0.1,
+      "mapping_rate": 0.9,
+      "probability": 0.03252146402584079
+    },
+    {
+      "stories": 150,
+      "hidden_prevalence": 0.1,
+      "mapping_rate": 0.95,
+      "probability": 0.07655444821393984
+    },
+    {
+      "stories": 150,
+      "hidden_prevalence": 0.1,
+      "mapping_rate": 0.99,
+      "probability": 0.10498505647046341
+    },
+    {
+      "stories": 150,
+      "hidden_prevalence": 0.2,
+      "mapping_rate": 0.9,
+      "probability": 0.5454456682605466
+    },
+    {
+      "stories": 150,
+      "hidden_prevalence": 0.2,
+      "mapping_rate": 0.95,
+      "probability": 0.9703146471526076
+    },
+    {
+      "stories": 150,
+      "hidden_prevalence": 0.2,
+      "mapping_rate": 0.99,
+      "probability": 0.985191742683246
+    },
+    {
+      "stories": 343,
+      "hidden_prevalence": 0.03,
+      "mapping_rate": 0.9,
+      "probability": 0.0007551126816312502
+    },
+    {
+      "stories": 343,
+      "hidden_prevalence": 0.03,
+      "mapping_rate": 0.95,
+      "probability": 0.002312943208035931
+    },
+    {
+      "stories": 343,
+      "hidden_prevalence": 0.03,
+      "mapping_rate": 0.99,
+      "probability": 0.0036561173822145672
+    },
+    {
+      "stories": 343,
+      "hidden_prevalence": 0.06,
+      "mapping_rate": 0.9,
+      "probability": 0.21918349887991734
+    },
+    {
+      "stories": 343,
+      "hidden_prevalence": 0.06,
+      "mapping_rate": 0.95,
+      "probability": 0.4909035650228187
+    },
+    {
+      "stories": 343,
+      "hidden_prevalence": 0.06,
+      "mapping_rate": 0.99,
+      "probability": 0.5663210528692724
+    },
+    {
+      "stories": 343,
+      "hidden_prevalence": 0.1,
+      "mapping_rate": 0.9,
+      "probability": 0.5188900194638012
+    },
+    {
+      "stories": 343,
+      "hidden_prevalence": 0.1,
+      "mapping_rate": 0.95,
+      "probability": 0.9946881719136378
+    },
+    {
+      "stories": 343,
+      "hidden_prevalence": 0.1,
+      "mapping_rate": 0.99,
+      "probability": 0.9973816028334022
+    },
+    {
+      "stories": 343,
+      "hidden_prevalence": 0.2,
+      "mapping_rate": 0.9,
+      "probability": 0.5239314374847579
+    },
+    {
+      "stories": 343,
+      "hidden_prevalence": 0.2,
+      "mapping_rate": 0.95,
+      "probability": 0.9999374853353366
+    },
+    {
+      "stories": 343,
+      "hidden_prevalence": 0.2,
+      "mapping_rate": 0.99,
+      "probability": 0.9999999999999628
+    }
+  ],
+  "hidden_prevalence_for_support_targets": [
+    {
+      "stories": 150,
+      "mapping_rate": 0.95,
+      "probability": 0.8,
+      "minimum_hidden_prevalence": 0.1635326363997936
+    },
+    {
+      "stories": 150,
+      "mapping_rate": 0.95,
+      "probability": 0.9,
+      "minimum_hidden_prevalence": 0.1781023755886241
+    },
+    {
+      "stories": 343,
+      "mapping_rate": 0.95,
+      "probability": 0.8,
+      "minimum_hidden_prevalence": 0.07203975940266673
+    },
+    {
+      "stories": 343,
+      "mapping_rate": 0.95,
+      "probability": 0.9,
+      "minimum_hidden_prevalence": 0.07869215101398952
+    }
+  ],
+  "support_coverage_and_risk_difference": [
+    {
+      "stories": 150,
+      "hidden_prevalence": 0.03,
+      "true_risk_difference": 0.1,
+      "support_and_coverage_probability_exact": 1.2883239069433298e-08,
+      "all_three_gates_probability_mc": 0.0,
+      "trials_passing_all_three": 0,
+      "monte_carlo_standard_error": 0.0
+    },
+    {
+      "stories": 150,
+      "hidden_prevalence": 0.03,
+      "true_risk_difference": 0.2,
+      "support_and_coverage_probability_exact": 1.2883239069433298e-08,
+      "all_three_gates_probability_mc": 0.0,
+      "trials_passing_all_three": 0,
+      "monte_carlo_standard_error": 0.0
+    },
+    {
+      "stories": 150,
+      "hidden_prevalence": 0.03,
+      "true_risk_difference": 0.3,
+      "support_and_coverage_probability_exact": 1.2883239069433298e-08,
+      "all_three_gates_probability_mc": 0.0,
+      "trials_passing_all_three": 0,
+      "monte_carlo_standard_error": 0.0
+    },
+    {
+      "stories": 150,
+      "hidden_prevalence": 0.06,
+      "true_risk_difference": 0.1,
+      "support_and_coverage_probability_exact": 0.00036296193092208223,
+      "all_three_gates_probability_mc": 0.0,
+      "trials_passing_all_three": 0,
+      "monte_carlo_standard_error": 0.0
+    },
+    {
+      "stories": 150,
+      "hidden_prevalence": 0.06,
+      "true_risk_difference": 0.2,
+      "support_and_coverage_probability_exact": 0.00036296193092208223,
+      "all_three_gates_probability_mc": 0.0,
+      "trials_passing_all_three": 0,
+      "monte_carlo_standard_error": 0.0
+    },
+    {
+      "stories": 150,
+      "hidden_prevalence": 0.06,
+      "true_risk_difference": 0.3,
+      "support_and_coverage_probability_exact": 0.00036296193092208223,
+      "all_three_gates_probability_mc": 0.0,
+      "trials_passing_all_three": 0,
+      "monte_carlo_standard_error": 0.0
+    },
+    {
+      "stories": 150,
+      "hidden_prevalence": 0.1,
+      "true_risk_difference": 0.1,
+      "support_and_coverage_probability_exact": 0.07655444821393984,
+      "all_three_gates_probability_mc": 0.00375,
+      "trials_passing_all_three": 6,
+      "monte_carlo_standard_error": 0.0015280578972997063
+    },
+    {
+      "stories": 150,
+      "hidden_prevalence": 0.1,
+      "true_risk_difference": 0.2,
+      "support_and_coverage_probability_exact": 0.07655444821393984,
+      "all_three_gates_probability_mc": 0.02125,
+      "trials_passing_all_three": 34,
+      "monte_carlo_standard_error": 0.0036054158480680145
+    },
+    {
+      "stories": 150,
+      "hidden_prevalence": 0.1,
+      "true_risk_difference": 0.3,
+      "support_and_coverage_probability_exact": 0.07655444821393984,
+      "all_three_gates_probability_mc": 0.045,
+      "trials_passing_all_three": 72,
+      "monte_carlo_standard_error": 0.00518260311040697
+    },
+    {
+      "stories": 150,
+      "hidden_prevalence": 0.2,
+      "true_risk_difference": 0.1,
+      "support_and_coverage_probability_exact": 0.9703146471526076,
+      "all_three_gates_probability_mc": 0.07625,
+      "trials_passing_all_three": 122,
+      "monte_carlo_standard_error": 0.006634942421566294
+    },
+    {
+      "stories": 150,
+      "hidden_prevalence": 0.2,
+      "true_risk_difference": 0.2,
+      "support_and_coverage_probability_exact": 0.9703146471526076,
+      "all_three_gates_probability_mc": 0.3275,
+      "trials_passing_all_three": 524,
+      "monte_carlo_standard_error": 0.011732533560574203
+    },
+    {
+      "stories": 150,
+      "hidden_prevalence": 0.2,
+      "true_risk_difference": 0.3,
+      "support_and_coverage_probability_exact": 0.9703146471526076,
+      "all_three_gates_probability_mc": 0.66,
+      "trials_passing_all_three": 1056,
+      "monte_carlo_standard_error": 0.01184271928232701
+    },
+    {
+      "stories": 343,
+      "hidden_prevalence": 0.03,
+      "true_risk_difference": 0.1,
+      "support_and_coverage_probability_exact": 0.002312943208035931,
+      "all_three_gates_probability_mc": 0.0,
+      "trials_passing_all_three": 0,
+      "monte_carlo_standard_error": 0.0
+    },
+    {
+      "stories": 343,
+      "hidden_prevalence": 0.03,
+      "true_risk_difference": 0.2,
+      "support_and_coverage_probability_exact": 0.002312943208035931,
+      "all_three_gates_probability_mc": 0.0,
+      "trials_passing_all_three": 0,
+      "monte_carlo_standard_error": 0.0
+    },
+    {
+      "stories": 343,
+      "hidden_prevalence": 0.03,
+      "true_risk_difference": 0.3,
+      "support_and_coverage_probability_exact": 0.002312943208035931,
+      "all_three_gates_probability_mc": 0.001875,
+      "trials_passing_all_three": 3,
+      "monte_carlo_standard_error": 0.0010815164050420132
+    },
+    {
+      "stories": 343,
+      "hidden_prevalence": 0.06,
+      "true_risk_difference": 0.1,
+      "support_and_coverage_probability_exact": 0.4909035650228187,
+      "all_three_gates_probability_mc": 0.0275,
+      "trials_passing_all_three": 44,
+      "monte_carlo_standard_error": 0.0040883791103565725
+    },
+    {
+      "stories": 343,
+      "hidden_prevalence": 0.06,
+      "true_risk_difference": 0.2,
+      "support_and_coverage_probability_exact": 0.4909035650228187,
+      "all_three_gates_probability_mc": 0.15625,
+      "trials_passing_all_three": 250,
+      "monte_carlo_standard_error": 0.009077304717673634
+    },
+    {
+      "stories": 343,
+      "hidden_prevalence": 0.06,
+      "true_risk_difference": 0.3,
+      "support_and_coverage_probability_exact": 0.4909035650228187,
+      "all_three_gates_probability_mc": 0.334375,
+      "trials_passing_all_three": 535,
+      "monte_carlo_standard_error": 0.011794287795766856
+    },
+    {
+      "stories": 343,
+      "hidden_prevalence": 0.1,
+      "true_risk_difference": 0.1,
+      "support_and_coverage_probability_exact": 0.9946881719136378,
+      "all_three_gates_probability_mc": 0.07,
+      "trials_passing_all_three": 112,
+      "monte_carlo_standard_error": 0.0063786754110865375
+    },
+    {
+      "stories": 343,
+      "hidden_prevalence": 0.1,
+      "true_risk_difference": 0.2,
+      "support_and_coverage_probability_exact": 0.9946881719136378,
+      "all_three_gates_probability_mc": 0.41,
+      "trials_passing_all_three": 656,
+      "monte_carlo_standard_error": 0.012295832627357938
+    },
+    {
+      "stories": 343,
+      "hidden_prevalence": 0.1,
+      "true_risk_difference": 0.3,
+      "support_and_coverage_probability_exact": 0.9946881719136378,
+      "all_three_gates_probability_mc": 0.76875,
+      "trials_passing_all_three": 1230,
+      "monte_carlo_standard_error": 0.01054079685970183
+    },
+    {
+      "stories": 343,
+      "hidden_prevalence": 0.2,
+      "true_risk_difference": 0.1,
+      "support_and_coverage_probability_exact": 0.9999374853353366,
+      "all_three_gates_probability_mc": 0.108125,
+      "trials_passing_all_three": 173,
+      "monte_carlo_standard_error": 0.007763455431338225
+    },
+    {
+      "stories": 343,
+      "hidden_prevalence": 0.2,
+      "true_risk_difference": 0.2,
+      "support_and_coverage_probability_exact": 0.9999374853353366,
+      "all_three_gates_probability_mc": 0.6525,
+      "trials_passing_all_three": 1044,
+      "monte_carlo_standard_error": 0.011904404384512483
+    },
+    {
+      "stories": 343,
+      "hidden_prevalence": 0.2,
+      "true_risk_difference": 0.3,
+      "support_and_coverage_probability_exact": 0.9999374853353366,
+      "all_three_gates_probability_mc": 0.9675,
+      "trials_passing_all_three": 1548,
+      "monte_carlo_standard_error": 0.004433096406576332
+    }
+  ]
+}
