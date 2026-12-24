@@ -1,0 +1,62 @@
+{
+  "file": {
+    "transitions": {
+      "own_old->own_old": 16,
+      "peer->own_old": 1,
+      "own_old->peer_old": 1,
+      "own_old->reality": 2,
+      "reality->reality": 1,
+      "source->source": 11,
+      "own_old->source": 9,
+      "peer->peer": 1,
+      "peer_old->source": 1,
+      "own_old->peer": 1,
+      "unseen->source": 1,
+      "reality->unseen": 1,
+      "reality->own_old": 1,
+      "peer_old->peer_old": 1
+    },
+    "correct": [
+      11,
+      22
+    ],
+    "joint": [
+      0,
+      5
+    ],
+    "forward_minus_reverse_pp": -22.916666666666664,
+    "interval": [
+      -33.33333333333333,
+      -12.5
+    ]
+  },
+  "locker": {
+    "transitions": {
+      "own_old->own_old": 17,
+      "peer->peer": 3,
+      "own_old->reality": 1,
+      "reality->reality": 3,
+      "source->source": 10,
+      "own_old->source": 7,
+      "peer_old->source": 4,
+      "unseen->unseen": 1,
+      "source->peer_old": 1,
+      "reality->peer_old": 1
+    },
+    "correct": [
+      11,
+      21
+    ],
+    "joint": [
+      1,
+      4
+    ],
+    "forward_minus_reverse_pp": -20.833333333333336,
+    "interval": [
+      -33.33333333333333,
+      -8.333333333333332
+    ]
+  },
+  "plan": "e990da4e5f0bf47ca51944b5a8fcbcfabb826936aef07e997468a90fba047ed8",
+  "scores": "6b93877f49253753e51b4c228ee6080215357fd6f1f9a3db07209af801d6dd1a"
+}

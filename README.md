@@ -14,7 +14,8 @@ Research assets for LP4FM, COLING 2027, and the ACL 2027 candidate-set/source-ar
 | Need | Entry point |
 |---|---|
 | Current ACL 2027 status | [Evidence state](docs/research/acl2027_evidence_state_20261209.md) |
-| Latest program update | [Progress update, 2026-12-11](docs/research/acl2027_progress_update_20261211.md) |
+| Ownership and time experiments | [Forecast results and CPU replay, 2026-12-24](docs/research/acl2027_platform_forecast_20261224_zh.md) |
+| Earlier program update | [Progress update, 2026-12-11](docs/research/acl2027_progress_update_20261211.md) |
 | Benchmark registry | [bench/README.md](bench/README.md) |
 | Compact benchmark release | [packages/README.md](packages/README.md) |
 | Experiment code | [scripts/](scripts/) and [code/README.md](code/README.md) |

@@ -1,0 +1,117 @@
+{
+  "counts": {
+    "baseline": {
+      "source": 37,
+      "own_old": 26,
+      "peer": 5,
+      "reality": 4
+    },
+    "general": {
+      "source": 39,
+      "own_old": 24,
+      "peer": 5,
+      "reality": 4
+    },
+    "owner": {
+      "source": 40,
+      "own_old": 20,
+      "unknown": 3,
+      "reality": 4,
+      "peer": 5
+    },
+    "recent": {
+      "source": 43,
+      "own_old": 12,
+      "peer": 10,
+      "reality": 7
+    }
+  },
+  "joint": {
+    "baseline": 6,
+    "general": 6,
+    "owner": 7,
+    "recent": 8
+  },
+  "transitions": {
+    "baseline-general": {
+      "source->source": 37,
+      "own_old->own_old": 24,
+      "peer->peer": 5,
+      "reality->reality": 4,
+      "own_old->source": 2
+    },
+    "baseline-recent": {
+      "source->source": 37,
+      "own_old->own_old": 12,
+      "peer->peer": 5,
+      "own_old->source": 6,
+      "own_old->reality": 3,
+      "reality->reality": 4,
+      "own_old->peer": 5
+    },
+    "owner-recent": {
+      "source->source": 40,
+      "own_old->own_old": 12,
+      "unknown->peer": 2,
+      "own_old->source": 2,
+      "own_old->reality": 3,
+      "reality->reality": 4,
+      "own_old->peer": 3,
+      "peer->peer": 5,
+      "unknown->source": 1
+    },
+    "general-owner": {
+      "source->source": 38,
+      "own_old->own_old": 20,
+      "peer->unknown": 1,
+      "own_old->source": 2,
+      "reality->reality": 4,
+      "own_old->unknown": 1,
+      "peer->peer": 4,
+      "source->unknown": 1,
+      "own_old->peer": 1
+    }
+  },
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "script": "62412e738e851eb5d7937423d6ee1311ea4fe1c7db96acd509d014745b42caab",
+  "parent": "44b56ad5ada119547b7762da5e03c4f668812c17ae5d141c886340d676c9f678",
+  "scores": "10c15ae71c61354b75ea782f43a6b9fdd596ef3f364fcf82485b4b1df5b3f179",
+  "base_transitions": {
+    "0": {
+      "source->source": 5,
+      "own_old->own_old": 3,
+      "peer->peer": 1,
+      "own_old->source": 3
+    },
+    "1": {
+      "own_old->own_old": 3,
+      "source->source": 6,
+      "own_old->reality": 1,
+      "reality->reality": 2
+    },
+    "2": {
+      "source->source": 4,
+      "own_old->own_old": 2,
+      "own_old->source": 2,
+      "own_old->reality": 2,
+      "reality->reality": 2
+    },
+    "3": {
+      "own_old->peer": 3,
+      "own_old->own_old": 3,
+      "source->source": 5,
+      "own_old->source": 1
+    },
+    "4": {
+      "source->source": 8,
+      "own_old->peer": 1,
+      "peer->peer": 3
+    },
+    "5": {
+      "source->source": 9,
+      "peer->peer": 1,
+      "own_old->peer": 1,
+      "own_old->own_old": 1
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "protocol": "2b2698146e0db84cdf8a8163163f5fb9c848a696c42d611e854538711aefcd89",
+  "scores": "68bac15e1747837a4bbcd403615bf25a9f8195e054b4cd1cc754817de4cb352a",
+  "eos": [
+    128001,
+    128008,
+    128009
+  ],
+  "model": "llama"
+}

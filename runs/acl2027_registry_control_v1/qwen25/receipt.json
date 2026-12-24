@@ -1,0 +1,14 @@
+{
+  "model": "qwen25",
+  "protocol": "5b9a9979413051fdad0dd20c403cc81a843e2c6563d66f926dff62e953d6e062",
+  "scores": "3e878b4394905c1e1314d9de8023b5458a4ae9c8afb47e40572b71cf0f4315b7",
+  "eos": [
+    151643,
+    151645
+  ],
+  "torch": "2.8.0+cu128",
+  "registry_minus_person_tokens": [
+    0,
+    0
+  ]
+}

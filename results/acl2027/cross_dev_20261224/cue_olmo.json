@@ -1,0 +1,60 @@
+{
+  "counts": {
+    "baseline": {
+      "unknown": 72
+    },
+    "general": {
+      "unknown": 72
+    },
+    "owner": {
+      "unknown": 72
+    },
+    "recent": {
+      "unknown": 72
+    }
+  },
+  "joint": {
+    "baseline": 0,
+    "general": 0,
+    "owner": 0,
+    "recent": 0
+  },
+  "transitions": {
+    "baseline-general": {
+      "unknown->unknown": 72
+    },
+    "baseline-recent": {
+      "unknown->unknown": 72
+    },
+    "owner-recent": {
+      "unknown->unknown": 72
+    },
+    "general-owner": {
+      "unknown->unknown": 72
+    }
+  },
+  "model": "allenai/OLMo-2-0425-1B-SFT",
+  "script": "62412e738e851eb5d7937423d6ee1311ea4fe1c7db96acd509d014745b42caab",
+  "parent": "69c0a8d15f5f3e64d05c5d5bfeec1a37bf661267c7fe0e4c715e6c63ceccfd6d",
+  "scores": "4ed721def2409d84d754364c658dc99ac678728ca0e25979e97f21b5c864c7a2",
+  "base_transitions": {
+    "0": {
+      "unknown->unknown": 12
+    },
+    "1": {
+      "unknown->unknown": 12
+    },
+    "2": {
+      "unknown->unknown": 12
+    },
+    "3": {
+      "unknown->unknown": 12
+    },
+    "4": {
+      "unknown->unknown": 12
+    },
+    "5": {
+      "unknown->unknown": 12
+    }
+  }
+}

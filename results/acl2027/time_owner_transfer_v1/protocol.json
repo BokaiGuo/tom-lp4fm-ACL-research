@@ -1,0 +1,16 @@
+{
+  "predictions": {
+    "primary": "pt minus p in files: own_old decreases and peer increases for Qwen2.5 and Llama separately.",
+    "secondary": "Qwen2.5 accuracy increases, Llama does not improve. Report both individual and joint.",
+    "controls": "Repeat in lockers; compare t-q and interaction (pt-p)-(t-q); stratify by display.",
+    "unit": "24 independent configurations paired across domains; 10000 base bootstrap percentile intervals, seed 418. Descriptive exploratory, no significance selection.",
+    "scoring": "EOS required by token 32, strict single color; unknown counts as no success. Report coverage and paired transitions."
+  },
+  "models": {
+    "llama": "60e54c4c9b24b2b12fd6aeea9d380312bdb9e137572142e8d3beac9a6c95b8b9",
+    "qwen25": "44b56ad5ada119547b7762da5e03c4f668812c17ae5d141c886340d676c9f678"
+  },
+  "items": "19df8146d44514e70f3dbe0d8cb11884efe30ee766f1026a4ce1eabf03d635ae",
+  "script": "1ffba7f28692fff8cf89bd3f6854bd0bde2e967fcd00f99979dd2864c73e5d09",
+  "parser": "0e48dbd0c3db7aa6271fd3777e212b534f2aa75f5510bcc966ad01f5572cea69"
+}

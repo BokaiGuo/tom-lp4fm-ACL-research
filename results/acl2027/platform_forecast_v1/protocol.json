@@ -1,0 +1,23 @@
+{
+  "rules": {
+    "primary": "Conditional wrong-answer log loss (nats) time minus owner, per model. Negative favors time. Report all 6-way log losses and coverage. Exclude unknown only from distribution metrics.",
+    "policies": "Choose max probability of success, joint via product; ties llama. Accuracy policy uses empirical joint separately. Unknown is not a success. Report sensitivity first complete line.",
+    "screen": "Lowest success probability within model, exact 20% budget (48 single, 24 joint). Hash-free seeded independent tiebreak; evaluate errors captured and unresolved separately.",
+    "methods": "Add-one frequency estimates on prior file answers. Owner aligns two own and two peer rows by display; time aligns by recency conditioned on own order; surface averages line/color/ID/key position; combined averages time and surface.",
+    "uncertainty": "120 paired configurations, cluster percentile bootstrap seed 861, 10000 draws. Fixed-list screening contrasts, descriptive only. Synthetic transfer, no external registration."
+  },
+  "models": {
+    "llama": "60e54c4c9b24b2b12fd6aeea9d380312bdb9e137572142e8d3beac9a6c95b8b9",
+    "qwen25": "44b56ad5ada119547b7762da5e03c4f668812c17ae5d141c886340d676c9f678"
+  },
+  "scores": {
+    "llama": "6c6274d673d6957f08568075a3d9ddfb05c3960c40673016c09ce0d9a542841f",
+    "qwen25": "40cd1fd53a488e4da04be02d09d85f2c48af892faad78916896c58648395fd97"
+  },
+  "code": "78e5e59615ef2bd44b5c7e8deb45068ac63441dc35f680a3db4560aa802694a8",
+  "forecast": "a82a2aeca5f7f933a4ccb9460f5337456c5c725bfd749141343744f7b8141a33",
+  "inputs": {
+    "prompts.jsonl": "9705a19977fbf43348eeba127bba1b60a4a75a41a596edc1508abceafca2c46b",
+    "labels.jsonl": "2de9cb022aac47d2bc3af41e99754b3d1bc07e1becaedb2b352043811c560461"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "groups": {
+    "access": {
+      "directions": 48,
+      "flip": 0,
+      "before_recipient": 24,
+      "after_recipient": 24,
+      "before_donor": 24,
+      "after_donor": 24,
+      "mean_donor_shift": -0.0078125
+    },
+    "stable_access": {
+      "directions": 48,
+      "flip": 0,
+      "before_recipient": 24,
+      "after_recipient": 24,
+      "before_donor": 24,
+      "after_donor": 24
+    },
+    "stable_color": {
+      "directions": 48,
+      "flip": 1,
+      "before_recipient": 15,
+      "after_recipient": 14,
+      "before_donor": 15,
+      "after_donor": 14
+    },
+    "stable_selection": {
+      "directions": 24,
+      "flip": 0,
+      "before_recipient": 6,
+      "after_recipient": 6,
+      "before_donor": 6,
+      "after_donor": 6
+    },
+    "remap": {
+      "directions": 72,
+      "flip": 0,
+      "before_recipient": 21,
+      "after_recipient": 21,
+      "before_donor": 12,
+      "after_donor": 12,
+      "same_id_after_remap": 0,
+      "mean_donor_shift": 0.001736111111111111
+    },
+    "selection": {
+      "directions": 24,
+      "flip": 0,
+      "before_recipient": 7,
+      "after_recipient": 7,
+      "before_donor": 5,
+      "after_donor": 5,
+      "mean_donor_shift": 0.005208333333333333
+    }
+  },
+  "sha256": "695fa4e9b0702665ac5ff2a84e73cd8089add81d4c2bc9604d3149794577d577"
+}

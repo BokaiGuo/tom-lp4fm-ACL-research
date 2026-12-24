@@ -1,0 +1,132 @@
+{
+  "counts": {
+    "baseline": {
+      "own_old": 29,
+      "source": 27,
+      "reality": 6,
+      "peer_old": 4,
+      "peer": 6
+    },
+    "general": {
+      "own_old": 30,
+      "source": 25,
+      "reality": 5,
+      "peer_old": 4,
+      "peer": 8
+    },
+    "owner": {
+      "own_old": 26,
+      "source": 25,
+      "reality": 3,
+      "peer": 12,
+      "peer_old": 6
+    },
+    "recent": {
+      "own_old": 27,
+      "source": 25,
+      "reality": 4,
+      "peer_old": 5,
+      "peer": 11
+    }
+  },
+  "joint": {
+    "baseline": 5,
+    "general": 4,
+    "owner": 4,
+    "recent": 4
+  },
+  "transitions": {
+    "baseline-general": {
+      "own_old->own_old": 28,
+      "source->source": 24,
+      "reality->reality": 5,
+      "reality->source": 1,
+      "peer_old->peer_old": 4,
+      "peer->peer": 6,
+      "source->peer": 1,
+      "source->own_old": 2,
+      "own_old->peer": 1
+    },
+    "baseline-recent": {
+      "own_old->own_old": 25,
+      "source->source": 24,
+      "reality->reality": 4,
+      "reality->source": 1,
+      "reality->peer_old": 1,
+      "peer_old->peer_old": 3,
+      "source->own_old": 2,
+      "peer->peer": 6,
+      "source->peer": 1,
+      "own_old->peer": 3,
+      "peer_old->peer": 1,
+      "own_old->peer_old": 1
+    },
+    "owner-recent": {
+      "own_old->own_old": 26,
+      "source->source": 25,
+      "reality->reality": 3,
+      "peer->reality": 1,
+      "peer_old->peer_old": 5,
+      "peer_old->own_old": 1,
+      "peer->peer": 11
+    },
+    "general-owner": {
+      "own_old->own_old": 25,
+      "source->source": 24,
+      "reality->reality": 3,
+      "reality->peer": 1,
+      "reality->peer_old": 1,
+      "peer_old->peer_old": 3,
+      "source->own_old": 1,
+      "own_old->peer_old": 2,
+      "peer->peer": 8,
+      "own_old->peer": 2,
+      "peer_old->peer": 1,
+      "own_old->source": 1
+    }
+  },
+  "model": "meta-llama/Llama-3.2-3B-Instruct",
+  "script": "62412e738e851eb5d7937423d6ee1311ea4fe1c7db96acd509d014745b42caab",
+  "parent": "60e54c4c9b24b2b12fd6aeea9d380312bdb9e137572142e8d3beac9a6c95b8b9",
+  "scores": "d03d547ed0c76421a4a6622fbb644f9aeeead2ca5fac77a52dc79d1b9861a58c",
+  "base_transitions": {
+    "0": {
+      "own_old->own_old": 11,
+      "source->source": 1
+    },
+    "1": {
+      "reality->reality": 4,
+      "reality->source": 1,
+      "own_old->own_old": 3,
+      "source->source": 3,
+      "reality->peer_old": 1
+    },
+    "2": {
+      "peer_old->peer_old": 1,
+      "source->own_old": 1,
+      "own_old->own_old": 6,
+      "peer->peer": 1,
+      "source->peer": 1,
+      "source->source": 2
+    },
+    "3": {
+      "own_old->own_old": 4,
+      "own_old->peer": 1,
+      "source->source": 4,
+      "peer_old->peer": 1,
+      "peer->peer": 1,
+      "own_old->peer_old": 1
+    },
+    "4": {
+      "source->source": 6,
+      "peer->peer": 4,
+      "own_old->peer": 2
+    },
+    "5": {
+      "source->source": 8,
+      "source->own_old": 1,
+      "own_old->own_old": 1,
+      "peer_old->peer_old": 2
+    }
+  }
+}

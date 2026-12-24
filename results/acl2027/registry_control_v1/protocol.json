@@ -1,0 +1,18 @@
+{
+  "rules": {
+    "contrast": "For target query compare display-only minus time-only flip rates (two edges per block each). Primary: Qwen person minus registry; positive would support larger susceptibility in person framing. Report Llama separately.",
+    "controls": "Preserve six records, query name and key; change framing to named databases. Compare target accuracy, joint accuracy, correct both time endpoints, and coverage. Unknown never a success or a flip.",
+    "aliases": "On original fixed-color blocks report exact predictions across all four cells and all four human renderings. Track the original output as a color, a key ID, key position or message slot within each cell. Mixed and unknown separate. Also report agreement on unselected blocks.",
+    "design": "Reused 36 file configurations. Rerun unchanged baseline, no training. Exploratory paired block percentile bootstrap 10000 seed 718. Same strict EOS single-color rule, 32 tokens."
+  },
+  "script": "1043d0bd6c5d19b7b823502d56d0e5dc8942e70a5f88da33c77465c7afb135e1",
+  "inputs": {
+    "prompts.jsonl": "3caf9f932bd2ae5a7c1433884009e5cda449ae868d41a818c2348bc87985195a",
+    "labels.jsonl": "eba830c737d7a0445ddf47ab787ee477008cbb5f6d1a205b555302d2275f330a"
+  },
+  "baseline": {
+    "llama": "6c6274d673d6957f08568075a3d9ddfb05c3960c40673016c09ce0d9a542841f",
+    "qwen25": "40cd1fd53a488e4da04be02d09d85f2c48af892faad78916896c58648395fd97"
+  },
+  "parent": "068cc9d317ec5558613e89be1e3e3e95b297963803a97799a4347b51668b2fa8"
+}

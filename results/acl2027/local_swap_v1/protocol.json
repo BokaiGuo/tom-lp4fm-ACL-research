@@ -1,0 +1,23 @@
+{
+  "rules": {
+    "primary": "File, all 36 blocks. In both latest-first conflict cells compare last minus first personal record selections. Qwen positive, Llama negative. Also report all cells.",
+    "strict": "Across 4 cells classify exact first, last, latest, oldest, fixed, mixed, unknown. Compare full first vs last; report peer stability separately.",
+    "controls": "Locker paired transfer, peer query and peer time order balanced. Compare time-only, ID-only, both changes. For both changes, report change in answers vs peer change.",
+    "scoring": "Strict single-color completed answer at 32 tokens. Unmapped = not successful, never a first/last choice. Report individual and joint accuracy.",
+    "uncertainty": "Paired 36-block percentile bootstrap seed 514, 10000 draws. Local prospective exploratory test, no external registration."
+  },
+  "models": {
+    "llama": "60e54c4c9b24b2b12fd6aeea9d380312bdb9e137572142e8d3beac9a6c95b8b9",
+    "qwen25": "44b56ad5ada119547b7762da5e03c4f668812c17ae5d141c886340d676c9f678"
+  },
+  "files": {
+    "prompts.jsonl": "6fef49a2158cfff2b29568bbc1bf744548742571ed41aa761b4605df0eac4644",
+    "labels.jsonl": "9abe3a9f512892487a86792fd4816e94825044e977cd37d55a88b24d4e23b1d4"
+  },
+  "code": {
+    "acl2027_local_swap": "713ce8f255837a4d674f80773ba38a6b991410e40569bed7f5f3d864420a7728",
+    "acl2027_perspective_cross": "14f43ec5eee5bccaa2d0c714d93f4a654add92631f1e3da79405778841a6afbd",
+    "analyze_acl2027_perspective_cross": "0e48dbd0c3db7aa6271fd3777e212b534f2aa75f5510bcc966ad01f5572cea69",
+    "score_acl2027_dual_person_ownership": "d451acb99d559cf9e56099f71696905a28e9ef2154e5443172905759aa92d067"
+  }
+}

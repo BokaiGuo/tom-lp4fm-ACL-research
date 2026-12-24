@@ -1,0 +1,11 @@
+{
+  "model": "llama",
+  "protocol": "e5bdf8ba22086936092c9dcb6eefff2fe18331255e97160b65a0fc475a1e308d",
+  "scores": "d24da08412ce4a47625daae0b2a88d470914f0699927f4a0c59fcd36f5944ed9",
+  "eos": [
+    128001,
+    128008,
+    128009
+  ],
+  "torch": "2.8.0+cu128"
+}

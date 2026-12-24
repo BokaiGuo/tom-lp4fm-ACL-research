@@ -1,0 +1,33 @@
+{
+  "script": "bcee9998b54a7726301896c246a17089757cce892d89a42e8a98b5b01495a6b1",
+  "llama": {
+    "counts": {
+      "person_rows": 288,
+      "person_cap": 0,
+      "registry_rows": 288,
+      "registry_cap": 8,
+      "rename_rows": 144,
+      "rename_cap": 0,
+      "recolor_rows": 144,
+      "recolor_cap": 0,
+      "reorder_rows": 144,
+      "reorder_cap": 0
+    },
+    "receipt": "9fdf19a5cdaa8e5e7ddd41d282e42f479e7a5798b92c936fb36b5ee3d94244ab"
+  },
+  "qwen25": {
+    "counts": {
+      "person_rows": 288,
+      "person_cap": 0,
+      "registry_rows": 288,
+      "registry_cap": 150,
+      "rename_rows": 144,
+      "rename_cap": 0,
+      "recolor_rows": 144,
+      "recolor_cap": 2,
+      "reorder_rows": 144,
+      "reorder_cap": 2
+    },
+    "receipt": "9c198e198f4e75965853d06fbb4750fd66d369739ab221e23e12f0c25dafd377"
+  }
+}

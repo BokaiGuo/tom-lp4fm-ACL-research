@@ -1,0 +1,15 @@
+{
+  "model": "llama",
+  "protocol": "5b9a9979413051fdad0dd20c403cc81a843e2c6563d66f926dff62e953d6e062",
+  "scores": "d998069e6cd83458aa0f465b026e7087f27259412466ad7d69f7aee1e72eda0c",
+  "eos": [
+    128001,
+    128008,
+    128009
+  ],
+  "torch": "2.8.0+cu128",
+  "registry_minus_person_tokens": [
+    0,
+    0
+  ]
+}

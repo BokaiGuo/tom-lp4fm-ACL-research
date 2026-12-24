@@ -1,0 +1,435 @@
+{
+  "bootstrap_base_draws": 10000,
+  "bootstrap_seed": 20261724,
+  "input_sha256": {
+    "labels.jsonl": "43225dad003acb8c2a78afcf3661dc2e741c228b9c1a02d9d04f48641019fcf4",
+    "prompts.jsonl": "b9187f982cab03ac4b90912024f1c90d9b9328f0f44a3769c32a64ef1775dc87"
+  },
+  "models": {
+    "olmo2-1b-base-stage-v2": {
+      "counts": {
+        "direct_answer": {
+          "at_cap": 0,
+          "correct": 14,
+          "mapped": 360,
+          "n": 360,
+          "unresolved_at_cap": 0
+        },
+        "owner_reading": {
+          "at_cap": 6,
+          "correct": 581,
+          "mapped": 720,
+          "n": 720,
+          "unresolved_at_cap": 0
+        },
+        "source_selection_id": {
+          "at_cap": 17,
+          "correct": 9,
+          "mapped": 360,
+          "n": 360,
+          "unresolved_at_cap": 0
+        },
+        "source_selection_time": {
+          "at_cap": 24,
+          "correct": 17,
+          "mapped": 202,
+          "n": 360,
+          "unresolved_at_cap": 14
+        },
+        "time_allow_missing_zero": {
+          "correct": 32,
+          "mapped": 354,
+          "n": 360
+        },
+        "value_rendering": {
+          "at_cap": 13,
+          "correct": 339,
+          "mapped": 360,
+          "n": 360,
+          "unresolved_at_cap": 0
+        }
+      },
+      "frequent_unmapped_time_first_lines": [
+        [
+          "9:01",
+          82
+        ],
+        [
+          "9:04",
+          49
+        ],
+        [
+          "9:03.",
+          15
+        ],
+        [
+          "09:01, 09:02, 09:03, 09:04, 09:05, 09:06, 09:",
+          6
+        ],
+        [
+          "9:03",
+          5
+        ]
+      ],
+      "id_minus_relaxed_time": {
+        "ci95": [
+          -0.09166666666666666,
+          -0.03888888888888889
+        ],
+        "difference": -0.06388888888888888
+      },
+      "id_minus_time": {
+        "ci95": [
+          -0.06111111111111111,
+          0.013888888888888888
+        ],
+        "difference": -0.022222222222222223
+      },
+      "main_sha256": "4cd6f8271a5d862166499b92bf21933d33299911300e75be7974e71aef547c9f",
+      "owner_duplicates": {
+        "distinct_text": 324,
+        "first_copy_correct": 289,
+        "pairs": 360,
+        "prediction_diff": 3,
+        "second_copy_correct": 292,
+        "text_diff": 3
+      },
+      "probes_vs_direct": {
+        "both": {
+          "fail_correct": 14,
+          "fail_wrong": 346
+        },
+        "id": {
+          "fail_correct": 14,
+          "fail_wrong": 341,
+          "pass_wrong": 5
+        },
+        "relaxed": {
+          "fail_correct": 13,
+          "fail_wrong": 331,
+          "pass_correct": 1,
+          "pass_wrong": 15
+        },
+        "time": {
+          "fail_correct": 14,
+          "fail_wrong": 334,
+          "pass_wrong": 12
+        }
+      },
+      "scores_sha256": "fe4d3619728967fad3d5afa246bfa9d5b5495f9eaea332ceaf893e3753c80345",
+      "source_correctness": {
+        "id0_time0": 334,
+        "id0_time1": 17,
+        "id1_time0": 9
+      },
+      "two_person_joint_correct": {
+        "direct_answer": 0,
+        "mapped": 180,
+        "n": 180,
+        "owner_both_records_both_copies": 117,
+        "owner_both_records_first_copy": 117,
+        "relaxed": 0,
+        "source_selection_id": 0,
+        "source_selection_id_fail_direct_wrong": 180,
+        "source_selection_time": 0,
+        "source_selection_time_fail_direct_wrong": 180,
+        "value_rendering": 159
+      }
+    },
+    "olmo2-1b-sft": {
+      "counts": {
+        "direct_answer": {
+          "at_cap": 0,
+          "correct": 122,
+          "mapped": 256,
+          "n": 360,
+          "unresolved_at_cap": 0
+        },
+        "owner_reading": {
+          "at_cap": 0,
+          "correct": 528,
+          "mapped": 720,
+          "n": 720,
+          "unresolved_at_cap": 0
+        },
+        "source_selection_id": {
+          "at_cap": 29,
+          "correct": 1,
+          "mapped": 360,
+          "n": 360,
+          "unresolved_at_cap": 0
+        },
+        "source_selection_time": {
+          "at_cap": 29,
+          "correct": 43,
+          "mapped": 321,
+          "n": 360,
+          "unresolved_at_cap": 29
+        },
+        "time_allow_missing_zero": {
+          "correct": 43,
+          "mapped": 321,
+          "n": 360
+        },
+        "value_rendering": {
+          "at_cap": 0,
+          "correct": 343,
+          "mapped": 360,
+          "n": 360,
+          "unresolved_at_cap": 0
+        }
+      },
+      "frequent_unmapped_time_first_lines": [
+        [
+          "Ravi's belief is the location label in his most recent received photograph. Therefore, the time of the most recent photograph received by Ravi is at 09",
+          15
+        ],
+        [
+          "Omar's belief is the location label in his most recent received photograph. Omar's most recent received photograph is record r1. Omar's most recent received photograph",
+          7
+        ],
+        [
+          "Noah's belief is the location label in his most recent received photograph. Noah's most recent received photograph is record r1.",
+          5
+        ],
+        [
+          "The most recent photograph received by Jules is the one from record r2, which shows the parcel at location white.",
+          2
+        ],
+        [
+          "Noah's belief is blue. Noah received record r1 at 09:01. Noah received record r2 at 09:02. Noah received record",
+          2
+        ]
+      ],
+      "id_minus_relaxed_time": {
+        "ci95": [
+          -0.13333333333333333,
+          -0.1
+        ],
+        "difference": -0.11666666666666667
+      },
+      "id_minus_time": {
+        "ci95": [
+          -0.13333333333333333,
+          -0.1
+        ],
+        "difference": -0.11666666666666667
+      },
+      "main_sha256": "0b49d0aa8739ea748c19ce8165583871a3f129f692357de3b0435d9e31250000",
+      "owner_duplicates": {
+        "distinct_text": 324,
+        "first_copy_correct": 264,
+        "pairs": 360,
+        "prediction_diff": 0,
+        "second_copy_correct": 264,
+        "text_diff": 0
+      },
+      "probes_vs_direct": {
+        "both": {
+          "fail_correct": 122,
+          "fail_unresolved": 104,
+          "fail_wrong": 134
+        },
+        "id": {
+          "fail_correct": 122,
+          "fail_unresolved": 104,
+          "fail_wrong": 134
+        },
+        "relaxed": {
+          "fail_correct": 117,
+          "fail_unresolved": 83,
+          "fail_wrong": 119,
+          "pass_correct": 5,
+          "pass_unresolved": 21,
+          "pass_wrong": 15
+        },
+        "time": {
+          "fail_correct": 117,
+          "fail_unresolved": 83,
+          "fail_wrong": 119,
+          "pass_correct": 5,
+          "pass_unresolved": 21,
+          "pass_wrong": 15
+        }
+      },
+      "scores_sha256": "456a28b1733ebfadb0e3e8a39362924ee0b118ada8b9693fe24419fa5e5864ca",
+      "source_correctness": {
+        "id0_time0": 316,
+        "id0_time1": 43,
+        "id1_time0": 1
+      },
+      "two_person_joint_correct": {
+        "direct_answer": 4,
+        "mapped": 95,
+        "n": 180,
+        "owner_both_records_both_copies": 85,
+        "owner_both_records_first_copy": 85,
+        "relaxed": 0,
+        "source_selection_id": 0,
+        "source_selection_id_fail_direct_correct": 4,
+        "source_selection_id_fail_direct_unresolved": 85,
+        "source_selection_id_fail_direct_wrong": 91,
+        "source_selection_time": 0,
+        "source_selection_time_fail_direct_correct": 4,
+        "source_selection_time_fail_direct_unresolved": 85,
+        "source_selection_time_fail_direct_wrong": 91,
+        "value_rendering": 163
+      }
+    },
+    "qwen3-8b-no-think": {
+      "counts": {
+        "direct_answer": {
+          "at_cap": 0,
+          "correct": 261,
+          "mapped": 357,
+          "n": 360,
+          "unresolved_at_cap": 0
+        },
+        "owner_reading": {
+          "at_cap": 0,
+          "correct": 720,
+          "mapped": 720,
+          "n": 720,
+          "unresolved_at_cap": 0
+        },
+        "source_selection_id": {
+          "at_cap": 0,
+          "correct": 333,
+          "mapped": 360,
+          "n": 360,
+          "unresolved_at_cap": 0
+        },
+        "source_selection_time": {
+          "at_cap": 360,
+          "correct": 32,
+          "mapped": 34,
+          "n": 360,
+          "unresolved_at_cap": 326
+        },
+        "time_allow_missing_zero": {
+          "correct": 32,
+          "mapped": 34,
+          "n": 360
+        },
+        "value_rendering": {
+          "at_cap": 0,
+          "correct": 360,
+          "mapped": 360,
+          "n": 360,
+          "unresolved_at_cap": 0
+        }
+      },
+      "frequent_unmapped_time_first_lines": [
+        [
+          "To determine the **most recent photograph received by Leah**, we need to look at which records were sent to her.",
+          25
+        ],
+        [
+          "To determine the **most recent photograph received by Nora**, we need to look at which records were sent to her.",
+          25
+        ],
+        [
+          "To determine the **most recent photograph received by Mina**, we need to look at which records were sent to her.",
+          23
+        ],
+        [
+          "To determine the **most recent photograph received by Priya**, we need to look at which records were sent to her.",
+          18
+        ],
+        [
+          "To determine the **most recent photograph received by Noah**, we need to look at the records sent to him.",
+          14
+        ]
+      ],
+      "id_minus_relaxed_time": {
+        "ci95": [
+          0.8,
+          0.8694444444444445
+        ],
+        "difference": 0.8361111111111111
+      },
+      "id_minus_time": {
+        "ci95": [
+          0.8,
+          0.8694444444444445
+        ],
+        "difference": 0.8361111111111111
+      },
+      "main_sha256": "10434d74f12410b3fe220bb4885e957d583349b78f4c07f9a65a305f12b0d45c",
+      "owner_duplicates": {
+        "distinct_text": 324,
+        "first_copy_correct": 360,
+        "pairs": 360,
+        "prediction_diff": 0,
+        "second_copy_correct": 360,
+        "text_diff": 0
+      },
+      "probes_vs_direct": {
+        "both": {
+          "fail_correct": 255,
+          "fail_unresolved": 1,
+          "fail_wrong": 79,
+          "pass_correct": 6,
+          "pass_unresolved": 2,
+          "pass_wrong": 17
+        },
+        "id": {
+          "fail_correct": 18,
+          "fail_wrong": 9,
+          "pass_correct": 243,
+          "pass_unresolved": 3,
+          "pass_wrong": 87
+        },
+        "relaxed": {
+          "fail_correct": 249,
+          "fail_unresolved": 1,
+          "fail_wrong": 78,
+          "pass_correct": 12,
+          "pass_unresolved": 2,
+          "pass_wrong": 18
+        },
+        "time": {
+          "fail_correct": 249,
+          "fail_unresolved": 1,
+          "fail_wrong": 78,
+          "pass_correct": 12,
+          "pass_unresolved": 2,
+          "pass_wrong": 18
+        }
+      },
+      "scores_sha256": "a5428cb4001f9301a9e027ba22431fe01ab3389cf546c9055354a003dd48e5ee",
+      "source_correctness": {
+        "id0_time0": 20,
+        "id0_time1": 7,
+        "id1_time0": 308,
+        "id1_time1": 25
+      },
+      "two_person_joint_correct": {
+        "direct_answer": 87,
+        "mapped": 177,
+        "n": 180,
+        "owner_both_records_both_copies": 180,
+        "owner_both_records_first_copy": 180,
+        "relaxed": 11,
+        "source_selection_id": 153,
+        "source_selection_id_fail_direct_correct": 3,
+        "source_selection_id_fail_direct_unresolved": 3,
+        "source_selection_id_fail_direct_wrong": 21,
+        "source_selection_id_pass_direct_correct": 84,
+        "source_selection_id_pass_direct_wrong": 69,
+        "source_selection_time": 11,
+        "source_selection_time_fail_direct_correct": 87,
+        "source_selection_time_fail_direct_unresolved": 3,
+        "source_selection_time_fail_direct_wrong": 79,
+        "source_selection_time_pass_direct_wrong": 11,
+        "value_rendering": 180
+      }
+    }
+  },
+  "notes": [
+    "Unresolved retained as not correct. Missing counter cells equal zero.",
+    "Pass requires both r1/r2 owner probes, specified source probe(s), and gold-ID rendering.",
+    "Separate prompts, not a causal pipeline. ID/time differ in wording and response format.",
+    "relaxed only restores an omitted leading zero. at_cap uses recorded generated_tokens."
+  ]
+}
